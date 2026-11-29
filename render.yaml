@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: mera-english-ai-coach-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/coach/health
+    plan: free
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-6-luna
