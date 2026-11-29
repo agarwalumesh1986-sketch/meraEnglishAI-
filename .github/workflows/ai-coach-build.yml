@@ -1,0 +1,76 @@
+name: Build Mera English AI AI Coach APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Unpack AI Coach integration bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -f MeraEnglishAI_Professional_AI_Coach_Integration.zip ]; then
+            echo "::error::Upload MeraEnglishAI_Professional_AI_Coach_Integration.zip to the repository root first."
+            exit 1
+          fi
+          mkdir -p coach_bundle
+          unzip -q MeraEnglishAI_Professional_AI_Coach_Integration.zip -d coach_bundle
+          cp coach_bundle/integrate_ai_coach.py ./integrate_ai_coach.py
+          rm -rf ./android
+          cp -R coach_bundle/android ./android
+          python3 integrate_ai_coach.py
+
+      - name: Prepare Android Gradle project
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p app/src/main/java/com/meraenglishai/app
+          mkdir -p app/src/main/res/values
+          cp MainActivity.java app/src/main/java/com/meraenglishai/app/MainActivity.java
+          cp AndroidManifest.xml app/src/main/AndroidManifest.xml
+          cp build.gradle app/build.gradle
+          cat > build.gradle <<'EOF'
+          plugins {
+              id 'com.android.application' version '8.7.3' apply false
+          }
+          EOF
+          cat > app/src/main/res/values/styles.xml <<'EOF'
+          <resources>
+              <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+                  <item name="android:fontFamily">sans</item>
+                  <item name="android:colorAccent">#5B5FEF</item>
+                  <item name="android:statusBarColor">#F5F6FF</item>
+                  <item name="android:navigationBarColor">#FFFFFF</item>
+                  <item name="android:windowLightStatusBar">true</item>
+              </style>
+          </resources>
+          EOF
+          echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
+
+      - name: Build debug APK
+        uses: gradle/gradle-build-action@v3
+        with:
+          gradle-version: "8.9"
+          arguments: assembleDebug
+
+      - name: Upload test APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Mera-English-AI-AI-Coach-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
