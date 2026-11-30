@@ -1,5 +1,5 @@
 
-name: Build Mera English AI APK
+name: Build Mera English AI Professional APK
 
 on:
   push:
@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout project
+      - name: Checkout
         uses: actions/checkout@v4
 
       - name: Setup Java
@@ -23,27 +23,23 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Prepare Android project
+      - name: Prepare Android project and integrate AI Coach
         run: |
           set -e
-
+          python3 integrate_ai_coach.py
           mkdir -p app/src/main/java/com/meraenglishai/app
           mkdir -p app/src/main/res/values
-
           cp MainActivity.java app/src/main/java/com/meraenglishai/app/MainActivity.java
           cp AndroidManifest.xml app/src/main/AndroidManifest.xml
           cp build.gradle app/build.gradle
-
           cat > build.gradle <<'EOF'
           plugins {
               id 'com.android.application' version '8.7.3' apply false
           }
           EOF
-
           cat > app/src/main/res/values/styles.xml <<'EOF'
           <resources>
-              <style name="AppTheme"
-                  parent="android:style/Theme.Material.Light.NoActionBar">
+              <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
                   <item name="android:fontFamily">sans</item>
                   <item name="android:colorAccent">#5B5FEF</item>
                   <item name="android:statusBarColor">#F5F6FF</item>
@@ -52,7 +48,6 @@ jobs:
               </style>
           </resources>
           EOF
-
           echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
 
       - name: Build APK
@@ -61,8 +56,8 @@ jobs:
           gradle-version: "8.9"
           arguments: assembleDebug
 
-      - name: Save APK
+      - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Mera-English-AI-APK
+          name: Mera-English-AI-Professional-APK
           path: app/build/outputs/apk/debug/app-debug.apk
