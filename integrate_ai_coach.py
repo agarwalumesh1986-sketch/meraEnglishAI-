@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from  import Path
-import shutil, sys
+import , sys
 
 root = Path(".")
 main = root / "MainActivity.java"
