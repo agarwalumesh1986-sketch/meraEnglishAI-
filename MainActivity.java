@@ -129,9 +129,9 @@ public class MainActivity extends Activity {
         LinearLayout top=row();TextView face=txt("👩🏻‍🏫",34,Color.WHITE,true);top.addView(face,lp(52,52));
         LinearLayout who=col();who.setPadding(11,0,0,0);who.addView(txt("COACH MIA",10,Color.rgb(198,199,255),true));
         gap(who,4);who.addView(txt("Let me teach you this sentence.",15,Color.WHITE,true));
-        top.addView(who,new LinearLayout.LayoutParams(0,-2,1));teacher.addView(top);gap(15);
-        teacher.addView(txt("LESSON "+(index+1)+" / "+en.length,11,Color.rgb(198,199,255),true));gap(7);
-        teacher.addView(txt(en[index],24,Color.WHITE,true));gap(8);teacher.addView(txt(hi[index],15,Color.rgb(220,221,239),false));gap(15);
+        top.addView(who,new LinearLayout.LayoutParams(0,-2,1));teacher.addView(top);gap(teacher,15);
+        teacher.addView(txt("LESSON "+(index+1)+" / "+en.length,11,Color.rgb(198,199,255),true));gap(teacher,7);
+        teacher.addView(txt(en[index],24,Color.WHITE,true));gap(teacher,8);teacher.addView(txt(hi[index],15,Color.rgb(220,221,239),false));gap(teacher,15);
         TextView listen=button("▶  Listen to Coach Mia",Color.WHITE,PURPLE);teacher.addView(listen);
         listen.setOnClickListener(v->{if(tts!=null)tts.speak(en[index],TextToSpeech.QUEUE_FLUSH,null,"phrase");});card(teacher);
         LinearLayout speak=col();speak.addView(txt("YOUR TURN",10,PURPLE,true));gap(speak,7);
