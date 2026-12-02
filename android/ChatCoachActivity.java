@@ -29,8 +29,6 @@ public class ChatCoachActivity extends Activity {
 
   @Override public void onCreate(Bundle b) {
     super.onCreate(b);
-    getWindow().setStatusBarColor(Color.rgb(245,246,255));
-    getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
     serverUrl=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("server_url","");
     tts=new TextToSpeech(this,s->{if(s==TextToSpeech.SUCCESS)tts.setLanguage(Locale.US);});
     buildUi();
@@ -48,13 +46,15 @@ public class ChatCoachActivity extends Activity {
     head.addView(label("MERA ENGLISH AI",12,PURPLE,true));
     head.addView(label("AI Speaking Coach",23,INK,true));
     head.addView(label("Practice • Get corrections • Build confidence",13,MUTED,false));
+    Button live=new Button(this);live.setText("Start live speaking with Coach Mia");
+    head.addView(live);live.setOnClickListener(v->startActivity(new Intent(this,LiveCoachActivity.class)));
     root.addView(head);
     LinearLayout config=new LinearLayout(this);config.setPadding(14,8,14,8);config.setGravity(Gravity.CENTER_VERTICAL);
     urlInput=new EditText(this);urlInput.setSingleLine(true);urlInput.setTextSize(12);
     urlInput.setHint("Your secure HTTPS backend URL");urlInput.setText(serverUrl);
     config.addView(urlInput,new LinearLayout.LayoutParams(0,-2,1));
-    TextView save=label("Save",13,PURPLE,true);save.setPadding(12,12,12,12);
-    config.addView(save);save.setOnClickListener(v->{
+    TextView save=label("Save",13,PURPLE,true);save.setPadding(12,12,12,12);config.addView(save);
+    save.setOnClickListener(v->{
       String u=urlInput.getText().toString().trim().replaceAll("/+$","");
       if(!u.startsWith("https://")){toast("कृपया https:// वाला backend URL डालें।");return;}
       serverUrl=u;getSharedPreferences("mera_ai",MODE_PRIVATE).edit().putString("server_url",u).apply();
@@ -68,54 +68,36 @@ public class ChatCoachActivity extends Activity {
     bottom.addView(input,new LinearLayout.LayoutParams(0,-2,1));
     TextView mic=label("🎙",20,PURPLE,true);mic.setPadding(12,12,12,12);bottom.addView(mic);mic.setOnClickListener(v->listen());
     send=label("Send",15,Color.WHITE,true);send.setGravity(Gravity.CENTER);send.setPadding(18,13,18,13);send.setBackground(shape(PURPLE,24));bottom.addView(send);
-    send.setOnClickListener(v->sendMessage());
-    root.addView(bottom);setContentView(root);
+    send.setOnClickListener(v->sendMessage());root.addView(bottom);setContentView(root);
   }
   private void addBubble(String message,boolean user){
     LinearLayout line=new LinearLayout(this);line.setGravity(user?Gravity.RIGHT:Gravity.LEFT);
     TextView bubble=label(message,15,user?Color.WHITE:INK,false);bubble.setPadding(14,12,14,12);
-    bubble.setBackground(shape(user?PURPLE:Color.WHITE,20));
-    bubble.setMaxWidth(getResources().getDisplayMetrics().widthPixels-70);
-    line.addView(bubble,new LinearLayout.LayoutParams(-2,-2));
-    LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2);p.bottomMargin=10;chatList.addView(line,p);
+    bubble.setBackground(shape(user?PURPLE:Color.WHITE,20));bubble.setMaxWidth(getResources().getDisplayMetrics().widthPixels-70);
+    line.addView(bubble,new LinearLayout.LayoutParams(-2,-2));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2);p.bottomMargin=10;chatList.addView(line,p);
   }
   private void sendMessage(){
-    if(waiting)return;
-    String message=input.getText().toString().trim();if(message.isEmpty())return;
+    if(waiting)return;String message=input.getText().toString().trim();if(message.isEmpty())return;
     if(serverUrl.isEmpty()){toast("पहले ऊपर HTTPS backend URL सेव करें।");return;}
     addBubble(message,true);input.setText("");waiting=true;send.setText("…");
     AiCoachClient.send(serverUrl,message,history,new AiCoachClient.Callback(){
-      @Override public void onSuccess(String reply){runOnUiThread(()->{
-        waiting=false;send.setText("Send");addBubble(reply,false);
-        try{history.put(new JSONObject().put("role","user").put("content",message));history.put(new JSONObject().put("role","assistant").put("content",reply));}
-        catch(Exception ignored){}
-        if(tts!=null)tts.speak(reply,TextToSpeech.QUEUE_FLUSH,null,"coach_reply");
-      });}
+      @Override public void onSuccess(String reply){runOnUiThread(()->{waiting=false;send.setText("Send");addBubble(reply,false);
+        try{history.put(new JSONObject().put("role","user").put("content",message));history.put(new JSONObject().put("role","assistant").put("content",reply));}catch(Exception ignored){}
+        if(tts!=null)tts.speak(reply,TextToSpeech.QUEUE_FLUSH,null,"coach_reply");});}
       @Override public void onError(String error){runOnUiThread(()->{waiting=false;send.setText("Send");addBubble("Connection issue: "+error,false);});}
     });
   }
   private void listen(){
-    if(checkSelfPermission(Manifest.permission.RECORD_AUDIO)!=PackageManager.PERMISSION_GRANTED){
-      requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO},31);return;
-    }
-    try{
-      Intent i=new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
-      i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL,RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
-      i.putExtra(RecognizerIntent.EXTRA_LANGUAGE,Locale.US.toString());
-      i.putExtra(RecognizerIntent.EXTRA_PROMPT,"Speak in English");
-      startActivityForResult(i,32);
-    }catch(Exception e){toast("इस मोबाइल में speech recognition उपलब्ध नहीं है।");}
+    if(checkSelfPermission(Manifest.permission.RECORD_AUDIO)!=PackageManager.PERMISSION_GRANTED){requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO},31);return;}
+    try{Intent i=new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL,RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+      i.putExtra(RecognizerIntent.EXTRA_LANGUAGE,Locale.US.toString());i.putExtra(RecognizerIntent.EXTRA_PROMPT,"Speak in English");startActivityForResult(i,32);}
+    catch(Exception e){toast("इस मोबाइल में speech recognition उपलब्ध नहीं है।");}
   }
   @Override protected void onActivityResult(int request,int result,Intent data){
-    super.onActivityResult(request,result,data);
-    if(request==32&&result==RESULT_OK&&data!=null){
-      ArrayList<String> results=data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
-      if(results!=null&&!results.isEmpty()){input.setText(results.get(0));input.setSelection(input.length());}
-    }
+    super.onActivityResult(request,result,data);if(request==32&&result==RESULT_OK&&data!=null){ArrayList<String> results=data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
+      if(results!=null&&!results.isEmpty()){input.setText(results.get(0));input.setSelection(input.length());}}
   }
-  @Override public void onRequestPermissionsResult(int r,String[] p,int[] g){
-    super.onRequestPermissionsResult(r,p,g);if(r==31&&g.length>0&&g[0]==PackageManager.PERMISSION_GRANTED)listen();
-  }
+  @Override public void onRequestPermissionsResult(int r,String[] p,int[] g){super.onRequestPermissionsResult(r,p,g);if(r==31&&g.length>0&&g[0]==PackageManager.PERMISSION_GRANTED)listen();}
   private void toast(String s){Toast.makeText(this,s,Toast.LENGTH_LONG).show();}
   @Override protected void onDestroy(){if(tts!=null){tts.stop();tts.shutdown();}super.onDestroy();}
 }
