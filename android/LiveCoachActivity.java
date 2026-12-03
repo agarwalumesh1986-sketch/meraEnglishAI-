@@ -112,7 +112,7 @@ public class LiveCoachActivity extends Activity {
         // Request microphone access only when the user starts a live session.
         // This avoids racing the initial Android permission dialog against WebView
         // onPermissionRequest/getUserMedia().
-        webView.loadUrl("file:///android_asset/live_coach.html");
+        webView.loadUrl(backendUrl + "/coach");
     }
 
     private void saveSettings(boolean reload) {
