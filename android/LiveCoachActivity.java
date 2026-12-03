@@ -108,9 +108,9 @@ public class LiveCoachActivity extends Activity {
         root.addView(webView, new LinearLayout.LayoutParams(-1, 0, 1));
         setContentView(root);
 
-        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
-            requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, MIC_PERMISSION);
-        }
+        // Request microphone access only when the user starts a live session.
+        // This avoids racing the initial Android permission dialog against WebView
+        // onPermissionRequest/getUserMedia().
         webView.loadUrl("file:///android_asset/live_coach.html");
     }
 
