@@ -2,6 +2,7 @@
 const express = require("express");
 const cors = require("cors");
 const crypto = require("crypto");
+const path = require("path");
 
 const app = express();
 app.set("trust proxy", 1);
@@ -13,6 +14,8 @@ const APP_CODE = process.env.APP_ACCESS_CODE || "";
 const PORT = Number(process.env.PORT || 3000);
 const REALTIME_MODEL = process.env.REALTIME_MODEL || "gpt-realtime-2.1-mini";
 const CHAT_MODEL = process.env.CHAT_MODEL || "gpt-4.1-mini";
+const DID_AGENT_ID = process.env.DID_AGENT_ID || "";
+const DID_CLIENT_KEY = process.env.DID_CLIENT_KEY || "";
 const buckets = new Map();
 
 function constantTimeEqual(a, b) {
@@ -43,12 +46,23 @@ function rateLimit(req, res, next) {
   if (item.count > 15) return res.status(429).json({ error: "Too many requests. Wait a minute and try again." });
   next();
 }
+app.use("/coach-assets", express.static(path.join(__dirname, "../android")));
+app.get("/coach", (_, res) => res.sendFile(path.join(__dirname, "../android/live_coach.html")));
+
 app.get("/health", (_, res) => res.json({
   ok: true,
   service: "mera-english-ai-coach",
   chatConfigured: Boolean(API_KEY && APP_CODE),
-  voiceConfigured: Boolean(API_KEY && APP_CODE && REALTIME_MODEL)
+  voiceConfigured: Boolean(API_KEY && APP_CODE && REALTIME_MODEL),
+  avatarConfigured: Boolean(DID_AGENT_ID && DID_CLIENT_KEY)
 }));
+
+app.get("/api/coach/avatar-config", rateLimit, requireAppCode, (req, res) => {
+  res.set("Cache-Control", "no-store");
+  if (!DID_AGENT_ID || !DID_CLIENT_KEY)
+    return res.status(503).json({ error: "D-ID avatar is not configured. Add DID_AGENT_ID and DID_CLIENT_KEY in the Render environment." });
+  return res.json({ agentId: DID_AGENT_ID, clientKey: DID_CLIENT_KEY });
+});
 
 app.post("/api/coach/chat", rateLimit, requireAppCode, async (req, res) => {
   if (!API_KEY) return res.status(503).json({ error: "Server OPENAI_API_KEY is not configured." });
