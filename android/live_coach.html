@@ -52,7 +52,7 @@ button:disabled{opacity:.45}
 </div>
 <audio id="remoteAudio" autoplay playsinline></audio>
 <script>
-let config={backendUrl:"",appCode:""},pc=null,channel=null,localStream=null,audioContext=null,analyser=null,raf=0,connected=false;
+let config={backendUrl:"",appCode:""},pc=null,channel=null,localStream=null,audioContext=null,analyser=null,raf=0,connected=false,assistantTranscript="";
 const $=id=>document.getElementById(id);
 function setStatus(s){$("status").textContent=s}
 function setCaption(s){if(s)$("caption").textContent=s}
@@ -88,11 +88,11 @@ async function startLive(){
 }
 function handleEvent(raw){
  let ev;try{ev=JSON.parse(raw)}catch(e){return}
- if(ev.type==="response.output_audio_transcript.delta"){setCaption(($("caption").textContent||"")+ev.delta);setTalking(true)}
- if(ev.type==="response.output_audio_transcript.done"){setCaption(ev.transcript||$("caption").textContent);setTalking(false)}
+ if(ev.type==="response.output_audio_transcript.delta"){assistantTranscript+=ev.delta||"";setCaption(assistantTranscript);setTalking(true)}
+ if(ev.type==="response.output_audio_transcript.done"){assistantTranscript=ev.transcript||assistantTranscript;setCaption(assistantTranscript);setTalking(false)}
  if(ev.type==="conversation.item.input_audio_transcription.completed"){setCaption("I heard: "+(ev.transcript||""))}
  if(ev.type==="input_audio_buffer.speech_started"){setStatus("LISTENING · YOUR TURN");setTalking(false)}
- if(ev.type==="response.created"){setStatus("COACH MIA · THINKING")}
+ if(ev.type==="response.created"){assistantTranscript="";setCaption("Coach Mia is preparing a reply…");setStatus("COACH MIA · THINKING")}
  if(ev.type==="response.done"){setStatus("LIVE · YOUR TURN");setTalking(false)}
  if(ev.type==="error"){error(ev.error&&ev.error.message||"Realtime error");}
 }
