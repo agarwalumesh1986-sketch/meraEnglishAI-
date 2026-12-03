@@ -5,6 +5,8 @@ import android.app.Activity;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.graphics.Color;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
@@ -13,6 +15,7 @@ import android.speech.tts.TextToSpeech;
 import android.view.Gravity;
 import android.view.View;
 import android.widget.LinearLayout;
+import android.widget.ImageView;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -122,6 +125,22 @@ public class MainActivity extends Activity {
         parent.addView(new View(this), params(1, dp(heightDp)));
     }
 
+    private ImageView coachAvatar(int widthDp, int heightDp) {
+        ImageView image = new ImageView(this);
+        try (java.io.InputStream stream = getAssets().open("coach_mia_avatar.jpg")) {
+            Bitmap bitmap = BitmapFactory.decodeStream(stream);
+            if (bitmap != null) image.setImageBitmap(bitmap);
+            else image.setImageResource(android.R.drawable.ic_menu_camera);
+        } catch (Exception ignored) {
+            image.setImageResource(android.R.drawable.ic_menu_camera);
+        }
+        image.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        image.setBackground(rounded(Color.WHITE, 18));
+        image.setClipToOutline(true);
+        image.setContentDescription("Coach Mia, your AI English teacher");
+        return image;
+    }
+
     private TextView actionButton(String text, int background, int foreground) {
         TextView button = label(text, 15, foreground, true);
         button.setGravity(Gravity.CENTER);
@@ -190,10 +209,8 @@ public class MainActivity extends Activity {
         hero.setBackground(gradient(Color.rgb(100, 91, 245), Color.rgb(52, 54, 160), 26));
 
         LinearLayout coachRow = horizontal();
-        TextView avatar = label("M", 30, Color.WHITE, true);
-        avatar.setGravity(Gravity.CENTER);
-        avatar.setBackground(rounded(Color.rgb(127, 119, 255), 50));
-        coachRow.addView(avatar, params(dp(62), dp(62)));
+        ImageView avatar = coachAvatar(72, 76);
+        coachRow.addView(avatar, params(dp(72), dp(76)));
         LinearLayout coachInfo = vertical();
         coachInfo.setPadding(dp(13), 0, 0, 0);
         coachInfo.addView(label("YOUR AI SPEAKING COACH", 10, Color.rgb(226, 226, 255), true));
@@ -257,6 +274,21 @@ public class MainActivity extends Activity {
         chat.setOnClickListener(v -> openCoach());
         addCard(chatCard);
 
+        LinearLayout liveCard = vertical();
+        liveCard.setBackground(gradient(Color.rgb(40, 43, 84), Color.rgb(81, 69, 180), 22));
+        liveCard.setPadding(dp(18), dp(18), dp(18), dp(18));
+        liveCard.addView(label("REAL-TIME VOICE PRACTICE", 10, Color.rgb(220, 218, 255), true));
+        space(liveCard, 7);
+        liveCard.addView(label("Talk with Coach Mia", 19, Color.WHITE, true));
+        space(liveCard, 5);
+        liveCard.addView(label("बोलकर बातचीत करें और आवाज़ में जवाब सुनें।", 13,
+                Color.rgb(238, 238, 255), false));
+        space(liveCard, 13);
+        TextView live = actionButton("Start Live Speaking  →", Color.WHITE, PURPLE);
+        liveCard.addView(live);
+        live.setOnClickListener(v -> openLiveCoach());
+        addCard(liveCard);
+
         LinearLayout tip = vertical();
         tip.addView(label("TODAY’S TIP", 10, PURPLE, true));
         space(tip, 6);
@@ -282,10 +314,8 @@ public class MainActivity extends Activity {
         lessonCard.setBackground(gradient(Color.rgb(39, 42, 78), Color.rgb(54, 57, 100), 23));
         lessonCard.setPadding(dp(18), dp(18), dp(18), dp(18));
         LinearLayout teacher = horizontal();
-        TextView avatar = label("M", 25, Color.WHITE, true);
-        avatar.setGravity(Gravity.CENTER);
-        avatar.setBackground(rounded(Color.rgb(92, 95, 150), 50));
-        teacher.addView(avatar, params(dp(50), dp(50)));
+        ImageView avatar = coachAvatar(58, 62);
+        teacher.addView(avatar, params(dp(58), dp(62)));
         LinearLayout teacherInfo = vertical();
         teacherInfo.setPadding(dp(11), 0, 0, 0);
         teacherInfo.addView(label("COACH MIA", 10, Color.rgb(198, 199, 255), true));
@@ -485,6 +515,16 @@ public class MainActivity extends Activity {
         } catch (Exception e) {
             Toast.makeText(this,
                     "AI conversation activity अभी project में connect नहीं है।",
+                    Toast.LENGTH_LONG).show();
+        }
+    }
+
+    private void openLiveCoach() {
+        try {
+            startActivity(new Intent(this, LiveCoachActivity.class));
+        } catch (Exception e) {
+            Toast.makeText(this,
+                    "Live Speaking अभी उपलब्ध नहीं है।",
                     Toast.LENGTH_LONG).show();
         }
     }

@@ -12,12 +12,10 @@
 .hero{background:linear-gradient(145deg,#282c53,#41418d);border-radius:28px;padding:18px;color:white;box-shadow:0 12px 30px #282c531b}
 .avatarStage{height:245px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
 .avatarGlow{position:absolute;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle,#9e9cff88,#7c80ff08 70%)}
-.avatar{width:205px;height:225px;position:relative;z-index:1;filter:drop-shadow(0 12px 12px #15183d55)}
-#mouth{transform-origin:120px 145px}
-.avatar.talking #mouth{animation:mouthTalk .15s infinite alternate}
-@keyframes mouthTalk{from{transform:scaleY(.3)}to{transform:scaleY(1.25)}}
-#bodyGlow{animation:float 3.2s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(2px)}50%{transform:translateY(-5px)}}
+.avatar{width:205px;height:225px;object-fit:cover;object-position:center 25%;border-radius:24px;position:relative;z-index:1;filter:drop-shadow(0 12px 12px #15183d55);transition:transform .18s ease,filter .18s ease}
+.avatar.talking{animation:coachPulse .32s ease-in-out infinite alternate;filter:drop-shadow(0 0 14px #b8b4ff)}
+.avatarStage.avatarMissing:after{content:'MIA';display:flex;align-items:center;justify-content:center;width:205px;height:225px;border-radius:24px;background:linear-gradient(145deg,#918bff,#5149c8);color:white;font-size:54px;font-weight:800;letter-spacing:.08em;box-shadow:0 12px 24px #15183d55}
+@keyframes coachPulse{from{transform:scale(1)}to{transform:scale(1.025)}}
 .coachName{font-size:22px;font-weight:800;margin:4px 0 0}.coachDesc{font-size:13px;color:#e1e1ff;margin-top:4px}
 .caption{min-height:58px;margin:14px 0 0;padding:13px 14px;border-radius:17px;background:#ffffff15;color:#fff;font-size:15px;line-height:1.45}
 .card{background:#fff;border-radius:22px;padding:16px;margin-top:13px;box-shadow:0 5px 18px #24285b08}
@@ -35,32 +33,9 @@ button:disabled{opacity:.45}
 <div class="wrap">
   <div class="status" id="status">COACH MIA · READY TO PRACTICE</div>
   <section class="hero">
-    <div class="avatarStage">
+    <div class="avatarStage" id="avatarStage">
       <div class="avatarGlow"></div>
-      <svg id="avatar" class="avatar" viewBox="0 0 240 270" role="img" aria-label="Animated illustrated female English teacher">
-        <g id="bodyGlow">
-          <path d="M45 270 Q50 218 87 207 L120 195 153 207 Q190 218 195 270Z" fill="#d9d9ff"/>
-          <path d="M76 235 Q120 210 164 235 L178 270H62Z" fill="#6b64ed"/>
-          <path d="M104 183h32v34q-16 19-32 0Z" fill="#e6a27f"/>
-          <path d="M60 108 Q53 32 120 27 Q187 32 180 108 L173 178 Q153 213 120 213 Q87 213 67 178Z" fill="#2c2143"/>
-          <ellipse cx="120" cy="124" rx="64" ry="76" fill="#f2bd9c"/>
-          <path d="M57 119 Q45 32 120 24 Q198 32 184 124 L168 88 Q144 79 126 61 Q104 86 70 91Z" fill="#2c2143"/>
-          <path d="M61 109 Q55 164 78 193 L63 183 Q45 153 51 108Z" fill="#38264f"/>
-          <path d="M179 109 Q185 164 162 193 L177 183 Q195 153 189 108Z" fill="#38264f"/>
-          <ellipse cx="96" cy="124" rx="6" ry="8" fill="#38264f"/>
-          <ellipse cx="144" cy="124" rx="6" ry="8" fill="#38264f"/>
-          <path d="M88 111 Q96 106 104 111" stroke="#38264f" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <path d="M136 111 Q144 106 152 111" stroke="#38264f" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <path d="M120 127 Q115 143 122 145" stroke="#d18a6e" stroke-width="3" fill="none" stroke-linecap="round"/>
-          <g id="mouth">
-            <path d="M101 158 Q120 170 139 158 Q135 181 120 181 Q105 179 101 158Z" fill="#8d3f55"/>
-            <path d="M104 160 Q120 166 136 160 Q120 172 104 160Z" fill="#fff0e8"/>
-          </g>
-          <circle cx="78" cy="145" r="10" fill="#e99c91" opacity=".35"/>
-          <circle cx="162" cy="145" r="10" fill="#e99c91" opacity=".35"/>
-          <path d="M79 197 Q120 224 161 197" stroke="#f7d4c0" stroke-width="5" fill="none" stroke-linecap="round"/>
-        </g>
-      </svg>
+      <img id="avatar" class="avatar" src="coach_mia_avatar.jpg" alt="Coach Mia, your AI English teacher" onerror="this.style.display='none';document.getElementById('avatarStage').classList.add('avatarMissing')" />
     </div>
     <div class="coachName">Coach Mia</div>
     <div class="coachDesc">Your friendly AI English speaking teacher</div>
@@ -73,7 +48,7 @@ button:disabled{opacity:.45}
     <button class="stop hidden" id="stop">End conversation</button>
     <div class="err" id="error"></div>
   </section>
-  <div class="small">AI-generated voice and animated illustration. Live conversation requires an internet connection and a configured secure backend. API usage may incur charges.</div>
+  <div class="small">AI-generated voice with Coach Mia’s portrait. The portrait is not a photorealistic lip-sync avatar. Live conversation requires an internet connection and a configured secure backend. API usage may incur charges.</div>
 </div>
 <audio id="remoteAudio" autoplay playsinline></audio>
 <script>

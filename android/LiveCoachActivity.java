@@ -25,6 +25,7 @@ public class LiveCoachActivity extends Activity {
     private WebView webView;
     private String backendUrl = "", appCode = "";
     private static final int MIC_PERMISSION = 401;
+    private PermissionRequest pendingAudioRequest;
 
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -88,10 +89,18 @@ public class LiveCoachActivity extends Activity {
                     for (String resource : request.getResources()) {
                         if (PermissionRequest.RESOURCE_AUDIO_CAPTURE.equals(resource)) audio = true;
                     }
-                    if (audio && checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
+                    if (!audio) {
+                        request.deny();
+                        return;
+                    }
+                    if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
                         request.grant(new String[]{PermissionRequest.RESOURCE_AUDIO_CAPTURE});
                     } else {
-                        request.deny();
+                        // Keep the WebView request pending while Android displays its runtime
+                        // permission dialog. Denying it immediately breaks getUserMedia().
+                        if (pendingAudioRequest != null) pendingAudioRequest.deny();
+                        pendingAudioRequest = request;
+                        requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, MIC_PERMISSION);
                     }
                 });
             }
@@ -99,9 +108,9 @@ public class LiveCoachActivity extends Activity {
         root.addView(webView, new LinearLayout.LayoutParams(-1, 0, 1));
         setContentView(root);
 
-        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
-            requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, MIC_PERMISSION);
-        }
+        // Request microphone access only when the user starts a live session.
+        // This avoids racing the initial Android permission dialog against WebView
+        // onPermissionRequest/getUserMedia().
         webView.loadUrl("file:///android_asset/live_coach.html");
     }
 
@@ -142,11 +151,28 @@ public class LiveCoachActivity extends Activity {
 
     @Override public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] results) {
         super.onRequestPermissionsResult(requestCode, permissions, results);
-        if (requestCode == MIC_PERMISSION && (results.length == 0 || results[0] != PackageManager.PERMISSION_GRANTED))
-            Toast.makeText(this, "Live speaking के लिए microphone permission जरूरी है।", Toast.LENGTH_LONG).show();
+        if (requestCode == MIC_PERMISSION) {
+            boolean granted = results.length > 0 && results[0] == PackageManager.PERMISSION_GRANTED
+                    && checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED;
+            if (pendingAudioRequest != null) {
+                if (granted) {
+                    pendingAudioRequest.grant(new String[]{PermissionRequest.RESOURCE_AUDIO_CAPTURE});
+                } else {
+                    pendingAudioRequest.deny();
+                }
+                pendingAudioRequest = null;
+            }
+            if (!granted) {
+                Toast.makeText(this, "Live speaking के लिए microphone permission जरूरी है।", Toast.LENGTH_LONG).show();
+            }
+        }
     }
 
     @Override protected void onDestroy() {
+        if (pendingAudioRequest != null) {
+            pendingAudioRequest.deny();
+            pendingAudioRequest = null;
+        }
         if (webView != null) { webView.loadUrl("about:blank"); webView.destroy(); }
         super.onDestroy();
     }
