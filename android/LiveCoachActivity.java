@@ -60,6 +60,7 @@ public class LiveCoachActivity extends Activity {
 
         codeInput = new EditText(this);
         codeInput.setSingleLine(true);
+        codeInput.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD);
         codeInput.setTextSize(14);
         codeInput.setHint("App access code (from backend setup)");
         codeInput.setText(appCode);
