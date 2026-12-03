@@ -14,6 +14,7 @@
 .avatarGlow{position:absolute;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle,#9e9cff88,#7c80ff08 70%)}
 .avatar{width:205px;height:225px;object-fit:cover;object-position:center 25%;border-radius:24px;position:relative;z-index:1;filter:drop-shadow(0 12px 12px #15183d55);transition:transform .18s ease,filter .18s ease}
 .avatar.talking{animation:coachPulse .32s ease-in-out infinite alternate;filter:drop-shadow(0 0 14px #b8b4ff)}
+.avatarStage.avatarMissing:after{content:'MIA';display:flex;align-items:center;justify-content:center;width:205px;height:225px;border-radius:24px;background:linear-gradient(145deg,#918bff,#5149c8);color:white;font-size:54px;font-weight:800;letter-spacing:.08em;box-shadow:0 12px 24px #15183d55}
 @keyframes coachPulse{from{transform:scale(1)}to{transform:scale(1.025)}}
 .coachName{font-size:22px;font-weight:800;margin:4px 0 0}.coachDesc{font-size:13px;color:#e1e1ff;margin-top:4px}
 .caption{min-height:58px;margin:14px 0 0;padding:13px 14px;border-radius:17px;background:#ffffff15;color:#fff;font-size:15px;line-height:1.45}
@@ -32,9 +33,9 @@ button:disabled{opacity:.45}
 <div class="wrap">
   <div class="status" id="status">COACH MIA · READY TO PRACTICE</div>
   <section class="hero">
-    <div class="avatarStage">
+    <div class="avatarStage" id="avatarStage">
       <div class="avatarGlow"></div>
-      <img id="avatar" class="avatar" src="coach_mia_avatar.jpg" alt="Coach Mia, your AI English teacher" />
+      <img id="avatar" class="avatar" src="coach_mia_avatar.jpg" alt="Coach Mia, your AI English teacher" onerror="this.style.display='none';document.getElementById('avatarStage').classList.add('avatarMissing')" />
     </div>
     <div class="coachName">Coach Mia</div>
     <div class="coachDesc">Your friendly AI English speaking teacher</div>
