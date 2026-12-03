@@ -54,7 +54,7 @@ public class ChatCoachActivity extends Activity {
     LinearLayout head=vertical();head.setPadding(18,16,18,12);
     head.addView(label("MERA ENGLISH AI",12,PURPLE,true));
     head.addView(label("AI Speaking Coach",23,INK,true));
-    ImageView teacherPhoto=coachPortrait();LinearLayout.LayoutParams photoParams=new LinearLayout.LayoutParams(-1,220);photoParams.topMargin=dp(12);head.addView(teacherPhoto,photoParams);
+    ImageView teacherPhoto=coachPortrait();LinearLayout.LayoutParams photoParams=new LinearLayout.LayoutParams(-1,220);photoParams.topMargin=12;head.addView(teacherPhoto,photoParams);
     head.addView(label("Meet Coach Mia · Your personal AI English teacher",13,PURPLE,true));
     head.addView(label("Practice • Get corrections • Build confidence",13,MUTED,false));
     Button live=new Button(this);live.setText("Start live speaking with Coach Mia");
