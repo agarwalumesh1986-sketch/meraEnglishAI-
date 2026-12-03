@@ -20,16 +20,17 @@ import java.util.*;
 public class ChatCoachActivity extends Activity {
   private final int PURPLE=Color.rgb(91,95,239), INK=Color.rgb(30,34,62), MUTED=Color.rgb(112,117,145);
   private LinearLayout chatList;
-  private EditText input, urlInput;
+  private EditText input, urlInput, codeInput;
   private TextView send;
   private JSONArray history=new JSONArray();
   private TextToSpeech tts;
-  private String serverUrl="";
+  private String serverUrl="", appCode="";
   private boolean waiting=false;
 
   @Override public void onCreate(Bundle b) {
     super.onCreate(b);
     serverUrl=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("server_url","");
+    appCode=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("chat_app_code","");
     tts=new TextToSpeech(this,s->{if(s==TextToSpeech.SUCCESS)tts.setLanguage(Locale.US);});
     buildUi();
     addBubble("Hi! I'm your Mera English AI coach. Tell me something in English, or ask me to practice a conversation with you.",false);
@@ -61,6 +62,13 @@ public class ChatCoachActivity extends Activity {
       toast("Backend URL सेव हो गया।");
     });
     root.addView(config);
+    LinearLayout codeConfig=new LinearLayout(this);codeConfig.setPadding(14,0,14,8);codeConfig.setGravity(Gravity.CENTER_VERTICAL);
+    codeInput=new EditText(this);codeInput.setSingleLine(true);codeInput.setTextSize(12);
+    codeInput.setHint("App access code");codeInput.setText(appCode);
+    codeConfig.addView(codeInput,new LinearLayout.LayoutParams(0,-2,1));
+    TextView saveCode=label("Save code",13,PURPLE,true);saveCode.setPadding(12,12,12,12);codeConfig.addView(saveCode);
+    saveCode.setOnClickListener(v->{String c=codeInput.getText().toString().trim();if(c.isEmpty()){toast("App access code डालें।");return;}appCode=c;getSharedPreferences("mera_ai",MODE_PRIVATE).edit().putString("chat_app_code",c).apply();toast("App access code सेव हो गया।");});
+    root.addView(codeConfig);
     ScrollView scroll=new ScrollView(this);chatList=vertical();chatList.setPadding(14,12,14,12);
     scroll.addView(chatList);root.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
     LinearLayout bottom=new LinearLayout(this);bottom.setPadding(12,10,12,12);bottom.setGravity(Gravity.CENTER_VERTICAL);bottom.setBackgroundColor(Color.WHITE);
@@ -79,8 +87,9 @@ public class ChatCoachActivity extends Activity {
   private void sendMessage(){
     if(waiting)return;String message=input.getText().toString().trim();if(message.isEmpty())return;
     if(serverUrl.isEmpty()){toast("पहले ऊपर HTTPS backend URL सेव करें।");return;}
+    if(appCode.isEmpty()){toast("पहले App access code सेव करें।");return;}
     addBubble(message,true);input.setText("");waiting=true;send.setText("…");
-    AiCoachClient.send(serverUrl,message,history,new AiCoachClient.Callback(){
+    AiCoachClient.send(serverUrl,appCode,message,history,new AiCoachClient.Callback(){
       @Override public void onSuccess(String reply){runOnUiThread(()->{waiting=false;send.setText("Send");addBubble(reply,false);
         try{history.put(new JSONObject().put("role","user").put("content",message));history.put(new JSONObject().put("role","assistant").put("content",reply));}catch(Exception ignored){}
         if(tts!=null)tts.speak(reply,TextToSpeech.QUEUE_FLUSH,null,"coach_reply");});}
