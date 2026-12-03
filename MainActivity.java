@@ -21,9 +21,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import java.util.ArrayList;
-import java.util.HashSet;
 import java.util.Locale;
-import java.util.Set;
 
 public class MainActivity extends Activity {
     private final int PURPLE = Color.rgb(91, 83, 235);
@@ -378,6 +376,8 @@ public class MainActivity extends Activity {
                 ? "पहले sentence सुनें, फिर अपनी आवाज़ बोलकर रिकॉर्ड करें।"
                 : feedbackText(), 14, feedbackColor(), false);
         resultCard.addView(feedbackView);
+        space(resultCard, 5);
+        resultCard.addView(label("यह अनुमान शब्दों के क्रम पर आधारित है, pronunciation या accent की जाँच नहीं।", 11, MUTED, false));
 
         if (!heard.isEmpty()) {
             space(resultCard, 12);
