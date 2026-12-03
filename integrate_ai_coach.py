@@ -9,8 +9,7 @@ coach = root / "android" / "ChatCoachActivity.java"
 client = root / "android" / "AiCoachClient.java"
 live = root / "android" / "LiveCoachActivity.java"
 html = root / "android" / "live_coach.html"
-avatar = root / "android" / "coach_mia_avatar.jpg"
-required = [manifest, coach, client, live, html, avatar]
+required = [manifest, coach, client, live, html]
 for file in required:
     if not file.is_file():
         sys.exit(f"Required file missing: {file}")
@@ -42,5 +41,4 @@ shutil.copy2(live, target / "LiveCoachActivity.java")
 assets = root / "app" / "src" / "main" / "assets"
 assets.mkdir(parents=True, exist_ok=True)
 shutil.copy2(html, assets / "live_coach.html")
-shutil.copy2(avatar, assets / "coach_mia_avatar.jpg")
 print("AI Coach and Live Coach integration completed.")

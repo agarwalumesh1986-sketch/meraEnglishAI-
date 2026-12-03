@@ -5,7 +5,6 @@ import android.app.Activity;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.graphics.Color;
-import android.graphics.BitmapFactory;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
@@ -41,21 +40,12 @@ public class ChatCoachActivity extends Activity {
     TextView t=new TextView(this);t.setText(s);t.setTextSize(size);t.setTextColor(color);
     if(bold)t.setTypeface(Typeface.DEFAULT,Typeface.BOLD);return t;
   }
-  private ImageView coachPortrait(){
-    ImageView image=new ImageView(this);
-    try(java.io.InputStream stream=getAssets().open("coach_mia_avatar.jpg")){image.setImageBitmap(BitmapFactory.decodeStream(stream));}
-    catch(Exception ignored){image.setImageResource(android.R.drawable.ic_menu_camera);}
-    image.setScaleType(ImageView.ScaleType.CENTER_CROP);image.setContentDescription("Coach Mia AI English teacher");
-    image.setBackground(shape(Color.WHITE,24));image.setClipToOutline(true);return image;
-  }
   private LinearLayout vertical(){LinearLayout l=new LinearLayout(this);l.setOrientation(LinearLayout.VERTICAL);return l;}
   private void buildUi(){
     LinearLayout root=vertical();root.setBackgroundColor(Color.rgb(245,246,255));
     LinearLayout head=vertical();head.setPadding(18,16,18,12);
     head.addView(label("MERA ENGLISH AI",12,PURPLE,true));
     head.addView(label("AI Speaking Coach",23,INK,true));
-    ImageView teacherPhoto=coachPortrait();LinearLayout.LayoutParams photoParams=new LinearLayout.LayoutParams(-1,dp(190));photoParams.topMargin=dp(12);head.addView(teacherPhoto,photoParams);
-    head.addView(label("Meet Coach Mia · Your personal AI English teacher",13,PURPLE,true));
     head.addView(label("Practice • Get corrections • Build confidence",13,MUTED,false));
     Button live=new Button(this);live.setText("Start live speaking with Coach Mia");
     head.addView(live);live.setOnClickListener(v->startActivity(new Intent(this,LiveCoachActivity.class)));
