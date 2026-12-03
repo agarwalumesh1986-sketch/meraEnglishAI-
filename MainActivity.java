@@ -251,6 +251,7 @@ public class MainActivity extends Activity {
 
         int xp = prefs.getInt("xp", 0);
         int words = prefs.getInt("words", 0);
+        int weeklyWords = getWeeklyWords();
         int sessions = prefs.getInt("sessions", 0);
         LinearLayout progress = vertical();
         LinearLayout progressHeader = horizontal();
@@ -260,12 +261,12 @@ public class MainActivity extends Activity {
         progressHeader.addView(label(xp + " XP", 14, PURPLE, true));
         progress.addView(progressHeader);
         space(progress, 12);
-        progress.addView(label("Weekly practice goal · 50 words", 13, MUTED, false));
+        progress.addView(label("Weekly practice goal · " + weeklyWords + " / 50 words", 13, MUTED, false));
         space(progress, 8);
         android.widget.ProgressBar bar = new android.widget.ProgressBar(this, null,
                 android.R.attr.progressBarStyleHorizontal);
         bar.setMax(100);
-        bar.setProgress(Math.min(100, Math.round(words * 100f / 50f)));
+        bar.setProgress(Math.min(100, Math.round(weeklyWords * 100f / 50f)));
         progress.addView(bar, params(-1, dp(8)));
         space(progress, 13);
         LinearLayout stats = horizontal();
@@ -313,6 +314,18 @@ public class MainActivity extends Activity {
         tip.addView(label("Speak slowly and clearly. Confidence grows with practice.",
                 15, DARK, true));
         addCard(tip);
+    }
+
+    private int getCurrentWeekKey() {
+        java.util.GregorianCalendar calendar = new java.util.GregorianCalendar();
+        calendar.setFirstDayOfWeek(java.util.Calendar.MONDAY);
+        calendar.setMinimalDaysInFirstWeek(4);
+        return calendar.getWeekYear() * 100 + calendar.get(java.util.Calendar.WEEK_OF_YEAR);
+    }
+
+    private int getWeeklyWords() {
+        int savedWeek = prefs.getInt("weekly_week_key", -1);
+        return savedWeek == getCurrentWeekKey() ? prefs.getInt("weekly_words", 0) : 0;
     }
 
     private View statBox(String value, String title) {
@@ -478,8 +491,13 @@ public class MainActivity extends Activity {
                 heard = results.get(0);
                 lastScore = calculateMatch(english[sentenceIndex], heard);
                 int wordCount = normalize(heard).isEmpty() ? 0 : normalize(heard).split(" ").length;
+                int currentWeek = getCurrentWeekKey();
+                int savedWeek = prefs.getInt("weekly_week_key", -1);
+                int weeklyWords = savedWeek == currentWeek ? prefs.getInt("weekly_words", 0) : 0;
                 prefs.edit()
                         .putInt("words", prefs.getInt("words", 0) + wordCount)
+                        .putInt("weekly_week_key", currentWeek)
+                        .putInt("weekly_words", weeklyWords + wordCount)
                         .putInt("xp", prefs.getInt("xp", 0) + Math.max(2, lastScore / 10))
                         .putInt("sessions", prefs.getInt("sessions", 0) + 1)
                         .apply();
