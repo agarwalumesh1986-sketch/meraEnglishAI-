@@ -32,7 +32,14 @@ function rateLimit(req, res, next) {
   const now = Date.now();
   const item = buckets.get(key) || { start: now, count: 0 };
   if (now - item.start > 60_000) { item.start = now; item.count = 0; }
-  item.count += 1; buckets.set(key, item);
+  item.count += 1;
+  buckets.set(key, item);
+  // Bound in-memory rate-limit state on long-running free instances.
+  if (buckets.size > 10_000) {
+    for (const [ip, bucket] of buckets) {
+      if (now - bucket.start > 60_000) buckets.delete(ip);
+    }
+  }
   if (item.count > 15) return res.status(429).json({ error: "Too many requests. Wait a minute and try again." });
   next();
 }
@@ -78,6 +85,7 @@ app.post("/api/coach/chat", rateLimit, requireAppCode, async (req, res) => {
 });
 
 app.post("/api/coach/token", rateLimit, requireAppCode, async (req, res) => {
+  res.set("Cache-Control", "no-store");
   if (!API_KEY) return res.status(503).json({ error: "Server OPENAI_API_KEY is not configured." });
   const session = {
     type: "realtime",
