@@ -50,6 +50,22 @@ jobs:
           EOF
           echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
 
+      - name: Validate backend and live coach JavaScript
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --check backend/server.js
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("android/live_coach.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script>(.*?)</script>", html, flags=re.S|re.I)
+          if not scripts:
+              raise SystemExit("No inline Live Coach JavaScript found")
+          Path("/tmp/live-coach-check.js").write_text("\\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/live-coach-check.js
+          python3 -m py_compile integrate_ai_coach.py
       - name: Build APK
         uses: gradle/gradle-build-action@v3
         with:
