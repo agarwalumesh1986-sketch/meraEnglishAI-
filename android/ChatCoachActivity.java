@@ -33,8 +33,8 @@ public class ChatCoachActivity extends Activity {
 
   @Override public void onCreate(Bundle b) {
     super.onCreate(b);
-    serverUrl=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("server_url","");
-    appCode=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("chat_app_code","");
+    serverUrl=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("backend_url","https://mera-english-ai-coach-api.onrender.com");
+    appCode=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("app_access_code","");
     tts=new TextToSpeech(this,s->{if(s==TextToSpeech.SUCCESS && tts!=null)tts.setLanguage(Locale.US);});
     buildUi();
     addBubble("Hello! I'm Mia, your AI English teacher. Let's practice together. You can type or use the microphone.",false);
