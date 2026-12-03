@@ -127,7 +127,9 @@ public class MainActivity extends Activity {
     private ImageView coachAvatar(int widthDp, int heightDp) {
         ImageView image = new ImageView(this);
         try (java.io.InputStream stream = getAssets().open("coach_mia_avatar.jpg")) {
-            image.setImageBitmap(BitmapFactory.decodeStream(stream));
+            Bitmap bitmap = BitmapFactory.decodeStream(stream);
+            if (bitmap != null) image.setImageBitmap(bitmap);
+            else image.setImageResource(android.R.drawable.ic_menu_camera);
         } catch (Exception ignored) {
             image.setImageResource(android.R.drawable.ic_menu_camera);
         }
