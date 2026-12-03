@@ -1,4 +1,4 @@
-// Android Java helper: POSTs to your own HTTPS backend. Never put OpenAI API keys here.
+// Android Java helper: sends requests to your own HTTPS backend.
 package com.meraenglishai.app;
 
 import org.json.JSONArray;
@@ -12,12 +12,13 @@ public final class AiCoachClient {
   public interface Callback { void onSuccess(String reply); void onError(String message); }
   private AiCoachClient() {}
 
-  public static void send(String baseUrl, String message, JSONArray history, Callback callback) {
+  public static void send(String baseUrl, String appCode, String message, JSONArray history, Callback callback) {
     new Thread(() -> {
       HttpURLConnection connection = null;
       try {
         String base = baseUrl == null ? "" : baseUrl.trim().replaceAll("/+$","");
         if (!base.startsWith("https://")) throw new IllegalArgumentException("Backend URL must start with https://");
+        if (appCode == null || appCode.trim().isEmpty()) throw new IllegalArgumentException("पहले App access code सेव करें।");
         URL url = new URL(base + "/api/coach/chat");
         connection = (HttpURLConnection) url.openConnection();
         connection.setRequestMethod("POST");
@@ -25,6 +26,7 @@ public final class AiCoachClient {
         connection.setReadTimeout(45000);
         connection.setDoOutput(true);
         connection.setRequestProperty("Content-Type","application/json; charset=utf-8");
+        connection.setRequestProperty("x-app-code",appCode.trim());
         JSONObject body = new JSONObject();
         body.put("message",message);
         body.put("history",history == null ? new JSONArray() : history);
