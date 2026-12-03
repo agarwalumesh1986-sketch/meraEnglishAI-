@@ -117,7 +117,7 @@ public class ChatCoachActivity extends Activity {
     if(!u.startsWith("https://")){toast("Backend URL https:// से शुरू होना चाहिए।");return;}
     if(c.isEmpty()){toast("App Access Code डालें।");return;}
     serverUrl=u;appCode=c;
-    getSharedPreferences("mera_ai",MODE_PRIVATE).edit().putString("server_url",u).putString("chat_app_code",c).putString("live_backend_url",u).putString("live_app_code",c).apply();
+    getSharedPreferences("mera_ai",MODE_PRIVATE).edit().putString("backend_url",u).putString("app_access_code",c).apply();
     toast("AI connection settings सेव हो गईं।");toggleSettings();
   }
   private void addBubble(String message,boolean user){
