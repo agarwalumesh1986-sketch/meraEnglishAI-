@@ -82,6 +82,10 @@ public class ChatCoachActivity extends Activity {
     bio.addView(text("Listen · Speak · Improve",12,MUTED,false));
     teacher.addView(bio,new LinearLayout.LayoutParams(0,-2,1));root.addView(teacher);
 
+    TextView liveTeacher=button("▶  Meet Coach Mia · Live Video",PURPLE,Color.WHITE);
+    LinearLayout.LayoutParams liveParams=new LinearLayout.LayoutParams(-1,-2);liveParams.setMargins(dp(16),0,dp(16),dp(10));root.addView(liveTeacher,liveParams);
+    liveTeacher.setOnClickListener(v->startActivity(new Intent(this,LiveCoachActivity.class)));
+
     settingsPanel=column();settingsPanel.setPadding(dp(16),dp(12),dp(16),dp(12));settingsPanel.setBackground(shape(Color.WHITE,18));
     settingsPanel.addView(text("CONNECT YOUR AI TEACHER",11,PURPLE,true));
     TextView hint=text("Paste your secure Render HTTPS URL and App Access Code here. These are saved only on this phone.",12,MUTED,false);hint.setPadding(0,dp(5),0,dp(7));settingsPanel.addView(hint);
