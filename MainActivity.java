@@ -49,7 +49,17 @@ public class MainActivity extends Activity {
             "Could you please speak a little slower?",
             "I am learning English every day.",
             "What do you like to do in your free time?",
-            "It was a pleasure talking to you."
+            "It was a pleasure talking to you.",
+            "I work as an accountant in a small company.",
+            "Could you help me find the nearest bus stop?",
+            "I usually wake up early in the morning.",
+            "I would like a cup of tea, please.",
+            "I have an appointment at ten o'clock.",
+            "Yesterday I visited my friend.",
+            "I am looking for a better opportunity.",
+            "Thank you for helping me today.",
+            "Can you explain that word in simple English?",
+            "I will practice speaking for fifteen minutes every day."
     };
     private final String[] hindi = {
             "नमस्ते! आज आप कैसे हैं?",
@@ -57,7 +67,17 @@ public class MainActivity extends Activity {
             "क्या आप थोड़ा धीरे बोल सकते हैं?",
             "मैं हर दिन अंग्रेज़ी सीख रहा हूँ।",
             "आप खाली समय में क्या करना पसंद करते हैं?",
-            "आपसे बात करके अच्छा लगा।"
+            "आपसे बात करके अच्छा लगा।",
+            "मैं एक छोटी कंपनी में अकाउंटेंट के रूप में काम करता हूँ।",
+            "क्या आप मुझे सबसे नज़दीकी बस स्टॉप बता सकते हैं?",
+            "मैं आमतौर पर सुबह जल्दी उठता हूँ।",
+            "मुझे कृपया एक कप चाय चाहिए।",
+            "मेरी दस बजे अपॉइंटमेंट है।",
+            "कल मैं अपने दोस्त से मिलने गया था।",
+            "मैं एक बेहतर अवसर की तलाश में हूँ।",
+            "आज मेरी मदद करने के लिए धन्यवाद।",
+            "क्या आप उस शब्द को आसान अंग्रेज़ी में समझा सकते हैं?",
+            "मैं हर दिन पंद्रह मिनट बोलने का अभ्यास करूँगा।"
     };
 
     @Override public void onCreate(Bundle savedInstanceState) {
@@ -242,16 +262,16 @@ public class MainActivity extends Activity {
         progressHeader.addView(label(xp + " XP", 14, PURPLE, true));
         progress.addView(progressHeader);
         space(progress, 12);
-        progress.addView(label("Practice activity", 13, MUTED, false));
+        progress.addView(label("Weekly practice goal · 50 words", 13, MUTED, false));
         space(progress, 8);
         android.widget.ProgressBar bar = new android.widget.ProgressBar(this, null,
                 android.R.attr.progressBarStyleHorizontal);
         bar.setMax(100);
-        bar.setProgress(Math.min(100, words * 2));
+        bar.setProgress(Math.min(100, Math.round(words * 100f / 50f)));
         progress.addView(bar, params(-1, dp(8)));
         space(progress, 13);
         LinearLayout stats = horizontal();
-        stats.addView(statBox(String.valueOf(sessions), "Sessions"),
+        stats.addView(statBox(String.valueOf(sessions), "Practice attempts"),
                 new LinearLayout.LayoutParams(0, -2, 1));
         View gap = new View(this);
         stats.addView(gap, params(dp(9), 1));
@@ -396,14 +416,26 @@ public class MainActivity extends Activity {
                 .replaceAll("\\s+", " ").trim();
     }
 
+    // Word-order-aware similarity score (not a pronunciation/accent assessment).
     private int calculateMatch(String target, String spoken) {
-        String[] expected = normalize(target).split(" ");
-        String[] said = normalize(spoken).split(" ");
-        Set<String> words = new HashSet<>();
-        for (String word : said) if (!word.isEmpty()) words.add(word);
-        int matched = 0;
-        for (String word : expected) if (words.contains(word)) matched++;
-        return Math.min(100, Math.round(100f * matched / Math.max(1, expected.length)));
+        String cleanTarget = normalize(target);
+        String cleanSpoken = normalize(spoken);
+        if (cleanTarget.isEmpty() || cleanSpoken.isEmpty()) return 0;
+        String[] expected = cleanTarget.split(" ");
+        String[] said = cleanSpoken.split(" ");
+        int[][] distance = new int[expected.length + 1][said.length + 1];
+        for (int i = 0; i <= expected.length; i++) distance[i][0] = i;
+        for (int j = 0; j <= said.length; j++) distance[0][j] = j;
+        for (int i = 1; i <= expected.length; i++) {
+            for (int j = 1; j <= said.length; j++) {
+                int cost = expected[i - 1].equals(said[j - 1]) ? 0 : 1;
+                distance[i][j] = Math.min(
+                        Math.min(distance[i - 1][j] + 1, distance[i][j - 1] + 1),
+                        distance[i - 1][j - 1] + cost);
+            }
+        }
+        int edits = distance[expected.length][said.length];
+        return Math.max(0, Math.round(100f * (1f - edits / (float) Math.max(expected.length, said.length))));
     }
 
     private String feedbackText() {
@@ -471,10 +503,10 @@ public class MainActivity extends Activity {
     private void showLessons() {
         makeScreen("Learning paths", "अपनी level के अनुसार सीखें।", 2);
         String[][] lessons = {
-                {"A1 · BEGINNER", "Greetings & introductions", "10 short lessons"},
-                {"A2 · ELEMENTARY", "Daily conversations", "15 practical lessons"},
-                {"B1 · INTERMEDIATE", "Speak at work", "12 guided lessons"},
-                {"B2 · UPPER", "Confident conversations", "10 fluency lessons"}
+                {"A1 · BEGINNER", "Greetings & introductions", "3 guided speaking prompts", "0"},
+                {"A2 · ELEMENTARY", "Daily conversations", "3 practical speaking prompts", "3"},
+                {"B1 · INTERMEDIATE", "Speak at work", "3 workplace speaking prompts", "6"},
+                {"B2 · UPPER", "Confident conversations", "3 fluency speaking prompts", "9"}
         };
         for (String[] lesson : lessons) {
             LinearLayout card = vertical();
@@ -488,7 +520,7 @@ public class MainActivity extends Activity {
             p.topMargin = dp(13);
             card.addView(start, p);
             start.setOnClickListener(v -> {
-                sentenceIndex = 0;
+                sentenceIndex = Integer.parseInt(lesson[3]);
                 heard = "";
                 lastScore = -1;
                 showPractice();
