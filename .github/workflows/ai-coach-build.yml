@@ -1,7 +1,9 @@
-name: Build Mera English AI AI Coach APK
+name: Build Mera English AI Coach APK
 
 on:
   push:
+    branches: [main, "fix/**"]
+  pull_request:
     branches: [main]
   workflow_dispatch:
 
@@ -21,20 +23,8 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Unpack AI Coach integration bundle
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [ ! -f MeraEnglishAI_Professional_AI_Coach_Integration.zip ]; then
-            echo "::error::Upload MeraEnglishAI_Professional_AI_Coach_Integration.zip to the repository root first."
-            exit 1
-          fi
-          mkdir -p coach_bundle
-          unzip -q MeraEnglishAI_Professional_AI_Coach_Integration.zip -d coach_bundle
-          cp coach_bundle/integrate_ai_coach.py ./integrate_ai_coach.py
-          rm -rf ./android
-          cp -R coach_bundle/android ./android
-          python3 integrate_ai_coach.py
+      - name: Integrate AI Coach from repository source
+        run: python3 integrate_ai_coach.py
 
       - name: Prepare Android Gradle project
         shell: bash
@@ -72,5 +62,5 @@ jobs:
       - name: Upload test APK
         uses: actions/upload-artifact@v4
         with:
-          name: Mera-English-AI-AI-Coach-APK
+          name: Mera-English-AI-Coach-APK
           path: app/build/outputs/apk/debug/app-debug.apk
