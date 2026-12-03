@@ -274,6 +274,21 @@ public class MainActivity extends Activity {
         chat.setOnClickListener(v -> openCoach());
         addCard(chatCard);
 
+        LinearLayout liveCard = vertical();
+        liveCard.setBackground(gradient(Color.rgb(40, 43, 84), Color.rgb(81, 69, 180), 22));
+        liveCard.setPadding(dp(18), dp(18), dp(18), dp(18));
+        liveCard.addView(label("REAL-TIME VOICE PRACTICE", 10, Color.rgb(220, 218, 255), true));
+        space(liveCard, 7);
+        liveCard.addView(label("Talk with Coach Mia", 19, Color.WHITE, true));
+        space(liveCard, 5);
+        liveCard.addView(label("बोलकर बातचीत करें और आवाज़ में जवाब सुनें।", 13,
+                Color.rgb(238, 238, 255), false));
+        space(liveCard, 13);
+        TextView live = actionButton("Start Live Speaking  →", Color.WHITE, PURPLE);
+        liveCard.addView(live);
+        live.setOnClickListener(v -> openLiveCoach());
+        addCard(liveCard);
+
         LinearLayout tip = vertical();
         tip.addView(label("TODAY’S TIP", 10, PURPLE, true));
         space(tip, 6);
@@ -500,6 +515,16 @@ public class MainActivity extends Activity {
         } catch (Exception e) {
             Toast.makeText(this,
                     "AI conversation activity अभी project में connect नहीं है।",
+                    Toast.LENGTH_LONG).show();
+        }
+    }
+
+    private void openLiveCoach() {
+        try {
+            startActivity(new Intent(this, LiveCoachActivity.class));
+        } catch (Exception e) {
+            Toast.makeText(this,
+                    "Live Speaking अभी उपलब्ध नहीं है।",
                     Toast.LENGTH_LONG).show();
         }
     }
