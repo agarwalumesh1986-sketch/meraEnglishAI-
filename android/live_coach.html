@@ -1,118 +1,94 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Coach Mia Live</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Mera English AI · Coach Mia</title>
 <style>
-:root{--ink:#191d37;--muted:#70758f;--purple:#5b53eb;--lav:#ecebff;--green:#168b68;--red:#b84d57}
-*{box-sizing:border-box} body{margin:0;background:#f6f7ff;color:var(--ink);font-family:system-ui,-apple-system,Roboto,sans-serif}
-.wrap{max-width:540px;margin:0 auto;padding:10px 14px 20px}
-.status{font-size:12px;font-weight:700;color:var(--purple);letter-spacing:.06em;margin:4px 2px 12px}
-.hero{background:linear-gradient(145deg,#282c53,#41418d);border-radius:28px;padding:18px;color:white;box-shadow:0 12px 30px #282c531b}
-.avatarStage{height:245px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.avatarGlow{position:absolute;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle,#9e9cff88,#7c80ff08 70%)}
-.avatar{width:205px;height:225px;object-fit:cover;object-position:center 25%;border-radius:24px;position:relative;z-index:1;filter:drop-shadow(0 12px 12px #15183d55);transition:transform .18s ease,filter .18s ease}
-.avatar.talking{animation:coachPulse .32s ease-in-out infinite alternate;filter:drop-shadow(0 0 14px #b8b4ff)}
-.avatarStage.avatarMissing:after{content:'MIA';display:flex;align-items:center;justify-content:center;width:205px;height:225px;border-radius:24px;background:linear-gradient(145deg,#918bff,#5149c8);color:white;font-size:54px;font-weight:800;letter-spacing:.08em;box-shadow:0 12px 24px #15183d55}
-@keyframes coachPulse{from{transform:scale(1)}to{transform:scale(1.025)}}
-.coachName{font-size:22px;font-weight:800;margin:4px 0 0}.coachDesc{font-size:13px;color:#e1e1ff;margin-top:4px}
-.caption{min-height:58px;margin:14px 0 0;padding:13px 14px;border-radius:17px;background:#ffffff15;color:#fff;font-size:15px;line-height:1.45}
-.card{background:#fff;border-radius:22px;padding:16px;margin-top:13px;box-shadow:0 5px 18px #24285b08}
-.label{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--purple)}
-.instructions{font-size:14px;color:var(--muted);line-height:1.55;margin:7px 0}
-button{border:0;border-radius:17px;padding:15px 16px;font-size:15px;font-weight:800;width:100%;cursor:pointer}
-.primary{background:var(--purple);color:white}.secondary{background:var(--lav);color:var(--purple);margin-top:9px}
-.stop{background:#fff;color:#b34752;border:1px solid #f0d5d8;margin-top:9px}
-button:disabled{opacity:.45}
-.small{font-size:11px;color:var(--muted);line-height:1.5;text-align:center;margin:12px 6px}
-.hidden{display:none}.err{color:var(--red);font-size:13px;margin-top:8px;white-space:pre-wrap}
+:root{--ink:#191d37;--muted:#70758f;--purple:#5b53eb;--lav:#eeedff;--red:#b84d57}
+*{box-sizing:border-box}body{margin:0;background:#f6f7ff;color:var(--ink);font-family:system-ui,-apple-system,Roboto,sans-serif}
+.wrap{max-width:560px;margin:auto;padding:14px 15px 24px}.top{display:flex;justify-content:space-between;align-items:center;margin:5px 2px 14px}.brand{font-size:12px;font-weight:800;color:var(--purple);letter-spacing:.06em}.status{font-size:12px;color:#168b68;font-weight:800}
+.hero{background:linear-gradient(145deg,#25294f,#5145a6);border-radius:26px;padding:15px;color:#fff;box-shadow:0 12px 30px #282c5322}
+.videoStage{height:310px;background:linear-gradient(145deg,#c5b8ff,#39336e);border-radius:20px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+#agentVideo{width:100%;height:100%;object-fit:cover;background:#27234d}
+#fallback{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.pill{position:absolute;top:12px;left:12px;padding:7px 11px;border-radius:20px;background:#15152bcc;font-size:12px;font-weight:800;z-index:2}
+.name{font-size:23px;font-weight:850;margin:13px 2px 0}.desc{font-size:13px;color:#e6e3ff;margin:3px 2px}
+.caption{min-height:60px;background:#ffffff18;border-radius:15px;padding:12px 13px;margin-top:13px;line-height:1.45;font-size:15px}
+.card{background:white;border-radius:21px;padding:16px;margin-top:13px;box-shadow:0 5px 18px #24285b09}.label{font-size:11px;color:var(--purple);font-weight:850;letter-spacing:.08em}
+.hint{font-size:13px;color:var(--muted);line-height:1.5;margin:7px 0 12px}
+button{border:0;border-radius:15px;padding:14px 12px;font-size:14px;font-weight:800;cursor:pointer}
+.primary{background:var(--purple);color:white;width:100%}.row{display:flex;gap:9px;margin-top:9px}.row button{flex:1}.secondary{background:var(--lav);color:var(--purple)}.stop{background:#fff0f1;color:#a33d4b}
+.inputrow{display:flex;gap:8px;margin-top:12px}input{min-width:0;flex:1;border:1px solid #e1e0f4;border-radius:14px;padding:13px;font-size:14px}
+.err{color:var(--red);font-size:13px;white-space:pre-wrap;margin-top:9px}.foot{font-size:11px;color:var(--muted);line-height:1.5;text-align:center;margin:12px 5px}
+button:disabled{opacity:.5}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="status" id="status">COACH MIA · READY TO PRACTICE</div>
-  <section class="hero">
-    <div class="avatarStage" id="avatarStage">
-      <div class="avatarGlow"></div>
-      <img id="avatar" class="avatar" src="coach_mia_avatar.jpg" alt="Coach Mia, your AI English teacher" onerror="this.style.display='none';document.getElementById('avatarStage').classList.add('avatarMissing')" />
-    </div>
-    <div class="coachName">Coach Mia</div>
-    <div class="coachDesc">Your friendly AI English speaking teacher</div>
-    <div class="caption" id="caption">Tap “Start live speaking” and talk naturally. I’ll listen and reply by voice.</div>
-  </section>
-  <section class="card">
-    <div class="label">LIVE CONVERSATION</div>
-    <p class="instructions">Speak in English. Ask me to practice daily conversations, explain a phrase, or gently correct your English. You can interrupt me naturally.</p>
-    <button class="primary" id="start">Start live speaking</button>
-    <button class="stop hidden" id="stop">End conversation</button>
-    <div class="err" id="error"></div>
-  </section>
-  <div class="small">AI-generated voice with Coach Mia’s portrait. The portrait is not a photorealistic lip-sync avatar. Live conversation requires an internet connection and a configured secure backend. API usage may incur charges.</div>
-</div>
-<audio id="remoteAudio" autoplay playsinline></audio>
-<script>
-let config={backendUrl:"",appCode:""},pc=null,channel=null,localStream=null,audioContext=null,analyser=null,raf=0,connected=false,assistantTranscript="";
+<body><main class="wrap">
+<div class="top"><div class="brand">MERA ENGLISH AI · PERSONAL TEACHER</div><div class="status" id="status">● READY</div></div>
+<section class="hero">
+ <div class="videoStage"><img id="fallback" src="/coach-assets/coach_mia_avatar.jpg" alt="Coach Mia"><video id="agentVideo" autoplay playsinline></video><div class="pill">● LIVE AI TEACHER</div></div>
+ <div class="name">Coach Mia</div><div class="desc">Listen · Speak · Improve</div>
+ <div class="caption" id="caption">Hello! I’m Mia. Tap Start lesson, then speak or type in English. I’ll answer with voice and a talking video avatar.</div>
+</section>
+<section class="card">
+ <div class="label">YOUR LIVE ENGLISH LESSON</div>
+ <p class="hint">The video avatar speaks with synchronized mouth movement. Tap the microphone and say one sentence, or type your question below.</p>
+ <button class="primary" id="start">Start lesson with Mia</button>
+ <div class="row"><button class="secondary" id="mic" disabled>🎙 Speak to Mia</button><button class="stop" id="stop" disabled>End lesson</button></div>
+ <div class="inputrow"><input id="message" placeholder="Type a sentence in English…" autocomplete="off"><button class="primary" id="send" style="width:auto" disabled>Send</button></div>
+ <div class="err" id="error"></div>
+</section>
+<div class="foot">Coach Mia is an AI-generated teacher. Live video requires internet, a configured D-ID agent and may use paid credits. Microphone permission is needed for speaking practice.</div>
+</main>
+<script type="module">
+import * as did from "https://esm.sh/@d-id/client-sdk@3.0.9";
 const $=id=>document.getElementById(id);
-function setStatus(s){$("status").textContent=s}
-function setCaption(s){if(s)$("caption").textContent=s}
-function error(s){$("error").textContent=s||""}
-function uiLive(live){$("start").classList.toggle("hidden",live);$("stop").classList.toggle("hidden",!live);$("start").disabled=live}
-function setTalking(on){$("avatar").classList.toggle("talking",on)}
-function getConfig(){try{return JSON.parse(window.CoachConfig.getConfig())}catch(e){return {}}}
-async function startLive(){
- error("");config=getConfig();config.backendUrl=(config.backendUrl||"").replace(/\/+$/,"");
- if(!config.backendUrl.startsWith("https://")||!config.appCode){error("पहले Android स्क्रीन पर HTTPS backend URL और App access code सेव करें।");return}
- $("start").disabled=true;setStatus("CONNECTING · PLEASE WAIT");setCaption("Connecting to Coach Mia…");
+let manager=null,recognition=null,active=false,busy=false;
+function status(s){$("status").textContent="● "+s}
+function caption(s){if(s)$("caption").textContent=s}
+function err(s){$("error").textContent=s||""}
+function controls(on){$("mic").disabled=!on;$("send").disabled=!on;$("stop").disabled=!on;$("start").disabled=on}
+function setBusy(v){busy=v;$("mic").disabled=!active||v;$("send").disabled=!active||v}
+function getAppConfig(){try{return JSON.parse(window.CoachConfig.getConfig())}catch(e){return {}}}
+async function start(){
+ err("");$("start").disabled=true;status("CONNECTING");caption("Connecting to your AI teacher…");
  try{
-  const tokenRes=await fetch(config.backendUrl+"/api/coach/token",{method:"POST",headers:{"Content-Type":"application/json","x-app-code":config.appCode},body:"{}"});
-  const tokenJson=await tokenRes.json();if(!tokenRes.ok||!tokenJson.token)throw new Error(tokenJson.error||"Backend token request failed.");
-  const token=tokenJson.token;
-  audioContext=new (window.AudioContext||window.webkitAudioContext)();await audioContext.resume();
-  pc=new RTCPeerConnection();
-  $("remoteAudio").srcObject=new MediaStream();
-  pc.ontrack=e=>{const stream=e.streams&&e.streams[0];if(stream){$("remoteAudio").srcObject=stream;setupAudioMeter();$("remoteAudio").play().catch(()=>{});}};
-  pc.onconnectionstatechange=()=>{if(pc&&pc.connectionState==="connected"){connected=true;uiLive(true);setStatus("LIVE · COACH MIA IS LISTENING");setCaption("Hi! I’m Mia. Tell me about your day in English.");}else if(pc&&["failed","disconnected","closed"].includes(pc.connectionState)){setStatus("CONNECTION ENDED");}};
-  localStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
-  localStream.getTracks().forEach(t=>pc.addTrack(t,localStream));
-  channel=pc.createDataChannel("oai-events");
-  channel.onopen=()=>{try{channel.send(JSON.stringify({type:"session.update",session:{type:"realtime",instructions:"You are Coach Mia, a warm, encouraging female AI English speaking teacher for an adult beginner in India. Speak clearly in short, natural English at a gentle pace. Have a real two-way conversation, ask one simple follow-up at a time, and wait for the learner. Correct errors kindly: first repeat the corrected natural sentence, then briefly explain in simple Hindi only when helpful. Never shame the learner. Do not claim to be human. Keep replies conversational and concise."}}));}catch(e){}};
-  channel.onmessage=e=>handleEvent(e.data);
-  const offer=await pc.createOffer();await pc.setLocalDescription(offer);
-  const response=await fetch("https://api.openai.com/v1/realtime/calls",{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/sdp"},body:offer.sdp});
-  const answer=await response.text();if(!response.ok)throw new Error("Realtime connection error: "+answer.slice(0,500));
-  await pc.setRemoteDescription({type:"answer",sdp:answer});
-  setStatus("CONNECTING AUDIO · ALLOW MICROPHONE");uiLive(true);
- }catch(e){error(e.message||"Live connection could not start.");setStatus("NOT CONNECTED");await stopLive(false)}
- finally{$("start").disabled=false}
+  const local=getAppConfig();const base=(local.backendUrl||"").replace(/\/+$/,"");
+  if(!base||!local.appCode)throw new Error("पहले ऐप Settings में Backend URL और App Access Code सेव करें।");
+  const response=await fetch(base+"/api/coach/avatar-config",{headers:{"x-app-code":local.appCode}});
+  const cfg=await response.json();if(!response.ok)throw new Error(cfg.error||"Avatar configuration failed.");
+  manager=await did.createAgentManager(cfg.agentId,{auth:{type:"key",clientKey:cfg.clientKey},callbacks:{
+   onSrcObjectReady(stream){$("agentVideo").srcObject=stream;$("fallback").style.display="none";$("agentVideo").play().catch(()=>{});},
+   onConnectionStateChange(state){status(String(state).toUpperCase());},
+   onNewMessage(messages){const last=messages&&messages[messages.length-1];if(last&&last.content)caption(last.content);},
+   onError(e){err(e&&e.message?e.message:"Avatar connection error");}
+  }});
+  await manager.connect();active=true;controls(true);status("LIVE · MIA IS READY");caption("Hi! I’m Mia. Tell me about yourself in English.");
+ }catch(e){err(e.message||"Could not connect to Coach Mia.");status("NOT CONNECTED");$("start").disabled=false;if(manager){try{await manager.disconnect()}catch(_){}manager=null;}}
 }
-function handleEvent(raw){
- let ev;try{ev=JSON.parse(raw)}catch(e){return}
- if(ev.type==="response.output_audio_transcript.delta"){assistantTranscript+=ev.delta||"";setCaption(assistantTranscript);setTalking(true)}
- if(ev.type==="response.output_audio_transcript.done"){assistantTranscript=ev.transcript||assistantTranscript;setCaption(assistantTranscript);setTalking(false)}
- if(ev.type==="conversation.item.input_audio_transcription.completed"){setCaption("I heard: "+(ev.transcript||""))}
- if(ev.type==="input_audio_buffer.speech_started"){setStatus("LISTENING · YOUR TURN");setTalking(false)}
- if(ev.type==="response.created"){assistantTranscript="";setCaption("Coach Mia is preparing a reply…");setStatus("COACH MIA · THINKING")}
- if(ev.type==="response.done"){setStatus("LIVE · YOUR TURN");setTalking(false)}
- if(ev.type==="error"){error(ev.error&&ev.error.message||"Realtime error");}
+async function sendMessage(text){
+ const message=(text||$("message").value).trim();if(!message||!manager||busy)return;
+ $("message").value="";setBusy(true);status("MIA IS THINKING");caption("I’m listening…");
+ try{await manager.chat(message);status("MIA IS SPEAKING");}
+ catch(e){err(e.message||"Mia could not reply. Please try again.");status("CONNECTION ISSUE");}
+ finally{setBusy(false);}
 }
-function setupAudioMeter(){
- try{const audio=$("remoteAudio");const source=audioContext.createMediaElementSource(audio);analyser=audioContext.createAnalyser();analyser.fftSize=256;source.connect(analyser);analyser.connect(audioContext.destination);const data=new Uint8Array(analyser.frequencyBinCount);
-  cancelAnimationFrame(raf);const tick=()=>{if(!analyser)return;analyser.getByteFrequencyData(data);let sum=0;for(let i=0;i<data.length;i++)sum+=data[i];const level=sum/data.length;setTalking(level>10);raf=requestAnimationFrame(tick)};tick();
- }catch(e){}
+function startRecognition(){
+ const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!Speech){err("इस Android WebView में speech recognition उपलब्ध नहीं है। अभी नीचे लिखकर Send करें।");return;}
+ recognition=new Speech();recognition.lang="en-IN";recognition.interimResults=false;recognition.maxAlternatives=1;
+ recognition.onstart=()=>{status("LISTENING · SPEAK NOW");caption("I’m listening. Please speak in English…");$("mic").disabled=true;};
+ recognition.onresult=e=>{const spoken=e.results[0][0].transcript;caption("You said: "+spoken);sendMessage(spoken);};
+ recognition.onerror=e=>{err("Microphone: "+e.error+". कृपया microphone permission जाँचें या लिखकर भेजें।");status("READY");$("mic").disabled=false;};
+ recognition.onend=()=>{if(active&&!busy)$("mic").disabled=false;};
+ try{recognition.start()}catch(e){err("Microphone शुरू नहीं हुआ। दोबारा कोशिश करें।");$("mic").disabled=false;}
 }
-async function stopLive(show=true){
- connected=false;cancelAnimationFrame(raf);analyser=null;setTalking(false);
- if(channel){try{channel.close()}catch(e){}channel=null}
- if(pc){try{pc.close()}catch(e){}pc=null}
- if(localStream){localStream.getTracks().forEach(t=>t.stop());localStream=null}
- if(audioContext){try{await audioContext.close()}catch(e){}audioContext=null}
- $("remoteAudio").srcObject=null;uiLive(false);$("start").disabled=false;
- setStatus("COACH MIA · READY TO PRACTICE");if(show)setCaption("Conversation ended. Tap Start live speaking when you’re ready.");
+async function stop(){
+ active=false;controls(false);if(recognition){try{recognition.stop()}catch(_){}recognition=null;}
+ if(manager){try{await manager.disconnect()}catch(e){}manager=null;}
+ $("agentVideo").srcObject=null;$("fallback").style.display="block";$("start").disabled=false;status("READY");caption("Lesson ended. Start again whenever you are ready.");
 }
-$("start").addEventListener("click",()=>{if(window.CoachConfig)startLive();else error("App configuration bridge unavailable.")});
-$("stop").addEventListener("click",()=>stopLive(true));
-window.addEventListener("pagehide",()=>stopLive(false));
-</script>
-</body>
-</html>
+$("start").addEventListener("click",start);$("mic").addEventListener("click",startRecognition);
+$("send").addEventListener("click",()=>sendMessage());$("message").addEventListener("keydown",e=>{if(e.key==="Enter")sendMessage()});
+$("stop").addEventListener("click",stop);window.addEventListener("pagehide",()=>{if(manager)manager.disconnect()});
+</script></body></html>
