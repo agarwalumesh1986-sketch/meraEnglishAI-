@@ -86,7 +86,7 @@ public class ChatCoachActivity extends Activity {
     settingsPanel.addView(text("CONNECT YOUR AI TEACHER",11,PURPLE,true));
     TextView hint=text("Paste your secure Render HTTPS URL and App Access Code here. These are saved only on this phone.",12,MUTED,false);hint.setPadding(0,dp(5),0,dp(7));settingsPanel.addView(hint);
     urlInput=new EditText(this);urlInput.setSingleLine(true);urlInput.setTextSize(14);urlInput.setHint("https://your-backend.onrender.com");urlInput.setText(serverUrl);settingsPanel.addView(urlInput);
-    codeInput=new EditText(this);codeInput.setSingleLine(true);codeInput.setTextSize(14);codeInput.setHint("App access code");codeInput.setText(appCode);settingsPanel.addView(codeInput);
+    codeInput=new EditText(this);codeInput.setSingleLine(true);codeInput.setInputType(android.text.InputType.TYPE_CLASS_TEXT|android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD);codeInput.setTextSize(14);codeInput.setHint("App access code");codeInput.setText(appCode);settingsPanel.addView(codeInput);
     TextView save=button("Save connection settings",PURPLE,Color.WHITE);LinearLayout.LayoutParams sp=new LinearLayout.LayoutParams(-1,-2);sp.topMargin=dp(8);settingsPanel.addView(save,sp);
     save.setOnClickListener(v->saveSettings());
     LinearLayout.LayoutParams setp=new LinearLayout.LayoutParams(-1,-2);setp.setMargins(dp(16),0,dp(16),dp(8));root.addView(settingsPanel,setp);settingsPanel.setVisibility(View.GONE);
