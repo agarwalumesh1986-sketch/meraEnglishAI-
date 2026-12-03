@@ -16,3 +16,7 @@ services:
         value: gpt-realtime-2.1-mini
       - key: CHAT_MODEL
         value: gpt-4.1-mini
+      - key: DID_AGENT_ID
+        sync: false
+      - key: DID_CLIENT_KEY
+        sync: false
