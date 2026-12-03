@@ -36,7 +36,12 @@ function rateLimit(req, res, next) {
   if (item.count > 15) return res.status(429).json({ error: "Too many requests. Wait a minute and try again." });
   next();
 }
-app.get("/health", (_, res) => res.json({ ok: true, service: "mera-english-ai-coach" }));
+app.get("/health", (_, res) => res.json({
+  ok: true,
+  service: "mera-english-ai-coach",
+  chatConfigured: Boolean(API_KEY && APP_CODE),
+  voiceConfigured: Boolean(API_KEY && APP_CODE && REALTIME_MODEL)
+}));
 
 app.post("/api/coach/chat", rateLimit, requireAppCode, async (req, res) => {
   if (!API_KEY) return res.status(503).json({ error: "Server OPENAI_API_KEY is not configured." });
