@@ -23,14 +23,14 @@ import org.json.JSONObject;
 public class LiveCoachActivity extends Activity {
     private EditText backendInput, codeInput;
     private WebView webView;
-    private String backendUrl = "", appCode = "";
+    private String backendUrl = "https://mera-english-ai-coach-api.onrender.com", appCode = "";
     private static final int MIC_PERMISSION = 401;
     private PermissionRequest pendingAudioRequest;
 
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        backendUrl = getSharedPreferences("mera_ai", MODE_PRIVATE).getString("live_backend_url", "");
-        appCode = getSharedPreferences("mera_ai", MODE_PRIVATE).getString("live_app_code", "");
+        backendUrl = getSharedPreferences("mera_ai", MODE_PRIVATE).getString("backend_url", "https://mera-english-ai-coach-api.onrender.com");
+        appCode = getSharedPreferences("mera_ai", MODE_PRIVATE).getString("app_access_code", "");
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
@@ -126,8 +126,8 @@ public class LiveCoachActivity extends Activity {
             return;
         }
         getSharedPreferences("mera_ai", MODE_PRIVATE).edit()
-            .putString("live_backend_url", backendUrl)
-            .putString("live_app_code", appCode).apply();
+            .putString("backend_url", backendUrl)
+            .putString("app_access_code", appCode).apply();
         Toast.makeText(this, "Settings सेव हो गईं।", Toast.LENGTH_SHORT).show();
         if (reload && webView != null) webView.reload();
     }
