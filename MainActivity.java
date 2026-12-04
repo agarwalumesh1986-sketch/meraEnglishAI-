@@ -86,7 +86,15 @@ public class MainActivity extends Activity {
         getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
         tts = new TextToSpeech(this, status -> {
             if (status == TextToSpeech.SUCCESS && tts != null) {
-                int languageResult = tts.setLanguage(Locale.US);
+                // Prefer familiar Indian English and a gentler pace for young
+                // learners and beginners; fall back only if the device lacks en-IN.
+                int languageResult = tts.setLanguage(Locale.forLanguageTag("en-IN"));
+                if (languageResult == TextToSpeech.LANG_MISSING_DATA
+                        || languageResult == TextToSpeech.LANG_NOT_SUPPORTED) {
+                    languageResult = tts.setLanguage(Locale.UK);
+                }
+                tts.setSpeechRate(0.82f);
+                tts.setPitch(1.0f);
                 ttsReady = languageResult != TextToSpeech.LANG_MISSING_DATA
                         && languageResult != TextToSpeech.LANG_NOT_SUPPORTED;
             }
@@ -545,7 +553,7 @@ public class MainActivity extends Activity {
         makeScreen("Learning paths", "अपनी level के अनुसार सीखें।", 2);
         body.addView(label("Choose your level", 18, DARK, true));
         space(body, 5);
-        body.addView(label("हर स्तर में सुनने, बोलने और अभ्यास के लिए 3 prompts हैं।",
+        body.addView(label("हर स्तर में सुनने, बोलने और अभ्यास के लिए 4 prompts हैं।",
                 13, MUTED, false));
         space(body, 12);
 
