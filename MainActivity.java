@@ -23,6 +23,8 @@ import android.widget.Toast;
 
 import java.util.ArrayList;
 import java.util.Locale;
+import java.text.SimpleDateFormat;
+import java.util.Date;
 
 public class MainActivity extends Activity {
     private final int PURPLE = Color.rgb(91, 83, 235);
@@ -1287,19 +1289,36 @@ public class MainActivity extends Activity {
         planner.addView(label("MY DAILY STUDY PLANNER", 10, PURPLE, true));
         space(planner, 7);
         planner.addView(label("आज के छोटे लक्ष्य पूरे करें:", 16, DARK, true));
+        String todayKey = new SimpleDateFormat("yyyyMMdd", Locale.US).format(new Date());
+        if (!todayKey.equals(prefs.getString("daily_task_date", ""))) {
+            android.content.SharedPreferences.Editor reset = prefs.edit()
+                    .putString("daily_task_date", todayKey).putInt("daily_tasks_done", 0);
+            for (int i = 0; i < 4; i++) reset.putBoolean("daily_task_" + i, false);
+            reset.apply();
+        }
         String[] dailyTasks = {"10 नए शब्द पढ़ें", "5 मिनट English बोलें",
                 "Grammar का एक अभ्यास करें", "एक छोटा Quiz पूरा करें"};
-        for (String task : dailyTasks) {
+        int completedTasks = 0;
+        for (int i = 0; i < dailyTasks.length; i++) {
+            final int taskIndex = i;
             android.widget.CheckBox check = new android.widget.CheckBox(this);
-            check.setText(task);
+            check.setText(dailyTasks[i]);
             check.setTextColor(DARK);
             check.setTextSize(14);
+            boolean wasDone = prefs.getBoolean("daily_task_" + i, false);
+            check.setChecked(wasDone);
+            if (wasDone) completedTasks++;
             check.setOnCheckedChangeListener((button, checked) -> {
-                int done = prefs.getInt("daily_tasks_done", 0) + (checked ? 1 : -1);
-                prefs.edit().putInt("daily_tasks_done", Math.max(0, done)).apply();
+                prefs.edit().putBoolean("daily_task_" + taskIndex, checked).apply();
+                int done = 0;
+                for (int j = 0; j < 4; j++) {
+                    if (prefs.getBoolean("daily_task_" + j, false)) done++;
+                }
+                prefs.edit().putInt("daily_tasks_done", done).apply();
             });
             planner.addView(check);
         }
+        prefs.edit().putInt("daily_tasks_done", completedTasks).apply();
         addCard(planner);
 
         LinearLayout parentNote = vertical();
