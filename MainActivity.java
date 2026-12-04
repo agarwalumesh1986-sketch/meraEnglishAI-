@@ -780,9 +780,9 @@ public class MainActivity extends Activity {
         LinearLayout speak = vertical();
         speak.addView(label("SPEAKING CHALLENGE", 10, PURPLE, true));
         space(speak, 7);
-        speak.addView(label("आज बोलें: “I am happy.”", 18, DARK, true));
+        speak.addView(label("आज बोलें: “The sun is bright today.”", 18, DARK, true));
         space(speak, 5);
-        speak.addView(label("अर्थ: मैं खुश हूँ।", 14, MUTED, false));
+        speak.addView(label("अर्थ: आज सूरज चमक रहा है।", 14, MUTED, false));
         space(speak, 11);
         TextView listen = actionButton("▶  Listen to the sentence", PURPLE, Color.WHITE);
         speak.addView(listen);
