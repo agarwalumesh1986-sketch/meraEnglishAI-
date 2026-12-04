@@ -3,6 +3,10 @@ package com.meraenglishai.app;
 import android.Manifest;
 import android.app.Activity;
 import android.content.pm.PackageManager;
+import android.content.Intent;
+import android.speech.RecognizerIntent;
+import java.util.ArrayList;
+import java.util.Locale;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.webkit.JavascriptInterface;
@@ -25,6 +29,7 @@ public class LiveCoachActivity extends Activity {
     private WebView webView;
     private String backendUrl = "https://mera-english-ai-coach-api.onrender.com", appCode = "";
     private static final int MIC_PERMISSION = 401;
+    private static final int SPEECH_REQUEST = 402;
     private PermissionRequest pendingAudioRequest;
 
     @Override protected void onCreate(Bundle savedInstanceState) {
@@ -147,6 +152,39 @@ public class LiveCoachActivity extends Activity {
                 if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED)
                     requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, MIC_PERMISSION);
             });
+        }
+        @JavascriptInterface public void startNativeSpeechRecognition() {
+            runOnUiThread(() -> {
+                if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+                    requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, MIC_PERMISSION);
+                    Toast.makeText(LiveCoachActivity.this, "Microphone permission दें, फिर Speak दोबारा दबाएँ।", Toast.LENGTH_LONG).show();
+                    return;
+                }
+                Intent intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
+                intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+                intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.US.toString());
+                intent.putExtra(RecognizerIntent.EXTRA_PROMPT, "Speak in English");
+                try { startActivityForResult(intent, SPEECH_REQUEST); }
+                catch (Exception e) { sendSpeechError("इस फोन में speech recognition service उपलब्ध नहीं है।"); }
+            });
+        }
+    }
+
+    private void sendSpeechError(String message) {
+        if (webView != null) webView.post(() ->
+            webView.evaluateJavascript("window.onNativeSpeechError && window.onNativeSpeechError(" + JSONObject.quote(message) + ")", null));
+    }
+
+    @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == SPEECH_REQUEST) {
+            if (resultCode == RESULT_OK && data != null) {
+                ArrayList<String> matches = data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
+                if (matches != null && !matches.isEmpty() && webView != null) {
+                    String spoken = matches.get(0);
+                    webView.evaluateJavascript("window.onNativeSpeechResult && window.onNativeSpeechResult(" + JSONObject.quote(spoken) + ")", null);
+                } else sendSpeechError("आवाज़ समझ नहीं आई। फिर से बोलें।");
+            } else sendSpeechError("Speech recognition रद्द हुआ। फिर कोशिश करें।");
         }
     }
 
