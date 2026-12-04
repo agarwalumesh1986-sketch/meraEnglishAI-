@@ -587,9 +587,46 @@ public class MainActivity extends Activity {
         space(welcome, 7);
         welcome.addView(label("रोज़ practice करें और अपनी progress देखें।", 14, MUTED, false));
         addCard(welcome);
-        addCard(statBox(prefs.getInt("xp", 0) + " XP", "Total experience"));
-        addCard(statBox(String.valueOf(prefs.getInt("words", 0)), "Words practiced"));
-        addCard(statBox(String.valueOf(prefs.getInt("sessions", 0)), "Practice sessions"));
+
+        int xp = prefs.getInt("xp", 0);
+        int words = prefs.getInt("words", 0);
+        int sessions = prefs.getInt("sessions", 0);
+        int weeklyWords = getWeeklyWords();
+
+        LinearLayout weekly = vertical();
+        weekly.addView(label("THIS WEEK'S GOAL", 10, PURPLE, true));
+        space(weekly, 8);
+        LinearLayout weeklyHeader = horizontal();
+        weeklyHeader.addView(label("Words practiced", 15, DARK, true));
+        View weeklySpacer = new View(this);
+        weeklyHeader.addView(weeklySpacer, new LinearLayout.LayoutParams(0, 1, 1));
+        weeklyHeader.addView(label(weeklyWords + " / 50", 14, PURPLE, true));
+        weekly.addView(weeklyHeader);
+        space(weekly, 9);
+        android.widget.ProgressBar weeklyBar = new android.widget.ProgressBar(this, null,
+                android.R.attr.progressBarStyleHorizontal);
+        weeklyBar.setMax(50);
+        weeklyBar.setProgress(Math.min(50, weeklyWords));
+        weekly.addView(weeklyBar, params(-1, dp(9)));
+        space(weekly, 7);
+        weekly.addView(label("हर सप्ताह 50 शब्दों का अभ्यास करने का लक्ष्य रखें।",
+                12, MUTED, false));
+        addCard(weekly);
+
+        LinearLayout stats = vertical();
+        stats.addView(label("YOUR LEARNING SUMMARY", 10, PURPLE, true));
+        space(stats, 12);
+        LinearLayout firstRow = horizontal();
+        firstRow.addView(statBox(xp + " XP", "Total experience"),
+                new LinearLayout.LayoutParams(0, -2, 1));
+        View firstGap = new View(this);
+        firstRow.addView(firstGap, params(dp(10), 1));
+        firstRow.addView(statBox(String.valueOf(words), "Words practiced"),
+                new LinearLayout.LayoutParams(0, -2, 1));
+        stats.addView(firstRow);
+        space(stats, 10);
+        stats.addView(statBox(String.valueOf(sessions), "Practice sessions"));
+        addCard(stats);
     }
 
     private void openCoach() {
