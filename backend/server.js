@@ -98,6 +98,34 @@ app.post("/api/coach/chat", rateLimit, requireAppCode, async (req, res) => {
   }
 });
 
+app.post("/api/coach/grammar", rateLimit, requireAppCode, async (req, res) => {
+  if (!API_KEY) return res.status(503).json({ error: "Server OPENAI_API_KEY is not configured." });
+  const text = typeof req.body?.text === "string" ? req.body.text.trim() : "";
+  if (!text || text.length > 1200) return res.status(400).json({ error: "Please enter 1 to 1,200 characters." });
+  const messages = [
+    { role: "system", content: "You are Coach Mia, a kind English grammar teacher for Indian learners. Review the learner's English. Reply in simple Hindi with these headings: Correct sentence, क्या सुधार हुआ, छोटा grammar rule, एक नया example. If the sentence is already correct, say so and do not invent mistakes. Preserve the learner's intended meaning. Keep the response concise, supportive and age-appropriate. Do not give a numeric score or claim perfect certainty." },
+    { role: "user", content: text }
+  ];
+  try {
+    const upstream = await fetch("https://api.openai.com/v1/chat/completions", {
+      method: "POST",
+      headers: { "Authorization": `Bearer ${API_KEY}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ model: CHAT_MODEL, messages, temperature: 0.2, max_tokens: 450 })
+    });
+    const data = await upstream.json();
+    if (!upstream.ok) {
+      console.error("OpenAI grammar request failed:", upstream.status, data.error?.type || data.error?.message || "unknown");
+      return res.status(502).json({ error: "AI grammar service failed. Check server API access and billing." });
+    }
+    const reply = data.choices?.[0]?.message?.content?.trim();
+    if (!reply) return res.status(502).json({ error: "AI returned an empty grammar review." });
+    return res.json({ reply });
+  } catch (e) {
+    console.error("Grammar endpoint error:", e.message);
+    return res.status(502).json({ error: "Could not reach AI grammar service." });
+  }
+});
+
 app.post("/api/coach/token", rateLimit, requireAppCode, async (req, res) => {
   res.set("Cache-Control", "no-store");
   if (!API_KEY) return res.status(503).json({ error: "Server OPENAI_API_KEY is not configured." });
