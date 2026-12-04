@@ -34,8 +34,8 @@ public final class AiCoachClient {
         connection.setRequestProperty("Content-Type","application/json; charset=utf-8");
         connection.setRequestProperty("x-app-code",appCode.trim());
         JSONObject body = new JSONObject();
-        body.put("message",message);
-        body.put("history",history == null ? new JSONArray() : history);
+        body.put(field,message);
+        if (history != null) body.put("history",history);
         byte[] bytes = body.toString().getBytes(StandardCharsets.UTF_8);
         try (OutputStream out = connection.getOutputStream()) { out.write(bytes); }
         int code = connection.getResponseCode();
