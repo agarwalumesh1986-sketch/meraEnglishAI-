@@ -17,7 +17,7 @@ If D-ID asks for an origin rather than a hostname, use:
 
 `https://mera-english-ai-coach-api.onrender.com`
 
-Do not add a wildcard domain for a public app. The screenshot supplied with the project showed that no allowed domain had yet been added; this step is required for the hosted Coach page to connect.
+Do not add a wildcard domain for a public app. The current D-ID Manage Embed screenshot confirms this Render hostname is already listed under Allowed Domains with a green confirmation mark. Do not add it again unless D-ID later shows it missing.
 
 ## Render environment
 
