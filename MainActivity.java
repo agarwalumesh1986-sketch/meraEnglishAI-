@@ -317,6 +317,21 @@ public class MainActivity extends Activity {
         hero.addView(label("A friendly speaking session, one step at a time.",
                 13, Color.rgb(238, 238, 255), false));
         space(hero, 17);
+
+        LinearLayout grammarAi = vertical();
+        grammarAi.setBackground(rounded(Color.WHITE, 22));
+        grammarAi.setPadding(dp(18), dp(18), dp(18), dp(18));
+        grammarAi.addView(label("AI GRAMMAR CHECKER", 10, PURPLE, true));
+        space(grammarAi, 7);
+        grammarAi.addView(label("अपना English sentence लिखें और Coach Mia से सुधार समझें।", 14, DARK, true));
+        space(grammarAi, 11);
+        TextView grammarOpen = actionButton("Check my English  →", PURPLE, Color.WHITE);
+        grammarAi.addView(grammarOpen);
+        grammarOpen.setOnClickListener(v -> startActivity(new Intent(this, GrammarCheckerActivity.class)));
+        LinearLayout.LayoutParams grammarAiParams = params(-1, -2);
+        grammarAiParams.bottomMargin = dp(14);
+        body.addView(grammarAi, grammarAiParams);
+
         TextView start = actionButton("Start speaking practice  →", Color.WHITE, PURPLE);
         hero.addView(start);
         start.setOnClickListener(v -> showPractice());
