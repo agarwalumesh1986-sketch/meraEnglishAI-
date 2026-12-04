@@ -532,25 +532,46 @@ public class MainActivity extends Activity {
 
     private void showLessons() {
         makeScreen("Learning paths", "अपनी level के अनुसार सीखें।", 2);
+        body.addView(label("Choose your level", 18, DARK, true));
+        space(body, 5);
+        body.addView(label("हर स्तर में सुनने, बोलने और अभ्यास के लिए 3 prompts हैं।",
+                13, MUTED, false));
+        space(body, 12);
+
         String[][] lessons = {
-                {"A1 · BEGINNER", "Greetings & introductions", "3 guided speaking prompts", "0"},
-                {"A2 · ELEMENTARY", "Daily conversations", "3 practical speaking prompts", "3"},
-                {"B1 · INTERMEDIATE", "Speak at work", "3 workplace speaking prompts", "6"},
-                {"B2 · UPPER", "Confident conversations", "3 fluency speaking prompts", "9"}
+                {"A1 · BEGINNER", "Greetings & introductions", "बुनियादी अभिवादन और परिचय",
+                        "3 guided speaking prompts", "👋", "0"},
+                {"A2 · ELEMENTARY", "Daily conversations", "रोज़मर्रा की बातचीत",
+                        "3 practical speaking prompts", "💬", "3"},
+                {"B1 · INTERMEDIATE", "Speak at work", "काम और ऑफिस में अंग्रेज़ी",
+                        "3 workplace speaking prompts", "💼", "6"},
+                {"B2 · UPPER", "Confident conversations", "आत्मविश्वास के साथ बातचीत",
+                        "3 fluency speaking prompts", "🎯", "9"}
         };
         for (String[] lesson : lessons) {
             LinearLayout card = vertical();
-            card.addView(label(lesson[0], 10, PURPLE, true));
-            space(card, 7);
-            card.addView(label(lesson[1], 18, DARK, true));
+            LinearLayout top = horizontal();
+            TextView icon = label(lesson[4], 23, PURPLE, true);
+            icon.setGravity(Gravity.CENTER);
+            icon.setBackground(rounded(PALE, 14));
+            top.addView(icon, params(dp(48), dp(48)));
+            LinearLayout details = vertical();
+            details.setPadding(dp(12), 0, 0, 0);
+            details.addView(label(lesson[0], 10, PURPLE, true));
+            space(details, 4);
+            details.addView(label(lesson[1], 17, DARK, true));
+            top.addView(details, new LinearLayout.LayoutParams(0, -2, 1));
+            card.addView(top);
+            space(card, 10);
+            card.addView(label(lesson[2], 13, MUTED, false));
             space(card, 5);
-            card.addView(label(lesson[2] + " · Listen + speak", 13, MUTED, false));
+            card.addView(label(lesson[3] + " · Listen + speak", 12, PURPLE, true));
             TextView start = actionButton("Start learning  →", DARK, Color.WHITE);
             LinearLayout.LayoutParams p = params(-1, -2);
             p.topMargin = dp(13);
             card.addView(start, p);
             start.setOnClickListener(v -> {
-                sentenceIndex = Integer.parseInt(lesson[3]);
+                sentenceIndex = Integer.parseInt(lesson[5]);
                 heard = "";
                 lastScore = -1;
                 showPractice();
