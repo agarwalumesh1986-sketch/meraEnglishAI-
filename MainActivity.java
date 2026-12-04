@@ -789,6 +789,123 @@ public class MainActivity extends Activity {
         }
     }
 
+    private void showExamSubjectPractice(String subject) {
+        makeScreen(subject, "विषयवार अभ्यास · उत्तर चुनें और कारण समझें।", 2);
+        String[][] questions;
+        String[][] options;
+        int[] answers;
+        String[] explanations;
+        if ("English Language".equals(subject)) {
+            questions = new String[][] {
+                {"Choose the correct sentence.", "What is the synonym of 'rapid'?", "Choose the correct article.", "Choose the antonym of 'ancient'.", "Choose the correct plural of 'child'."}
+            };
+            options = new String[][] {
+                {"She go to school.", "She goes to school.", "She going school."},
+                {"Slow", "Fast", "Weak"},
+                {"a honest man", "an honest man", "the honest man"},
+                {"Modern", "Old", "Historic"},
+                {"Childs", "Childes", "Children"}
+            };
+            answers = new int[]{1,1,1,0,2};
+            explanations = new String[]{
+                "She के साथ Present Simple में goes आता है।",
+                "Rapid का अर्थ fast यानी तेज़ होता है।",
+                "Honest में h की आवाज़ नहीं निकलती, इसलिए an लगता है।",
+                "Ancient का विलोम modern है।",
+                "Child का irregular plural children होता है।"
+            };
+        } else if ("Reasoning".equals(subject)) {
+            questions = new String[][] {
+                {"श्रृंखला पूरी करें: 2, 4, 8, 16, ?", "यदि CAT को DBU लिखा जाए, तो DOG कैसे लिखा जाएगा?", "अलग संख्या चुनें: 3, 5, 7, 9", "A, C, E, G, अगला अक्षर?", "राम, मोहन से लंबा है। मोहन, सोहन से लंबा है। सबसे छोटा कौन?"}
+            };
+            options = new String[][] {
+                {"20", "24", "32"},
+                {"EPH", "EOG", "DPH"},
+                {"3", "7", "9"},
+                {"H", "I", "J"},
+                {"राम", "मोहन", "सोहन"}
+            };
+            answers = new int[]{2,0,2,2,2};
+            explanations = new String[]{
+                "हर संख्या दोगुनी हो रही है, इसलिए 16 × 2 = 32।",
+                "हर अक्षर के बाद वाला अक्षर लें: D→E, O→P, G→H।",
+                "3, 5 और 7 अभाज्य हैं; 9 अभाज्य नहीं है।",
+                "एक-एक अक्षर छोड़कर क्रम है A, C, E, G, I।",
+                "राम > मोहन > सोहन, इसलिए सोहन सबसे छोटा है।"
+            };
+        } else if ("Quantitative Aptitude".equals(subject)) {
+            questions = new String[][] {
+                {"250 का 20% कितना है?", "12:18 का सरलतम अनुपात क्या है?", "10, 20 और 30 का औसत कितना है?", "एक वस्तु ₹100 की है। 10% छूट के बाद कीमत?", "60 किलोमीटर दूरी 2 घंटे में तय हो, गति क्या है?"}
+            };
+            options = new String[][] {
+                {"25", "50", "75"},
+                {"2:3", "3:4", "4:5"},
+                {"15", "20", "25"},
+                {"₹80", "₹90", "₹95"},
+                {"20 km/h", "30 km/h", "40 km/h"}
+            };
+            answers = new int[]{1,0,1,1,1};
+            explanations = new String[]{
+                "250 × 20 ÷ 100 = 50।",
+                "दोनों संख्याओं को 6 से भाग दें: 2:3।",
+                "(10 + 20 + 30) ÷ 3 = 20।",
+                "₹100 का 10% ₹10 है; कीमत ₹90 होगी।",
+                "गति = दूरी ÷ समय = 60 ÷ 2 = 30 km/h।"
+            };
+        } else {
+            questions = new String[][] {
+                {"भारत का संविधान कब लागू हुआ?", "भारत की राजधानी क्या है?", "सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?", "ताजमहल किस शहर में है?", "भारत का राष्ट्रीय पशु कौन है?"}
+            };
+            options = new String[][] {
+                {"15 अगस्त 1947", "26 जनवरी 1950", "2 अक्टूबर 1950"},
+                {"मुंबई", "नई दिल्ली", "कोलकाता"},
+                {"पृथ्वी", "मंगल", "बृहस्पति"},
+                {"आगरा", "जयपुर", "लखनऊ"},
+                {"शेर", "बाघ", "हाथी"}
+            };
+            answers = new int[]{1,1,2,0,1};
+            explanations = new String[]{
+                "भारतीय संविधान 26 जनवरी 1950 को लागू हुआ।",
+                "भारत की राजधानी नई दिल्ली है।",
+                "बृहस्पति सौरमंडल का सबसे बड़ा ग्रह है।",
+                "ताजमहल उत्तर प्रदेश के आगरा शहर में है।",
+                "बाघ भारत का राष्ट्रीय पशु है।"
+            };
+        }
+        addCard(label("इस अभ्यास में 5 प्रश्न हैं। हर प्रश्न का उत्तर चुनें।", 14, MUTED, false));
+        for (int q = 0; q < 5; q++) {
+            final int questionIndex = q;
+            LinearLayout questionCard = vertical();
+            questionCard.addView(label("प्रश्न " + (q + 1) + " / 5", 11, PURPLE, true));
+            space(questionCard, 7);
+            questionCard.addView(label(questions[0][q], 17, DARK, true));
+            space(questionCard, 10);
+            TextView feedback = label("अपना उत्तर चुनें।", 13, MUTED, false);
+            for (int j = 0; j < 3; j++) {
+                final int optionIndex = j;
+                TextView choice = actionButton(options[q][j], PALE, DARK);
+                LinearLayout.LayoutParams choiceParams = params(-1, -2);
+                choiceParams.bottomMargin = dp(7);
+                questionCard.addView(choice, choiceParams);
+                choice.setOnClickListener(v -> {
+                    if (optionIndex == answers[questionIndex]) {
+                        feedback.setText("बिल्कुल सही! " + explanations[questionIndex]);
+                        feedback.setTextColor(GREEN);
+                    } else {
+                        feedback.setText("यह सही उत्तर नहीं है। सही उत्तर: " + options[questionIndex][answers[questionIndex]] + ". " + explanations[questionIndex]);
+                        feedback.setTextColor(RED);
+                    }
+                    for (int k = 0; k < questionCard.getChildCount(); k++) {
+                        android.view.View child = questionCard.getChildAt(k);
+                        if (child instanceof TextView && child != feedback) child.setEnabled(false);
+                    }
+                });
+            }
+            questionCard.addView(feedback);
+            addCard(questionCard);
+        }
+    }
+
     private void startCompetitiveMockTest() {
         if (mockTimer != null) mockTimer.cancel();
         final String[] subjects = {
@@ -1100,6 +1217,9 @@ public class MainActivity extends Activity {
             details.addView(label(descriptions[i], 12, MUTED, false));
             row.addView(details, new LinearLayout.LayoutParams(0, -2, 1));
             card.addView(row);
+            card.setClickable(true);
+            card.setFocusable(true);
+            card.setOnClickListener(v -> showExamSubjectPractice(subjects[i]));
             addCard(card);
         }
 
