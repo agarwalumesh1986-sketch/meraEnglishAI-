@@ -35,7 +35,15 @@ public class ChatCoachActivity extends Activity {
     super.onCreate(b);
     serverUrl=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("backend_url","https://mera-english-ai-coach-api.onrender.com");
     appCode=getSharedPreferences("mera_ai",MODE_PRIVATE).getString("app_access_code","");
-    tts=new TextToSpeech(this,s->{if(s==TextToSpeech.SUCCESS && tts!=null)tts.setLanguage(Locale.US);});
+    tts=new TextToSpeech(this,s->{
+      if(s==TextToSpeech.SUCCESS && tts!=null){
+        int language=tts.setLanguage(Locale.forLanguageTag("en-IN"));
+        if(language==TextToSpeech.LANG_MISSING_DATA||language==TextToSpeech.LANG_NOT_SUPPORTED)
+          tts.setLanguage(Locale.UK);
+        tts.setSpeechRate(0.84f);
+        tts.setPitch(1.0f);
+      }
+    });
     buildUi();
     addBubble("Hello! I'm Mia, your AI English teacher. Let's practice together. You can type or use the microphone.",false);
   }
@@ -143,7 +151,7 @@ public class ChatCoachActivity extends Activity {
   }
   private void listen(){
     if(checkSelfPermission(Manifest.permission.RECORD_AUDIO)!=PackageManager.PERMISSION_GRANTED){requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO},31);return;}
-    try{Intent i=new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL,RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE,Locale.US.toString());i.putExtra(RecognizerIntent.EXTRA_PROMPT,"Speak in English");startActivityForResult(i,32);}
+    try{Intent i=new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL,RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE,Locale.forLanguageTag("en-IN").toLanguageTag());i.putExtra(RecognizerIntent.EXTRA_PROMPT,"Speak in English");startActivityForResult(i,32);}
     catch(Exception e){toast("इस फोन में Speech Recognition उपलब्ध नहीं है।");}
   }
   @Override protected void onActivityResult(int r,int result,Intent data){super.onActivityResult(r,result,data);if(r==32&&result==RESULT_OK&&data!=null){ArrayList<String>a=data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);if(a!=null&&!a.isEmpty()){input.setText(a.get(0));input.setSelection(input.length());}}}
