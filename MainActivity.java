@@ -1216,7 +1216,7 @@ public class MainActivity extends Activity {
         speak.addView(listen);
         listen.setOnClickListener(v -> {
             if (ttsReady && tts != null) {
-                tts.speak("I am happy.", TextToSpeech.QUEUE_FLUSH, null, "daily_speaking_challenge");
+                tts.speak("The sun is bright today.", TextToSpeech.QUEUE_FLUSH, null, "daily_speaking_challenge");
             } else {
                 Toast.makeText(this, "फोन में English India voice उपलब्ध नहीं है।",
                         Toast.LENGTH_LONG).show();
@@ -1234,11 +1234,86 @@ public class MainActivity extends Activity {
         });
         addCard(speak);
 
+        LinearLayout grammar = vertical();
+        grammar.addView(label("GRAMMAR QUICK FIX", 10, PURPLE, true));
+        space(grammar, 7);
+        grammar.addView(label("Choose the correct sentence:", 17, DARK, true));
+        space(grammar, 9);
+        TextView grammarResult = label("एक सही उत्तर चुनें।", 13, MUTED, false);
+        String[] grammarOptions = {"He don't like tea.", "He doesn't like tea.", "He not like tea."};
+        for (int i = 0; i < grammarOptions.length; i++) {
+            final boolean correct = i == 1;
+            TextView option = actionButton(grammarOptions[i], PALE, DARK);
+            LinearLayout.LayoutParams op = params(-1, -2);
+            op.bottomMargin = dp(8);
+            grammar.addView(option, op);
+            option.setOnClickListener(v -> {
+                grammarResult.setText(correct
+                        ? "सही! He/She/It के साथ doesn't + base verb आता है."
+                        : "सही उत्तर: He doesn't like tea. यहाँ doesn't के बाद like आएगा.");
+                grammarResult.setTextColor(correct ? GREEN : RED);
+                if (correct) prefs.edit().putInt("grammar_correct",
+                        prefs.getInt("grammar_correct", 0) + 1).apply();
+            });
+        }
+        grammar.addView(grammarResult);
+        addCard(grammar);
+
+        LinearLayout spelling = vertical();
+        spelling.addView(label("SPELLING CHALLENGE", 10, PURPLE, true));
+        space(spelling, 7);
+        spelling.addView(label("Choose the correct spelling:", 17, DARK, true));
+        space(spelling, 9);
+        TextView spellingResult = label("सही spelling चुनें।", 13, MUTED, false);
+        String[] spellingOptions = {"Beautifull", "Beutiful", "Beautiful"};
+        for (int i = 0; i < spellingOptions.length; i++) {
+            final boolean correct = i == 2;
+            TextView option = actionButton(spellingOptions[i], PALE, DARK);
+            LinearLayout.LayoutParams op = params(-1, -2);
+            op.bottomMargin = dp(8);
+            spelling.addView(option, op);
+            option.setOnClickListener(v -> {
+                spellingResult.setText(correct ? "बहुत अच्छे! सही spelling Beautiful है."
+                        : "फिर कोशिश करें। सही spelling Beautiful है.");
+                spellingResult.setTextColor(correct ? GREEN : RED);
+                if (correct) prefs.edit().putInt("spelling_correct",
+                        prefs.getInt("spelling_correct", 0) + 1).apply();
+            });
+        }
+        spelling.addView(spellingResult);
+        addCard(spelling);
+
+        LinearLayout planner = vertical();
+        planner.addView(label("MY DAILY STUDY PLANNER", 10, PURPLE, true));
+        space(planner, 7);
+        planner.addView(label("आज के छोटे लक्ष्य पूरे करें:", 16, DARK, true));
+        String[] dailyTasks = {"10 नए शब्द पढ़ें", "5 मिनट English बोलें",
+                "Grammar का एक अभ्यास करें", "एक छोटा Quiz पूरा करें"};
+        for (String task : dailyTasks) {
+            android.widget.CheckBox check = new android.widget.CheckBox(this);
+            check.setText(task);
+            check.setTextColor(DARK);
+            check.setTextSize(14);
+            check.setOnCheckedChangeListener((button, checked) -> {
+                int done = prefs.getInt("daily_tasks_done", 0) + (checked ? 1 : -1);
+                prefs.edit().putInt("daily_tasks_done", Math.max(0, done)).apply();
+            });
+            planner.addView(check);
+        }
+        addCard(planner);
+
         LinearLayout parentNote = vertical();
         parentNote.addView(label("PARENT CORNER", 10, PURPLE, true));
         space(parentNote, 6);
-        parentNote.addView(label("बच्चे की पढ़ाई में मदद करें। सब्सक्रिप्शन या भुगतान का निर्णय केवल माता-पिता / अभिभावक की अनुमति से होना चाहिए।",
+        parentNote.addView(label("आज पूरे किए गए Study Tasks: "
+                + prefs.getInt("daily_tasks_done", 0) + " / 4", 15, DARK, true));
+        space(parentNote, 5);
+        parentNote.addView(label("Mock Tests: " + prefs.getInt("mock_tests_completed", 0)
+                + " · पिछला Mock Score: " + prefs.getInt("mock_last_score", 0) + " / 25",
                 13, MUTED, false));
+        space(parentNote, 6);
+        parentNote.addView(label("बच्चे की पढ़ाई में मदद करें। खरीद या भुगतान का निर्णय माता-पिता / अभिभावक की अनुमति से होना चाहिए।",
+                12, MUTED, false));
         addCard(parentNote);
     }
 
