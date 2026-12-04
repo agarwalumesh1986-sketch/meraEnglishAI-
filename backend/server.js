@@ -46,7 +46,7 @@ function rateLimit(req, res, next) {
   if (item.count > 15) return res.status(429).json({ error: "Too many requests. Wait a minute and try again." });
   next();
 }
-app.use("/coach-assets", express.static(path.join(__dirname, "../android")));
+app.use("/coach-assets", express.static(path.join(__dirname, "../android/coach-assets")));
 app.get("/coach", (_, res) => res.sendFile(path.join(__dirname, "../android/live_coach.html")));
 
 app.get("/health", (_, res) => res.json({
