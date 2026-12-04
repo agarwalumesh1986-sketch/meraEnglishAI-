@@ -378,6 +378,23 @@ public class MainActivity extends Activity {
         LinearLayout.LayoutParams kidsParams = params(-1, -2);
         kidsParams.bottomMargin = dp(14);
         body.addView(kids, kidsParams);
+
+        LinearLayout study = vertical();
+        study.setBackground(gradient(Color.rgb(237, 237, 255), Color.rgb(224, 231, 255), 22));
+        study.setPadding(dp(18), dp(18), dp(18), dp(18));
+        study.addView(label("⭐ SMART STUDY TOOLS", 10, PURPLE, true));
+        space(study, 7);
+        study.addView(label("Flashcards, daily quiz और word challenge", 18, DARK, true));
+        space(study, 5);
+        study.addView(label("नए शब्द याद करें, छोटे टेस्ट दें और अपनी पढ़ाई की प्रगति देखें।",
+                13, MUTED, false));
+        space(study, 12);
+        TextView studyStart = actionButton("Open Study Centre  →", DARK, Color.WHITE);
+        study.addView(studyStart);
+        studyStart.setOnClickListener(v -> showStudyCentre());
+        LinearLayout.LayoutParams studyParams = params(-1, -2);
+        studyParams.bottomMargin = dp(14);
+        body.addView(study, studyParams);
     }
 
     private int getCurrentWeekKey() {
@@ -687,6 +704,118 @@ public class MainActivity extends Activity {
             });
             addCard(card);
         }
+    }
+
+    private void showStudyCentre() {
+        makeScreen("Smart Study Centre", "सीखें · याद करें · अपना टेस्ट दें।", 2);
+
+        LinearLayout intro = vertical();
+        intro.addView(label("आपका छोटा Daily Study Plan", 19, DARK, true));
+        space(intro, 6);
+        intro.addView(label("रोज़ 10 मिनट: 3 नए शब्द, 1 छोटा quiz और 1 बोलने का अभ्यास।",
+                13, MUTED, false));
+        addCard(intro);
+
+        String[] words = {"Apple", "Beautiful", "Brave", "Book", "Friend",
+                "Happy", "School", "Water", "Family", "Thank you"};
+        String[] meanings = {"सेब", "सुंदर", "बहादुर", "किताब", "दोस्त",
+                "खुश", "स्कूल", "पानी", "परिवार", "धन्यवाद"};
+        final int[] cardIndex = {prefs.getInt("flashcard_index", 0) % words.length};
+        LinearLayout flash = vertical();
+        flash.setBackground(gradient(Color.rgb(42, 45, 86), Color.rgb(79, 68, 177), 22));
+        flash.setPadding(dp(18), dp(18), dp(18), dp(18));
+        flash.addView(label("VOCABULARY FLASHCARDS", 10, Color.rgb(220, 220, 255), true));
+        space(flash, 12);
+        TextView word = label(words[cardIndex[0]], 28, Color.WHITE, true);
+        word.setGravity(Gravity.CENTER);
+        flash.addView(word, params(-1, dp(66)));
+        TextView meaning = label("अर्थ देखने के लिए नीचे दबाएँ", 16, Color.WHITE, false);
+        meaning.setGravity(Gravity.CENTER);
+        flash.addView(meaning, params(-1, dp(48)));
+        TextView reveal = actionButton("Show Hindi meaning", Color.WHITE, PURPLE);
+        flash.addView(reveal);
+        reveal.setOnClickListener(v -> meaning.setText(meaningFor(words, meanings, cardIndex[0])));
+        TextView nextWord = actionButton("Next word  →", PALE, PURPLE);
+        LinearLayout.LayoutParams nextWordParams = params(-1, -2);
+        nextWordParams.topMargin = dp(9);
+        flash.addView(nextWord, nextWordParams);
+        nextWord.setOnClickListener(v -> {
+            cardIndex[0] = (cardIndex[0] + 1) % words.length;
+            prefs.edit().putInt("flashcard_index", cardIndex[0]).apply();
+            word.setText(words[cardIndex[0]]);
+            meaning.setText("अर्थ देखने के लिए नीचे दबाएँ");
+        });
+        LinearLayout.LayoutParams flashParams = params(-1, -2);
+        flashParams.bottomMargin = dp(14);
+        body.addView(flash, flashParams);
+
+        LinearLayout quiz = vertical();
+        quiz.addView(label("DAILY MINI QUIZ", 10, PURPLE, true));
+        space(quiz, 8);
+        quiz.addView(label("‘Apple’ का सही हिंदी अर्थ क्या है?", 18, DARK, true));
+        space(quiz, 10);
+        TextView quizResult = label("एक उत्तर चुनें।", 13, MUTED, false);
+        String[] choices = {"सेब", "किताब", "पानी"};
+        for (int i = 0; i < choices.length; i++) {
+            final boolean correct = i == 0;
+            TextView option = actionButton(choices[i], PALE, DARK);
+            LinearLayout.LayoutParams optionParams = params(-1, -2);
+            optionParams.bottomMargin = dp(8);
+            quiz.addView(option, optionParams);
+            option.setOnClickListener(v -> {
+                if (correct) {
+                    quizResult.setText("बहुत अच्छे! Apple का अर्थ सेब है। ⭐");
+                    quizResult.setTextColor(GREEN);
+                    prefs.edit().putInt("quiz_correct",
+                            prefs.getInt("quiz_correct", 0) + 1).apply();
+                } else {
+                    quizResult.setText("फिर कोशिश करें। सही उत्तर है: सेब।");
+                    quizResult.setTextColor(RED);
+                }
+            });
+        }
+        quiz.addView(quizResult);
+        addCard(quiz);
+
+        LinearLayout speak = vertical();
+        speak.addView(label("SPEAKING CHALLENGE", 10, PURPLE, true));
+        space(speak, 7);
+        speak.addView(label("आज बोलें: “I am happy.”", 18, DARK, true));
+        space(speak, 5);
+        speak.addView(label("अर्थ: मैं खुश हूँ।", 14, MUTED, false));
+        space(speak, 11);
+        TextView listen = actionButton("▶  Listen to the sentence", PURPLE, Color.WHITE);
+        speak.addView(listen);
+        listen.setOnClickListener(v -> {
+            if (ttsReady && tts != null) {
+                tts.speak("I am happy.", TextToSpeech.QUEUE_FLUSH, null, "daily_speaking_challenge");
+            } else {
+                Toast.makeText(this, "फोन में English India voice उपलब्ध नहीं है।",
+                        Toast.LENGTH_LONG).show();
+            }
+        });
+        TextView practise = actionButton("Practise speaking  →", DARK, Color.WHITE);
+        LinearLayout practiseParams = params(-1, -2);
+        practiseParams.topMargin = dp(9);
+        speak.addView(practise, practiseParams);
+        practise.setOnClickListener(v -> {
+            sentenceIndex = 21;
+            heard = "";
+            lastScore = -1;
+            showPractice();
+        });
+        addCard(speak);
+
+        LinearLayout parentNote = vertical();
+        parentNote.addView(label("PARENT CORNER", 10, PURPLE, true));
+        space(parentNote, 6);
+        parentNote.addView(label("बच्चे की पढ़ाई में मदद करें। सब्सक्रिप्शन या भुगतान का निर्णय केवल माता-पिता / अभिभावक की अनुमति से होना चाहिए।",
+                13, MUTED, false));
+        addCard(parentNote);
+    }
+
+    private String meaningFor(String[] words, String[] meanings, int index) {
+        return words[index] + " = " + meanings[index];
     }
 
     private void showProfile() {
