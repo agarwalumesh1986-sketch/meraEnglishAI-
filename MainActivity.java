@@ -57,7 +57,15 @@ public class MainActivity extends Activity {
             "I appreciate your feedback and will consider your suggestions.",
             "Could you clarify the main objective of this project?",
             "Although the task was challenging, we completed it successfully.",
-            "I am confident that consistent practice will improve my fluency."
+            "I am confident that consistent practice will improve my fluency.",
+            "My name is Riya.",
+            "I like apples.",
+            "This is my red ball.",
+            "I go to school every day.",
+            "I have two best friends.",
+            "The sun is bright today.",
+            "I can count from one to ten.",
+            "Thank you for helping me."
     };
     private final String[] hindi = {
             "नमस्ते! आज आप कैसे हैं?",
@@ -75,7 +83,15 @@ public class MainActivity extends Activity {
             "मैं आपकी प्रतिक्रिया की सराहना करता हूँ और आपके सुझावों पर विचार करूँगा।",
             "क्या आप इस प्रोजेक्ट का मुख्य उद्देश्य स्पष्ट कर सकते हैं?",
             "हालाँकि काम चुनौतीपूर्ण था, हमने इसे सफलतापूर्वक पूरा किया।",
-            "मुझे विश्वास है कि नियमित अभ्यास से मेरी अंग्रेज़ी बोलने की क्षमता बेहतर होगी।"
+            "मुझे विश्वास है कि नियमित अभ्यास से मेरी अंग्रेज़ी बोलने की क्षमता बेहतर होगी।",
+            "मेरा नाम रिया है।",
+            "मुझे सेब पसंद हैं।",
+            "यह मेरी लाल गेंद है।",
+            "मैं हर दिन स्कूल जाता हूँ।",
+            "मेरे दो अच्छे दोस्त हैं।",
+            "आज सूरज चमक रहा है।",
+            "मैं एक से दस तक गिन सकता हूँ।",
+            "मेरी मदद करने के लिए धन्यवाद।"
     };
 
     @Override public void onCreate(Bundle savedInstanceState) {
@@ -345,6 +361,23 @@ public class MainActivity extends Activity {
         tip.addView(label("Speak slowly and clearly. Confidence grows with practice.",
                 15, DARK, true));
         addCard(tip);
+
+        LinearLayout kids = vertical();
+        kids.setBackground(gradient(Color.rgb(255, 244, 220), Color.rgb(255, 231, 201), 22));
+        kids.setPadding(dp(18), dp(18), dp(18), dp(18));
+        kids.addView(label("🌟 KIDS ENGLISH ZONE", 11, PURPLE, true));
+        space(kids, 7);
+        kids.addView(label("छोटे बच्चों के लिए आसान English", 18, DARK, true));
+        space(kids, 5);
+        kids.addView(label("रंग, स्कूल, दोस्त और रोज़मर्रा की छोटी-छोटी बातों से अंग्रेज़ी सीखें।",
+                13, MUTED, false));
+        space(kids, 12);
+        TextView kidsStart = actionButton("Start Kids Learning  →", PURPLE, Color.WHITE);
+        kids.addView(kidsStart);
+        kidsStart.setOnClickListener(v -> showKidsZone());
+        LinearLayout.LayoutParams kidsParams = params(-1, -2);
+        kidsParams.bottomMargin = dp(14);
+        body.addView(kids, kidsParams);
     }
 
     private int getCurrentWeekKey() {
@@ -603,6 +636,51 @@ public class MainActivity extends Activity {
             card.addView(start, p);
             start.setOnClickListener(v -> {
                 sentenceIndex = Integer.parseInt(lesson[5]);
+                heard = "";
+                lastScore = -1;
+                showPractice();
+            });
+            addCard(card);
+        }
+    }
+
+    private void showKidsZone() {
+        makeScreen("Kids English Zone", "खेल-खेल में आसान अंग्रेज़ी सीखें।", 2);
+        LinearLayout intro = vertical();
+        intro.addView(label("Hello, young learner! 👋", 20, DARK, true));
+        space(intro, 7);
+        intro.addView(label("हर वाक्य पहले सुनें, फिर बोलकर अभ्यास करें। यहाँ छोटे और आसान वाक्य दिए गए हैं।",
+                14, MUTED, false));
+        addCard(intro);
+
+        String[] topics = {"अपना परिचय", "फल और पसंद", "रंग और खिलौने", "स्कूल", "दोस्ती",
+                "मौसम", "गिनती", "धन्यवाद"};
+        String[] icons = {"👋", "🍎", "🔴", "🎒", "🧒", "☀️", "🔢", "⭐"};
+        for (int i = 0; i < topics.length; i++) {
+            final int index = 16 + i;
+            LinearLayout card = vertical();
+            LinearLayout top = horizontal();
+            TextView icon = label(icons[i], 24, PURPLE, true);
+            icon.setGravity(Gravity.CENTER);
+            icon.setBackground(rounded(PALE, 14));
+            top.addView(icon, params(dp(48), dp(48)));
+            LinearLayout details = vertical();
+            details.setPadding(dp(12), 0, 0, 0);
+            details.addView(label("KIDS LESSON " + (i + 1), 10, PURPLE, true));
+            space(details, 3);
+            details.addView(label(topics[i], 17, DARK, true));
+            top.addView(details, new LinearLayout.LayoutParams(0, -2, 1));
+            card.addView(top);
+            space(card, 10);
+            card.addView(label(english[index], 17, DARK, true));
+            space(card, 5);
+            card.addView(label(hindi[index], 13, MUTED, false));
+            TextView start = actionButton("Listen and practise  →", PURPLE, Color.WHITE);
+            LinearLayout.LayoutParams p = params(-1, -2);
+            p.topMargin = dp(12);
+            card.addView(start, p);
+            start.setOnClickListener(v -> {
+                sentenceIndex = index;
                 heard = "";
                 lastScore = -1;
                 showPractice();
