@@ -332,6 +332,23 @@ public class MainActivity extends Activity {
         grammarAiParams.bottomMargin = dp(14);
         body.addView(grammarAi, grammarAiParams);
 
+        LinearLayout pronunciation = vertical();
+        pronunciation.setBackground(rounded(Color.WHITE, 22));
+        pronunciation.setPadding(dp(18), dp(18), dp(18), dp(18));
+        pronunciation.addView(label("SPEAKING & PRONUNCIATION", 10, PURPLE, true));
+        space(pronunciation, 7);
+        pronunciation.addView(label("बोलकर अपना अभ्यास जाँचें", 18, DARK, true));
+        space(pronunciation, 5);
+        pronunciation.addView(label("वाक्य सुनें, बोलें और अनुमानित शब्द-मिलान देखें।", 13, MUTED, false));
+        space(pronunciation, 11);
+        TextView pronunciationOpen = actionButton("Start pronunciation practice  →", DARK, Color.WHITE);
+        pronunciation.addView(pronunciationOpen);
+        pronunciationOpen.setOnClickListener(v -> startActivity(new Intent(this, PronunciationPracticeActivity.class)));
+        LinearLayout.LayoutParams pronunciationParams = params(-1, -2);
+        pronunciationParams.bottomMargin = dp(14);
+        body.addView(pronunciation, pronunciationParams);
+
+
         TextView start = actionButton("Start speaking practice  →", Color.WHITE, PURPLE);
         hero.addView(start);
         start.setOnClickListener(v -> showPractice());
