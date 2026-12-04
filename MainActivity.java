@@ -295,7 +295,9 @@ public class MainActivity extends Activity {
         TextView chat = actionButton("Open AI conversation  →", PURPLE, Color.WHITE);
         chatCard.addView(chat);
         chat.setOnClickListener(v -> openCoach());
-        addCard(chatCard);
+        LinearLayout.LayoutParams chatCardParams = params(-1, -2);
+        chatCardParams.bottomMargin = dp(14);
+        body.addView(chatCard, chatCardParams);
 
         LinearLayout liveCard = vertical();
         liveCard.setBackground(gradient(Color.rgb(40, 43, 84), Color.rgb(81, 69, 180), 22));
@@ -310,7 +312,9 @@ public class MainActivity extends Activity {
         TextView live = actionButton("Start Live Speaking  →", Color.WHITE, PURPLE);
         liveCard.addView(live);
         live.setOnClickListener(v -> openLiveCoach());
-        addCard(liveCard);
+        LinearLayout.LayoutParams liveCardParams = params(-1, -2);
+        liveCardParams.bottomMargin = dp(14);
+        body.addView(liveCard, liveCardParams);
 
         LinearLayout tip = vertical();
         tip.addView(label("TODAY’S TIP", 10, PURPLE, true));
