@@ -38,7 +38,7 @@ button:disabled{opacity:.5}
 </section>
 <section class="card">
  <div class="label">YOUR ENGLISH CLASS</div>
- <p class="hint">Start your lesson, then tap the big microphone to speak. You can also type a message. Mia will reply through the live teacher session.</p>
+ <p class="hint">Start the lesson, then tap the microphone and speak. Your speech is converted to text and sent to Coach Mia. You can also type a message. If the D-ID avatar stream is available, Mia’s reply appears with talking video and audio.</p>
  <button class="primary" id="start">▶ &nbsp; Start lesson with Mia</button>
  <div class="row"><button class="secondary" id="mic" disabled>🎙 &nbsp; Speak to Mia</button><button class="stop" id="stop" disabled>■ &nbsp; End lesson</button></div>
  <div class="chatLabel">YOUR CONVERSATION</div>
@@ -46,7 +46,7 @@ button:disabled{opacity:.5}
  <div class="inputrow"><input id="message" placeholder="Message Mia in English…" autocomplete="off"><button class="primary" id="send" style="width:auto;min-width:82px" disabled>Send ➜</button></div>
  <div class="err" id="error"></div>
 </section>
-<div class="foot">Coach Mia is an AI-generated teacher. Live video requires internet, a configured D-ID agent and may use paid credits. Microphone permission is needed for speaking practice.</div>
+<div class="foot">Coach Mia is an AI-generated teacher. Speaking input uses speech recognition (speech-to-text), then sends the recognized words to the AI coach; this is not continuous two-way realtime voice conversation. Talking-avatar video/audio requires internet, a configured D-ID agent and may use paid credits. Microphone permission is needed for speaking practice.</div>
 </main>
 <script type="module">
 import * as did from "https://esm.sh/@d-id/client-sdk@3.0.9";
