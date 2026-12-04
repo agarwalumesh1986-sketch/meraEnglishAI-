@@ -50,14 +50,14 @@ public class MainActivity extends Activity {
             "It was a pleasure talking to you.",
             "I work as an accountant in a small company.",
             "Could you help me find the nearest bus stop?",
-            "I usually wake up early in the morning.",
-            "I would like a cup of tea, please.",
-            "I have an appointment at ten o'clock.",
-            "Yesterday I visited my friend.",
-            "I am looking for a better opportunity.",
-            "Thank you for helping me today.",
-            "Can you explain that word in simple English?",
-            "I will practice speaking for fifteen minutes every day."
+            "Could you send me the report by email?",
+            "I have a meeting with my manager at ten.",
+            "Let me explain the problem to the team.",
+            "I will finish this task before the deadline.",
+            "I appreciate your feedback and will consider your suggestions.",
+            "Could you clarify the main objective of this project?",
+            "Although the task was challenging, we completed it successfully.",
+            "I am confident that consistent practice will improve my fluency."
     };
     private final String[] hindi = {
             "नमस्ते! आज आप कैसे हैं?",
@@ -68,14 +68,14 @@ public class MainActivity extends Activity {
             "आपसे बात करके अच्छा लगा।",
             "मैं एक छोटी कंपनी में अकाउंटेंट के रूप में काम करता हूँ।",
             "क्या आप मुझे सबसे नज़दीकी बस स्टॉप बता सकते हैं?",
-            "मैं आमतौर पर सुबह जल्दी उठता हूँ।",
-            "मुझे कृपया एक कप चाय चाहिए।",
-            "मेरी दस बजे अपॉइंटमेंट है।",
-            "कल मैं अपने दोस्त से मिलने गया था।",
-            "मैं एक बेहतर अवसर की तलाश में हूँ।",
-            "आज मेरी मदद करने के लिए धन्यवाद।",
-            "क्या आप उस शब्द को आसान अंग्रेज़ी में समझा सकते हैं?",
-            "मैं हर दिन पंद्रह मिनट बोलने का अभ्यास करूँगा।"
+            "क्या आप रिपोर्ट मुझे ईमेल कर सकते हैं?",
+            "दस बजे मेरी मैनेजर के साथ मीटिंग है।",
+            "मैं टीम को समस्या समझाता हूँ।",
+            "मैं समय-सीमा से पहले यह काम पूरा कर दूँगा।",
+            "मैं आपकी प्रतिक्रिया की सराहना करता हूँ और आपके सुझावों पर विचार करूँगा।",
+            "क्या आप इस प्रोजेक्ट का मुख्य उद्देश्य स्पष्ट कर सकते हैं?",
+            "हालाँकि काम चुनौतीपूर्ण था, हमने इसे सफलतापूर्वक पूरा किया।",
+            "मुझे विश्वास है कि नियमित अभ्यास से मेरी अंग्रेज़ी बोलने की क्षमता बेहतर होगी।"
     };
 
     @Override public void onCreate(Bundle savedInstanceState) {
