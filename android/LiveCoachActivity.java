@@ -162,7 +162,7 @@ public class LiveCoachActivity extends Activity {
                 }
                 Intent intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
                 intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
-                intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.US.toString());
+                intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.forLanguageTag("en-IN").toLanguageTag());
                 intent.putExtra(RecognizerIntent.EXTRA_PROMPT, "Speak in English");
                 try { startActivityForResult(intent, SPEECH_REQUEST); }
                 catch (Exception e) { sendSpeechError("इस फोन में speech recognition service उपलब्ध नहीं है।"); }
