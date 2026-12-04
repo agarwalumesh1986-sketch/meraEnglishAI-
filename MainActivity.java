@@ -373,7 +373,11 @@ public class MainActivity extends Activity {
         TextView listen = actionButton("▶  Listen to Coach Mia", Color.WHITE, PURPLE);
         lessonCard.addView(listen);
         listen.setOnClickListener(v -> speakCurrentSentence());
-        addCard(lessonCard);
+        // Keep the dark Coach Mia lesson gradient; addCard() intentionally
+        // paints generic cards white and would erase this card's contrast.
+        LinearLayout.LayoutParams lessonParams = params(-1, -2);
+        lessonParams.bottomMargin = dp(14);
+        body.addView(lessonCard, lessonParams);
 
         LinearLayout speakCard = vertical();
         speakCard.addView(label("YOUR TURN", 10, PURPLE, true));
