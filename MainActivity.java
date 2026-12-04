@@ -89,14 +89,17 @@ public class MainActivity extends Activity {
                 // Prefer familiar Indian English and a gentler pace for young
                 // learners and beginners; fall back only if the device lacks en-IN.
                 int languageResult = tts.setLanguage(Locale.forLanguageTag("en-IN"));
-                if (languageResult == TextToSpeech.LANG_MISSING_DATA
-                        || languageResult == TextToSpeech.LANG_NOT_SUPPORTED) {
-                    languageResult = tts.setLanguage(Locale.UK);
-                }
-                tts.setSpeechRate(0.82f);
+                // Do not silently switch to a British voice: that was difficult
+                // for the intended beginner audience to understand.
+                tts.setSpeechRate(0.76f);
                 tts.setPitch(1.0f);
                 ttsReady = languageResult != TextToSpeech.LANG_MISSING_DATA
                         && languageResult != TextToSpeech.LANG_NOT_SUPPORTED;
+                if (!ttsReady) {
+                    runOnUiThread(() -> Toast.makeText(this,
+                            "इस फोन में Indian English आवाज़ उपलब्ध नहीं है। कृपया Text-to-Speech में English (India) voice डाउनलोड करें।",
+                            Toast.LENGTH_LONG).show());
+                }
             }
         });
         showHome();
