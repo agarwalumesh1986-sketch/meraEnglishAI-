@@ -1217,9 +1217,10 @@ public class MainActivity extends Activity {
             details.addView(label(descriptions[i], 12, MUTED, false));
             row.addView(details, new LinearLayout.LayoutParams(0, -2, 1));
             card.addView(row);
+            final String subjectName = subjects[i];
             card.setClickable(true);
             card.setFocusable(true);
-            card.setOnClickListener(v -> showExamSubjectPractice(subjects[i]));
+            card.setOnClickListener(v -> showExamSubjectPractice(subjectName));
             addCard(card);
         }
 
