@@ -173,9 +173,10 @@ public class MainActivity extends Activity {
                         android.graphics.drawable.GradientDrawable.Orientation.TL_BR,
                         new int[]{Color.rgb(126, 113, 255), Color.rgb(62, 55, 157)});
         fallback.setCornerRadius(dp(18));
+        // Keep the gradient visible; replacing it with the white system
+        // app icon made the portrait area look like an empty white square.
         image.setImageDrawable(fallback);
-        image.setImageResource(android.R.drawable.sym_def_app_icon);
-        image.setColorFilter(Color.WHITE, android.graphics.PorterDuff.Mode.SRC_IN);
+        image.clearColorFilter();
     }
 
     private TextView actionButton(String text, int background, int foreground) {
