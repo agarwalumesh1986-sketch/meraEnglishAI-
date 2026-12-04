@@ -73,9 +73,26 @@ async function sendMessage(text){
  catch(e){err(e.message||"Mia could not reply. Please try again.");status("CONNECTION ISSUE");}
  finally{setBusy(false);}
 }
+window.onNativeSpeechResult = spoken => {
+ if(!active || !spoken) return;
+ caption("You said: "+spoken);
+ sendMessage(spoken);
+};
+window.onNativeSpeechError = message => {
+ err(message || "आवाज़ समझ नहीं आई। फिर कोशिश करें।");
+ status(active ? "LIVE · MIA IS READY" : "READY");
+ if(active) $("mic").disabled=false;
+};
 function startRecognition(){
  const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!Speech){err("इस Android WebView में speech recognition उपलब्ध नहीं है। अभी नीचे लिखकर Send करें।");return;}
+ if(!Speech){
+  if(window.CoachConfig && typeof window.CoachConfig.startNativeSpeechRecognition==="function"){
+   err("");status("LISTENING · SPEAK NOW");caption("I’m listening. Please speak in English…");
+   window.CoachConfig.startNativeSpeechRecognition();
+   return;
+  }
+  err("इस फोन में speech recognition उपलब्ध नहीं है। नीचे लिखकर Send करें。");return;
+ }
  recognition=new Speech();recognition.lang="en-IN";recognition.interimResults=false;recognition.maxAlternatives=1;
  recognition.onstart=()=>{status("LISTENING · SPEAK NOW");caption("I’m listening. Please speak in English…");$("mic").disabled=true;};
  recognition.onresult=e=>{const spoken=e.results[0][0].transcript;caption("You said: "+spoken);sendMessage(spoken);};
