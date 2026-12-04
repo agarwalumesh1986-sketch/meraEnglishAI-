@@ -11,6 +11,7 @@ sources = {
     "AiCoachClient.java": root / "android" / "AiCoachClient.java",
     "LiveCoachActivity.java": root / "android" / "LiveCoachActivity.java",
     "GrammarCheckerActivity.java": root / "android" / "GrammarCheckerActivity.java",
+    "PronunciationPracticeActivity.java": root / "android" / "PronunciationPracticeActivity.java",
 }
 html = root / "android" / "live_coach.html"
 avatar = root / "android" / "coach_mia_avatar.jpg"
@@ -43,7 +44,7 @@ application.set(android + "allowBackup", "false")
 existing_activities = {
     node.get(android + "name") for node in application.findall("activity")
 }
-for name in (".ChatCoachActivity", ".LiveCoachActivity", ".GrammarCheckerActivity"):
+for name in (".ChatCoachActivity", ".LiveCoachActivity", ".GrammarCheckerActivity", ".PronunciationPracticeActivity"):
     if name not in existing_activities:
         ET.SubElement(application, "activity", {
             android + "name": name,
