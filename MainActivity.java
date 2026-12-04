@@ -904,6 +904,7 @@ public class MainActivity extends Activity {
             number.setText("QUESTION " + (q + 1) + " OF " + questions.length);
             question.setText(questions[q]);
             explanation.setText(selected[q] == -1 ? "एक उत्तर चुनें।" : explanations[q]);
+            explanation.setTextColor(MUTED);
             for (int j = 0; j < 4; j++) {
                 final int choice = j;
                 answerViews[j].setText((char)('A' + j) + ".  " + options[q][j]);
@@ -973,7 +974,9 @@ public class MainActivity extends Activity {
                 + "     छोड़े · " + (selected.length - attempted), 13, Color.WHITE, false));
         summary.addView(label("Accuracy · " + Math.round(score * 100f / selected.length) + "%",
                 14, Color.WHITE, true));
-        addCard(summary);
+        LinearLayout.LayoutParams summaryParams = params(-1, -2);
+        summaryParams.bottomMargin = dp(14);
+        body.addView(summary, summaryParams);
         LinearLayout report = vertical();
         report.addView(label("SUBJECT-WISE PERFORMANCE", 11, PURPLE, true));
         for (String key : new String[]{"English","Reasoning","Maths","General Awareness"}) {
