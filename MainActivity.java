@@ -148,15 +148,26 @@ public class MainActivity extends Activity {
         try (java.io.InputStream stream = getAssets().open("coach_mia_avatar.jpg")) {
             Bitmap bitmap = BitmapFactory.decodeStream(stream);
             if (bitmap != null) image.setImageBitmap(bitmap);
-            else image.setImageResource(android.R.drawable.ic_menu_camera);
+            else setCoachFallback(image);
         } catch (Exception ignored) {
-            image.setImageResource(android.R.drawable.ic_menu_camera);
+            setCoachFallback(image);
         }
         image.setScaleType(ImageView.ScaleType.CENTER_CROP);
         image.setBackground(rounded(Color.WHITE, 18));
         image.setClipToOutline(true);
         image.setContentDescription("Coach Mia, your AI English teacher");
         return image;
+    }
+
+    private void setCoachFallback(ImageView image) {
+        android.graphics.drawable.GradientDrawable fallback =
+                new android.graphics.drawable.GradientDrawable(
+                        android.graphics.drawable.GradientDrawable.Orientation.TL_BR,
+                        new int[]{Color.rgb(126, 113, 255), Color.rgb(62, 55, 157)});
+        fallback.setCornerRadius(dp(18));
+        image.setImageDrawable(fallback);
+        image.setImageResource(android.R.drawable.sym_def_app_icon);
+        image.setColorFilter(Color.WHITE, android.graphics.PorterDuff.Mode.SRC_IN);
     }
 
     private TextView actionButton(String text, int background, int foreground) {
@@ -540,13 +551,13 @@ public class MainActivity extends Activity {
 
         String[][] lessons = {
                 {"A1 · BEGINNER", "Greetings & introductions", "बुनियादी अभिवादन और परिचय",
-                        "3 guided speaking prompts", "👋", "0"},
+                        "4 guided speaking prompts", "👋", "0"},
                 {"A2 · ELEMENTARY", "Daily conversations", "रोज़मर्रा की बातचीत",
-                        "3 practical speaking prompts", "💬", "3"},
+                        "4 practical speaking prompts", "💬", "4"},
                 {"B1 · INTERMEDIATE", "Speak at work", "काम और ऑफिस में अंग्रेज़ी",
-                        "3 workplace speaking prompts", "💼", "6"},
+                        "4 workplace speaking prompts", "💼", "8"},
                 {"B2 · UPPER", "Confident conversations", "आत्मविश्वास के साथ बातचीत",
-                        "3 fluency speaking prompts", "🎯", "9"}
+                        "4 fluency speaking prompts", "🎯", "12"}
         };
         for (String[] lesson : lessons) {
             LinearLayout card = vertical();
