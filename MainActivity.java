@@ -1165,6 +1165,19 @@ public class MainActivity extends Activity {
         TextView reveal = actionButton("Show Hindi meaning", Color.WHITE, PURPLE);
         flash.addView(reveal);
         reveal.setOnClickListener(v -> meaning.setText(meaningFor(words, meanings, cardIndex[0])));
+        TextView listenWord = actionButton("🔊  Listen to pronunciation", Color.WHITE, PURPLE);
+        LinearLayout.LayoutParams listenParams = params(-1, -2);
+        listenParams.topMargin = dp(9);
+        flash.addView(listenWord, listenParams);
+        listenWord.setOnClickListener(v -> {
+            if (ttsReady && tts != null) {
+                tts.speak(words[cardIndex[0]], TextToSpeech.QUEUE_FLUSH, null,
+                        "vocabulary_word_" + cardIndex[0]);
+            } else {
+                Toast.makeText(this, "English India voice उपलब्ध नहीं है। फोन की Text-to-Speech सेटिंग में English voice डाउनलोड करें।",
+                        Toast.LENGTH_LONG).show();
+            }
+        });
         TextView nextWord = actionButton("Next word  →", PALE, PURPLE);
         LinearLayout.LayoutParams nextWordParams = params(-1, -2);
         nextWordParams.topMargin = dp(9);
