@@ -392,6 +392,23 @@ public class MainActivity extends Activity {
         TextView studyStart = actionButton("Open Study Centre  →", DARK, Color.WHITE);
         study.addView(studyStart);
         studyStart.setOnClickListener(v -> showStudyCentre());
+        LinearLayout exam = vertical();
+        exam.setBackground(gradient(Color.rgb(24, 31, 62), Color.rgb(61, 55, 135), 22));
+        exam.setPadding(dp(18), dp(18), dp(18), dp(18));
+        exam.addView(label("GOVERNMENT EXAM PREPARATION", 10, Color.rgb(222, 223, 255), true));
+        space(exam, 7);
+        exam.addView(label("SSC · Banking · Railway · Police · State Exams", 17, Color.WHITE, true));
+        space(exam, 5);
+        exam.addView(label("English, Reasoning, Maths और General Awareness की तैयारी एक जगह।",
+                13, Color.rgb(235, 235, 255), false));
+        space(exam, 12);
+        TextView examStart = actionButton("Open Competitive Exam Zone  →", Color.WHITE, PURPLE);
+        exam.addView(examStart);
+        examStart.setOnClickListener(v -> showCompetitiveExamZone());
+        LinearLayout.LayoutParams examParams = params(-1, -2);
+        examParams.bottomMargin = dp(14);
+        body.addView(exam, examParams);
+
         LinearLayout.LayoutParams studyParams = params(-1, -2);
         studyParams.bottomMargin = dp(14);
         body.addView(study, studyParams);
@@ -704,6 +721,114 @@ public class MainActivity extends Activity {
             });
             addCard(card);
         }
+    }
+
+    private void showCompetitiveExamZone() {
+        makeScreen("Competitive Exam Zone", "सरकारी नौकरी की तैयारी के लिए अभ्यास।", 2);
+        LinearLayout intro = vertical();
+        intro.addView(label("अपनी परीक्षा की तैयारी व्यवस्थित करें", 19, DARK, true));
+        space(intro, 6);
+        intro.addView(label("SSC, Banking, Railway, Police और State-level परीक्षाओं के लिए विषयवार अभ्यास।",
+                13, MUTED, false));
+        addCard(intro);
+
+        String target = prefs.getString("exam_target", "SSC / सामान्य प्रतियोगी परीक्षा");
+        LinearLayout goal = vertical();
+        goal.addView(label("YOUR TARGET EXAM", 10, PURPLE, true));
+        space(goal, 8);
+        String[] targets = {"SSC / सामान्य प्रतियोगी परीक्षा", "Banking", "Railway",
+                "Police / Defence", "UPSC / State PCS", "अन्य State Exams"};
+        android.widget.Spinner spinner = new android.widget.Spinner(this);
+        android.widget.ArrayAdapter<String> adapter = new android.widget.ArrayAdapter<>(
+                this, android.R.layout.simple_spinner_item, targets);
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        spinner.setAdapter(adapter);
+        int selected = 0;
+        for (int i = 0; i < targets.length; i++) if (targets[i].equals(target)) selected = i;
+        spinner.setSelection(selected);
+        goal.addView(spinner, params(-1, dp(50)));
+        TextView saveGoal = actionButton("Save my exam target", PURPLE, Color.WHITE);
+        LinearLayout.LayoutParams saveParams = params(-1, -2);
+        saveParams.topMargin = dp(10);
+        goal.addView(saveGoal, saveParams);
+        saveGoal.setOnClickListener(v -> {
+            prefs.edit().putString("exam_target", String.valueOf(spinner.getSelectedItem())).apply();
+            Toast.makeText(this, "आपकी परीक्षा का लक्ष्य सेव हो गया।", Toast.LENGTH_SHORT).show();
+        });
+        addCard(goal);
+
+        String[] subjects = {"English Language", "Reasoning", "Quantitative Aptitude",
+                "General Awareness"};
+        String[] descriptions = {
+                "Grammar, vocabulary, comprehension और error spotting",
+                "Series, analogy, coding-decoding और logical puzzles",
+                "प्रतिशत, अनुपात, औसत, समय और गणितीय सवाल",
+                "इतिहास, भूगोल, संविधान और सामान्य विज्ञान"
+        };
+        String[] icons = {"📘", "🧠", "🔢", "🌍"};
+        for (int i = 0; i < subjects.length; i++) {
+            LinearLayout card = vertical();
+            LinearLayout row = horizontal();
+            TextView icon = label(icons[i], 24, PURPLE, true);
+            icon.setGravity(Gravity.CENTER);
+            icon.setBackground(rounded(PALE, 14));
+            row.addView(icon, params(dp(48), dp(48)));
+            LinearLayout details = vertical();
+            details.setPadding(dp(12), 0, 0, 0);
+            details.addView(label(subjects[i], 17, DARK, true));
+            space(details, 4);
+            details.addView(label(descriptions[i], 12, MUTED, false));
+            row.addView(details, new LinearLayout.LayoutParams(0, -2, 1));
+            card.addView(row);
+            addCard(card);
+        }
+
+        LinearLayout quiz = vertical();
+        quiz.addView(label("QUICK PRACTICE · ENGLISH", 10, PURPLE, true));
+        space(quiz, 8);
+        quiz.addView(label("Choose the grammatically correct sentence:", 17, DARK, true));
+        space(quiz, 10);
+        TextView result = label("हर सवाल का जवाब चुनें।", 13, MUTED, false);
+        String[] options = {"She go to school every day.",
+                "She goes to school every day.",
+                "She going to school every day."};
+        for (int i = 0; i < options.length; i++) {
+            final boolean correct = i == 1;
+            TextView option = actionButton(options[i], PALE, DARK);
+            LinearLayout.LayoutParams p = params(-1, -2);
+            p.bottomMargin = dp(8);
+            quiz.addView(option, p);
+            option.setOnClickListener(v -> {
+                if (correct) {
+                    result.setText("सही जवाब! ‘She’ के साथ ‘goes’ आता है।");
+                    result.setTextColor(GREEN);
+                    prefs.edit().putInt("exam_english_correct",
+                            prefs.getInt("exam_english_correct", 0) + 1).apply();
+                } else {
+                    result.setText("फिर कोशिश करें। सही जवाब: She goes to school every day.");
+                    result.setTextColor(RED);
+                }
+            });
+        }
+        quiz.addView(result);
+        addCard(quiz);
+
+        LinearLayout planner = vertical();
+        planner.addView(label("DAILY EXAM STUDY PLAN", 10, PURPLE, true));
+        space(planner, 7);
+        planner.addView(label("आज का सुझाव: English 20 मिनट · Reasoning 20 मिनट · Maths 20 मिनट · General Awareness 15 मिनट।",
+                14, DARK, true));
+        space(planner, 6);
+        planner.addView(label("यह शुरुआती नमूना टाइमटेबल है। अपनी परीक्षा और उपलब्ध समय के अनुसार बदलें।",
+                12, MUTED, false));
+        addCard(planner);
+
+        LinearLayout note = vertical();
+        note.addView(label("IMPORTANT", 10, PURPLE, true));
+        space(note, 6);
+        note.addView(label("यह शुरुआती अभ्यास सामग्री है, आधिकारिक प्रश्नपत्र या नवीनतम Current Affairs नहीं। परीक्षा की अधिसूचना, पाठ्यक्रम और तारीखें संबंधित आधिकारिक वेबसाइट से जाँचें।",
+                12, MUTED, false));
+        addCard(note);
     }
 
     private void showStudyCentre() {
