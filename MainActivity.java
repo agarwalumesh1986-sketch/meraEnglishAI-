@@ -10,6 +10,7 @@ import android.graphics.BitmapFactory;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
+import android.os.CountDownTimer;
 import android.speech.RecognizerIntent;
 import android.speech.tts.TextToSpeech;
 import android.view.Gravity;
@@ -40,6 +41,37 @@ public class MainActivity extends Activity {
     private int lastScore = -1;
     private TextView feedbackView;
     private boolean ttsReady = false;
+    private CountDownTimer mockTimer;
+
+    private static final String[] questionsForReview = {
+        "Choose the correct sentence.","What is the synonym of 'rapid'?","Choose the correct article.",
+        "Choose the antonym of 'ancient'.","Choose the correctly spelt word.","Find the next number.",
+        "If CAT is coded as DBU, how is DOG coded?","Choose the odd one out.","Who is shortest?",
+        "Find the next letter.","What is 20% of 250?","Simplify the ratio 12:18.",
+        "The average of 10, 20 and 30 is:","A book costs ₹80. Find price after 10% discount.",
+        "If 5 pens cost ₹50, find cost of 8 pens.","Largest planet?","How many houses in Parliament?",
+        "Capital of Uttar Pradesh?","Which gas do plants absorb?","When did Constitution come into effect?",
+        "Plural of child?","Which number is different?","Distance at 60 km/h for 3 hours?",
+        "National animal of India?","They ___ playing cricket."
+    };
+    private static final String[] answerForReview = {
+        "She goes to school.","Quick","an","Modern","receive","32","EPH","9","C","I","50","2:3",
+        "20","₹72","₹80","Jupiter","Two","Lucknow","Carbon dioxide","26 January 1950",
+        "Children","48","180 km","Bengal tiger","are"
+    };
+    private static final String[] explanationsForReview = {
+        "He/She/It के साथ verb में s/es लगता है.","Rapid का synonym quick है.",
+        "Honest में h silent है; इसलिए an honest man.","Ancient का opposite modern है.",
+        "सही spelling receive है.","हर बार संख्या दोगुनी होती है.","हर अक्षर एक आगे: EPH.",
+        "9 prime नहीं है.","A > B > C, इसलिए C सबसे छोटा.","एक अक्षर छोड़कर I आता है.",
+        "250 का 20% = 50.","12:18 को 6 से भाग दें: 2:3.",
+        "औसत = कुल योग ÷ संख्या = 20.","10% discount के बाद ₹72.",
+        "एक पेन ₹10; आठ पेन ₹80.","Jupiter सबसे बड़ा ग्रह है.",
+        "लोकसभा और राज्यसभा दो सदन हैं.","लखनऊ उत्तर प्रदेश की राजधानी है.",
+        "पौधे photosynthesis में CO₂ लेते हैं.","26 जनवरी 1950 को संविधान लागू हुआ.",
+        "Child का plural Children है.","48 पूर्ण वर्ग नहीं है.","60 × 3 = 180 km.",
+        "बंगाल टाइगर भारत का राष्ट्रीय पशु है.","They के साथ are आता है."
+    };
 
     private final String[] english = {
             "Hello! How are you doing today?",
@@ -723,6 +755,257 @@ public class MainActivity extends Activity {
         }
     }
 
+    private void startCompetitiveMockTest() {
+        if (mockTimer != null) mockTimer.cancel();
+        final String[] subjects = {
+            "English","English","English","English","English",
+            "Reasoning","Reasoning","Reasoning","Reasoning","Reasoning",
+            "Maths","Maths","Maths","Maths","Maths",
+            "General Awareness","General Awareness","General Awareness","General Awareness","General Awareness",
+            "English","Reasoning","Maths","General Awareness","English"
+        };
+        final String[] questions = {
+            "Choose the correct sentence.",
+            "What is the synonym of 'rapid'?",
+            "Choose the correct article: He is ___ honest man.",
+            "Choose the antonym of 'ancient'.",
+            "Choose the correctly spelt word.",
+            "Find the next number: 2, 4, 8, 16, __.",
+            "If CAT is coded as DBU, how is DOG coded?",
+            "Choose the odd one out: 3, 5, 7, 9.",
+            "A is taller than B. B is taller than C. Who is shortest?",
+            "Find the next letter: A, C, E, G, __.",
+            "What is 20% of 250?",
+            "Simplify the ratio 12:18.",
+            "The average of 10, 20 and 30 is:",
+            "A book costs ₹80. What is its cost after a 10% discount?",
+            "If 5 pens cost ₹50, what is the cost of 8 pens?",
+            "Which is the largest planet in our solar system?",
+            "How many houses are there in the Parliament of India?",
+            "What is the capital of Uttar Pradesh?",
+            "Which gas do plants absorb during photosynthesis?",
+            "The Constitution of India came into effect on:",
+            "Choose the correct plural of 'child'.",
+            "Which number is different: 16, 25, 36, 48?",
+            "A train travels 60 km in 1 hour. How far in 3 hours at same speed?",
+            "Which is the national animal of India?",
+            "Choose the correct form: They ___ playing cricket."
+        };
+        final String[][] options = {
+            {"She go to school.","She goes to school.","She going school.","She gone school."},
+            {"Slow","Quick","Weak","Late"},
+            {"a","an","the","no article"},
+            {"Old","Historic","Modern","Past"},
+            {" recieve","receive","receeve","receve"},
+            {"18","24","32","64"},
+            {"EPH","CNG","FQI","DOG"},
+            {"3","5","7","9"},
+            {"A","B","C","Cannot say"},
+            {"H","I","J","K"},
+            {"25","40","50","75"},
+            {"2:3","3:2","4:9","6:9"},
+            {"15","20","25","30"},
+            {"₹70","₹72","₹74","₹78"},
+            {"₹60","₹70","₹80","₹100"},
+            {"Earth","Mars","Jupiter","Venus"},
+            {"One","Two","Three","Four"},
+            {"Agra","Lucknow","Kanpur","Varanasi"},
+            {"Oxygen","Carbon dioxide","Nitrogen","Hydrogen"},
+            {"15 August 1947","26 January 1950","2 October 1950","26 November 1949"},
+            {"Childs","Childes","Children","Childrens"},
+            {"16","25","36","48"},
+            {"120 km","150 km","180 km","200 km"},
+            {"Lion","Bengal tiger","Elephant","Leopard"},
+            {"is","am","are","be"}
+        };
+        final int[] correct = {1,1,1,2,1,2,0,3,2,2,2,0,1,1,2,2,1,1,1,1,2,3,2,1,2};
+        final String[] explanations = {
+            "He/She/It के साथ Simple Present में verb में s/es लगता है: goes.",
+            "Rapid का अर्थ fast या quick होता है.",
+            "Honest में h silent है, इसलिए vowel sound से पहले 'an' आता है.",
+            "Ancient का opposite modern है.",
+            "सही spelling receive है: i before e, except after c.",
+            "हर बार संख्या दोगुनी हो रही है: 16 × 2 = 32.",
+            "हर अक्षर एक आगे बढ़ता है: D→E, O→P, G→H; इसलिए EPH.",
+            "3, 5 और 7 prime हैं; 9 prime नहीं है.",
+            "C सबसे छोटा है क्योंकि A > B > C.",
+            "एक अक्षर छोड़कर अगला: A, C, E, G, I.",
+            "250 का 20% = 250 × 20/100 = 50.",
+            "12:18 को 6 से भाग देने पर 2:3.",
+            "(10 + 20 + 30) ÷ 3 = 20.",
+            "10% of ₹80 = ₹8; ₹80 − ₹8 = ₹72.",
+            "एक पेन ₹10 का है; 8 पेन ₹80 के होंगे.",
+            "Jupiter हमारे सौरमंडल का सबसे बड़ा ग्रह है.",
+            "भारतीय संसद के दो सदन हैं: लोकसभा और राज्यसभा.",
+            "उत्तर प्रदेश की राजधानी लखनऊ है.",
+            "प्रकाश संश्लेषण में पौधे carbon dioxide लेते हैं.",
+            "संविधान 26 जनवरी 1950 को लागू हुआ.",
+            "Child का plural Children है.",
+            "16, 25, 36 पूर्ण वर्ग हैं; 48 पूर्ण वर्ग नहीं है.",
+            "60 km प्रति घंटे × 3 घंटे = 180 km.",
+            "भारत का राष्ट्रीय पशु बंगाल टाइगर है.",
+            "They के साथ are आता है: They are playing."
+        };
+        final int[] selected = new int[questions.length];
+        java.util.Arrays.fill(selected, -1);
+        final int[] current = {0};
+        final int[] secondsLeft = {15 * 60};
+        makeScreen("Timed Mock Test", "25 प्रश्न · 15 मिनट · सभी विषय", 2);
+        LinearLayout timerCard = vertical();
+        timerCard.setBackground(rounded(PALE, 18));
+        timerCard.setPadding(dp(15), dp(13), dp(15), dp(13));
+        TextView timerText = label("TIME LEFT · 15:00", 17, PURPLE, true);
+        timerCard.addView(timerText);
+        space(timerCard, 7);
+        android.widget.ProgressBar progress = new android.widget.ProgressBar(this, null,
+                android.R.attr.progressBarStyleHorizontal);
+        progress.setMax(questions.length);
+        timerCard.addView(progress, params(-1, dp(7)));
+        body.addView(timerCard, params(-1, -2));
+
+        LinearLayout questionCard = vertical();
+        questionCard.setPadding(dp(17), dp(17), dp(17), dp(17));
+        questionCard.setBackground(rounded(Color.WHITE, 20));
+        LinearLayout.LayoutParams qc = params(-1, -2);
+        qc.topMargin = dp(13);
+        body.addView(questionCard, qc);
+
+        TextView subject = label("", 11, PURPLE, true);
+        TextView number = label("", 13, MUTED, true);
+        TextView question = label("", 19, DARK, true);
+        TextView explanation = label("", 13, MUTED, false);
+        TextView[] answerViews = new TextView[4];
+        for (int i = 0; i < 4; i++) {
+            answerViews[i] = actionButton("", PALE, DARK);
+            LinearLayout.LayoutParams ap = params(-1, -2);
+            ap.topMargin = dp(8);
+            questionCard.addView(answerViews[i], ap);
+        }
+        questionCard.addView(subject);
+        questionCard.addView(number);
+        questionCard.addView(question);
+        // Move headings before the options for a clear question layout.
+        questionCard.removeView(subject);
+        questionCard.removeView(number);
+        questionCard.removeView(question);
+        questionCard.addView(subject, 0);
+        questionCard.addView(number, 1);
+        questionCard.addView(question, 2);
+        questionCard.addView(explanation);
+        TextView next = actionButton("Next question  →", PURPLE, Color.WHITE);
+        LinearLayout.LayoutParams np = params(-1, -2);
+        np.topMargin = dp(12);
+        questionCard.addView(next, np);
+
+        Runnable[] render = new Runnable[1];
+        render[0] = () -> {
+            int q = current[0];
+            subject.setText(subjects[q].toUpperCase(Locale.ROOT));
+            number.setText("QUESTION " + (q + 1) + " OF " + questions.length);
+            question.setText(questions[q]);
+            explanation.setText(selected[q] == -1 ? "एक उत्तर चुनें।" : explanations[q]);
+            for (int j = 0; j < 4; j++) {
+                final int choice = j;
+                answerViews[j].setText((char)('A' + j) + ".  " + options[q][j]);
+                answerViews[j].setBackground(rounded(selected[q] == j ? PALE : Color.rgb(247,248,252), 13));
+                answerViews[j].setOnClickListener(v -> {
+                    selected[q] = choice;
+                    explanation.setText(choice == correct[q]
+                            ? "सही उत्तर! " + explanations[q]
+                            : "सही उत्तर: " + options[q][correct[q]] + ". " + explanations[q]);
+                    explanation.setTextColor(choice == correct[q] ? GREEN : RED);
+                    for (int k = 0; k < 4; k++)
+                        answerViews[k].setBackground(rounded(k == correct[q] ? Color.rgb(225,247,237)
+                                : (k == choice ? Color.rgb(255,232,233) : Color.rgb(247,248,252)), 13));
+                });
+            }
+            progress.setProgress(q);
+            next.setText(q == questions.length - 1 ? "Submit test  ✓" : "Next question  →");
+        };
+        render[0].run();
+        next.setOnClickListener(v -> {
+            if (current[0] == questions.length - 1) {
+                finishCompetitiveMockTest(selected, correct, subjects, explanations);
+            } else {
+                current[0]++;
+                render[0].run();
+            }
+        });
+        mockTimer = new CountDownTimer(15 * 60 * 1000L, 1000L) {
+            @Override public void onTick(long millisUntilFinished) {
+                secondsLeft[0] = (int)(millisUntilFinished / 1000L);
+                timerText.setText(String.format(Locale.US, "TIME LEFT · %02d:%02d",
+                        secondsLeft[0] / 60, secondsLeft[0] % 60));
+            }
+            @Override public void onFinish() {
+                finishCompetitiveMockTest(selected, correct, subjects, explanations);
+            }
+        }.start();
+    }
+
+    private void finishCompetitiveMockTest(int[] selected, int[] correct,
+            String[] subjects, String[] explanations) {
+        if (mockTimer != null) {
+            mockTimer.cancel();
+            mockTimer = null;
+        }
+        int score = 0, attempted = 0;
+        java.util.HashMap<String, int[]> breakdown = new java.util.HashMap<>();
+        for (int i = 0; i < selected.length; i++) {
+            if (selected[i] != -1) attempted++;
+            if (selected[i] == correct[i]) score++;
+            int[] counts = breakdown.get(subjects[i]);
+            if (counts == null) { counts = new int[2]; breakdown.put(subjects[i], counts); }
+            if (selected[i] == correct[i]) counts[0]++;
+            counts[1]++;
+        }
+        int wrong = attempted - score;
+        prefs.edit().putInt("mock_tests_completed", prefs.getInt("mock_tests_completed", 0) + 1)
+                .putInt("mock_last_score", score).apply();
+        makeScreen("Mock Test Report", "आपके 25 प्रश्नों के टेस्ट का परिणाम", 2);
+        LinearLayout summary = vertical();
+        summary.setBackground(gradient(Color.rgb(37, 42, 82), Color.rgb(75, 66, 165), 22));
+        summary.setPadding(dp(18), dp(18), dp(18), dp(18));
+        summary.addView(label("YOUR SCORE", 11, Color.rgb(226,226,255), true));
+        space(summary, 8);
+        summary.addView(label(score + " / " + selected.length, 32, Color.WHITE, true));
+        summary.addView(label("सही उत्तर · " + score + "     गलत · " + wrong
+                + "     छोड़े · " + (selected.length - attempted), 13, Color.WHITE, false));
+        summary.addView(label("Accuracy · " + Math.round(score * 100f / selected.length) + "%",
+                14, Color.WHITE, true));
+        addCard(summary);
+        LinearLayout report = vertical();
+        report.addView(label("SUBJECT-WISE PERFORMANCE", 11, PURPLE, true));
+        for (String key : new String[]{"English","Reasoning","Maths","General Awareness"}) {
+            int[] counts = breakdown.get(key);
+            if (counts != null) {
+                space(report, 9);
+                report.addView(label(key + " · " + counts[0] + " / " + counts[1]
+                        + " correct", 15, DARK, true));
+                report.addView(label(counts[0] < Math.max(1, counts[1] / 2)
+                        ? "इस विषय पर और अभ्यास करें।" : "अच्छा काम! नियमित अभ्यास जारी रखें।",
+                        12, MUTED, false));
+            }
+        }
+        addCard(report);
+        LinearLayout review = vertical();
+        review.addView(label("REVIEW YOUR ANSWERS", 11, PURPLE, true));
+        for (int i = 0; i < selected.length; i++) {
+            if (selected[i] != correct[i]) {
+                space(review, 10);
+                review.addView(label((i + 1) + ". " + questionsForReview[i], 14, DARK, true));
+                review.addView(label("सही उत्तर: " + answerForReview[i], 13, GREEN, true));
+                review.addView(label(explanationsForReview[i], 12, MUTED, false));
+            }
+        }
+        if (score == selected.length) review.addView(label("शानदार! सभी उत्तर सही हैं।", 14, GREEN, true));
+        if (attempted == selected.length && score == 0) review.addView(label("गलतियों की समीक्षा करें और फिर से प्रयास करें।", 13, MUTED, false));
+        addCard(review);
+        TextView retry = actionButton("Retake mock test  ↻", PURPLE, Color.WHITE);
+        body.addView(retry, params(-1, -2));
+        retry.setOnClickListener(v -> startCompetitiveMockTest());
+    }
+
     private void showCompetitiveExamZone() {
         makeScreen("Competitive Exam Zone", "सरकारी नौकरी की तैयारी के लिए अभ्यास।", 2);
         LinearLayout intro = vertical();
@@ -812,6 +1095,23 @@ public class MainActivity extends Activity {
         }
         quiz.addView(result);
         addCard(quiz);
+
+        LinearLayout mock = vertical();
+        mock.setBackground(gradient(Color.rgb(37, 42, 82), Color.rgb(75, 66, 165), 22));
+        mock.setPadding(dp(18), dp(18), dp(18), dp(18));
+        mock.addView(label("FULL-LENGTH PRACTICE", 10, Color.rgb(226,226,255), true));
+        space(mock, 7);
+        mock.addView(label("25 Questions · 15 Minutes", 19, Color.WHITE, true));
+        space(mock, 5);
+        mock.addView(label("English, Reasoning, Maths और General Awareness का timed mock test दें।",
+                13, Color.rgb(235,235,255), false));
+        space(mock, 12);
+        TextView startMock = actionButton("Start Mock Test  →", Color.WHITE, PURPLE);
+        mock.addView(startMock);
+        startMock.setOnClickListener(v -> startCompetitiveMockTest());
+        LinearLayout.LayoutParams mockParams = params(-1, -2);
+        mockParams.bottomMargin = dp(14);
+        body.addView(mock, mockParams);
 
         LinearLayout planner = vertical();
         planner.addView(label("DAILY EXAM STUDY PLAN", 10, PURPLE, true));
