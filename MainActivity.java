@@ -247,7 +247,11 @@ public class MainActivity extends Activity {
         TextView start = actionButton("Start speaking practice  →", Color.WHITE, PURPLE);
         hero.addView(start);
         start.setOnClickListener(v -> showPractice());
-        addCard(hero);
+        // Preserve the purple hero gradient. addCard() applies a white
+        // background to ordinary cards, which washed out this card's white text.
+        LinearLayout.LayoutParams heroParams = params(-1, -2);
+        heroParams.bottomMargin = dp(14);
+        body.addView(hero, heroParams);
 
         int xp = prefs.getInt("xp", 0);
         int words = prefs.getInt("words", 0);
