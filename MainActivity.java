@@ -1223,7 +1223,7 @@ public class MainActivity extends Activity {
             }
         });
         TextView practise = actionButton("Practise speaking  →", DARK, Color.WHITE);
-        LinearLayout practiseParams = params(-1, -2);
+        LinearLayout.LayoutParams practiseParams = params(-1, -2);
         practiseParams.topMargin = dp(9);
         speak.addView(practise, practiseParams);
         practise.setOnClickListener(v -> {
