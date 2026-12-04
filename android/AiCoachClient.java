@@ -13,13 +13,19 @@ public final class AiCoachClient {
   private AiCoachClient() {}
 
   public static void send(String baseUrl, String appCode, String message, JSONArray history, Callback callback) {
+    sendTo(baseUrl, appCode, "/api/coach/chat", "message", message, history, callback);
+  }
+  public static void checkGrammar(String baseUrl, String appCode, String text, Callback callback) {
+    sendTo(baseUrl, appCode, "/api/coach/grammar", "text", text, null, callback);
+  }
+  private static void sendTo(String baseUrl, String appCode, String endpoint, String field, String message, JSONArray history, Callback callback) {
     new Thread(() -> {
       HttpURLConnection connection = null;
       try {
         String base = baseUrl == null ? "" : baseUrl.trim().replaceAll("/+$","");
         if (!base.startsWith("https://")) throw new IllegalArgumentException("Backend URL must start with https://");
         if (appCode == null || appCode.trim().isEmpty()) throw new IllegalArgumentException("पहले App access code सेव करें।");
-        URL url = new URL(base + "/api/coach/chat");
+        URL url = new URL(base + endpoint);
         connection = (HttpURLConnection) url.openConnection();
         connection.setRequestMethod("POST");
         connection.setConnectTimeout(15000);
