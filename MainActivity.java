@@ -517,23 +517,31 @@ public class MainActivity extends Activity {
 
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
-        if (requestCode == 88 && resultCode == RESULT_OK && data != null) {
-            ArrayList<String> results = data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
-            if (results != null && !results.isEmpty()) {
-                heard = results.get(0);
-                lastScore = calculateMatch(english[sentenceIndex], heard);
-                int wordCount = normalize(heard).isEmpty() ? 0 : normalize(heard).split(" ").length;
-                int currentWeek = getCurrentWeekKey();
-                int savedWeek = prefs.getInt("weekly_week_key", -1);
-                int weeklyWords = savedWeek == currentWeek ? prefs.getInt("weekly_words", 0) : 0;
-                prefs.edit()
-                        .putInt("words", prefs.getInt("words", 0) + wordCount)
-                        .putInt("weekly_week_key", currentWeek)
-                        .putInt("weekly_words", weeklyWords + wordCount)
-                        .putInt("xp", prefs.getInt("xp", 0) + Math.max(2, lastScore / 10))
-                        .putInt("sessions", prefs.getInt("sessions", 0) + 1)
-                        .apply();
-                showPractice();
+        if (requestCode == 88) {
+            if (resultCode == RESULT_OK && data != null) {
+                ArrayList<String> results = data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
+                if (results != null && !results.isEmpty() && !results.get(0).trim().isEmpty()) {
+                    heard = results.get(0).trim();
+                    lastScore = calculateMatch(english[sentenceIndex], heard);
+                    int wordCount = normalize(heard).isEmpty() ? 0 : normalize(heard).split(" ").length;
+                    int currentWeek = getCurrentWeekKey();
+                    int savedWeek = prefs.getInt("weekly_week_key", -1);
+                    int weeklyWords = savedWeek == currentWeek ? prefs.getInt("weekly_words", 0) : 0;
+                    prefs.edit()
+                            .putInt("words", prefs.getInt("words", 0) + wordCount)
+                            .putInt("weekly_week_key", currentWeek)
+                            .putInt("weekly_words", weeklyWords + wordCount)
+                            .putInt("xp", prefs.getInt("xp", 0) + Math.max(2, lastScore / 10))
+                            .putInt("sessions", prefs.getInt("sessions", 0) + 1)
+                            .apply();
+                    showPractice();
+                } else {
+                    Toast.makeText(this, "आवाज़ साफ़ नहीं सुनाई दी। कृपया थोड़ा धीरे और साफ़ बोलें।",
+                            Toast.LENGTH_LONG).show();
+                }
+            } else if (resultCode == RESULT_CANCELED) {
+                Toast.makeText(this, "रिकॉर्डिंग रद्द हुई। तैयार हों तो माइक्रोफोन फिर दबाएँ।",
+                        Toast.LENGTH_SHORT).show();
             }
         }
     }
