@@ -86,9 +86,12 @@ async function start(){
     const last=list.length?list[list.length-1]:null;
     if(last&&typeof last.content==="string"&&last.content.trim()){
      const role=String(last.role||last.type||"").toLowerCase();
-     if(role.includes("user")||role.includes("human"))addBubble(last.content,"user");
-     else addBubble(last.content,"coach");
-     caption(last.content);
+     // Learner messages are added immediately by sendMessage(). Do not add
+     // them again from the SDK callback; render only Coach Mia's response.
+     if(!role.includes("user")&&!role.includes("human")){
+      addBubble(last.content,"coach");
+      caption(last.content);
+     }
     }
    },
    onError(e){err(e&&e.message?e.message:"Avatar connection error");status("VIDEO ERROR");}
