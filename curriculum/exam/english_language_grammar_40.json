@@ -1,0 +1,610 @@
+{
+  "subject": "English Language",
+  "group": "Grammar Foundations",
+  "groupNumber": 1,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "EN-G-001",
+      "question": "Choose the correct sentence: She ___ to school daily.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "She के साथ Present Simple में goes आता है।",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-002",
+      "question": "Choose the correct article: He is ___ honest man.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Honest में h silent है; vowel sound के कारण an आता है।",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-003",
+      "question": "Plural of child is ___.",
+      "options": [
+        "childs",
+        "childes",
+        "children",
+        "childrens"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Child का irregular plural children है।",
+      "topic": "Nouns",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-004",
+      "question": "Past tense of teach is ___.",
+      "options": [
+        "teached",
+        "taught",
+        "teaching",
+        "teaches"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Teach का past form taught है।",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-005",
+      "question": "They ___ playing now.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "They के साथ are + verb-ing आता है।",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-006",
+      "question": "I have lived here ___ 2018.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "निश्चित समय-बिंदु के लिए since आता है।",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-007",
+      "question": "The keys are ___ the table.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "सतह पर होने के लिए on प्रयोग होता है।",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-008",
+      "question": "Comparative of careful is ___.",
+      "options": [
+        "carefuller",
+        "more careful",
+        "most careful",
+        "carefulest"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Careful के comparative में more लगता है।",
+      "topic": "Degrees",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-009",
+      "question": "Neither answer ___ correct.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Neither को सामान्यतः singular माना जाता है।",
+      "topic": "Agreement",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-010",
+      "question": "Each student ___ a notebook.",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Each के साथ singular verb has आता है।",
+      "topic": "Agreement",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-011",
+      "question": "She is a doctor, ___?",
+      "options": [
+        "is she",
+        "isn't she",
+        "doesn't she",
+        "wasn't she"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Positive statement के बाद negative tag आता है।",
+      "topic": "Question tags",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-012",
+      "question": "If I ___ you, I would apologise.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "काल्पनिक स्थिति में If I were का प्रयोग होता है।",
+      "topic": "Conditionals",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-013",
+      "question": "Passive: The chef cooked the meal.",
+      "options": [
+        "The meal cooked by chef.",
+        "The meal was cooked by the chef.",
+        "The meal is cooked by chef.",
+        "The chef was cooked."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Simple Past passive में was/were + past participle आता है।",
+      "topic": "Voice",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-014",
+      "question": "Indirect: He said, 'I am tired.'",
+      "options": [
+        "He said I am tired.",
+        "He said that he was tired.",
+        "He says he tired.",
+        "He told that tired."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Past reporting verb के साथ am सामान्यतः was बनता है।",
+      "topic": "Narration",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-015",
+      "question": "She has ___ her work.",
+      "options": [
+        "complete",
+        "completed",
+        "completing",
+        "completes"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Present Perfect में has + past participle आता है।",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-016",
+      "question": "I stayed home ___ it was raining.",
+      "options": [
+        "but",
+        "because",
+        "although",
+        "unless"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "कारण बताने के लिए because सही है।",
+      "topic": "Conjunctions",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-017",
+      "question": "This gift is for Riya and ___.",
+      "options": [
+        "I",
+        "me",
+        "my",
+        "mine"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Preposition के बाद object pronoun me आता है।",
+      "topic": "Pronouns",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-018",
+      "question": "Identify adjective: The little child smiled.",
+      "options": [
+        "child",
+        "smiled",
+        "little",
+        "the"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Little, child की विशेषता बताता है।",
+      "topic": "Parts of speech",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-019",
+      "question": "Identify adverb: He speaks politely.",
+      "options": [
+        "he",
+        "speaks",
+        "politely",
+        "none"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Politely बताता है कि वह कैसे बोलता है।",
+      "topic": "Parts of speech",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-020",
+      "question": "Choose correct spelling.",
+      "options": [
+        "accomodation",
+        "accommodation",
+        "acommodation",
+        "accommadation"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "सही spelling accommodation है।",
+      "topic": "Spelling",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-021",
+      "question": "There ___ many books on the shelf.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Many books plural है, इसलिए are आता है।",
+      "topic": "Agreement",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-022",
+      "question": "She is good ___ mathematics.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "किसी कौशल में अच्छा होने के लिए good at कहते हैं।",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-023",
+      "question": "By next June, I ___ here for five years.",
+      "options": [
+        "work",
+        "will have worked",
+        "am working",
+        "worked"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "भविष्य के समय तक पूरी अवधि के लिए Future Perfect आता है।",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-024",
+      "question": "Choose the correct sentence: He ___ tea.",
+      "options": [
+        "does not likes",
+        "do not like",
+        "does not like",
+        "not likes"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Does के बाद verb का base form आता है।",
+      "topic": "Sentence correction",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-025",
+      "question": "Superlative of bad is ___.",
+      "options": [
+        "badder",
+        "baddest",
+        "worse",
+        "worst"
+      ],
+      "answerIndex": 3,
+      "explanationHi": "Bad की degrees: bad, worse, worst।",
+      "topic": "Degrees",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-026",
+      "question": "She bought ___ umbrella.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Umbrella की शुरुआत vowel sound से होती है।",
+      "topic": "Articles",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-027",
+      "question": "The news ___ surprising.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "News अर्थ में singular noun है।",
+      "topic": "Agreement",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-028",
+      "question": "I look forward to ___ you.",
+      "options": [
+        "meet",
+        "meeting",
+        "met",
+        "be meet"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Look forward to के बाद gerund आता है।",
+      "topic": "Verb patterns",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-029",
+      "question": "Select the grammatically correct sentence.",
+      "options": [
+        "Despite of rain, we played.",
+        "Despite the rain, we played.",
+        "Although the rain, we played.",
+        "In spite the rain, we played."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Despite के बाद सीधे noun phrase आता है।",
+      "topic": "Sentence correction",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-030",
+      "question": "The woman ___ called you is my aunt.",
+      "options": [
+        "which",
+        "whose",
+        "who",
+        "whom"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "व्यक्ति subject के रूप में हो तो who आता है।",
+      "topic": "Pronouns",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-031",
+      "question": "You ___ wear a helmet.",
+      "options": [
+        "should",
+        "might to",
+        "can to",
+        "must to"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Should सलाह देता है; modal के बाद base verb आता है।",
+      "topic": "Modals",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-032",
+      "question": "If you heat ice, it ___.",
+      "options": [
+        "melt",
+        "melts",
+        "will melted",
+        "melting"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Zero conditional में सामान्य सत्य के लिए Present Simple आता है।",
+      "topic": "Conditionals",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-033",
+      "question": "The children ___ when it started raining.",
+      "options": [
+        "play",
+        "played",
+        "were playing",
+        "are playing"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "अतीत में जारी क्रिया के लिए Past Continuous आता है।",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-034",
+      "question": "Teacher said, 'Open your books.'",
+      "options": [
+        "Teacher said us open.",
+        "Teacher told us to open our books.",
+        "Teacher told that open.",
+        "Teacher says to opened."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "आदेश: told + object + to-infinitive।",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-035",
+      "question": "Passive: They are repairing the road.",
+      "options": [
+        "The road repaired.",
+        "The road is being repaired.",
+        "The road was being repaired.",
+        "The road has repaired."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Present Continuous passive: is/am/are + being + V3।",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-036",
+      "question": "He has been absent ___ Monday.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Monday निश्चित शुरुआती समय है; since सही है।",
+      "topic": "Prepositions",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-037",
+      "question": "Please speak ___. I cannot hear you.",
+      "options": [
+        "loud",
+        "loudly",
+        "louderly",
+        "more loud"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Speak को modify करने के लिए adverb loudly आता है।",
+      "topic": "Adverbs",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-038",
+      "question": "One of my friends ___ a pilot.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "मुख्य subject one singular है, इसलिए is आता है।",
+      "topic": "Agreement",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-039",
+      "question": "No sooner had we arrived ___ it began to rain.",
+      "options": [
+        "when",
+        "then",
+        "than",
+        "that"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "No sooner के साथ than प्रयोग होता है।",
+      "topic": "Conjunctions",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-G-040",
+      "question": "I am used to ___ early.",
+      "options": [
+        "wake",
+        "waking",
+        "woke",
+        "wakes"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Be used to के बाद gerund या noun आता है।",
+      "topic": "Verb patterns",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
