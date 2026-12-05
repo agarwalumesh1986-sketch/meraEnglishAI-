@@ -3453,3 +3453,201 @@ D. not
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language foundation manuscript now contains sixteen chapters. Remaining major work includes idioms and phrasal verbs, reading comprehension, cloze tests, para jumbles, vocabulary revision banks, and timed mock papers. This manuscript remains a draft requiring expert review, syllabus mapping, proofreading, and professional bilingual PDF production.
+
+
+# Chapter 17 — Idioms and Phrasal Verbs
+# अध्याय 17 — Idioms और Phrasal Verbs (मुहावरे और संयुक्त क्रियाएँ)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Understand common idioms as expressions whose meaning may differ from the literal meanings of their words.
+- **हिंदी:** सामान्य idioms को समझना, जिनका अर्थ कई बार शब्दों के सीधे अर्थ से अलग होता है।
+- **English:** Learn common phrasal verbs and use them in short sentences.
+- **हिंदी:** सामान्य phrasal verbs सीखना और उन्हें छोटे वाक्यों में प्रयोग करना।
+
+## 17.1 Idioms / मुहावरे
+
+**English:** An idiom is a fixed or semi-fixed expression with a conventional meaning. Do not translate it word by word. Use the context to understand it.
+
+**हिंदी:** Idiom ऐसा स्थिर या लगभग स्थिर expression है जिसका एक प्रचलित विशेष अर्थ होता है। इसका शब्द-दर-शब्द अनुवाद नहीं करना चाहिए; संदर्भ से अर्थ समझें।
+
+| Idiom | Meaning in English | हिंदी अर्थ |
+|---|---|---|
+| a piece of cake | very easy | बहुत आसान |
+| once in a blue moon | very rarely | बहुत कम/कभी-कभार |
+| break the ice | make people feel comfortable | झिझक दूर करके बातचीत शुरू करना |
+| hit the nail on the head | say exactly the right thing | बिल्कुल सही बात कहना |
+| spill the beans | reveal a secret | राज खोल देना |
+| under the weather | feeling unwell | अस्वस्थ महसूस करना |
+| cost an arm and a leg | be very expensive | बहुत महँगा होना |
+| in hot water | in trouble | मुसीबत में होना |
+| a blessing in disguise | something good that first seemed bad | बुरी लगने वाली घटना का अच्छा परिणाम |
+| burn the midnight oil | work/study late at night | देर रात तक काम/पढ़ाई करना |
+| call it a day | stop working for now | आज का काम समाप्त करना |
+| keep an eye on | watch carefully | नजर रखना |
+| on cloud nine | extremely happy | बहुत प्रसन्न |
+| at the eleventh hour | at the last moment | बिल्कुल अंतिम समय पर |
+| through thick and thin | in good and bad times | हर परिस्थिति में साथ देना |
+
+## 17.2 Idioms in sentences / वाक्यों में Idioms
+
+- The test was a piece of cake for her. / उसके लिए परीक्षा बहुत आसान थी।
+- We meet our old neighbours once in a blue moon. / हम पुराने पड़ोसियों से बहुत कम मिलते हैं।
+- The host told a joke to break the ice. / मेजबान ने झिझक दूर करने के लिए मजाक सुनाया।
+- You hit the nail on the head with that answer. / आपने उस उत्तर में बिल्कुल सही बात कही।
+- Do not spill the beans about the surprise. / सरप्राइज का राज मत खोलना।
+- I am feeling under the weather today. / आज मेरी तबीयत ठीक नहीं लग रही।
+- This repair will cost an arm and a leg. / इस मरम्मत में बहुत खर्च आएगा।
+- He got in hot water for missing the deadline. / समय-सीमा चूकने पर वह मुसीबत में पड़ गया।
+- What seemed like a failure became a blessing in disguise. / जो असफलता लगी, वही आगे चलकर अच्छा अवसर बन गई।
+- She burned the midnight oil before the examination. / उसने परीक्षा से पहले देर रात तक पढ़ाई की।
+
+## 17.3 Phrasal verbs / Phrasal Verbs
+
+**English:** A phrasal verb combines a verb with an adverb or preposition (sometimes both) to form a meaning that may be different from the base verb. Some are separable and some are inseparable.
+
+**हिंदी:** Phrasal verb में verb के साथ adverb या preposition (कभी दोनों) जुड़कर नया अर्थ बनाते हैं। कुछ phrasal verbs में object बीच में आ सकता है और कुछ में नहीं।
+
+| Phrasal verb | Meaning | हिंदी अर्थ |
+|---|---|---|
+| give up | stop trying/quit | छोड़ देना/हार मानना |
+| look after | take care of | देखभाल करना |
+| find out | discover | पता लगाना |
+| put off | postpone | टालना |
+| carry on | continue | जारी रखना |
+| turn down | reject/reduce | अस्वीकार करना/कम करना |
+| set up | establish/arrange | स्थापित करना/व्यवस्था करना |
+| run out of | have none left | समाप्त हो जाना |
+| bring up | mention/raise a child | विषय उठाना/पालन-पोषण करना |
+| call off | cancel | रद्द करना |
+| look into | investigate | जाँच करना |
+| get along with | have a good relationship | अच्छे संबंध रखना |
+| take off | leave the ground/remove | उड़ान भरना/उतारना |
+| come across | find or meet by chance | संयोग से मिलना |
+| work out | solve/exercise/succeed | हल करना/व्यायाम करना/सफल होना |
+
+## 17.4 Separable and inseparable phrasal verbs / Separable और Inseparable
+
+**English:** With a separable phrasal verb, a noun object may often come after the particle or between the verb and particle. If the object is a pronoun, it normally goes between them: “turn it down”, not “turn down it”. Inseparable phrasal verbs keep their object after the full expression.
+
+**हिंदी:** Separable phrasal verb में noun object particle के बाद या verb और particle के बीच आ सकता है। Pronoun object सामान्यतः बीच में आता है: “turn it down”, न कि “turn down it”। Inseparable phrasal verb में object पूरे expression के बाद आता है।
+
+- Separable: Turn down the music. / Turn the music down. / Turn it down.
+- Inseparable: Look after the child. / Look after him.
+- Incorrect: Look the child after. / गलत रचना।
+
+## 17.5 Context matters / संदर्भ महत्वपूर्ण है
+
+**English:** A phrasal verb may have more than one meaning. For example, “take off” can mean an aircraft leaves the ground or a person removes clothing. Use the sentence context.
+
+**हिंदी:** एक phrasal verb के कई अर्थ हो सकते हैं। जैसे “take off” का अर्थ विमान का उड़ना या कपड़ा उतारना हो सकता है। सही अर्थ वाक्य के संदर्भ से पहचानें।
+
+## 17.6 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the meaning of “spill the beans”. / “Spill the beans” का अर्थ चुनिए।
+A. cook food
+B. reveal a secret
+C. waste water
+D. buy groceries
+
+**Answer / उत्तर:** B. reveal a secret.  
+**English explanation:** The idiom means to disclose secret information.  
+**हिंदी व्याख्या:** इस मुहावरे का अर्थ छिपी हुई बात या राज बता देना है।
+
+**Example 2 / उदाहरण 2**  
+Choose the meaning of “look after”. / “Look after” का अर्थ चुनिए।
+A. search for
+B. take care of
+C. reject
+D. postpone
+
+**Answer / उत्तर:** B. take care of.  
+**English explanation:** “Look after” means care for a person, animal, or thing.  
+**हिंदी व्याख्या:** “Look after” का अर्थ किसी व्यक्ति, जानवर या वस्तु की देखभाल करना है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct sentence. / सही वाक्य चुनिए।
+A. Please turn down it.
+B. Please turn it down.
+C. Please it turn down.
+D. Please down turn it.
+
+**Answer / उत्तर:** B. Please turn it down.  
+**English explanation:** With this separable phrasal verb, a pronoun object goes between the verb and particle.  
+**हिंदी व्याख्या:** इस separable phrasal verb में pronoun object verb और particle के बीच आता है।
+
+## 17.7 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the meaning of “call it a day”. / अर्थ चुनिए।
+A. telephone someone
+B. stop working for now
+C. start a new day
+D. celebrate a birthday
+
+**Q2.** Choose the meaning of “put off the meeting”. / अर्थ चुनिए।
+A. postpone the meeting
+B. attend the meeting
+C. shorten the meeting
+D. announce the meeting
+
+**Q3.** Choose the correct meaning of “run out of water”. / अर्थ चुनिए।
+A. run beside water
+B. have no water left
+C. find clean water
+D. waste water deliberately
+
+**Q4.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. She looks her younger brother after.
+B. She looks after her younger brother.
+C. She after looks her younger brother.
+D. She looks her after younger brother.
+
+**Q5.** “At the eleventh hour” means: / इसका अर्थ है:
+A. early in the morning
+B. at the last moment
+C. every eleven hours
+D. for a long time
+
+**Q6.** Choose the correct sentence with the pronoun object. / Pronoun object वाला सही वाक्य चुनिए।
+A. They called off it.
+B. They called it off.
+C. They it called off.
+D. They off called it.
+
+## 17.8 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. stop working for now.**  
+**English:** “Call it a day” means finish the work or activity for the present.  
+**हिंदी:** इसका अर्थ फिलहाल काम या गतिविधि समाप्त करना है।
+
+**Q2 — A. postpone the meeting.**  
+**English:** “Put off” means delay or postpone.  
+**हिंदी:** “Put off” का अर्थ टालना या स्थगित करना है।
+
+**Q3 — B. have no water left.**  
+**English:** “Run out of” means use all of something so none remains.  
+**हिंदी:** “Run out of” का अर्थ किसी चीज का पूरा समाप्त हो जाना है।
+
+**Q4 — B. She looks after her younger brother.**  
+**English:** “Look after” is inseparable in this meaning; the object follows the full phrasal verb.  
+**हिंदी:** इस अर्थ में “look after” inseparable है; object पूरे phrasal verb के बाद आता है।
+
+**Q5 — B. at the last moment.**  
+**English:** The idiom refers to the final possible time before a deadline or event.  
+**हिंदी:** इसका अर्थ समय-सीमा या घटना से ठीक पहले अंतिम समय है।
+
+**Q6 — B. They called it off.**  
+**English:** “Call off” is separable; the pronoun “it” goes between “call” and “off”.  
+**हिंदी:** “Call off” separable है; pronoun “it” को “call” और “off” के बीच रखें।
+
+## 17.9 Quick revision / त्वरित पुनरावृत्ति
+- Idioms have conventional meanings; avoid literal translation. / Idiom का प्रचलित अर्थ सीखें।
+- Learn phrasal verbs with example sentences. / Phrasal verb उदाहरण सहित याद करें।
+- Check whether the phrasal verb is separable. / Separable या inseparable पहचानें।
+- Pronoun objects usually go between verb and particle in separable phrasal verbs. / Separable में pronoun सामान्यतः बीच में आता है।
+- Use context when one expression has multiple meanings. / कई अर्थ होने पर संदर्भ देखें।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language foundation manuscript now contains seventeen chapters. Remaining major work includes reading comprehension, cloze tests, para jumbles, additional vocabulary revision, and substantial timed mock papers. This manuscript is a developing draft and still requires expert review, syllabus mapping, proofreading, and professional bilingual PDF production.
