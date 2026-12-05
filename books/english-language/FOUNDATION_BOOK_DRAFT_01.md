@@ -5779,7 +5779,7 @@ Options / विकल्प:
 - **Q17 — A:** “Hasty” is an adjective modifying “conclusions”. / “Hasty” विशेषण है जो “conclusions” का वर्णन करता है।
 - **Q18 — A:** After modal “can”, use the base verb “reduce”. / Modal “can” के बाद base verb “reduce” आता है।
 - **Q19 — A:** The phrase is “attack the person”, contrasting with responding to the point. / यहाँ “व्यक्ति पर हमला करना” के अर्थ में noun “person” आएगा।
-- **Q20 — A:** After “can be”, the passive form uses the past participle “exchanged”. Wait: the sentence is “ideas can be ___ freely”; the correct passive form is “exchanged”. / “Can be” के बाद passive में V3 “exchanged” आएगा।
+- **Q20 — B:** After “can be”, use the past participle “exchanged” to form the passive: “ideas can be exchanged freely”. / “Can be” के बाद passive बनाने के लिए क्रिया का तीसरा रूप “exchanged” आता है: “ideas can be exchanged freely”.
 - **Q21 — 1:** List requirements, check specifications, read reviews, then compare prices and select. / पहले जरूरतें लिखें, फिर specifications जाँचें, reviews पढ़ें और अंत में कीमत तुलना कर चुनें।
 - **Q22 — 2:** The complaint leads to inspection, repair, and the improved result. / शिकायत के बाद जाँच, मरम्मत और बेहतर परिणाम आता है।
 - **Q23 — B:** It introduces the topic and can logically be followed by details about planning. / यह विषय का परिचय देता है और इसके बाद योजना के विवरण आ सकते हैं।
