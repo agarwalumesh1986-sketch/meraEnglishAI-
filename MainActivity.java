@@ -25,6 +25,9 @@ import java.util.ArrayList;
 import java.util.Locale;
 import java.text.SimpleDateFormat;
 import java.util.Date;
+import java.io.InputStream;
+import org.json.JSONArray;
+import org.json.JSONObject;
 
 public class MainActivity extends Activity {
     private final int PURPLE = Color.rgb(91, 83, 235);
@@ -1230,6 +1233,59 @@ public class MainActivity extends Activity {
                 "लखनऊ उत्तर प्रदेश की राजधानी है।",
                 "भारत रत्न भारत का सर्वोच्च नागरिक सम्मान है।"
             };
+        }
+
+        // Load reviewed English question banks from local Android assets.
+        // The JSON files are bundled in the APK, so practice works offline.
+        if ("English Language".equals(subject)) {
+            try {
+                java.util.ArrayList<String> loadedQuestions = new java.util.ArrayList<>();
+                java.util.ArrayList<String[]> loadedOptions = new java.util.ArrayList<>();
+                java.util.ArrayList<Integer> loadedAnswers = new java.util.ArrayList<>();
+                java.util.ArrayList<String> loadedExplanations = new java.util.ArrayList<>();
+                String[] bankFiles = {
+                    "exam/english_language_grammar_40.json",
+                    "exam/english_language_vocabulary_40.json"
+                };
+                for (String bankFile : bankFiles) {
+                    try (InputStream input = getAssets().open(bankFile)) {
+                        byte[] bytes = new byte[input.available()];
+                        int offset = 0;
+                        while (offset < bytes.length) {
+                            int count = input.read(bytes, offset, bytes.length - offset);
+                            if (count < 0) break;
+                            offset += count;
+                        }
+                        JSONObject bank = new JSONObject(new String(bytes, "UTF-8"));
+                        JSONArray items = bank.getJSONArray("questions");
+                        for (int index = 0; index < items.length(); index++) {
+                            JSONObject item = items.getJSONObject(index);
+                            loadedQuestions.add(item.getString("question"));
+                            JSONArray choices = item.getJSONArray("options");
+                            String[] choiceArray = new String[choices.length()];
+                            for (int option = 0; option < choices.length(); option++) {
+                                choiceArray[option] = choices.getString(option);
+                            }
+                            loadedOptions.add(choiceArray);
+                            loadedAnswers.add(item.getInt("answerIndex"));
+                            loadedExplanations.add(item.getString("explanationHi"));
+                        }
+                    }
+                }
+                if (!loadedQuestions.isEmpty()) {
+                    questions = loadedQuestions.toArray(new String[0]);
+                    options = loadedOptions.toArray(new String[0][]);
+                    answers = new int[loadedAnswers.size()];
+                    explanations = loadedExplanations.toArray(new String[0]);
+                    for (int index = 0; index < loadedAnswers.size(); index++) {
+                        answers[index] = loadedAnswers.get(index);
+                    }
+                }
+            } catch (Exception error) {
+                Toast.makeText(this, "English प्रश्न बैंक नहीं खुल पाया: " + error.getMessage(),
+                        Toast.LENGTH_LONG).show();
+                return;
+            }
         }
 
         // Keep the question bank extensible: each subject can grow from the
