@@ -864,6 +864,79 @@ public class MainActivity extends Activity {
             });
             addCard(card);
         }
+
+        LinearLayout library = vertical();
+        library.setBackground(gradient(Color.rgb(232, 241, 255), Color.rgb(225, 231, 255), 22));
+        library.setPadding(dp(18), dp(18), dp(18), dp(18));
+        library.addView(label("📚 DIGITAL LIBRARY", 10, PURPLE, true));
+        space(library, 7);
+        library.addView(label("पढ़ने के लिए छोटी-छोटी किताबें", 18, DARK, true));
+        space(library, 5);
+        library.addView(label("कंप्यूटर की बुनियादी जानकारी और अभ्यास प्रश्न अब ऐप के अंदर पढ़ें।", 13, MUTED, false));
+        space(library, 12);
+        TextView openLibrary = actionButton("Open Digital Library  →", PURPLE, Color.WHITE);
+        library.addView(openLibrary);
+        openLibrary.setOnClickListener(v -> showDigitalLibrary());
+        LinearLayout.LayoutParams libraryParams = params(-1, -2);
+        libraryParams.topMargin = dp(5);
+        body.addView(library, libraryParams);
+    }
+
+    private void showDigitalLibrary() {
+        makeScreen("Digital Library", "ऑफलाइन पढ़ाई की सामग्री", 2);
+        LinearLayout intro = vertical();
+        intro.addView(label("आपकी Study Library", 20, DARK, true));
+        space(intro, 6);
+        intro.addView(label("यहाँ उपलब्ध पाठ ऐप के अंदर पढ़े जा सकते हैं। इंटरनेट के बिना भी ये नोट्स खुलेंगे।", 13, MUTED, false));
+        addCard(intro);
+
+        LinearLayout book = vertical();
+        book.setBackground(gradient(Color.rgb(35, 42, 83), Color.rgb(78, 69, 174), 22));
+        book.setPadding(dp(18), dp(18), dp(18), dp(18));
+        book.addView(label("COMPUTER AWARENESS  ·  BOOK 1", 10, Color.rgb(220, 220, 255), true));
+        space(book, 8);
+        book.addView(label("कंप्यूटर की बुनियादी जानकारी", 20, Color.WHITE, true));
+        space(book, 6);
+        book.addView(label("5 छोटे अध्याय · 20 अभ्यास प्रश्न · उत्तर और व्याख्या", 13, Color.rgb(238, 238, 255), false));
+        space(book, 14);
+        TextView read = actionButton("Read this book  →", Color.WHITE, PURPLE);
+        book.addView(read);
+        read.setOnClickListener(v -> showComputerAwarenessBook());
+        LinearLayout.LayoutParams bookParams = params(-1, -2);
+        bookParams.bottomMargin = dp(14);
+        body.addView(book, bookParams);
+
+        LinearLayout coming = vertical();
+        coming.addView(label("आगे आने वाली पुस्तकें", 17, DARK, true));
+        space(coming, 8);
+        coming.addView(label("• English Grammar और Vocabulary\n• Reasoning Practice\n• Quantitative Aptitude\n• General Awareness", 14, MUTED, false));
+        addCard(coming);
+    }
+
+    private void showComputerAwarenessBook() {
+        makeScreen("Computer Awareness", "Book 1 · आसान हिंदी नोट्स", 2);
+        String[][] chapters = {
+            {"1. कंप्यूटर का परिचय", "कंप्यूटर एक इलेक्ट्रॉनिक मशीन है जो निर्देशों के अनुसार डेटा को प्रोसेस करके उपयोगी जानकारी देती है। सामान्य प्रक्रिया है: Input → Processing → Output। CPU निर्देशों को प्रोसेस करता है।"},
+            {"2. हार्डवेयर और सॉफ्टवेयर", "जिन हिस्सों को छू सकते हैं वे Hardware हैं, जैसे मॉनिटर, की-बोर्ड और माउस। Software निर्देशों और प्रोग्रामों का समूह है। की-बोर्ड Input Device और मॉनिटर Output Device है।"},
+            {"3. मेमोरी और स्टोरेज", "RAM अस्थायी (volatile) मेमोरी है; बिजली बंद होने पर इसका डेटा सामान्यतः मिट जाता है। ROM में स्थायी निर्देश रखे जा सकते हैं। SSD और हार्ड डिस्क डेटा को लंबे समय तक सुरक्षित रखती हैं। एक Byte में 8 bits होते हैं।"},
+            {"4. ऑपरेटिंग सिस्टम और इंटरनेट", "Windows, Linux, macOS और Android ऑपरेटिंग सिस्टम हैं। Chrome और Firefox वेब ब्राउज़र हैं। URL वेब पेज का पता है। HTTPS सुरक्षित, एन्क्रिप्टेड कनेक्शन उपलब्ध कराता है।"},
+            {"5. साइबर सुरक्षा", "मजबूत और अलग-अलग पासवर्ड रखें। OTP किसी के साथ साझा न करें। Phishing में नकली संदेश या वेबसाइट के जरिए निजी जानकारी चुराने की कोशिश होती है। ऐप और सिस्टम अपडेट रखें।"}
+        };
+        for (String[] chapter : chapters) {
+            LinearLayout card = vertical();
+            card.addView(label(chapter[0], 16, DARK, true));
+            space(card, 7);
+            card.addView(label(chapter[1], 14, MUTED, false));
+            addCard(card);
+        }
+        LinearLayout practice = vertical();
+        practice.addView(label("अभ्यास के लिए तैयार?", 18, DARK, true));
+        space(practice, 6);
+        practice.addView(label("इस पुस्तक की PDF अलग से भी तैयार की गई है। इस ऐप स्क्रीन में अभी अध्यायों के नोट्स उपलब्ध हैं; PDF डाउनलोड सुविधा अगले चरण में जोड़ी जाएगी।", 13, MUTED, false));
+        addCard(practice);
+        TextView back = actionButton("Back to Digital Library", PURPLE, Color.WHITE);
+        body.addView(back);
+        back.setOnClickListener(v -> showDigitalLibrary());
     }
 
     private void showKidsZone() {
