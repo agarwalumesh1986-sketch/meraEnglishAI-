@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Audit exam-bank structure and report editorial verification gaps.
+"""Structural audit plus a conservative question-answer verification ledger.
 
-This checks data integrity, not factual correctness. Missing source attribution or
-exam-track mapping is reported as a release-review queue, never fabricated.
+A legacy reviewFlag is not proof that the answer was independently checked.
+Only a verification object with a reviewer, source URL, and matching verified
+answer index counts as independently verified. This script cannot prove facts.
 """
 from collections import Counter
 from pathlib import Path
@@ -14,13 +15,10 @@ BANK_DIR = ROOT / "curriculum" / "exam"
 files = sorted(BANK_DIR.glob("*.json"))
 errors, warnings = [], Counter()
 seen_ids, seen_questions = set(), set()
-subject_counts = Counter()
-topic_counts = Counter()
-difficulty_counts = Counter()
-total = 0
-missing_provenance = 0
-missing_track_mapping = 0
-missing_review_flag = 0
+subject_counts, topic_counts, difficulty_counts = Counter(), Counter(), Counter()
+total = verified = 0
+missing_provenance = missing_track_mapping = missing_review_flag = 0
+legacy_review_flags = 0
 
 if not files:
     errors.append("No exam bank JSON files found.")
@@ -53,8 +51,7 @@ for path in files:
             continue
         qid = str(q.get("id", "")).strip()
         prompt = " ".join(str(q.get("question", "")).lower().split())
-        options = q.get("options")
-        answer = q.get("answerIndex")
+        options, answer = q.get("options"), q.get("answerIndex")
         explanation = str(q.get("explanationHi", "")).strip()
         topic = str(q.get("topic", "")).strip()
         difficulty = str(q.get("difficulty", "")).strip().lower()
@@ -96,6 +93,16 @@ for path in files:
             missing_track_mapping += 1
         if not q.get("reviewFlag"):
             missing_review_flag += 1
+        if str(q.get("reviewFlag", "")).startswith("reviewed-"):
+            legacy_review_flags += 1
+
+        evidence = q.get("verification")
+        if isinstance(evidence, dict):
+            if (evidence.get("status") == "verified"
+                    and str(evidence.get("reviewer", "")).strip()
+                    and str(evidence.get("sourceUrl", "")).startswith("https://")
+                    and evidence.get("verifiedAnswerIndex") == answer):
+                verified += 1
 
 print(f"Exam-bank audit: {len(files)} files, {total} questions")
 print("Questions by subject:")
@@ -108,20 +115,26 @@ print("Topic coverage:")
 for (subject, topic), count in sorted(topic_counts.items()):
     print(f"  - {subject} / {topic}: {count}")
 
-print()\nprint("EDITORIAL RELEASE-REVIEW QUEUE (not structural errors):")
-print(f"  - Questions without verifiable source/provenance metadata: {missing_provenance}")
-print(f"  - Questions without verified exam-track mapping: {missing_track_mapping}")
-print(f"  - Questions without review flag: {missing_review_flag}")
-print("  - Do not describe unmapped items as official PYQs or exam-specific questions.")
+print()
+print("ANSWER-VERIFICATION STATUS:")
+print(f"  - Independently evidenced answer verifications: {verified}/{total}")
+print(f"  - Legacy 'reviewed-*' labels (not independent evidence): {legacy_review_flags}")
+print(f"  - Questions missing source/provenance metadata: {missing_provenance}")
+print(f"  - Questions missing exam-track mapping: {missing_track_mapping}")
+print(f"  - Questions missing review flag: {missing_review_flag}")
+print("  - Unverified questions must not be marketed as official PYQs.")
 
 if warnings:
-    print()\n    print(f"WARNINGS ({sum(warnings.values())}):")
+    print()
+    print(f"WARNINGS ({sum(warnings.values())}):")
     for category, count in sorted(warnings.items()):
         print(f"  - {category}: {count}")
 if errors:
-    print()\n    print(f"ERRORS ({len(errors)}):")
+    print()
+    print(f"ERRORS ({len(errors)}):")
     for item in errors:
         print("  - " + item)
     sys.exit(1)
 
-print()\nprint("Structural audit passed. Editorial review queue must be cleared before exam-preparation claims.")
+print()
+print("Structural audit passed. This is not factual approval of the answer keys.")
