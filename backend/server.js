@@ -30,6 +30,22 @@ function requireAppCode(req, res, next) {
     return res.status(401).json({ error: "Invalid app access code. Check the code saved in the app." });
   next();
 }
+function providerFailure(data, status) {
+  const code = String(data?.error?.code || "");
+  const type = String(data?.error?.type || "");
+  // Give the app a safe, actionable message without exposing provider details or secrets.
+  if (status === 401 || code.includes("invalid_api_key"))
+    return "AI server की API key गलत या अमान्य है। Render में OPENAI_API_KEY जाँचें।";
+  if (status === 403 || code.includes("permission"))
+    return "AI API project में इस मॉडल की अनुमति नहीं है। API project/model access जाँचें।";
+  if (status === 429 || code.includes("quota") || code.includes("billing"))
+    return "AI API की usage limit या billing समस्या है। OpenAI API billing और project limits जाँचें।";
+  if (status === 404 || code.includes("model_not_found"))
+    return "AI मॉडल उपलब्ध नहीं है। Render में CHAT_MODEL का नाम जाँचें।";
+  if (status >= 500)
+    return "AI सेवा में अस्थायी समस्या है। कुछ देर बाद फिर कोशिश करें।";
+  return "AI सेवा अनुरोध स्वीकार नहीं कर सकी। Render logs में OpenAI error जाँचें।";
+}
 function rateLimit(req, res, next) {
   const key = req.ip || "unknown";
   const now = Date.now();
@@ -86,8 +102,8 @@ app.post("/api/coach/chat", rateLimit, requireAppCode, async (req, res) => {
     });
     const data = await upstream.json();
     if (!upstream.ok) {
-      console.error("OpenAI chat request failed:", upstream.status, data.error?.type || data.error?.message || "unknown");
-      return res.status(502).json({ error: "AI chat service failed. Check server API access and billing." });
+      console.error("OpenAI chat request failed:", upstream.status, data.error?.code || data.error?.type || "unknown");
+      return res.status(502).json({ error: providerFailure(data, upstream.status) });
     }
     const reply = data.choices?.[0]?.message?.content?.trim();
     if (!reply) return res.status(502).json({ error: "AI returned an empty reply. Please try again." });
@@ -114,8 +130,8 @@ app.post("/api/coach/grammar", rateLimit, requireAppCode, async (req, res) => {
     });
     const data = await upstream.json();
     if (!upstream.ok) {
-      console.error("OpenAI grammar request failed:", upstream.status, data.error?.type || data.error?.message || "unknown");
-      return res.status(502).json({ error: "AI grammar service failed. Check server API access and billing." });
+      console.error("OpenAI grammar request failed:", upstream.status, data.error?.code || data.error?.type || "unknown");
+      return res.status(502).json({ error: providerFailure(data, upstream.status) });
     }
     const reply = data.choices?.[0]?.message?.content?.trim();
     if (!reply) return res.status(502).json({ error: "AI returned an empty grammar review." });
