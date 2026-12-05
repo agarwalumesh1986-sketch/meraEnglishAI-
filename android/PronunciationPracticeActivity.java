@@ -90,7 +90,7 @@ public class PronunciationPracticeActivity extends Activity {
     next.setOnClickListener(v->{index=(index+1)%lines.length;updateSentence();resetResult();});
     gap(root,14);
     root.addView(text("ध्यान दें: यह केवल बोले गए शब्दों का मिलान है। यह आपके उच्चारण या accent का सटीक स्कोर नहीं है। आवाज़ पहचानने की सुविधा फोन और इंटरनेट पर निर्भर करती है।",12,muted,false));
-    tts=new TextToSpeech(this,s->{if(s==TextToSpeech.SUCCESS&&tts!=null){int l=tts.setLanguage(Locale.forLanguageTag("en-IN"));if(l==TextToSpeech.LANG_MISSING_DATA||l==TextToSpeech.LANG_NOT_SUPPORTED)tts.setLanguage(Locale.UK);tts.setSpeechRate(0.82f);}});
+    tts=new TextToSpeech(this,s->{if(s==TextToSpeech.SUCCESS&&tts!=null){int l=tts.setLanguage(Locale.forLanguageTag("en-IN"));tts.setSpeechRate(0.82f);if(l==TextToSpeech.LANG_MISSING_DATA||l==TextToSpeech.LANG_NOT_SUPPORTED){runOnUiThread(()->Toast.makeText(this,"इस फोन में English (India) आवाज़ उपलब्ध नहीं है। कृपया Text-to-Speech सेटिंग में English (India) voice डाउनलोड करें।",Toast.LENGTH_LONG).show());}}});
     setContentView(scroll);
   }
   private void updateSentence(){progress.setText("वाक्य "+(index+1)+" / "+lines.length);target.setText(lines[index]);translation.setText(hindi[index]);}
