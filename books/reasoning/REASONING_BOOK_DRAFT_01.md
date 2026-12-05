@@ -1180,3 +1180,154 @@ A. पोती / Granddaughter  B. बहन / Sister  C. माँ / Mother  D
 - उल्टी दिशा में रिश्ता पूछे जाने पर वाक्य को फिर से क्रमवार पढ़ें। / If the relation is asked in reverse, trace the statements again in order.
 
 **अध्याय स्थिति / Chapter status:** रक्त संबंध का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। स्वतंत्र विषय-विशेषज्ञ समीक्षा अभी बाकी है।
+
+
+# अध्याय 7: क्रम और रैंकिंग / Order and Ranking
+
+## 7.1 मूल अवधारणा / Core concept
+
+रैंकिंग में किसी व्यक्ति या वस्तु का स्थान ऊपर, नीचे, बाएँ, दाएँ, आगे या पीछे से दिया जाता है। कुल संख्या निकालते समय ध्यान रखें कि एक ही व्यक्ति को दोनों ओर से गिनने पर वह दो बार गिना जाता है। / Ranking questions give a person's or object's position from the top, bottom, left, right, front or back. When combining ranks from opposite ends, remember that the same person is counted twice.
+
+**मुख्य सूत्र / Key formula**
+
+कुल व्यक्ति = ऊपर से स्थान + नीचे से स्थान − 1। / Total persons = rank from top + rank from bottom − 1.
+
+यदि कुल संख्या और एक ओर से स्थान दिया हो, तो दूसरी ओर से स्थान = कुल संख्या − पहली ओर का स्थान + 1। / Rank from the other end = total − given rank + 1.
+
+## 7.2 हल किए गए उदाहरण / Solved examples
+
+**उदाहरण 1 / Example 1:** रोहित ऊपर से 7वें और नीचे से 18वें स्थान पर है। कुल कितने विद्यार्थी हैं? / Rohit is 7th from the top and 18th from the bottom. How many students are there?
+
+हल: 7+18−1=24 विद्यार्थी। / Solution: 7+18−1=24 students.
+
+**उदाहरण 2 / Example 2:** 40 विद्यार्थियों की कक्षा में नेहा ऊपर से 12वें स्थान पर है। नीचे से उसका स्थान क्या है? / In a class of 40, Neha is 12th from the top. Find her rank from the bottom.
+
+हल: 40−12+1=29वाँ। / Solution: 40−12+1=29th.
+
+**उदाहरण 3 / Example 3:** एक पंक्ति में अमित बाएँ से 9वें और दाएँ से 11वें स्थान पर है। पंक्ति में कितने व्यक्ति हैं? / Amit is 9th from the left and 11th from the right. How many people are in the row?
+
+हल: 9+11−1=19। / Solution: 9+11−1=19 people.
+
+**उदाहरण 4 / Example 4:** 32 लोगों की पंक्ति में सीमा दाएँ से 8वें स्थान पर है। बाएँ से उसका स्थान क्या है? / In a row of 32 people, Seema is 8th from the right. Find her position from the left.
+
+हल: 32−8+1=25वाँ। / Solution: 32−8+1=25th.
+
+**उदाहरण 5 / Example 5:** मोहन ऊपर से 5वें और सोहन ऊपर से 12वें स्थान पर है। उनके बीच कितने विद्यार्थी हैं? / Mohan is 5th and Sohan is 12th from the top. How many students are between them?
+
+हल: 12−5−1=6 विद्यार्थी। / Solution: 12−5−1=6 students.
+
+**उदाहरण 6 / Example 6:** एक पंक्ति में पूजा बाएँ से 6वीं और रीना बाएँ से 14वीं है। उनके बीच कितने व्यक्ति हैं? / Pooja is 6th and Reena is 14th from the left. How many people are between them?
+
+हल: 14−6−1=7 व्यक्ति। / Solution: 14−6−1=7 people.
+
+**उदाहरण 7 / Example 7:** 50 विद्यार्थियों में राहुल नीचे से 17वें स्थान पर है। ऊपर से उसका स्थान क्या है? / Among 50 students, Rahul is 17th from the bottom. Find his rank from the top.
+
+हल: 50−17+1=34वाँ। / Solution: 50−17+1=34th.
+
+**उदाहरण 8 / Example 8:** एक कतार में A बाएँ से 10वाँ और दाएँ से 15वाँ है। कुल व्यक्ति कितने हैं? / A is 10th from the left and 15th from the right. Find the total number.
+
+हल: 10+15−1=24। / Solution: 10+15−1=24 people.
+
+**उदाहरण 9 / Example 9:** 28 विद्यार्थियों में काव्या ऊपर से 9वीं है। नीचे से उसके बाद कितने विद्यार्थी हैं? / In a class of 28, Kavya is 9th from the top. How many students are below her?
+
+हल: नीचे के विद्यार्थी=28−9=19। / Solution: Students below her=28−9=19.
+
+**उदाहरण 10 / Example 10:** एक दौड़ में करण ने 6 लोगों को पीछे छोड़ा और उससे आगे 9 लोग थे। कुल धावक कितने थे? / In a race, Karan finished ahead of 6 people and behind 9 people. How many runners were there?
+
+हल: करण सहित कुल=6+1+9=16। / Solution: Include Karan himself: 6+1+9=16 runners.
+
+## 7.3 अभ्यास प्रश्न / Practice questions
+
+**Q1.** रीना ऊपर से 8वीं और नीचे से 13वीं है। कुल विद्यार्थी कितने हैं? / Reena is 8th from top and 13th from bottom. Find the total.  
+A. 19  B. 20  C. 21  D. 22
+
+**Q2.** 35 विद्यार्थियों में अमित ऊपर से 10वाँ है। नीचे से उसका स्थान क्या है? / Amit is 10th from the top among 35 students. Find his rank from bottom.  
+A. 24  B. 25  C. 26  D. 27
+
+**Q3.** एक पंक्ति में सीमा बाएँ से 7वीं और दाएँ से 9वीं है। कुल व्यक्ति कितने हैं? / Seema is 7th from left and 9th from right. Find the total.  
+A. 14  B. 15  C. 16  D. 17
+
+**Q4.** 42 लोगों की पंक्ति में मोहन दाएँ से 12वाँ है। बाएँ से उसका स्थान क्या है? / Mohan is 12th from right in a row of 42. Find his rank from left.  
+A. 29  B. 30  C. 31  D. 32
+
+**Q5.** अजय ऊपर से 6वें और विजय ऊपर से 15वें हैं। उनके बीच कितने विद्यार्थी हैं? / Ajay is 6th and Vijay 15th from top. How many are between them?  
+A. 7  B. 8  C. 9  D. 10
+
+**Q6.** 60 विद्यार्थियों में नेहा नीचे से 21वीं है। ऊपर से उसका स्थान क्या है? / Neha is 21st from bottom among 60. Find her rank from top.  
+A. 39  B. 40  C. 41  D. 42
+
+**Q7.** एक कतार में राज बाएँ से 11वाँ और दाएँ से 11वाँ है। कुल कितने व्यक्ति हैं? / Raj is 11th from both left and right. Find the total.  
+A. 20  B. 21  C. 22  D. 23
+
+**Q8.** 30 विद्यार्थियों में पायल ऊपर से 13वीं है। उसके नीचे कितने विद्यार्थी हैं? / Payal is 13th from top among 30. How many are below her?  
+A. 16  B. 17  C. 18  D. 19
+
+**Q9.** एक पंक्ति में A बाएँ से 5वाँ और B बाएँ से 12वाँ है। बीच में कितने व्यक्ति हैं? / A is 5th and B is 12th from left. How many are between them?  
+A. 5  B. 6  C. 7  D. 8
+
+**Q10.** 48 लोगों में करण ऊपर से 19वाँ है। नीचे से उसका स्थान क्या है? / Karan is 19th from top among 48. Find his rank from bottom.  
+A. 28  B. 29  C. 30  D. 31
+
+**Q11.** एक कतार में मीना दाएँ से 14वीं और बाएँ से 17वीं है। कुल कितने लोग हैं? / Meena is 14th from right and 17th from left. Find the total.  
+A. 29  B. 30  C. 31  D. 32
+
+**Q12.** 25 विद्यार्थियों में सुमित नीचे से 5वाँ है। ऊपर से उसका स्थान क्या है? / Sumit is 5th from bottom among 25. Find his rank from top.  
+A. 19  B. 20  C. 21  D. 22
+
+**Q13.** पूजा 4वीं और राधा 10वीं है, दोनों बाएँ से गिने गए हैं। उनके बीच कितने व्यक्ति हैं? / Pooja is 4th and Radha 10th, both counted from left. How many are between them?  
+A. 4  B. 5  C. 6  D. 7
+
+**Q14.** 55 विद्यार्थियों में राहुल ऊपर से 27वाँ है। नीचे से उसका स्थान क्या है? / Rahul is 27th from top among 55. Find his rank from bottom.  
+A. 27  B. 28  C. 29  D. 30
+
+**Q15.** एक पंक्ति में दीपक बाएँ से 8वाँ और दाएँ से 16वाँ है। कुल व्यक्ति कितने हैं? / Deepak is 8th from left and 16th from right. Find the total.  
+A. 22  B. 23  C. 24  D. 25
+
+**Q16.** 36 लोगों की पंक्ति में रानी बाएँ से 20वीं है। दाएँ से उसका स्थान क्या है? / Rani is 20th from left in a row of 36. Find her rank from right.  
+A. 16  B. 17  C. 18  D. 19
+
+**Q17.** एक परीक्षा में अंश ऊपर से 3रा और नीचे से 22वाँ है। कुल परीक्षार्थी कितने हैं? / Ansh is 3rd from top and 22nd from bottom. Find the total candidates.  
+A. 23  B. 24  C. 25  D. 26
+
+**Q18.** एक पंक्ति में A और B के बीच 5 व्यक्ति हैं। यदि A बाएँ से 7वाँ और B, A के दाएँ है, तो B का स्थान क्या है? / There are 5 people between A and B. A is 7th from left and B is to A's right. Find B's position from left.  
+A. 11वाँ / 11th  B. 12वाँ / 12th  C. 13वाँ / 13th  D. 14वाँ / 14th
+
+**Q19.** 70 विद्यार्थियों में साक्षी नीचे से 30वीं है। ऊपर से उसका स्थान क्या है? / Sakshi is 30th from bottom among 70. Find her rank from top.  
+A. 40  B. 41  C. 42  D. 43
+
+**Q20.** दौड़ में रोहन से आगे 12 धावक और पीछे 8 धावक हैं। कुल धावक कितने हैं? / In a race, 12 runners are ahead of Rohan and 8 are behind him. Find the total.  
+A. 20  B. 21  C. 22  D. 23
+
+## 7.4 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | B (20) | 8+13−1=20। | Total=8+13−1=20. |
+| 2 | C (26) | 35−10+1=26। | Rank from bottom=35−10+1=26. |
+| 3 | B (15) | 7+9−1=15। | Total=7+9−1=15. |
+| 4 | C (31) | 42−12+1=31। | Rank from left=31. |
+| 5 | B (8) | 15−6−1=8। | There are 8 between them. |
+| 6 | C (40) | 60−21+1=40। | Rank from top=40. |
+| 7 | B (21) | 11+11−1=21। | Total=21. |
+| 8 | B (17) | 30−13=17। | Students below=17. |
+| 9 | B (6) | 12−5−1=6। | Six people are between them. |
+| 10 | B (30) | 48−19+1=30। | Rank from bottom=30. |
+| 11 | B (30) | 17+14−1=30। | Total=30. |
+| 12 | C (21) | 25−5+1=21। | Rank from top=21. |
+| 13 | B (5) | 10−4−1=5। | Five people are between them. |
+| 14 | B (29) | 55−27+1=29। | Rank from bottom=29. |
+| 15 | B (23) | 8+16−1=23। | Total=23. |
+| 16 | B (17) | 36−20+1=17। | Rank from right=17. |
+| 17 | B (24) | 3+22−1=24। | Total=24. |
+| 18 | B (13वाँ / 13th) | A के बाद 5 व्यक्ति और फिर B: 7+5+1=13। | B is at position 7+5+1=13. |
+| 19 | B (41) | 70−30+1=41। | Rank from top=41. |
+| 20 | B (21) | 12+1+8=21। | Include Rohan: 12+1+8=21. |
+
+## 7.5 परीक्षा रणनीति / Exam strategy
+
+- दोनों सिरों से रैंक दी हो तो जोड़कर 1 घटाएँ। / If ranks are from both ends, add them and subtract 1.
+- कुल संख्या और एक ओर की रैंक हो तो कुल में से रैंक घटाकर 1 जोड़ें। / With total and one-side rank, subtract the rank from total and add 1.
+- “बीच में कितने” पूछा जाए तो बड़े स्थान में से छोटा स्थान घटाकर 1 घटाएँ। / For the number between two positions, subtract the smaller rank from the larger and then subtract 1.
+- दौड़ वाले प्रश्नों में बीच के व्यक्ति को भी कुल में गिनें। / In race questions, include the person whose position is being described.
+
+**अध्याय स्थिति / Chapter status:** क्रम और रैंकिंग का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। प्रकाशन से पहले स्वतंत्र समीक्षा आवश्यक है।
