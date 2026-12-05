@@ -5534,3 +5534,264 @@ D. He ran away long before he saw the police.
 - Preserve meaning when transforming a sentence. / वाक्य बदलते समय मूल अर्थ सुरक्षित रखें।
 
 **Editorial note / संपादकीय टिप्पणी:** This practice bank covers Chapters 11–15 only. Some grammar patterns can vary by context and register; the material requires expert review before publication. / यह अभ्यास-संग्रह केवल अध्याय 11–15 को कवर करता है। कुछ व्याकरणिक प्रयोग संदर्भ और शैली के अनुसार बदल सकते हैं; प्रकाशन से पहले विशेषज्ञ समीक्षा आवश्यक है।
+
+# Chapter 27 — Chapter-wise Foundation Practice Bank 4
+# अध्याय 27 — अध्यायवार आधारभूत अभ्यास प्रश्न-संग्रह 4
+
+**Coverage / विषय:** Chapters 16–20: Vocabulary and Word Formation, Idioms and Phrasal Verbs, Reading Comprehension, Cloze Test, Para Jumbles.  
+**कवरेज:** अध्याय 16–20: शब्दावली और शब्द-निर्माण, मुहावरे और Phrasal Verbs, Reading Comprehension, Cloze Test और Para Jumbles।
+
+**Instructions / निर्देश:** Attempt all questions before reading the key. One mark per question. / उत्तर-कुंजी देखने से पहले सभी प्रश्न हल करें। प्रत्येक प्रश्न एक अंक का है।
+
+## Set A — Vocabulary and Word Formation / शब्दावली और शब्द-निर्माण
+
+**Q1.** Choose the synonym of “abundant”. / समानार्थी चुनिए।
+A. scarce
+B. plentiful
+C. empty
+D. limited
+
+**Q2.** Choose the antonym of “hostile”. / विलोम चुनिए।
+A. unfriendly
+B. aggressive
+C. friendly
+D. harmful
+
+**Q3.** Choose the correct word: “The instructions were clear and ___.” / सही शब्द चुनिए।
+A. understand
+B. understandable
+C. understandingly
+D. understoodly
+
+**Q4.** Choose the correctly spelt word. / सही वर्तनी चुनिए।
+A. embarassment
+B. embarrassment
+C. embarrasment
+D. embarasment
+
+**Q5.** Choose the word closest in meaning to “relieve”. / निकटतम अर्थ चुनिए।
+A. ease
+B. increase
+C. hide
+D. prevent
+
+## Set B — Idioms and Phrasal Verbs / मुहावरे और Phrasal Verbs
+
+**Q6.** “At the eleventh hour” means: / मुहावरे का अर्थ चुनिए।
+A. very early
+B. at the last possible moment
+C. every eleven hours
+D. in the morning
+
+**Q7.** Choose the meaning of “give up”. / अर्थ चुनिए।
+A. continue
+B. surrender or stop trying
+C. distribute
+D. discover
+
+**Q8.** Choose the correct phrasal verb: “The teacher asked us to ___ the meaning in a dictionary.” / सही phrasal verb चुनिए।
+A. look up
+B. look after
+C. look down
+D. look into
+
+**Q9.** “A piece of cake” means: / मुहावरे का अर्थ चुनिए।
+A. a difficult task
+B. a simple task
+C. an expensive meal
+D. an unfinished plan
+
+**Q10.** Choose the correct phrasal verb: “Please ___ the lights before leaving.” / सही phrasal verb चुनिए।
+A. turn off
+B. turn into
+C. turn up with
+D. turn over to
+
+## Set C — Reading Comprehension / गद्यांश
+
+Read the passage and answer Q11–Q15. / गद्यांश पढ़कर Q11–Q15 के उत्तर दें।
+
+**Passage / गद्यांश**
+
+A community garden can bring neighbours together while making unused land productive. Residents may grow vegetables, herbs, and flowers in shared plots. The work requires planning: participants need to decide what to plant, arrange watering, and share responsibilities. A successful garden is not measured only by the amount of food it produces. It can also provide opportunities to learn, exchange ideas, and build trust among people who might otherwise rarely meet. Clear agreements help prevent disagreements about tools, space, and maintenance.
+
+**हिंदी भावार्थ:** सामुदायिक बगीचा पड़ोसियों को एक साथ ला सकता है और अनुपयोगी जमीन को उपयोगी बना सकता है। निवासी साझा क्यारियों में सब्जियाँ, जड़ी-बूटियाँ और फूल उगा सकते हैं। इसके लिए योजना बनानी पड़ती है: क्या उगाना है, पानी की व्यवस्था कैसे होगी और जिम्मेदारियाँ कैसे बाँटी जाएँगी। सफल बगीचे को केवल पैदा हुए भोजन की मात्रा से नहीं आँका जाता। यह सीखने, विचार साझा करने और ऐसे लोगों के बीच विश्वास बनाने का अवसर भी देता है जो अन्यथा शायद ही मिलते हों। औजारों, जगह और देखभाल को लेकर असहमति रोकने में स्पष्ट समझौते मदद करते हैं।
+
+**Q11.** What is one purpose of a community garden? / सामुदायिक बगीचे का एक उद्देश्य क्या है?
+A. To keep neighbours apart
+B. To make unused land productive
+C. To prevent people from learning
+D. To replace every public park
+
+**Q12.** Which activity is mentioned in the passage? / गद्यांश में किस गतिविधि का उल्लेख है?
+A. Sharing responsibilities
+B. Building a shopping centre
+C. Selling vehicles
+D. Organising a sports league
+
+**Q13.** According to the passage, success is measured: / गद्यांश के अनुसार सफलता किससे मापी जाती है?
+A. Only by the amount of food
+B. Only by the size of the land
+C. By food as well as learning and community benefits
+D. By the number of tools owned
+
+**Q14.** The word “productive” is closest in meaning to: / “Productive” का निकटतम अर्थ है:
+A. useful
+B. damaged
+C. empty
+D. hidden
+
+**Q15.** Why are clear agreements useful? / स्पष्ट समझौते क्यों उपयोगी हैं?
+A. They remove the need for watering.
+B. They prevent disagreements about shared resources.
+C. They ensure that only one person works.
+D. They stop plants from growing.
+
+## Set D — Cloze Test / रिक्त स्थान पूर्ति
+
+Read the paragraph and choose the best option for each blank Q16–Q20. / अनुच्छेद पढ़कर Q16–Q20 के प्रत्येक रिक्त स्थान के लिए सही विकल्प चुनिए।
+
+**Passage / गद्यांश**
+
+Good communication depends (16) ___ careful listening. A listener should give the speaker enough time to explain an idea and should avoid making (17) ___ conclusions too quickly. If something is unclear, asking a polite question can (18) ___ confusion. In a group discussion, people should respond to the point rather than attack the (19) ___. Such habits help create a respectful environment in which ideas can be (20) ___ freely.
+
+**हिंदी भावार्थ:** अच्छा संवाद ध्यानपूर्वक सुनने पर निर्भर करता है। सुनने वाले को वक्ता को अपनी बात समझाने के लिए पर्याप्त समय देना चाहिए और जल्दबाजी में निष्कर्ष निकालने से बचना चाहिए। यदि कोई बात स्पष्ट न हो, तो विनम्र प्रश्न पूछने से भ्रम कम हो सकता है। समूह चर्चा में लोगों को व्यक्ति पर हमला करने के बजाय उसकी बात का उत्तर देना चाहिए। ऐसी आदतें सम्मानपूर्ण वातावरण बनाती हैं जहाँ विचार स्वतंत्र रूप से साझा किए जा सकते हैं।
+
+**Q16.** 
+A. at
+B. on
+C. in
+D. by
+
+**Q17.**
+A. hasty
+B. haste
+C. hastily
+D. hasten
+
+**Q18.**
+A. reduce
+B. reduces
+C. reducing
+D. reduced
+
+**Q19.**
+A. person
+B. personal
+C. personally
+D. personality's
+
+**Q20.**
+A. exchange
+B. exchanged
+C. exchanging
+D. exchanges
+
+## Set E — Para Jumbles / वाक्य क्रम
+
+**Q21.** Arrange the sentences in a logical order. / वाक्यों को तार्किक क्रम में रखें।
+
+A. Finally, she compared the prices and selected the most suitable option.
+B. First, Pooja listed the features she needed in a laptop.
+C. She read reviews of models that matched her requirements.
+D. After that, she checked the specifications of those models.
+
+Options / विकल्प:
+1. B – D – C – A
+2. A – B – C – D
+3. C – B – A – D
+4. D – A – B – C
+
+**Q22.** Arrange the sentences in a logical order. / सही क्रम चुनिए।
+
+A. As a result, the residents had a more reliable water supply.
+B. The residents reported frequent interruptions in water supply.
+C. The local team inspected the pipes and found a leak.
+D. Workers repaired the damaged section.
+
+Options / विकल्प:
+1. C – B – D – A
+2. B – C – D – A
+3. A – D – C – B
+4. D – A – B – C
+
+**Q23.** Choose the best opening sentence for a paragraph about preparing for an examination. / परीक्षा की तैयारी पर अनुच्छेद का सबसे अच्छा शुरुआती वाक्य चुनिए।
+A. Finally, I checked my answers.
+B. A realistic study plan can make examination preparation more organised.
+C. After that, I went to the examination hall.
+D. Therefore, the result was announced.
+
+**Q24.** Choose the sentence that best concludes a paragraph about saving electricity. / बिजली बचाने पर अनुच्छेद का सबसे अच्छा निष्कर्ष चुनिए।
+A. The switch is usually near the door.
+B. Electricity was discovered many years ago.
+C. Small daily actions, when practised by many people, can reduce unnecessary energy use.
+D. Some rooms have two windows.
+
+**Q25.** Arrange the sentences in the correct order. / सही क्रम चुनिए।
+
+A. She then practised the difficult words aloud.
+B. Meena wanted to improve her pronunciation.
+C. She recorded herself reading a short paragraph.
+D. After listening to the recording, she noted the words that needed more practice.
+
+Options / विकल्प:
+1. B – C – D – A
+2. A – B – C – D
+3. C – A – B – D
+4. D – B – A – C
+
+## Answer key / उत्तर-कुंजी
+
+| Question / प्रश्न | Answer / उत्तर | Question / प्रश्न | Answer / उत्तर |
+|---|---|---|---|
+| 1 | B | 14 | A |
+| 2 | C | 15 | B |
+| 3 | B | 16 | B |
+| 4 | B | 17 | A |
+| 5 | A | 18 | A |
+| 6 | B | 19 | A |
+| 7 | B | 20 | A |
+| 8 | A | 21 | 1 |
+| 9 | B | 22 | 2 |
+| 10 | A | 23 | B |
+| 11 | B | 24 | C |
+| 12 | A | 25 | 1 |
+| 13 | C |  |  |
+
+## Explanations / व्याख्याएँ
+
+- **Q1 — B:** “Abundant” means available in large quantities; “plentiful” is its synonym. / “Abundant” का अर्थ प्रचुर मात्रा में है; “Plentiful” इसका समानार्थी है।
+- **Q2 — C:** “Hostile” means unfriendly; “friendly” is its opposite. / “Hostile” का अर्थ शत्रुतापूर्ण है; “Friendly” इसका विलोम है।
+- **Q3 — B:** “Understandable” is the adjective describing the instructions. / “Understandable” विशेषण है जो instructions की विशेषता बताता है।
+- **Q4 — B:** The correct spelling is “embarrassment”. / सही वर्तनी “embarrassment” है।
+- **Q5 — A:** “Relieve” means make a problem, pain, or pressure less severe; “ease” is closest. / “Relieve” का अर्थ परेशानी या दर्द कम करना है; “Ease” निकटतम अर्थ है।
+- **Q6 — B:** The idiom refers to doing something at the last possible moment. / इसका अर्थ अंतिम संभव समय पर काम करना है।
+- **Q7 — B:** “Give up” means stop trying or surrender. / “Give up” का अर्थ प्रयास छोड़ना या हार मानना है।
+- **Q8 — A:** “Look up” means search for information in a reference source. / “Look up” का अर्थ संदर्भ स्रोत में जानकारी खोजना है।
+- **Q9 — B:** “A piece of cake” describes something very easy. / इसका अर्थ बहुत आसान काम है।
+- **Q10 — A:** “Turn off” means switch off a device or light. / “Turn off” का अर्थ बंद करना है।
+- **Q11 — B:** The passage says a community garden makes unused land productive. / गद्यांश बताता है कि सामुदायिक बगीचा अनुपयोगी जमीन को उपयोगी बनाता है।
+- **Q12 — A:** Sharing responsibilities is directly mentioned. / जिम्मेदारियाँ बाँटने का स्पष्ट उल्लेख है।
+- **Q13 — C:** The passage includes both food production and wider community benefits. / इसमें भोजन के साथ सीखने और सामाजिक लाभ भी शामिल हैं।
+- **Q14 — A:** “Productive” means useful or capable of producing a result. / “Productive” का अर्थ उपयोगी या परिणाम देने वाला है।
+- **Q15 — B:** Clear agreements help prevent disputes about shared tools, space, and maintenance. / स्पष्ट समझौते साझा औजारों, जगह और देखभाल पर विवाद रोकते हैं।
+- **Q16 — B:** The fixed expression is “depend on”. / निश्चित प्रयोग “depend on” है।
+- **Q17 — A:** “Hasty” is an adjective modifying “conclusions”. / “Hasty” विशेषण है जो “conclusions” का वर्णन करता है।
+- **Q18 — A:** After modal “can”, use the base verb “reduce”. / Modal “can” के बाद base verb “reduce” आता है।
+- **Q19 — A:** The phrase is “attack the person”, contrasting with responding to the point. / यहाँ “व्यक्ति पर हमला करना” के अर्थ में noun “person” आएगा।
+- **Q20 — A:** After “can be”, the passive form uses the past participle “exchanged”. Wait: the sentence is “ideas can be ___ freely”; the correct passive form is “exchanged”. / “Can be” के बाद passive में V3 “exchanged” आएगा।
+- **Q21 — 1:** List requirements, check specifications, read reviews, then compare prices and select. / पहले जरूरतें लिखें, फिर specifications जाँचें, reviews पढ़ें और अंत में कीमत तुलना कर चुनें।
+- **Q22 — 2:** The complaint leads to inspection, repair, and the improved result. / शिकायत के बाद जाँच, मरम्मत और बेहतर परिणाम आता है।
+- **Q23 — B:** It introduces the topic and can logically be followed by details about planning. / यह विषय का परिचय देता है और इसके बाद योजना के विवरण आ सकते हैं।
+- **Q24 — C:** It summarises the benefit of repeated small actions and works as a conclusion. / यह छोटे प्रयासों के सामूहिक लाभ का सार देता है, इसलिए निष्कर्ष है।
+- **Q25 — 1:** The goal comes first, then recording, listening for problems, and practising the difficult words. / पहले लक्ष्य, फिर रिकॉर्डिंग, गलतियों को सुनना और कठिन शब्दों का अभ्यास होता है।
+
+## Review checklist / पुनरावृत्ति सूची
+
+- Learn vocabulary through context and word families. / शब्दावली को संदर्भ और word families से सीखें।
+- Memorise idioms with example sentences, not isolated translations. / मुहावरों को केवल अनुवाद से नहीं, उदाहरण वाक्यों से याद करें।
+- Read the passage before selecting an inference or main-idea answer. / मुख्य विचार या निष्कर्ष चुनने से पहले पूरा गद्यांश पढ़ें।
+- In cloze tests, check grammar, collocation, and overall meaning. / Cloze test में व्याकरण, शब्द-युग्म और पूरे अर्थ को जाँचें।
+- Use reference words, connectors, and sequence to solve para jumbles. / Para jumbles में संदर्भ शब्द, connectors और क्रम देखें।
+
+**Editorial note / संपादकीय टिप्पणी:** This bank covers Chapters 16–20. Chapter 21's timed practice tests are separate. A correction to Q20 is important: the correct option is B (“exchanged”), because “ideas can be exchanged” is the passive construction. / यह प्रश्न-संग्रह अध्याय 16–20 को कवर करता है। अध्याय 21 के समयबद्ध टेस्ट अलग हैं। Q20 का सही विकल्प B (“exchanged”) है, क्योंकि “ideas can be exchanged” passive रचना है।
