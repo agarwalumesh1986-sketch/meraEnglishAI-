@@ -1,0 +1,610 @@
+{
+  "subject": "English Language",
+  "group": "Reading Comprehension and Cloze Test",
+  "groupNumber": 4,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "EN-RC-001",
+      "question": "Read: 'Rina planted trees near her school. Within a year, the area became cooler and birds returned.' What is the main result of planting trees?",
+      "options": [
+        "The school closed",
+        "The area became cooler and birds returned",
+        "The road became wider",
+        "The birds disappeared"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "पेड़ लगाने का सीधा परिणाम क्षेत्र का ठंडा होना और पक्षियों का लौटना बताया गया है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-002",
+      "question": "Read: 'The train was delayed because heavy rain had damaged the track.' Why was the train delayed?",
+      "options": [
+        "A staff meeting",
+        "Heavy rain damaged the track",
+        "A festival",
+        "A signal test"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "वाक्य में देरी का कारण भारी बारिश से पटरी को नुकसान होना बताया गया है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-003",
+      "question": "Read: 'Although the shop was small, it offered a wide range of books.' What does although show?",
+      "options": [
+        "Addition",
+        "Contrast",
+        "Cause",
+        "Time"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "explanationHi": "Although विरोध या contrast दिखाता है: दुकान छोटी थी, फिर भी किताबें बहुत थीं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-004",
+      "question": "Read: 'Meera saves a little money every month so that she can buy a laptop.' Why does Meera save money?",
+      "options": [
+        "To buy a laptop",
+        "To pay a fine",
+        "To travel by train",
+        "To open a shop"
+      ],
+      "answerIndex": 0,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "So that उद्देश्य बताता है; मीरा लैपटॉप खरीदने के लिए बचत करती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-005",
+      "question": "Read: 'The museum is closed on Mondays; visitors can enter from Tuesday to Sunday.' When can visitors enter?",
+      "options": [
+        "Only Monday",
+        "Tuesday to Sunday",
+        "Every day",
+        "Only Sunday"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "सूचना के अनुसार संग्रहालय मंगलवार से रविवार तक खुला रहता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-006",
+      "question": "Read: 'Despite repeated warnings, the driver continued to use his phone.' What can be inferred?",
+      "options": [
+        "He followed the warnings",
+        "He ignored the warnings",
+        "He stopped driving",
+        "He lost his phone"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "explanationHi": "Despite repeated warnings के बाद भी फोन चलाना बताता है कि उसने चेतावनी अनदेखी की।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-007",
+      "question": "Read: 'The village pond was cleaned by volunteers, and fish began to return.' Who cleaned the pond?",
+      "options": [
+        "Local volunteers",
+        "Tourists",
+        "School children only",
+        "The police"
+      ],
+      "answerIndex": 0,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "वाक्य में volunteers को pond साफ करने वाला बताया गया है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-008",
+      "question": "Read: 'A balanced diet includes fruits, vegetables, grains and proteins.' Which item is NOT mentioned?",
+      "options": [
+        "Fruits",
+        "Vegetables",
+        "Proteins",
+        "Soft drinks"
+      ],
+      "answerIndex": 3,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "दिए गए वाक्य में soft drinks का उल्लेख नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-009",
+      "question": "Read: 'Arun checked the map before leaving because he did not know the route.' Why did Arun check the map?",
+      "options": [
+        "He knew the route well",
+        "He did not know the route",
+        "He wanted to buy a map",
+        "The map was new"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "Because कारण बताता है: अरुण को रास्ता पता नहीं था।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-010",
+      "question": "Read: 'The new library is accessible to people using wheelchairs.' What does accessible mean here?",
+      "options": [
+        "Difficult to enter",
+        "Easy to reach or use",
+        "Very expensive",
+        "Open only at night"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "explanationHi": "Accessible का अर्थ यहाँ ऐसी सुविधा है जहाँ व्हीलचेयर उपयोग करने वाले भी पहुँच सकें।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-011",
+      "question": "Read: 'The committee postponed the meeting until the documents were ready.' What happened to the meeting?",
+      "options": [
+        "It was cancelled forever",
+        "It was delayed",
+        "It started early",
+        "It moved online"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "Postponed का अर्थ किसी काम को बाद के समय के लिए टालना है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-012",
+      "question": "Read: 'Nisha prefers cycling to driving because it is healthier and produces no exhaust fumes.' Why does Nisha prefer cycling?",
+      "options": [
+        "It is healthier and cleaner",
+        "It is always faster",
+        "It costs more",
+        "It needs fuel"
+      ],
+      "answerIndex": 0,
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "explanationHi": "Passage में cycling के दो कारण स्वास्थ्य और धुएँ का न होना बताए गए हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-013",
+      "question": "Read: 'The report was concise but covered all the important points.' What does concise mean?",
+      "options": [
+        "Very confusing",
+        "Brief and clear",
+        "Extremely long",
+        "Unrelated"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "explanationHi": "Concise का अर्थ कम शब्दों में स्पष्ट और जरूरी बात कहना है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-014",
+      "question": "Read: 'Farmers used drip irrigation to reduce water wastage.' What was the purpose of drip irrigation?",
+      "options": [
+        "To waste more water",
+        "To reduce water wastage",
+        "To stop farming",
+        "To increase rainfall"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "वाक्य में drip irrigation का उद्देश्य पानी की बर्बादी कम करना बताया गया है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-015",
+      "question": "Read: 'The speaker gave examples to make the difficult idea easier to understand.' Why were examples given?",
+      "options": [
+        "To confuse listeners",
+        "To explain the idea more clearly",
+        "To end the speech",
+        "To change the topic"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "उदाहरण कठिन विचार को समझने में मदद करने के लिए दिए गए।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-016",
+      "question": "Read: 'The medicine should be stored in a cool, dry place away from direct sunlight.' Which condition is recommended?",
+      "options": [
+        "In direct sunlight",
+        "In a cool, dry place",
+        "Near a heater",
+        "In a wet place"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "निर्देश में ठंडी और सूखी जगह तथा सीधी धूप से दूर रखने को कहा गया है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-017",
+      "question": "Read: 'Even after losing the first match, the team remained optimistic.' How did the team feel?",
+      "options": [
+        "Hopeful",
+        "Angry and inactive",
+        "Certain to quit",
+        "Uninterested"
+      ],
+      "answerIndex": 0,
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "explanationHi": "Optimistic का अर्थ आशावादी होता है; टीम ने उम्मीद बनाए रखी।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-018",
+      "question": "Read: 'The bus service is frequent during office hours but limited late at night.' When is the service more frequent?",
+      "options": [
+        "Late at night",
+        "During office hours",
+        "At midnight only",
+        "On holidays only"
+      ],
+      "answerIndex": 1,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "वाक्य स्पष्ट करता है कि office hours में बस सेवा अधिक बार उपलब्ध है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-019",
+      "question": "Read: 'Because the instructions were unclear, several applicants made mistakes.' What caused the mistakes?",
+      "options": [
+        "Unclear instructions",
+        "A power cut",
+        "A short deadline",
+        "A computer virus"
+      ],
+      "answerIndex": 0,
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "explanationHi": "Because के बाद दिया गया कारण unclear instructions है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-020",
+      "question": "Read: 'The exhibition displays objects that tell the story of the region's history.' What is the exhibition mainly about?",
+      "options": [
+        "Regional history",
+        "Modern sports",
+        "Cooking methods",
+        "Space travel"
+      ],
+      "answerIndex": 0,
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "explanationHi": "Objects के माध्यम से क्षेत्र के इतिहास की कहानी दिखाई जाती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-021",
+      "question": "Choose the best word: 'Please read the passage ___ before answering.'",
+      "options": [
+        "careful",
+        "carefully",
+        "carefulness",
+        "care"
+      ],
+      "answerIndex": 1,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Read क्रिया को modify करने के लिए adverb carefully चाहिए।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-022",
+      "question": "Choose the best word: 'The roads were flooded ___ it had rained all night.'",
+      "options": [
+        "because",
+        "although",
+        "unless",
+        "whereas"
+      ],
+      "answerIndex": 0,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Because कारण बताता है; रातभर बारिश होने से सड़कें भर गईं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-023",
+      "question": "Choose the best word: 'Neither the teacher nor the students ___ absent today.'",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "answerIndex": 1,
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "explanationHi": "Neither…nor में verb सामान्यतः निकट वाले subject students के अनुसार plural are होगा।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-024",
+      "question": "Choose the best word: 'If you work hard, you ___ improve your skills.'",
+      "options": [
+        "will",
+        "would have",
+        "had",
+        "are"
+      ],
+      "answerIndex": 0,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "First conditional में If + present simple के साथ मुख्य clause में will + base verb आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-025",
+      "question": "Choose the best word: 'She has lived in Agra ___ 2018.'",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "answerIndex": 1,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Since किसी निश्चित शुरुआती वर्ष/समय के साथ आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-026",
+      "question": "Choose the best word: 'The manager asked us ___ the form carefully.'",
+      "options": [
+        "fill",
+        "filled",
+        "to fill",
+        "filling"
+      ],
+      "answerIndex": 2,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Ask + object + to-infinitive: asked us to fill।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-027",
+      "question": "Choose the best word: 'No sooner had the bell rung ___ the students left.'",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "while"
+      ],
+      "answerIndex": 1,
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "explanationHi": "No sooner के साथ standard construction 'than' प्रयोग होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-028",
+      "question": "Choose the best word: 'The information ___ useful for all candidates.'",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answerIndex": 2,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Information uncountable singular noun है, इसलिए is सही है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-029",
+      "question": "Choose the best word: 'He is good ___ solving puzzles.'",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "answerIndex": 0,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Good at किसी कौशल में अच्छा होने के लिए प्रयोग होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-030",
+      "question": "Choose the best word: 'The match was cancelled ___ heavy rain.'",
+      "options": [
+        "due to",
+        "despite",
+        "unless",
+        "instead"
+      ],
+      "answerIndex": 0,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Due to का अर्थ 'के कारण' है और इसके बाद noun phrase heavy rain आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-031",
+      "question": "Choose the best word: 'By the time we arrived, the film ___.'",
+      "options": [
+        "starts",
+        "has started",
+        "had started",
+        "will start"
+      ],
+      "answerIndex": 2,
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "explanationHi": "Past में दूसरे काम से पहले फिल्म शुरू हो चुकी थी, इसलिए past perfect had started।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-032",
+      "question": "Choose the best word: 'Please switch ___ the lights before leaving.'",
+      "options": [
+        "of",
+        "off",
+        "out",
+        "away"
+      ],
+      "answerIndex": 1,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Switch off का अर्थ बिजली/उपकरण बंद करना है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-033",
+      "question": "Choose the best word: 'Each applicant must bring ___ identity card.'",
+      "options": [
+        "their",
+        "his or her",
+        "them",
+        "they"
+      ],
+      "answerIndex": 1,
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "explanationHi": "पारंपरिक औपचारिक परीक्षा व्याकरण में each applicant singular है; his or her identity card उपयुक्त है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-034",
+      "question": "Choose the best word: 'The project will succeed ___ everyone cooperates.'",
+      "options": [
+        "if",
+        "unless",
+        "though",
+        "since"
+      ],
+      "answerIndex": 0,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "If शर्त बताता है: सभी सहयोग करेंगे तो परियोजना सफल होगी।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-035",
+      "question": "Choose the best word: 'I look forward to ___ from you.'",
+      "options": [
+        "hear",
+        "heard",
+        "hearing",
+        "have heard"
+      ],
+      "answerIndex": 2,
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "explanationHi": "Look forward to में to preposition है, इसलिए इसके बाद gerund hearing आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-036",
+      "question": "Choose the best word: 'There is ___ milk left in the bottle, enough for one cup.'",
+      "options": [
+        "few",
+        "a few",
+        "a little",
+        "many"
+      ],
+      "answerIndex": 2,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "Milk uncountable noun है; थोड़ी मात्रा के लिए a little प्रयोग होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-037",
+      "question": "Choose the best word: 'The officer, along with two assistants, ___ present.'",
+      "options": [
+        "were",
+        "are",
+        "was",
+        "have"
+      ],
+      "answerIndex": 2,
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "explanationHi": "Along with मुख्य subject officer को नहीं बदलता; singular subject के साथ was आएगा।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-038",
+      "question": "Choose the best word: 'You must submit the application ___ Friday.'",
+      "options": [
+        "by",
+        "since",
+        "during",
+        "from"
+      ],
+      "answerIndex": 0,
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "explanationHi": "By Friday का अर्थ शुक्रवार तक/उससे पहले जमा करना है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-039",
+      "question": "Choose the best word: 'The child was tired; ___, he completed his homework.'",
+      "options": [
+        "therefore",
+        "however",
+        "because",
+        "so that"
+      ],
+      "answerIndex": 1,
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "explanationHi": "However विरोध दिखाता है: थका होने के बावजूद उसने काम पूरा किया।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-RC-040",
+      "question": "Choose the best word: 'Hardly had I reached the station ___ the train arrived.'",
+      "options": [
+        "than",
+        "when",
+        "then",
+        "while"
+      ],
+      "answerIndex": 1,
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "explanationHi": "Hardly के साथ सामान्य संरचना 'when' होती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
