@@ -52,6 +52,7 @@ button:disabled{opacity:.5}
 import * as did from "https://esm.sh/@d-id/client-sdk@3.0.9";
 const $=id=>document.getElementById(id);
 let manager=null,recognition=null,active=false,busy=false,videoStream=null;
+const conversationHistory=[];
 function status(s){$("status").textContent="● "+s}
 function caption(s){if(s)$("caption").textContent=s}
 function err(s){$("error").textContent=s||""}
@@ -110,12 +111,36 @@ async function start(){
    status("CONNECTED · WAITING FOR VIDEO");
    caption("Connected to Mia. Waiting for the live talking video…");
   }
- }catch(e){err(e.message||"Could not connect to Coach Mia.");status("NOT CONNECTED");$("start").disabled=false;if(manager){try{await manager.disconnect()}catch(_){}manager=null;}}
+ }catch(e){
+  const message=e.message||"Could not connect to Coach Mia.";
+  if(manager){try{await manager.disconnect()}catch(_){}manager=null;}
+  // Keep the lesson usable when D-ID is unavailable: chat and speech still
+  // work through the protected backend, while the portrait remains visible.
+  const local=getAppConfig();
+  if(local.backendUrl&&local.appCode){active=true;controls(true);status("CHAT READY · AVATAR OFFLINE");caption("Hi! I’m Mia. Live video is unavailable right now, but we can still practise by text or microphone.");err("Live video: "+message+" You can continue chatting with Coach Mia.");}
+  else{status("NOT CONNECTED");$("start").disabled=false;err(message+" पहले Settings में Backend URL और App Access Code सेव करें।");}
+ }
 }
 async function sendMessage(text){
  const message=(text||$("message").value).trim();if(!message||!manager||busy)return;
  $("message").value="";addBubble(message,"user");setBusy(true);status("MIA IS THINKING");caption("I’m listening…");
- try{await manager.chat(message);status("MIA IS SPEAKING");}
+ try{
+  if(manager){
+   await manager.chat(message);
+   status("MIA IS SPEAKING");
+  }else{
+   const local=getAppConfig();const base=(local.backendUrl||"").replace(/\\/+$/, "");
+   const response=await fetch(base+"/api/coach/chat",{
+    method:"POST",headers:{"Content-Type":"application/json","x-app-code":local.appCode},
+    body:JSON.stringify({message,history:conversationHistory.slice(-12)})
+   });
+   const data=await response.json();
+   if(!response.ok)throw new Error(data.error||"AI chat service is unavailable.");
+   if(!data.reply)throw new Error("Coach Mia returned an empty reply.");
+   addBubble(data.reply,"coach");caption(data.reply);status("CHAT READY · MIA REPLIED");
+   conversationHistory.push({role:"user",content:message},{role:"assistant",content:data.reply});
+  }
+ }
  catch(e){err(e.message||"Mia could not reply. Please try again.");status("CONNECTION ISSUE");}
  finally{setBusy(false);}
 }
