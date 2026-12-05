@@ -1263,7 +1263,8 @@ public class MainActivity extends Activity {
                     "exam/english_language_grammar_40.json",
                     "exam/english_language_vocabulary_40.json",
                     "exam/english_language_sentence_usage_40.json",
-                    "exam/english_language_reading_cloze_40.json"
+                    "exam/english_language_reading_cloze_40.json",
+                    "exam/english_language_error_improvement_40.json"
                 };
                 for (String bankFile : bankFiles) {
                     try (InputStream input = getAssets().open(bankFile)) {
