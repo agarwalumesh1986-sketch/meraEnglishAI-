@@ -35,7 +35,7 @@ Four progressive CEFR-inspired learning stages. These are learning levels, not a
 
 ## 2. Competitive-exam preparation
 
-Initial general-preparation track: 4 subjects × 100 reviewed questions = 400 questions.
+Initial general-preparation track: 4 subjects × at least 200 reviewed questions = at least 800 questions. The minimum is 200 questions for EACH subject, not 200 shared across the whole exam section.
 
 | Subject | Five chapter groups |
 |---|---|
@@ -44,7 +44,7 @@ Initial general-preparation track: 4 subjects × 100 reviewed questions = 400 qu
 | Quantitative Aptitude | Number system; percentage and ratio; average and profit/loss; time, work and speed; data interpretation |
 | General Awareness | Indian history; geography; Constitution and polity; general science; static general knowledge |
 
-Each subject begins with 20 questions per chapter group. Every question requires:
+Each subject has five chapter groups with at least 40 questions per group (5 × 40 = 200 minimum per subject). Every question requires:
 - One unambiguous stem and exactly one correct answer.
 - Three or four plausible options.
 - Correct-answer index validated against the options.
@@ -52,9 +52,29 @@ Each subject begins with 20 questions per chapter group. Every question requires
 - Topic tag and difficulty label (easy, medium, hard).
 - A review flag for questions that may become outdated.
 
-The 400-question set is a foundation, not a promise of complete preparation for every SSC, Banking, Railway, Police, UPSC or state examination. Each target exam needs its own syllabus mapping, weightage, and updated current-affairs material.
+The 800-question minimum set is a foundation, not a promise of complete preparation for every SSC, Banking, Railway, Police, UPSC or state examination. Each target exam needs its own syllabus mapping, weightage, and updated current-affairs material.
 
-## 3. Student experience and progress
+## 3. Separate subject-wise PDF study material
+
+Every competitive-exam subject must have its own separate, professionally formatted PDF study book in addition to its in-app MCQ bank. The PDF is not a replacement for the 200-question bank, and the MCQ bank is not a replacement for the study book.
+
+Minimum deliverables for each subject:
+- One separate subject PDF with a clear cover, contents, chapter-wise notes, definitions and rules.
+- Step-by-step solved examples; formulas and shortcut methods where relevant.
+- Tables, diagrams or worked examples where they improve understanding.
+- Chapter-wise practice exercises and a final revision sheet.
+- Consistent Hindi explanations, correct English terminology, readable page layout and page numbers.
+- Source/review date for material that can change; current affairs must be date-stamped and refreshed.
+
+The four initial subject PDFs are:
+1. English Language — grammar, vocabulary, sentence correction, comprehension and usage.
+2. Reasoning — series, analogy, classification, coding-decoding, directions, relations and puzzles.
+3. Quantitative Aptitude — number system, arithmetic, percentage, ratio, average, profit/loss, time/work/speed and data interpretation.
+4. General Awareness — history, geography, polity, Constitution, general science and static GK; current affairs should be a separately dated update.
+
+The PDFs should be downloadable from the Digital Library. The app should also make clear whether a PDF is available offline after download. Do not show a download button until the actual PDF asset and download/open flow have been integrated and tested.
+
+## 4. Student experience and progress
 
 The learning flow should provide:
 - A course home screen with enrolled path, next lesson, and completion percentage.
@@ -65,7 +85,7 @@ The learning flow should provide:
 - Revision reminders and a simple weekly study plan.
 - Progress saved locally first; account/cloud sync can be added after privacy and backend design are ready.
 
-## 4. Quality and release gates
+## 5. Quality and release gates
 
 Before calling a course ready for paid learners:
 1. Validate every answer key and explanation.
@@ -77,14 +97,14 @@ Before calling a course ready for paid learners:
 7. Test offline lessons independently from internet-required AI features.
 8. Clearly disclose which AI, avatar, and cloud features require internet and may incur operating costs.
 
-## 5. Subscription principle
+## 6. Subscription principle
 
 Do not charge learners merely for unlocking a large question count. A paid plan should only be introduced after the app reliably delivers structured lessons, explanations, progress tracking, revision, and useful speaking feedback. Keep a meaningful free sample so learners can judge the teaching quality before paying.
 
-## 6. Implementation sequence
+## 7. Implementation sequence
 
 1. Build the course and chapter navigation without breaking the current speaking practice.
 2. Add structured lesson content and learner progress tracking.
-3. Expand exam question banks chapter by chapter and add answer validation.
+3. Create at least 200 reviewed MCQs per subject (at least 40 per chapter group), validate answer keys, and prepare a separate PDF study book for each subject.
 4. Improve mock-test review and weak-topic recommendations.
 5. Complete real-device testing and only then prepare subscription and Play Store release.
