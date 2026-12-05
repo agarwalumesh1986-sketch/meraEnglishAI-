@@ -368,9 +368,12 @@ public class MainActivity extends Activity {
         TextView button = label(text, 15, foreground, true);
         button.setGravity(Gravity.CENTER);
         button.setPadding(dp(16), dp(14), dp(16), dp(14));
-        button.setBackground(rounded(background, 16));
+        button.setBackground(new android.graphics.drawable.RippleDrawable(
+                android.content.res.ColorStateList.valueOf(Color.argb(55, 40, 40, 80)),
+                rounded(background, 16), null));
         button.setClickable(true);
         button.setFocusable(true);
+        button.setMinimumHeight(dp(48));
         return button;
     }
 
@@ -634,6 +637,75 @@ public class MainActivity extends Activity {
         return box;
     }
 
+    private void showLearningPath(int pathIndex) {
+        final String[] levels = {"A1 · BEGINNER", "A2 · ELEMENTARY",
+                "B1 · INTERMEDIATE", "B2 · UPPER INTERMEDIATE"};
+        final String[] titles = {"Greetings & introductions", "Daily conversations",
+                "Speak at work", "Confident conversations"};
+        final String[] hindiTitles = {"बुनियादी अभिवादन और अपना परिचय",
+                "रोज़मर्रा की बातचीत और सामान्य स्थितियाँ",
+                "ऑफिस, मीटिंग और काम से जुड़ी अंग्रेज़ी",
+                "लंबी बातचीत और आत्मविश्वास से अपनी बात रखना"};
+        final String[] goals = {
+                "इस स्तर में नमस्ते कहना, अपना नाम बताना, हाल-चाल पूछना और छोटे जवाब देना सीखें।",
+                "दुकान, यात्रा, परिवार और रोज़मर्रा की स्थितियों में सवाल पूछना और जवाब देना सीखें।",
+                "ऑफिस में अपना काम बताना, ईमेल, मीटिंग और रिपोर्ट पर बात करना सीखें।",
+                "अपनी राय देना, सुझाव रखना, कारण समझाना और बातचीत को सहजता से आगे बढ़ाना सीखें।"
+        };
+        final int[] starts = {0, 24, 44, 64};
+        final int[] counts = {24, 20, 20, 20};
+        final int startIndex = starts[pathIndex];
+        final int endIndex = Math.min(english.length, startIndex + counts[pathIndex]);
+        makeScreen(titles[pathIndex], levels[pathIndex] + " · " + hindiTitles[pathIndex], 2);
+
+        LinearLayout overview = vertical();
+        overview.addView(label("इस पाठ में क्या सीखेंगे?", 18, DARK, true));
+        space(overview, 7);
+        overview.addView(label(goals[pathIndex], 14, MUTED, false));
+        space(overview, 8);
+        overview.addView(label("कुल " + (endIndex - startIndex) + " guided speaking prompts", 13, PURPLE, true));
+        addCard(overview);
+
+        LinearLayout steps = vertical();
+        steps.addView(label("कैसे अभ्यास करें", 17, DARK, true));
+        space(steps, 6);
+        steps.addView(label("1. पहले English वाक्य पढ़ें।\n2. 🔊 सुनें बटन दबाकर Mia की आवाज़ सुनें।\n3. हिंदी अर्थ समझें।\n4. बोलने का अभ्यास दबाकर माइक से वाक्य बोलें।\n5. परिणाम देखकर फिर कोशिश करें।",
+                14, MUTED, false));
+        addCard(steps);
+
+        for (int i = startIndex; i < endIndex; i++) {
+            final int promptIndex = i;
+            LinearLayout prompt = vertical();
+            prompt.addView(label("LESSON " + (i - startIndex + 1) + " / " + (endIndex - startIndex),
+                    10, PURPLE, true));
+            space(prompt, 5);
+            prompt.addView(label(english[i], 17, DARK, true));
+            space(prompt, 5);
+            if (i < hindi.length) prompt.addView(label(hindi[i], 14, MUTED, false));
+            space(prompt, 9);
+            TextView listen = actionButton("🔊 वाक्य सुनें", PALE, PURPLE);
+            prompt.addView(listen);
+            listen.setOnClickListener(v -> {
+                sentenceIndex = promptIndex;
+                speakCurrentSentence();
+            });
+            space(prompt, 7);
+            TextView practice = actionButton("🎙 इस वाक्य का अभ्यास करें", DARK, Color.WHITE);
+            prompt.addView(practice);
+            practice.setOnClickListener(v -> {
+                sentenceIndex = promptIndex;
+                heard = "";
+                lastScore = -1;
+                showPractice();
+            });
+            addCard(prompt);
+        }
+
+        TextView back = actionButton("← सभी Learning Paths पर वापस जाएँ", PURPLE, Color.WHITE);
+        back.setOnClickListener(v -> showLessons());
+        addCard(back);
+    }
+
     private void showPractice() {
         makeScreen("Speaking practice", "Listen first, then speak aloud.", 1);
 
@@ -893,12 +965,8 @@ public class MainActivity extends Activity {
             LinearLayout.LayoutParams p = params(-1, -2);
             p.topMargin = dp(13);
             card.addView(start, p);
-            start.setOnClickListener(v -> {
-                sentenceIndex = Integer.parseInt(lesson[5]);
-                heard = "";
-                lastScore = -1;
-                showPractice();
-            });
+            final int pathIndex = Integer.parseInt(lesson[5]) / 20;
+            start.setOnClickListener(v -> showLearningPath(pathIndex));
             addCard(card);
         }
 
