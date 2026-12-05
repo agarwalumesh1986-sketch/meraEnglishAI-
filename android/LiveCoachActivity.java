@@ -5,6 +5,8 @@ import android.app.Activity;
 import android.content.pm.PackageManager;
 import android.content.Intent;
 import android.speech.RecognizerIntent;
+import android.speech.tts.TextToSpeech;
+import java.util.Locale;
 import java.util.ArrayList;
 import java.util.Locale;
 import android.graphics.Color;
@@ -31,11 +33,24 @@ public class LiveCoachActivity extends Activity {
     private static final int MIC_PERMISSION = 401;
     private static final int SPEECH_REQUEST = 402;
     private PermissionRequest pendingAudioRequest;
+    private TextToSpeech coachTts;
+    private boolean coachTtsReady = false;
+    private String pendingCoachSpeech = "";
 
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         backendUrl = getSharedPreferences("mera_ai", MODE_PRIVATE).getString("backend_url", "https://mera-english-ai-coach-api.onrender.com");
         appCode = getSharedPreferences("mera_ai", MODE_PRIVATE).getString("app_access_code", "");
+        coachTts = new TextToSpeech(this, status -> {
+            if (status == TextToSpeech.SUCCESS && coachTts != null) {
+                int language = coachTts.setLanguage(new Locale("en", "IN"));
+                if (language == TextToSpeech.LANG_MISSING_DATA || language == TextToSpeech.LANG_NOT_SUPPORTED)
+                    coachTts.setLanguage(Locale.US);
+                coachTts.setSpeechRate(0.90f);
+                coachTtsReady = true;
+                if (!pendingCoachSpeech.isEmpty()) speakCoachText(pendingCoachSpeech);
+            }
+        });
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
@@ -147,6 +162,21 @@ public class LiveCoachActivity extends Activity {
                 return config.toString();
             } catch (Exception e) { return "{}"; }
         }
+        @JavascriptInterface public void speakText(String text) {
+            if (text == null) return;
+            String clean = text.trim();
+            if (clean.isEmpty()) return;
+            runOnUiThread(() -> {
+                if (coachTtsReady && coachTts != null) {
+                    coachTts.speak(clean, TextToSpeech.QUEUE_FLUSH, null, "coach-mia-reply");
+                } else {
+                    pendingCoachSpeech = clean;
+                }
+            });
+        }
+        @JavascriptInterface public void stopSpeaking() {
+            runOnUiThread(() -> { if (coachTts != null) coachTts.stop(); pendingCoachSpeech = ""; });
+        }
         @JavascriptInterface public void requestMicPermission() {
             runOnUiThread(() -> {
                 if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED)
@@ -213,6 +243,7 @@ public class LiveCoachActivity extends Activity {
             pendingAudioRequest = null;
         }
         if (webView != null) { webView.loadUrl("about:blank"); webView.destroy(); }
+        if (coachTts != null) { coachTts.stop(); coachTts.shutdown(); coachTts = null; }
         super.onDestroy();
     }
 }
