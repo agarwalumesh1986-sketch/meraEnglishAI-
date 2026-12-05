@@ -200,6 +200,11 @@ public class LiveCoachActivity extends Activity {
         }
     }
 
+    private void speakCoachText(String text) {
+        if (coachTtsReady && coachTts != null && text != null && !text.trim().isEmpty())
+            coachTts.speak(text.trim(), TextToSpeech.QUEUE_FLUSH, null, "coach-mia-reply");
+    }
+
     private void sendSpeechError(String message) {
         if (webView != null) webView.post(() ->
             webView.evaluateJavascript("window.onNativeSpeechError && window.onNativeSpeechError(" + JSONObject.quote(message) + ")", null));
