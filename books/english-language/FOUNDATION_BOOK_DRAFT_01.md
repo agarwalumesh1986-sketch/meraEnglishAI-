@@ -4621,3 +4621,244 @@ D. accomadation
 | 0–12 | Rebuild the basics before attempting another timed test. / अगली समयबद्ध परीक्षा से पहले मूल बातें मजबूत करें। |
 
 **Editorial note / संपादकीय टिप्पणी:** This is an original foundation practice test. It is not an official SSC/IBPS paper. The questions and answer key still require independent subject-expert review before publication.
+
+# Chapter 23 — English Language Practice Test 3
+# अध्याय 23 — English Language अभ्यास परीक्षा 3
+
+## Test instructions / परीक्षा निर्देश
+- Time / समय: 25 minutes / 25 मिनट.
+- Questions / प्रश्न: 25. Marks / अंक: 25.
+- Select one best answer. / एक सबसे अच्छा उत्तर चुनिए।
+- This is an original foundation practice paper, not an official examination paper. / यह मौलिक आधारभूत अभ्यास-पत्र है, आधिकारिक परीक्षा-पत्र नहीं है।
+
+## Section A — Grammar / व्याकरण
+
+**Q1.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. One of my friend lives in Agra.
+B. One of my friends live in Agra.
+C. One of my friends lives in Agra.
+D. One of friend lives in Agra.
+
+**Q2.** Choose the correct article: “The Ganga is ___ sacred river.” / सही article चुनिए।
+A. a
+B. an
+C. the
+D. no article
+
+**Q3.** Choose the correct tense: “When I reached the station, the train ___.” / सही tense चुनिए।
+A. leaves
+B. had left
+C. has leave
+D. is leaving
+
+**Q4.** Choose the correct preposition: “She is good ___ mathematics.” / सही preposition चुनिए।
+A. in
+B. on
+C. at
+D. for
+
+**Q5.** Choose the correct passive form: “They are repairing the bridge.” / सही passive रूप चुनिए।
+A. The bridge repaired by them.
+B. The bridge is being repaired by them.
+C. The bridge has repaired by them.
+D. The bridge was being repair by them.
+
+**Q6.** Choose the correct reported speech: He said to me, “Please wait here.” / सही indirect speech चुनिए।
+A. He requested me to wait there.
+B. He said me please wait here.
+C. He told that I waited there.
+D. He requested that I waited here.
+
+**Q7.** Choose the correct question tag: “She rarely visits us, ___?” / सही question tag चुनिए।
+A. does she
+B. doesn't she
+C. did she
+D. isn't she
+
+**Q8.** Choose the correct conditional: “If she studies regularly, she ___ the examination.” / सही रूप चुनिए।
+A. passed
+B. would passed
+C. will pass
+D. had passed
+
+**Q9.** Choose the correct form: “The teacher made the students ___ the paragraph.” / सही verb form चुनिए।
+A. rewrite
+B. to rewrite
+C. rewriting
+D. rewrote
+
+**Q10.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. There is many reasons to practise.
+B. There are many reasons to practise.
+C. There are much reasons to practise.
+D. There be many reasons to practise.
+
+## Section B — Vocabulary / शब्द-भंडार
+
+**Q11.** Choose the synonym of “brief”. / समानार्थी चुनिए।
+A. short
+B. lengthy
+C. unclear
+D. costly
+
+**Q12.** Choose the antonym of “generous”. / विलोम चुनिए।
+A. kind
+B. charitable
+C. selfish
+D. helpful
+
+**Q13.** Choose the correct word: “The manager gave me useful ___.” / सही शब्द चुनिए।
+A. advise
+B. advice
+C. advised
+D. advising
+
+**Q14.** “A blessing in disguise” means: / मुहावरे का अर्थ चुनिए।
+A. something that seems bad at first but proves beneficial
+B. a clearly harmful event
+C. a secret celebration
+D. an unexpected expense
+
+**Q15.** Choose the meaning of “carry on”. / अर्थ चुनिए।
+A. stop
+B. continue
+C. remove
+D. postpone
+
+## Section C — Reading Comprehension / गद्यांश
+
+Read the passage and answer Q16–Q20. / गद्यांश पढ़कर Q16–Q20 के उत्तर दें।
+
+**Passage / गद्यांश**
+
+Public libraries continue to serve an important purpose even when digital information is widely available. They provide access to books, newspapers, reference material, and quiet study spaces. Many libraries also organise reading activities and help visitors learn how to find reliable information. A library is especially valuable to people who may not have a suitable place or sufficient resources for study at home. To remain useful, libraries need updated collections, accessible facilities, and support from their communities.
+
+**हिंदी भावार्थ:** डिजिटल जानकारी आसानी से उपलब्ध होने के बावजूद सार्वजनिक पुस्तकालय महत्वपूर्ण भूमिका निभाते हैं। वे किताबें, समाचार-पत्र, संदर्भ सामग्री और शांत अध्ययन-स्थल उपलब्ध कराते हैं। कई पुस्तकालय पढ़ने से जुड़ी गतिविधियाँ आयोजित करते हैं और लोगों को विश्वसनीय जानकारी ढूँढ़ना सिखाते हैं। पुस्तकालय उन लोगों के लिए विशेष रूप से उपयोगी है जिनके घर पर पढ़ाई के लिए उचित स्थान या पर्याप्त साधन नहीं हैं। उपयोगी बने रहने के लिए पुस्तकालयों में अद्यतन सामग्री, सुलभ सुविधाएँ और समुदाय का सहयोग आवश्यक है।
+
+**Q16.** What is the central idea of the passage? / गद्यांश का मुख्य विचार क्या है?
+A. Digital information has made libraries useless.
+B. Public libraries continue to support learning and access to information.
+C. Libraries should contain only newspapers.
+D. Libraries are meant only for children.
+
+**Q17.** Which facility is mentioned in the passage? / गद्यांश में किस सुविधा का उल्लेख है?
+A. Quiet study spaces
+B. Sports stadiums
+C. Medical clinics
+D. Private transport
+
+**Q18.** Why can a library be especially valuable to some people? / कुछ लोगों के लिए पुस्तकालय विशेष रूप से उपयोगी क्यों है?
+A. It guarantees a job.
+B. It replaces every school.
+C. It provides study space and resources they may lack at home.
+D. It removes the need to read.
+
+**Q19.** The word “reliable” is closest in meaning to: / “Reliable” का निकटतम अर्थ है:
+A. trustworthy
+B. doubtful
+C. temporary
+D. ordinary
+
+**Q20.** What do libraries need to remain useful? / उपयोगी बने रहने के लिए पुस्तकालयों को क्या चाहिए?
+A. Fewer books and closed facilities
+B. Updated collections and community support
+C. Only digital advertisements
+D. No visitors
+
+## Section D — Sentence Arrangement / वाक्य क्रम
+
+**Q21.** Arrange the sentences in the correct order. / वाक्यों को सही क्रम में रखें।
+
+A. Finally, the plants began to grow well.
+B. Neha noticed that the plants in her balcony were drying.
+C. She checked the soil and realised that she was watering them incorrectly.
+D. She changed her watering routine and placed the plants where they received suitable light.
+
+Options / विकल्प:
+1. B – C – D – A
+2. A – B – D – C
+3. C – A – B – D
+4. D – C – A – B
+
+## Section E — Mixed Usage / मिश्रित प्रयोग
+
+**Q22.** Choose the correct collocation. / सही शब्द-युग्म चुनिए।
+A. make a decision
+B. do a decision
+C. take a decisioning
+D. give decisioning
+
+**Q23.** Choose the correct phrasal verb: “Please ___ the form before submitting it.” / सही phrasal verb चुनिए।
+A. fill in
+B. break down
+C. give up
+D. take off
+
+**Q24.** Choose the correct transformation: “He is too weak to walk.” / समान अर्थ वाला वाक्य चुनिए।
+A. He is so weak that he cannot walk.
+B. He is weak, but he walks easily.
+C. He is not weak enough to walk.
+D. He walks because he is weak.
+
+**Q25.** Choose the correctly spelt word. / सही वर्तनी चुनिए।
+A. seperate
+B. separete
+C. separate
+D. seprate
+
+## Answer key / उत्तर-कुंजी
+
+| Question / प्रश्न | Answer / उत्तर | Question / प्रश्न | Answer / उत्तर |
+|---|---|---|---|
+| 1 | C | 14 | A |
+| 2 | A | 15 | B |
+| 3 | B | 16 | B |
+| 4 | C | 17 | A |
+| 5 | B | 18 | C |
+| 6 | A | 19 | A |
+| 7 | A | 20 | B |
+| 8 | C | 21 | 1 |
+| 9 | A | 22 | A |
+| 10 | B | 23 | A |
+| 11 | A | 24 | A |
+| 12 | C | 25 | C |
+| 13 | B |  |  |
+
+## Explanations / व्याख्याएँ
+
+- **Q1 — C:** “One” is the subject and is singular, so the verb is “lives”; “one of” is followed by a plural noun. / मुख्य subject “One” एकवचन है, इसलिए “lives”; “one of” के बाद plural noun आता है।
+- **Q2 — A:** “River” is a singular countable noun used here in a general description, so “a” is correct. / यहाँ “river” एकवचन countable noun है और सामान्य वर्णन है, इसलिए “a” सही है।
+- **Q3 — B:** The train left before the speaker reached the station; the earlier past event takes past perfect. / ट्रेन के स्टेशन पहुँचने से पहले जाने की घटना पहले हुई, इसलिए past perfect।
+- **Q4 — C:** The standard expression is “good at” a subject or activity. / किसी विषय या गतिविधि में अच्छा होने के लिए “good at” आता है।
+- **Q5 — B:** Present continuous passive = is/am/are being + V3. / Present continuous passive का रूप is/am/are being + V3 है।
+- **Q6 — A:** A polite imperative can be reported with “requested + object + to-infinitive”; “here” changes to “there” when the viewpoint changes. / विनम्र आदेश को requested + object + to-infinitive से बताते हैं; दृष्टिकोण बदलने पर here से there हो सकता है।
+- **Q7 — A:** “Rarely” has a negative meaning, so the tag is positive: “does she?” / “Rarely” नकारात्मक अर्थ देता है, इसलिए positive tag “does she?” होगा।
+- **Q8 — C:** This is a first conditional: if + present simple, will + base verb. / यह first conditional है: if के बाद present simple और परिणाम में will + base verb।
+- **Q9 — A:** “Make” in the active causative pattern takes object + base verb. / Active causative में “make” के बाद object और base verb आता है।
+- **Q10 — B:** “Reasons” is plural, so use “are”. / “Reasons” plural है, इसलिए “are” आएगा।
+- **Q11 — A:** “Brief” means short in duration or length. / “Brief” का अर्थ संक्षिप्त है।
+- **Q12 — C:** “Selfish” contrasts with “generous”. / “Selfish” का अर्थ स्वार्थी है और यह “generous” का विलोम है।
+- **Q13 — B:** “Advice” is the noun; “advise” is the verb. / “Advice” संज्ञा है और “advise” क्रिया है।
+- **Q14 — A:** The idiom describes something initially appearing unfortunate but later producing a benefit. / ऐसा अनुभव जो पहले बुरा लगे लेकिन बाद में लाभदायक निकले।
+- **Q15 — B:** “Carry on” means continue. / “Carry on” का अर्थ जारी रखना है।
+- **Q16 — B:** The passage explains the continuing educational and information role of public libraries. / गद्यांश सार्वजनिक पुस्तकालयों की शिक्षा और जानकारी में निरंतर भूमिका बताता है।
+- **Q17 — A:** Quiet study spaces are directly mentioned. / शांत अध्ययन-स्थल का स्पष्ट उल्लेख है।
+- **Q18 — C:** Libraries can provide space and resources unavailable at home. / पुस्तकालय घर पर उपलब्ध न होने वाली जगह और सामग्री दे सकता है।
+- **Q19 — A:** “Reliable” means trustworthy or dependable. / “Reliable” का अर्थ भरोसेमंद है।
+- **Q20 — B:** Updated collections, accessible facilities, and community support are listed. / अद्यतन सामग्री, सुलभ सुविधाएँ और समुदाय का सहयोग बताए गए हैं।
+- **Q21 — 1:** The problem is noticed, its cause is checked, the routine is changed, and growth follows. / पहले समस्या दिखती है, फिर कारण पता चलता है, तरीका बदला जाता है और अंत में पौधे बढ़ते हैं।
+- **Q22 — A:** “Make a decision” is the standard collocation. / “Make a decision” सही शब्द-युग्म है।
+- **Q23 — A:** “Fill in a form” means complete the form by entering information. / “Fill in a form” का अर्थ फॉर्म में जानकारी भरना है।
+- **Q24 — A:** “Too…to” can be changed to “so…that…cannot” without changing the meaning. / “Too…to” को “so…that…cannot” में बदला जा सकता है।
+- **Q25 — C:** The correct spelling is “separate”. / सही वर्तनी “separate” है।
+
+## Score guide / अंक समझें
+
+| Score / अंक | Suggested next step / अगला सुझाव |
+|---|---|
+| 22–25 | Move to mixed advanced practice; review every uncertain answer. / मिश्रित कठिन अभ्यास करें और संदेह वाले उत्तर दोहराएँ। |
+| 18–21 | Revise the related rules and attempt the missed questions again. / संबंधित नियम दोहराकर गलत प्रश्न फिर हल करें। |
+| 13–17 | Strengthen grammar, vocabulary, and reading skills. / व्याकरण, शब्दावली और पठन कौशल मजबूत करें। |
+| 0–12 | Return to the foundation chapters and practise without a timer first. / मूल अध्यायों पर लौटें और पहले बिना समय-सीमा अभ्यास करें। |
+
+**Editorial note / संपादकीय टिप्पणी:** This is an original practice set, not an official SSC/IBPS paper. Independent subject-expert review is still required before publication.
