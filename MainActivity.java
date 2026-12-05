@@ -1334,10 +1334,12 @@ public class MainActivity extends Activity {
         TextView feedback = label("सही जवाब चुनें।", 15, MUTED, false);
         card.addView(feedback);
         final boolean[] answered = {false};
+        final TextView[] choiceViews = new TextView[4];
         for (int i = 0; i < 4; i++) {
             final int option = i;
             space(card, 8);
             TextView choice = actionButton(opts[0][i], PALE, PURPLE);
+            choiceViews[i] = choice;
             card.addView(choice);
             choice.setOnClickListener(v -> {
                 if (answered[0]) return;
@@ -1374,12 +1376,9 @@ public class MainActivity extends Activity {
             question.setText(qs[q[0]]);
             feedback.setText("सही जवाब चुनें।");
             feedback.setTextColor(MUTED);
-            for (int j = 0; j < card.getChildCount(); j++) {
-                View child = card.getChildAt(j);
-                if (child instanceof TextView && j > 2) {
-                    ((TextView) child).setText(opts[q[0]][j - 3]);
-                    child.setBackground(rounded(PALE, 16));
-                }
+            for (int j = 0; j < choiceViews.length; j++) {
+                choiceViews[j].setText(opts[q[0]][j]);
+                choiceViews[j].setBackground(rounded(PALE, 16));
             }
         });
         addCard(next);
