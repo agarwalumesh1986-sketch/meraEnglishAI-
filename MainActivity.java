@@ -1196,7 +1196,8 @@ public class MainActivity extends Activity {
                 java.util.ArrayList<String[]> bankOptions = new java.util.ArrayList<>();
                 java.util.ArrayList<Integer> bankAnswers = new java.util.ArrayList<>();
                 java.util.ArrayList<String> bankExplanations = new java.util.ArrayList<>();
-                String[] bankFiles = {"exam/maths_arithmetic_foundations_40.json"};
+                String[] bankFiles = {"exam/maths_arithmetic_foundations_40.json",
+                    "exam/maths_fractions_ratio_average_40.json"};
                 for (String bankFile : bankFiles) {
                     try (InputStream input = getAssets().open(bankFile)) {
                         byte[] bytes = new byte[input.available()];
