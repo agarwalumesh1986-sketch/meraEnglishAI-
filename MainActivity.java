@@ -1322,6 +1322,9 @@ public class MainActivity extends Activity {
         }
         addCard(label("इस अभ्यास में " + questions.length
                 + " प्रश्न हैं। हर प्रश्न का उत्तर चुनें।", 14, MUTED, false));
+        final int[] answerKey = answers;
+        final String[][] optionText = options;
+        final String[] explanationText = explanations;
         for (int q = 0; q < questions.length; q++) {
             final int questionIndex = q;
             LinearLayout questionCard = vertical();
@@ -1337,13 +1340,13 @@ public class MainActivity extends Activity {
                 choiceParams.bottomMargin = dp(7);
                 questionCard.addView(choice, choiceParams);
                 choice.setOnClickListener(v -> {
-                    if (optionIndex == answers[questionIndex]) {
-                        feedback.setText("बिल्कुल सही! " + explanations[questionIndex]);
+                    if (optionIndex == answerKey[questionIndex]) {
+                        feedback.setText("बिल्कुल सही! " + explanationText[questionIndex]);
                         feedback.setTextColor(GREEN);
                     } else {
                         feedback.setText("यह सही उत्तर नहीं है। सही उत्तर: "
-                                + options[questionIndex][answers[questionIndex]] + ". "
-                                + explanations[questionIndex]);
+                                 + optionText[questionIndex][answerKey[questionIndex]] + ". "
+                                + explanationText[questionIndex]);
                         feedback.setTextColor(RED);
                     }
                     for (int k = 0; k < questionCard.getChildCount(); k++) {
