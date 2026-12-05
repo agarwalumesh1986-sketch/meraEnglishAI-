@@ -548,15 +548,15 @@
     },
     {
       "id": "EN-G-037",
-      "question": "Please speak ___. I cannot hear you.",
+      "question": "Please speak in a ___ voice. I cannot hear you.",
       "options": [
-        "loudness",
+        "loud",
         "loudly",
         "louderly",
         "more loud"
       ],
-      "answerIndex": 1,
-      "explanationHi": "Speak को modify करने के लिए adverb loudly आता है।",
+      "answerIndex": 0,
+      "explanationHi": "Voice एक noun है, इसलिए उसकी विशेषता बताने के लिए adjective loud आता है। Loudly adverb है।",
       "topic": "Adverbs",
       "difficulty": "hard",
       "reviewFlag": "reviewed-2026-12-05"
