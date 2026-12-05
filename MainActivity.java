@@ -1145,15 +1145,16 @@ public class MainActivity extends Activity {
             for (String word : value.split("\\s+")) {
                 String candidate = line.length() == 0 ? word : line + " " + word;
                 if (paint.measureText(candidate) > 510 && line.length() > 0) {
+                    ensureSpace(lineHeight + 8);
                     canvas.drawText(line.toString(), 42, y, paint);
                     y += lineHeight;
-                    ensureSpace(lineHeight + 8);
                     line = new StringBuilder(word);
                 } else {
                     line = new StringBuilder(candidate);
                 }
             }
             if (line.length() > 0) {
+                ensureSpace(lineHeight + 8);
                 canvas.drawText(line.toString(), 42, y, paint);
                 y += lineHeight;
             }
