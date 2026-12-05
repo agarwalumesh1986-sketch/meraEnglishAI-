@@ -2765,3 +2765,442 @@ D. wasn't there
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language foundation manuscript now contains thirteen chapters. Remaining planned work includes sentence correction and transformation, vocabulary, idioms and phrasal verbs, reading comprehension, cloze tests, para jumbles, and substantial graded mock papers. The manuscript still requires subject-expert review, syllabus mapping, proofreading, and professional bilingual PDF typesetting.
+
+
+# Chapter 14 — Sentence Correction and Error Detection
+# अध्याय 14 — Sentence Correction और Error Detection (वाक्य सुधार एवं त्रुटि पहचान)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Find common grammatical errors involving agreement, tense, articles, prepositions, pronouns, and verb patterns.
+- **हिंदी:** Subject-verb agreement, tense, articles, prepositions, pronouns और verb patterns की सामान्य गलतियाँ पहचानना।
+- **English:** Correct a sentence without changing its intended meaning.
+- **हिंदी:** वाक्य का मूल अर्थ बदले बिना उसे सही करना।
+
+## 14.1 A reliable checking method / जाँचने का सही तरीका
+
+**English:** Read the complete sentence before selecting an answer. Identify the subject and main verb first. Then check tense, agreement, articles, pronouns, prepositions, modifiers, and parallel structure. Do not assume that the longest or most complicated option is correct.
+
+**हिंदी:** उत्तर चुनने से पहले पूरा वाक्य पढ़ें। सबसे पहले subject और मुख्य verb पहचानें। फिर tense, agreement, articles, pronouns, prepositions, modifiers और parallel structure जाँचें। केवल लंबा या कठिन विकल्प सही नहीं होता।
+
+## 14.2 Subject–verb agreement errors / Subject और Verb का मेल
+
+**English:** The verb must agree with the grammatical subject, not simply with the nearest noun. Words between the subject and verb do not normally change the subject's number.
+
+**हिंदी:** Verb का मेल grammatical subject से होना चाहिए, केवल पास वाले noun से नहीं। Subject और verb के बीच आए शब्द सामान्यतः subject का वचन नहीं बदलते।
+
+- Incorrect: The list of items are on the desk.
+- Correct: The list of items is on the desk.
+- गलत: The list of items are on the desk.
+- सही: The list of items is on the desk.
+- Reason / कारण: The subject is “list” (singular), not “items”.
+
+**English:** With “each”, “every”, and “everyone”, the verb is normally singular in standard formal agreement.
+**हिंदी:** “Each”, “every” और “everyone” के साथ औपचारिक मानक प्रयोग में सामान्यतः singular verb आती है।
+- Every student has an identity card. / प्रत्येक विद्यार्थी के पास पहचान पत्र है।
+
+## 14.3 Tense consistency / Tense की संगति
+
+**English:** Keep the time reference consistent. A tense change is correct only when the time or meaning changes.
+
+**हिंदी:** समय के संदर्भ के अनुसार tense रखें। Tense तभी बदलें जब समय या अर्थ बदल रहा हो।
+
+- Incorrect: She went to the market and buys vegetables.
+- Correct: She went to the market and bought vegetables.
+- गलत: She went to the market and buys vegetables.
+- सही: She went to the market and bought vegetables.
+- Reason / कारण: Both actions are presented as completed past actions.
+
+## 14.4 Articles and determiners / Articles और Determiners
+
+**English:** Use “a/an” with a singular countable noun when it is non-specific; use “the” when the reference is specific or already known. Some nouns are uncountable and do not normally take “a/an”.
+
+**हिंदी:** Singular countable noun के साथ अनिश्चित/सामान्य संदर्भ में “a/an” आता है; किसी निश्चित या पहले से ज्ञात वस्तु के लिए “the” आता है। कुछ nouns uncountable होते हैं और सामान्यतः “a/an” नहीं लेते।
+
+- Incorrect: She gave me an advice.
+- Correct: She gave me some advice.
+- गलत: She gave me an advice.
+- सही: She gave me some advice.
+- Reason / कारण: “Advice” is normally uncountable in standard English.
+
+## 14.5 Preposition errors / Preposition की गलतियाँ
+
+**English:** Some verbs and adjectives take particular prepositions. Learn common combinations as complete phrases rather than translating each word from Hindi.
+
+**हिंदी:** कुछ verbs और adjectives के साथ निश्चित prepositions आते हैं। हर शब्द का हिंदी से सीधा अनुवाद करने के बजाय पूरे phrase को याद करें।
+
+- depend on / पर निर्भर होना
+- interested in / में रुचि होना
+- good at / में अच्छा होना
+- listen to / ध्यान से सुनना
+- belong to / का होना
+- married to / से विवाहित होना
+
+Example / उदाहरण:
+- Incorrect: She is good in mathematics.
+- Correct: She is good at mathematics.
+- गलत: She is good in mathematics.
+- सही: She is good at mathematics.
+
+## 14.6 Pronoun reference / Pronoun का सही संदर्भ
+
+**English:** A pronoun should clearly refer to the intended noun and agree appropriately. Avoid sentences where “he”, “she”, “it”, or “they” could refer to more than one person or thing.
+
+**हिंदी:** Pronoun का संबंध स्पष्ट noun से होना चाहिए और उसका उचित मेल होना चाहिए। ऐसे वाक्य से बचें जिनमें “he”, “she”, “it” या “they” का संदर्भ अस्पष्ट हो।
+
+- Unclear: When Amit met Rahul, he was upset. (Who was upset?)
+- Clear: Amit was upset when he met Rahul.
+- अस्पष्ट: When Amit met Rahul, he was upset. (कौन नाराज़ था?)
+- स्पष्ट: Amit was upset when he met Rahul.
+
+## 14.7 Parallel structure / समानांतर रचना
+
+**English:** Items in a list or paired construction should normally use the same grammatical form.
+
+**हिंदी:** सूची या जोड़ीदार रचना में दिए गए पदों का grammatical form सामान्यतः एक जैसा होना चाहिए।
+
+- Incorrect: She likes reading, swimming, and to dance.
+- Correct: She likes reading, swimming, and dancing.
+- गलत: She likes reading, swimming, and to dance.
+- सही: She likes reading, swimming, and dancing.
+
+## 14.8 Comparisons and modifiers / तुलना और Modifier
+
+**English:** Compare like with like. Use comparative forms correctly and place modifiers close to the words they describe.
+
+**हिंदी:** तुलना समान प्रकार की चीजों के बीच करें। Comparative form सही रखें और modifier को उस शब्द के पास रखें जिसकी वह विशेषता बताता है।
+
+- Incorrect: This book is more better than that one.
+- Correct: This book is better than that one.
+- गलत: This book is more better than that one.
+- सही: This book is better than that one.
+
+## 14.9 Commonly confused forms / अक्सर भ्रमित करने वाले रूप
+
+| Incorrect / गलत | Correct / सही | Reason / कारण |
+|---|---|---|
+| discuss about the issue | discuss the issue | discuss takes a direct object |
+| return back | return | return already means come/go back |
+| more easier | easier | do not double-mark the comparative |
+| one of my friend | one of my friends | one of + plural noun |
+| did not went | did not go | did + base verb |
+| despite of the rain | despite the rain | despite is not followed by “of” |
+
+## 14.10 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the grammatically correct sentence. / व्याकरण की दृष्टि से सही वाक्य चुनिए।
+A. Each of the players have a kit.
+B. Each of the players has a kit.
+C. Each of the player have a kit.
+D. Each players has a kit.
+
+**Answer / उत्तर:** B. Each of the players has a kit.  
+**English explanation:** “Each” is singular and takes “has”. The phrase “of the players” does not change the subject.  
+**हिंदी व्याख्या:** “Each” singular है और इसके साथ “has” आता है। “Of the players” subject को plural नहीं बनाता।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct sentence. / सही वाक्य चुनिए।
+A. He did not knew the answer.
+B. He does not knew the answer.
+C. He did not know the answer.
+D. He did not knows the answer.
+
+**Answer / उत्तर:** C. He did not know the answer.  
+**English explanation:** After “did not”, use the base form “know”.  
+**हिंदी व्याख्या:** “Did not” के बाद verb का मूल रूप “know” आता है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct sentence. / सही वाक्य चुनिए।
+A. She is interested on music.
+B. She is interested in music.
+C. She is interested at music.
+D. She is interested for music.
+
+**Answer / उत्तर:** B. She is interested in music.  
+**English explanation:** The standard collocation is “interested in”.  
+**हिंदी व्याख्या:** मानक प्रयोग “interested in” है।
+
+## 14.11 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. Neither of the answers are correct.
+B. Neither of the answers is correct.
+C. Neither answers is correct.
+D. Neither of answer are correct.
+
+**Q2.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. She has lived here since five years.
+B. She has lived here for five years.
+C. She lives here for five years ago.
+D. She had live here since five years.
+
+**Q3.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. I prefer tea than coffee.
+B. I prefer tea to coffee.
+C. I prefer tea from coffee.
+D. I am prefer tea to coffee.
+
+**Q4.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. One of my cousins live in Agra.
+B. One of my cousin lives in Agra.
+C. One of my cousins lives in Agra.
+D. One of my cousins living in Agra.
+
+**Q5.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. The news are encouraging.
+B. The news is encouraging.
+C. The news have encouraging.
+D. The news were encourage.
+
+**Q6.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. He is senior than me.
+B. He is senior to me.
+C. He is more senior than to me.
+D. He senior to me.
+
+## 14.12 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. Neither of the answers is correct.**  
+**English:** In formal exam grammar, “neither” is treated as singular here, so use “is”.  
+**हिंदी:** औपचारिक परीक्षा-व्याकरण में यहाँ “neither” singular माना जाता है, इसलिए “is” आएगा।
+
+**Q2 — B. She has lived here for five years.**  
+**English:** Use “for” with a duration; use “since” with a starting point.  
+**हिंदी:** समय-अवधि के साथ “for” और प्रारंभ-बिंदु के साथ “since” आता है।
+
+**Q3 — B. I prefer tea to coffee.**  
+**English:** The standard pattern is “prefer X to Y”.  
+**हिंदी:** मानक रचना “prefer X to Y” है।
+
+**Q4 — C. One of my cousins lives in Agra.**  
+**English:** “One” is singular and takes “lives”; “of my cousins” uses a plural noun.  
+**हिंदी:** “One” singular है, इसलिए “lives”; “of my” के बाद plural “cousins” आता है।
+
+**Q5 — B. The news is encouraging.**  
+**English:** “News” ends in -s but is normally an uncountable singular noun.  
+**हिंदी:** “News” के अंत में -s है, फिर भी यह सामान्यतः uncountable singular noun है।
+
+**Q6 — B. He is senior to me.**  
+**English:** “Senior” is commonly followed by “to”, not “than”.  
+**हिंदी:** “Senior” के साथ सामान्यतः “to” आता है, “than” नहीं।
+
+## 14.13 Quick revision / त्वरित पुनरावृत्ति
+- Find the real subject before checking the verb. / Verb जाँचने से पहले वास्तविक subject पहचानें।
+- After did/did not, use the base verb. / Did/did not के बाद मूल verb।
+- Use for + duration; since + starting point. / For अवधि; since प्रारंभ-बिंदु।
+- Learn fixed collocations such as interested in and prefer X to Y. / निश्चित word combinations याद करें।
+- Check pronoun reference and parallel structure. / Pronoun का संदर्भ और समानांतर रचना जाँचें।
+
+---
+
+# Chapter 15 — Sentence Transformation
+# अध्याय 15 — Sentence Transformation (वाक्य रूपांतरण)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Rewrite sentences in another grammatical form while preserving meaning.
+- **हिंदी:** अर्थ सुरक्षित रखते हुए वाक्य को दूसरे grammatical रूप में लिखना।
+- **English:** Use common transformations involving degree, too/enough, unless, despite, and simple/complex/compound structures.
+- **हिंदी:** Degree, too/enough, unless, despite तथा simple/complex/compound रचनाओं के सामान्य रूपांतरण करना।
+
+## 15.1 Meaning must remain the same / अर्थ समान रहना चाहिए
+
+**English:** Sentence transformation changes the grammatical structure, not the essential meaning. Read the original sentence carefully and check that the rewritten sentence expresses the same condition, time, emphasis, and relationship.
+
+**हिंदी:** Sentence transformation में grammatical रचना बदलती है, मूल अर्थ नहीं। मूल वाक्य ध्यान से पढ़ें और जाँचें कि नया वाक्य वही शर्त, समय, जोर और संबंध व्यक्त कर रहा है।
+
+## 15.2 Too…to and so…that / Too…to और So…that
+
+**English:** “Too + adjective/adverb + to-infinitive” often expresses excess that prevents an action. A related “so…that” construction can express the result with “cannot/could not”, depending on tense and context.
+
+**हिंदी:** “Too + adjective/adverb + to-infinitive” अक्सर इतनी अधिक मात्रा बताता है कि काम संभव नहीं होता। इससे मिलता-जुलता “so…that” रूप परिणाम बताता है और संदर्भ के अनुसार “cannot/could not” आ सकता है।
+
+- The box is too heavy for me to lift.
+- The box is so heavy that I cannot lift it.
+- डिब्बा इतना भारी है कि मैं उसे उठा नहीं सकता/सकती।
+
+**Caution / सावधानी:** Do not use this transformation if the original sentence does not imply inability or an excessive degree. / यदि मूल वाक्य में असमर्थता या अत्यधिक मात्रा का अर्थ नहीं है, तो यह रूपांतरण न करें।
+
+## 15.3 Enough to / Enough to का प्रयोग
+
+**English:** “Adjective/adverb + enough + to-infinitive” expresses sufficient degree or ability.
+
+**हिंदी:** “Adjective/adverb + enough + to-infinitive” पर्याप्त मात्रा या क्षमता व्यक्त करता है।
+
+- She is strong enough to carry the bag. / वह बैग उठाने के लिए पर्याप्त मजबूत है।
+- He ran fast enough to catch the bus. / वह बस पकड़ने के लिए पर्याप्त तेज दौड़ा।
+
+## 15.4 Although and despite / Although और Despite
+
+**English:** “Although” introduces a clause with a subject and verb. “Despite” is followed by a noun phrase or an -ing form, not a full finite clause directly.
+
+**हिंदी:** “Although” के बाद subject और verb वाला clause आता है। “Despite” के बाद noun phrase या -ing रूप आता है; सीधे पूरा finite clause नहीं।
+
+- Although it was raining, we played. / यद्यपि बारिश हो रही थी, हम खेले।
+- Despite the rain, we played. / बारिश के बावजूद हम खेले।
+- Despite being tired, she continued. / थकी होने के बावजूद वह जारी रही।
+
+## 15.5 Unless and if…not / Unless और If…not
+
+**English:** “Unless” often replaces “if…not” without changing the basic meaning. Avoid adding an extra negative.
+
+**हिंदी:** “Unless” अक्सर “if…not” के स्थान पर आ सकता है और मूल अर्थ समान रहता है। अतिरिक्त नकार न जोड़ें।
+
+- If you do not hurry, you will miss the train.
+- Unless you hurry, you will miss the train.
+- यदि आप जल्दी नहीं करेंगे, तो ट्रेन छूट जाएगी।
+
+## 15.6 Degree of comparison / तुलना की Degree
+
+**English:** Adjectives can express positive, comparative, and superlative degrees. Some transformations are possible when the group and comparison are stated clearly.
+
+**हिंदी:** Adjective की Positive, Comparative और Superlative degrees होती हैं। समूह और तुलना स्पष्ट होने पर कुछ रूपांतरण संभव हैं।
+
+- Comparative: Riya is taller than any other girl in the class.
+- Superlative: Riya is the tallest girl in the class.
+- हिंदी: रीया कक्षा की किसी भी अन्य लड़की से लंबी है। → रीया कक्षा की सबसे लंबी लड़की है।
+
+**Caution / सावधानी:** “Any other” matters when comparing one member with the rest of the same group. Do not remove it where it changes the comparison. / एक ही समूह के बाकी सदस्यों से तुलना में “any other” महत्वपूर्ण है।
+
+## 15.7 Simple, compound, and complex sentences / Simple, Compound और Complex वाक्य
+
+**English:** A simple sentence has one independent clause. A compound sentence joins two or more independent clauses, often with a coordinating conjunction. A complex sentence has an independent clause and at least one dependent clause.
+
+**हिंदी:** Simple sentence में एक independent clause होता है। Compound sentence दो या अधिक independent clauses को जोड़ता है, अक्सर coordinating conjunction से। Complex sentence में एक independent clause और कम-से-कम एक dependent clause होता है।
+
+- Simple: Being ill, he stayed home. / बीमार होने के कारण वह घर पर रहा।
+- Complex: As he was ill, he stayed home. / क्योंकि वह बीमार था, इसलिए घर पर रहा।
+- Compound: He was ill, so he stayed home. / वह बीमार था, इसलिए घर पर रहा।
+
+**English:** These sentences are close in meaning, but the emphasis and structure are not always perfectly identical. In transformation questions, preserve the relationship expressed by the original sentence.
+
+**हिंदी:** इन वाक्यों का अर्थ मिलता-जुलता है, लेकिन जोर और रचना हमेशा पूरी तरह समान नहीं होते। रूपांतरण में मूल वाक्य का संबंध सुरक्षित रखें।
+
+## 15.8 Active and passive transformation / Active और Passive रूपांतरण
+
+**English:** Voice transformation changes the grammatical focus from the doer to the receiver of the action. Preserve tense, number, and the main meaning.
+
+**हिंदी:** Voice transformation में ध्यान काम करने वाले से हटकर उस पर जाता है जिस पर काम होता है। Tense, number और मूल अर्थ सुरक्षित रखें।
+
+- Active: The team completed the project.
+- Passive: The project was completed by the team.
+- हिंदी: टीम ने परियोजना पूरी की। → परियोजना टीम द्वारा पूरी की गई।
+
+## 15.9 Affirmative and negative transformations / सकारात्मक और नकारात्मक रूपांतरण
+
+**English:** Some affirmative and negative forms can express equivalent meanings when a suitable opposite or structure is used. Check the exact meaning before changing the form.
+
+**हिंदी:** उचित opposite या रचना का प्रयोग करके कुछ सकारात्मक और नकारात्मक वाक्य समान अर्थ दे सकते हैं। रूप बदलने से पहले सही अर्थ जाँचें।
+
+- Affirmative: Only Rina solved the puzzle. / केवल रीना ने पहेली हल की।
+- Equivalent negative emphasis: No one but Rina solved the puzzle. / रीना के अलावा किसी ने पहेली हल नहीं की।
+
+## 15.10 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the equivalent sentence: “The tea is too hot to drink.” / समान अर्थ वाला वाक्य चुनिए।
+A. The tea is so hot that I can drink it.
+B. The tea is so hot that I cannot drink it.
+C. The tea is hot enough to drink.
+D. The tea is not hot.
+
+**Answer / उत्तर:** B. The tea is so hot that I cannot drink it.  
+**English explanation:** “Too hot to drink” indicates that the heat prevents drinking now.  
+**हिंदी व्याख्या:** “Too hot to drink” का अर्थ है कि चाय इतनी गर्म है कि अभी पीना संभव नहीं।
+
+**Example 2 / उदाहरण 2**  
+Choose the equivalent sentence: “Despite his poverty, he is honest.” / समान अर्थ वाला वाक्य चुनिए।
+A. Although he is poor, he is honest.
+B. Because he is poor, he is honest.
+C. If he is poor, he is honest.
+D. He is poor so he is dishonest.
+
+**Answer / उत्तर:** A. Although he is poor, he is honest.  
+**English explanation:** “Despite + noun phrase” can correspond to “although + clause” with the same contrast.  
+**हिंदी व्याख्या:** “Despite + noun phrase” को समान विरोधाभास के साथ “although + clause” में बदला जा सकता है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct transformation: “Unless you work hard, you will not succeed.” / सही रूपांतरण चुनिए।
+A. If you work hard, you will not succeed.
+B. If you do not work hard, you will not succeed.
+C. If you did work hard, you succeed.
+D. If you will not work hard, you succeeded.
+
+**Answer / उत्तर:** B. If you do not work hard, you will not succeed.  
+**English explanation:** “Unless” means “if…not” in this context.  
+**हिंदी व्याख्या:** इस संदर्भ में “Unless” का अर्थ “यदि मेहनत नहीं करेंगे” है।
+
+## 15.11 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the equivalent sentence: “He is too weak to walk.” / समान अर्थ वाला वाक्य चुनिए।
+A. He is so weak that he cannot walk.
+B. He is so weak that he can walk.
+C. He is strong enough to walk.
+D. He cannot be weak.
+
+**Q2.** Choose the equivalent sentence: “In spite of the rain, they continued playing.” / समान अर्थ वाला वाक्य चुनिए।
+A. Because it rained, they stopped playing.
+B. Although it was raining, they continued playing.
+C. If it rains, they will play.
+D. They continued playing so that it rained.
+
+**Q3.** Choose the correct transformation: “If you do not save money, you may face difficulty.” / सही रूपांतरण चुनिए।
+A. Unless you save money, you may face difficulty.
+B. Unless you do save money, you may not face difficulty.
+C. Unless you saved money, you face difficulty yesterday.
+D. Unless you will save money, you may face difficulty.
+
+**Q4.** Choose the superlative equivalent: “No other city in the state is as large as City A.” / समान superlative रूप चुनिए।
+A. City A is larger than no city.
+B. City A is the largest city in the state.
+C. City A is a large city in the state.
+D. Every city is larger than City A.
+
+**Q5.** Identify the complex sentence. / Complex sentence पहचानिए।
+A. The sun set and the lights came on.
+B. Walking along the road, I met my friend.
+C. When the bell rang, the students left.
+D. Open the book.
+
+**Q6.** Choose the equivalent negative form: “Only Neha answered the question.” / समान नकारात्मक रूप चुनिए।
+A. No one but Neha answered the question.
+B. Everyone answered the question.
+C. Neha did not answer the question.
+D. No one answered the question.
+
+## 15.12 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — A. He is so weak that he cannot walk.**  
+**English:** “Too weak to walk” expresses inability caused by weakness.  
+**हिंदी:** “Too weak to walk” कमजोरी के कारण चल न पाने का अर्थ देता है।
+
+**Q2 — B. Although it was raining, they continued playing.**  
+**English:** “In spite of + noun phrase” can be changed to “although + clause” while preserving contrast.  
+**हिंदी:** “In spite of + noun phrase” को “although + clause” में बदलकर विरोधाभास सुरक्षित रखा जा सकता है।
+
+**Q3 — A. Unless you save money, you may face difficulty.**  
+**English:** “Unless” replaces “if you do not”; do not add another negative.  
+**हिंदी:** “Unless” ने “if you do not” का स्थान लिया है; अतिरिक्त नकार नहीं लगाएँ।
+
+**Q4 — B. City A is the largest city in the state.**  
+**English:** “No other…as large as” expresses that City A is the largest in the stated group.  
+**हिंदी:** “No other…as large as” का अर्थ है कि दिए गए समूह में City A सबसे बड़ा है।
+
+**Q5 — C. When the bell rang, the students left.**  
+**English:** It has a dependent time clause (“When the bell rang”) and an independent clause (“the students left”).  
+**हिंदी:** इसमें dependent time clause और independent clause दोनों हैं।
+
+**Q6 — A. No one but Neha answered the question.**  
+**English:** “No one but Neha” means that Neha alone answered.  
+**हिंदी:** “No one but Neha” का अर्थ है कि केवल नेहा ने उत्तर दिया।
+
+## 15.13 Quick revision / त्वरित पुनरावृत्ति
+- Preserve the original meaning. / मूल अर्थ सुरक्षित रखें।
+- Too…to often expresses inability; so…that can state the result. / Too…to असमर्थता और so…that परिणाम बताता है।
+- Although + clause; despite + noun/-ing phrase. / Although के बाद clause; despite के बाद noun/-ing।
+- Unless often means if…not. / Unless का अर्थ अक्सर if…not।
+- Identify independent and dependent clauses before classifying sentence type. / Sentence type पहचानने से पहले clauses पहचानें।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language foundation manuscript now contains fifteen chapters. Vocabulary, idioms and phrasal verbs, reading comprehension, cloze tests, para jumbles, and larger timed mock papers remain planned. This manuscript is still a draft and requires expert review, syllabus mapping, proofreading, and professional bilingual PDF typesetting before publication.
