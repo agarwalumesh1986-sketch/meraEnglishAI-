@@ -38,10 +38,16 @@ public class ChatCoachActivity extends Activity {
     tts=new TextToSpeech(this,s->{
       if(s==TextToSpeech.SUCCESS && tts!=null){
         int language=tts.setLanguage(Locale.forLanguageTag("en-IN"));
-        if(language==TextToSpeech.LANG_MISSING_DATA||language==TextToSpeech.LANG_NOT_SUPPORTED)
-          tts.setLanguage(Locale.UK);
-        tts.setSpeechRate(0.84f);
+        // Do not silently fall back to a British voice; this app is designed
+        // for Indian beginners and children. Let the learner know if the
+        // device does not have an English (India) TTS voice installed.
+        tts.setSpeechRate(0.78f);
         tts.setPitch(1.0f);
+        if(language==TextToSpeech.LANG_MISSING_DATA||language==TextToSpeech.LANG_NOT_SUPPORTED) {
+          runOnUiThread(()->Toast.makeText(this,
+            "इस फोन में Indian English आवाज़ उपलब्ध नहीं है। कृपया Text-to-Speech में English (India) voice डाउनलोड करें।",
+            Toast.LENGTH_LONG).show());
+        }
       }
     });
     buildUi();
