@@ -1307,6 +1307,55 @@ public class MainActivity extends Activity {
             }
         }
 
+        // Load reviewed Reasoning question banks from bundled offline assets.
+        if ("Reasoning".equals(subject)) {
+            try {
+                java.util.ArrayList<String> loadedQuestions = new java.util.ArrayList<>();
+                java.util.ArrayList<String[]> loadedOptions = new java.util.ArrayList<>();
+                java.util.ArrayList<Integer> loadedAnswers = new java.util.ArrayList<>();
+                java.util.ArrayList<String> loadedExplanations = new java.util.ArrayList<>();
+                String[] bankFiles = {"exam/reasoning_analogy_classification_40.json"};
+                for (String bankFile : bankFiles) {
+                    try (InputStream input = getAssets().open(bankFile)) {
+                        byte[] bytes = new byte[input.available()];
+                        int offset = 0;
+                        while (offset < bytes.length) {
+                            int count = input.read(bytes, offset, bytes.length - offset);
+                            if (count < 0) break;
+                            offset += count;
+                        }
+                        JSONObject bank = new JSONObject(new String(bytes, "UTF-8"));
+                        JSONArray items = bank.getJSONArray("questions");
+                        for (int index = 0; index < items.length(); index++) {
+                            JSONObject item = items.getJSONObject(index);
+                            loadedQuestions.add(item.getString("question"));
+                            JSONArray choices = item.getJSONArray("options");
+                            String[] choiceArray = new String[choices.length()];
+                            for (int option = 0; option < choices.length(); option++) {
+                                choiceArray[option] = choices.getString(option);
+                            }
+                            loadedOptions.add(choiceArray);
+                            loadedAnswers.add(item.getInt("answerIndex"));
+                            loadedExplanations.add(item.getString("explanationHi"));
+                        }
+                    }
+                }
+                if (!loadedQuestions.isEmpty()) {
+                    questions = loadedQuestions.toArray(new String[0]);
+                    options = loadedOptions.toArray(new String[0][]);
+                    answers = new int[loadedAnswers.size()];
+                    explanations = loadedExplanations.toArray(new String[0]);
+                    for (int index = 0; index < loadedAnswers.size(); index++) {
+                        answers[index] = loadedAnswers.get(index);
+                    }
+                }
+            } catch (Exception error) {
+                Toast.makeText(this, "Reasoning प्रश्न बैंक नहीं खुल पाया: " + error.getMessage(),
+                        Toast.LENGTH_LONG).show();
+                return;
+            }
+        }
+
         // Keep the question bank extensible: each subject can grow from the
         // starter set to the required 200-question curriculum without a UI rewrite.
         if (questions.length == 0 || options.length != questions.length
