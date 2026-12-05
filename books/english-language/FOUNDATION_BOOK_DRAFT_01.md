@@ -3902,11 +3902,11 @@ Reading for a short time every day can (1) ___ a useful habit. It exposes learne
 | 5 | verify | vary | avoid | borrow |
 | 6 | enjoy | enjoyable | enjoyment | enjoyably |
 
-**Answers / उत्तर:** 1—A; 2—B; 3—C; 4—A; 5—A; 6—B.
+**Answers / उत्तर:** 1—A; 2—A; 3—C; 4—A; 5—A; 6—B.
 
 **Explanations / व्याख्या**
 - **1 become:** “Can” is followed by the base verb. / “Can” के बाद मूल verb आती है।
-- **2 with:** The phrase is “expose someone to” or “expose someone to new ideas”; in this sentence the grammatically correct version should be “It exposes learners to new words and ideas.” Therefore the correct option is A (to), not B. / सही phrase “expose someone to” है, इसलिए उत्तर A “to” है।
+- **2 to:** The correct phrase is “expose someone to something”. / सही phrase “expose someone to something” है।
 - **3 challenging:** An adjective is needed after “seem”. / “Seem” के बाद adjective चाहिए।
 - **4 context:** Context helps infer the meaning of a word. / संदर्भ से शब्द का अर्थ समझने में मदद मिलती है।
 - **5 verify:** A dictionary can confirm a guess. / शब्दकोश अनुमान की पुष्टि कर सकता है।
@@ -3933,13 +3933,13 @@ A successful team does not depend on one person alone. Each member should unders
 | 5 | regular | regularly | regularity | regulate |
 | 6 | success | successful | succeed | successfully |
 
-**Answers / उत्तर:** 1—A; 2—B; 3—B; 4—A; 5—B; 6—A.
+**Answers / उत्तर:** 1—A; 2—B; 3—B; 4—D; 5—B; 6—A.
 
 **Explanations / व्याख्या**
 - **1 take:** “Be willing to” is followed by the base verb. / “Be willing to” के बाद मूल verb।
 - **2 effectively:** The word describes how problems are solved, so an adverb is needed. / समस्याएँ कैसे हल होती हैं, इसलिए adverb चाहिए।
 - **3 carefully:** “Listen” is modified by an adverb. / “Listen” के लिए adverb “carefully” चाहिए।
-- **4 grow:** “Prevent … from” is followed by an -ing form in standard usage; the sentence should read “prevent a small issue from growing into a larger conflict.” The correct option is therefore D, not A. / “Prevent … from” के बाद -ing रूप आता है; सही उत्तर D “growing” है।
+- **4 growing:** “Prevent … from” is followed by an -ing form: “prevent a small issue from growing”. / “Prevent … from” के बाद -ing रूप आता है।
 - **5 regularly:** The verb “review” is modified by an adverb. / “Review” को adverb “regularly” संशोधित करता है।
 - **6 success:** “A source of” is followed by a noun. / “A source of” के बाद noun “success” आता है।
 
@@ -4137,3 +4137,246 @@ Options / विकल्प:
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language foundation manuscript now contains twenty chapters. Core skill chapters for reading comprehension, cloze tests, and para jumbles have been added with bilingual passages, questions, answers, and explanations. Remaining work includes additional graded practice banks, a full-length timed mock-test series, editorial review, official exam-syllabus mapping, and professional bilingual PDF production. This manuscript must not yet be described as a final or fully verified 150–200 page book.
+
+
+# Chapter 21 — English Language Practice Test 1
+# अध्याय 21 — English Language अभ्यास परीक्षा 1
+
+## Test instructions / परीक्षा निर्देश
+- Suggested time / सुझाया गया समय: 25 minutes / 25 मिनट।
+- Questions / प्रश्न: 25.
+- Marks / अंक: 25 (one mark each / प्रत्येक प्रश्न एक अंक)।
+- Choose one best answer. / एक सबसे अच्छा उत्तर चुनें।
+- Attempt the questions before checking the answer key. / उत्तर-कुंजी देखने से पहले प्रश्न हल करें।
+
+## Section A — Grammar / व्याकरण
+
+**Q1.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. She do not like tea.
+B. She does not like tea.
+C. She does not likes tea.
+D. She not likes tea.
+
+**Q2.** Choose the correct article: “He is ___ honest man.” / सही article चुनिए।
+A. a
+B. an
+C. the
+D. no article
+
+**Q3.** Choose the correct form: “By next Monday, they ___ the work.” / सही रूप चुनिए।
+A. complete
+B. completed
+C. will have completed
+D. are complete
+
+**Q4.** Choose the correct modal: “You ___ wear a seat belt; it is compulsory.” / सही modal चुनिए।
+A. must
+B. might
+C. would
+D. could
+
+**Q5.** Choose the correct passive form: “The staff have cleaned the office.” / सही passive चुनिए।
+A. The office has been cleaned by the staff.
+B. The office have cleaned by the staff.
+C. The office is cleaning by the staff.
+D. The office had clean by the staff.
+
+**Q6.** Choose the correct indirect speech: He said, “I will return tomorrow.” / सही indirect रूप चुनिए।
+A. He said that he will return tomorrow.
+B. He said that he would return the next day.
+C. He told that I would return the next day.
+D. He said he returns yesterday.
+
+**Q7.** Choose the correct question tag: “You have completed the task, ___?” / सही tag चुनिए।
+A. have you
+B. haven't you
+C. do you
+D. didn't you
+
+**Q8.** Choose the correct conditional: “If I had known about the delay, I ___ earlier.” / सही रूप चुनिए।
+A. leave
+B. will leave
+C. would have left
+D. would leave
+
+**Q9.** Choose the correct form: “She enjoys ___ novels.” / सही रूप चुनिए।
+A. read
+B. to read
+C. reading
+D. reads
+
+**Q10.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. Neither of the two plans are suitable.
+B. Neither of the two plans is suitable.
+C. Neither two plans is suitable.
+D. Neither of two plan are suitable.
+
+## Section B — Vocabulary / शब्द-भंडार
+
+**Q11.** Choose the synonym of “accurate”. / समानार्थी चुनिए।
+A. precise
+B. careless
+C. vague
+D. distant
+
+**Q12.** Choose the antonym of “temporary”. / विलोम चुनिए।
+A. brief
+B. passing
+C. permanent
+D. limited
+
+**Q13.** Choose the correct word: “The new rule will ___ every applicant.” / सही शब्द चुनिए।
+A. affect
+B. effect
+C. except
+D. accept
+
+**Q14.** “Once in a blue moon” means: / अर्थ चुनिए।
+A. every day
+B. very rarely
+C. at midnight
+D. very quickly
+
+**Q15.** Choose the meaning of “look into”. / अर्थ चुनिए।
+A. ignore
+B. investigate
+C. postpone
+D. celebrate
+
+## Section C — Reading and Usage / पठन एवं प्रयोग
+
+Read the passage and answer Q16–Q20. / गद्यांश पढ़कर Q16–Q20 के उत्तर दें।
+
+**Passage / गद्यांश**
+
+A neighbourhood park can improve daily life in several ways. It gives people a place to walk, exercise, and meet others. Trees provide shade, while open spaces allow children to play. However, a park remains useful only when people and local authorities care for it. Litter should be placed in bins, equipment should be checked, and damaged paths should be repaired. Residents can help by reporting problems and using the space responsibly. A clean park is not created by one person; it is maintained through shared effort.
+
+**हिंदी भावार्थ:** मोहल्ले का पार्क कई तरीकों से दैनिक जीवन बेहतर बना सकता है। यह लोगों को टहलने, व्यायाम करने और दूसरों से मिलने की जगह देता है। पेड़ छाया देते हैं और खुली जगह बच्चों को खेलने देती है। लेकिन पार्क तभी उपयोगी रहता है जब लोग और स्थानीय प्रशासन उसकी देखभाल करें। कचरा डिब्बों में डालना चाहिए, उपकरण जाँचने चाहिए और खराब रास्तों की मरम्मत होनी चाहिए। निवासी समस्याओं की सूचना देकर और जिम्मेदारी से जगह का उपयोग करके मदद कर सकते हैं। साफ पार्क एक व्यक्ति से नहीं बनता; इसे मिलकर बनाए रखा जाता है।
+
+**Q16.** What is the main idea? / मुख्य विचार क्या है?
+A. Parks are useful only for children.
+B. Parks need shared care to remain useful.
+C. Trees should be removed from parks.
+D. Local authorities have no role.
+
+**Q17.** What do trees provide? / पेड़ क्या देते हैं?
+A. Shade
+B. Computers
+C. Roads
+D. Books
+
+**Q18.** How can residents help? / निवासी कैसे मदद कर सकते हैं?
+A. By damaging paths
+B. By leaving litter
+C. By reporting problems
+D. By avoiding the park
+
+**Q19.** The word “maintained” is closest in meaning to: / निकटतम अर्थ चुनिए।
+A. neglected
+B. kept in good condition
+C. forgotten
+D. removed
+
+**Q20.** Which statement is supported by the passage? / किस कथन का समर्थन गद्यांश करता है?
+A. One person alone creates a clean park.
+B. Park equipment never needs checking.
+C. Shared effort helps keep a park clean.
+D. Residents cannot contribute.
+
+## Section D — Sentence Arrangement / वाक्य क्रम
+
+**Q21.** Arrange the sentences in the correct order. / सही क्रम चुनिए।
+
+A. Finally, she submitted the application.
+B. First, Kavita checked the eligibility requirements.
+C. She then collected the required documents.
+D. After completing the form, she reviewed every detail.
+
+Options / विकल्प:
+1. B – C – D – A
+2. A – B – C – D
+3. C – A – B – D
+4. D – C – B – A
+
+## Section E — Mixed Usage / मिश्रित प्रयोग
+
+**Q22.** Choose the correct collocation. / सही collocation चुनिए।
+A. do a promise
+B. keep a promise
+C. make a promise true
+D. take a promise
+
+**Q23.** Choose the correct phrasal verb: “The meeting was ___ because the manager was ill.” / सही phrasal verb चुनिए।
+A. called off
+B. looked after
+C. found out
+D. taken after
+
+**Q24.** Choose the correct transformation: “Although he was tired, he continued working.” / समान अर्थ वाला रूप चुनिए।
+A. Despite being tired, he continued working.
+B. Because he was tired, he stopped working.
+C. Unless he was tired, he worked.
+D. He was too tired to continue working.
+
+**Q25.** Choose the correct word: “The school ___ welcomed the guests.” / सही शब्द चुनिए।
+A. principle
+B. principal
+C. principally
+D. principled
+
+## Answer key / उत्तर-कुंजी
+
+| Question / प्रश्न | Answer / उत्तर | Question / प्रश्न | Answer / उत्तर |
+|---|---|---|---|
+| 1 | B | 14 | B |
+| 2 | B | 15 | B |
+| 3 | C | 16 | B |
+| 4 | A | 17 | A |
+| 5 | A | 18 | C |
+| 6 | B | 19 | B |
+| 7 | B | 20 | C |
+| 8 | C | 21 | 1 |
+| 9 | C | 22 | B |
+| 10 | B | 23 | A |
+| 11 | A | 24 | A |
+| 12 | C | 25 | B |
+| 13 | A |  |  |
+
+## Explanations / व्याख्याएँ
+
+- **Q1 — B:** “She” takes “does”; after “does not”, use the base verb “like”. / “She” के साथ “does” और उसके बाद मूल verb “like”।
+- **Q2 — B:** “Honest” begins with a vowel sound because the “h” is silent; use “an”. / “Honest” में h silent है और शुरुआत vowel sound से होती है।
+- **Q3 — C:** “By next Monday” points to completion before a future time; use future perfect. / भविष्य के समय से पहले पूरा होने के लिए future perfect।
+- **Q4 — A:** “Must” expresses a compulsory requirement. / “Must” अनिवार्यता बताता है।
+- **Q5 — A:** Present perfect passive = has/have been + V3; “office” is singular. / Present perfect passive में has been + V3।
+- **Q6 — B:** “Will” commonly backshifts to “would”; “tomorrow” changes to “the next day” when the reporting time has moved. / “Will” से “would” और संदर्भ बदलने पर “tomorrow” से “the next day”।
+- **Q7 — B:** Positive statement with “have” takes a negative tag “haven't you”. / सकारात्मक कथन के साथ नकारात्मक tag।
+- **Q8 — C:** Third conditional uses “would have + V3” in the result clause. / Third Conditional में would have + V3।
+- **Q9 — C:** “Enjoy” is followed by a gerund. / Enjoy के बाद gerund।
+- **Q10 — B:** In formal exam usage, “neither” is singular here. / यहाँ neither singular है।
+- **Q11 — A:** “Accurate” means correct or precise. / Accurate का अर्थ सही/सटीक।
+- **Q12 — C:** “Permanent” is the opposite of “temporary”. / Permanent, temporary का विलोम है।
+- **Q13 — A:** “Affect” is the verb meaning influence. / Affect का अर्थ प्रभावित करना है।
+- **Q14 — B:** The idiom means very rarely. / इसका अर्थ बहुत कम होता है।
+- **Q15 — B:** “Look into” means investigate. / Look into का अर्थ जाँच करना।
+- **Q16 — B:** The passage focuses on shared care. / गद्यांश साझा देखभाल पर केंद्रित है।
+- **Q17 — A:** Trees provide shade. / पेड़ छाया देते हैं।
+- **Q18 — C:** Reporting problems is directly mentioned. / समस्याओं की सूचना देना स्पष्ट है।
+- **Q19 — B:** “Maintained” means kept in good condition. / Maintained का अर्थ अच्छी स्थिति में बनाए रखना।
+- **Q20 — C:** The final sentence states that shared effort maintains the park. / अंतिम वाक्य साझा प्रयास बताता है।
+- **Q21 — 1:** Check eligibility, collect documents, review the form, then submit it. / पात्रता जाँचें, दस्तावेज जुटाएँ, फॉर्म जाँचें और जमा करें।
+- **Q22 — B:** “Keep a promise” is the standard collocation. / Keep a promise सही collocation है।
+- **Q23 — A:** “Call off” means cancel. / Call off का अर्थ रद्द करना।
+- **Q24 — A:** “Despite + -ing phrase” preserves the contrast. / Despite के बाद -ing phrase से विरोधाभास बना रहता है।
+- **Q25 — B:** “Principal” can mean the head of a school. / Principal का अर्थ प्रधानाचार्य है।
+
+## Score guide / अंक समझें
+
+| Score / अंक | Suggested interpretation / सुझाव |
+|---|---|
+| 22–25 | Strong foundation; move to a harder timed set. / मजबूत आधार; कठिन सेट हल करें। |
+| 18–21 | Good progress; revise errors. / अच्छी प्रगति; गलत प्रश्न दोहराएँ। |
+| 13–17 | Revise the relevant chapters and retake. / संबंधित अध्याय दोहराकर फिर परीक्षा दें। |
+| 0–12 | Rebuild grammar and vocabulary foundations before the next test. / अगली परीक्षा से पहले मूल व्याकरण और शब्द-भंडार दोहराएँ। |
+
+**Important / महत्वपूर्ण:** This is an original foundation practice test, not an official SSC/IBPS paper and not a prediction of any examination. Questions should undergo independent subject review before commercial publication.
