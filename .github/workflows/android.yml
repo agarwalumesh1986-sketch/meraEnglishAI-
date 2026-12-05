@@ -66,6 +66,44 @@ jobs:
           PY
           node --input-type=module --check < /tmp/live-coach-check.js
           python3 -m py_compile integrate_ai_coach.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          files = sorted(Path("curriculum/exam").glob("*.json"))
+          if len(files) != 20:
+              raise SystemExit(f"Expected 20 exam banks, found {len(files)}")
+          total = 0
+          subjects = {}
+          seen_ids = set()
+          for path in files:
+              data = json.loads(path.read_text(encoding="utf-8"))
+              questions = data.get("questions", [])
+              if len(questions) != 40 or data.get("questionCount") != 40:
+                  raise SystemExit(f"{path}: expected exactly 40 questions")
+              subject = data.get("subject")
+              subjects[subject] = subjects.get(subject, 0) + len(questions)
+              for number, question in enumerate(questions, 1):
+                  qid = question.get("id")
+                  options = question.get("options")
+                  answer = question.get("answerIndex")
+                  if not qid or qid in seen_ids:
+                      raise SystemExit(f"{path} question {number}: missing/duplicate id")
+                  seen_ids.add(qid)
+                  if not question.get("question", "").strip():
+                      raise SystemExit(f"{path} question {number}: empty question")
+                  if not isinstance(options, list) or len(options) < 2 or any(not str(x).strip() for x in options):
+                      raise SystemExit(f"{path} question {number}: invalid options")
+                  if not isinstance(answer, int) or not 0 <= answer < len(options):
+                      raise SystemExit(f"{path} question {number}: invalid answerIndex")
+                  if not question.get("explanationHi", "").strip():
+                      raise SystemExit(f"{path} question {number}: missing Hindi explanation")
+              total += len(questions)
+          expected = {"English Language": 200, "Reasoning": 200, "Quantitative Aptitude": 200, "General Awareness": 200}
+          if subjects != expected or total != 800:
+              raise SystemExit(f"Unexpected exam bank totals: {subjects}, total={total}")
+          print("Exam content validation passed: 800 questions, four subjects, 20 banks.")
+          PY
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
