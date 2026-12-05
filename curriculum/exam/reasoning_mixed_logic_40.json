@@ -1,0 +1,610 @@
+{
+  "subject": "Reasoning",
+  "group": "Mixed Logic, Ranking, Calendar and Puzzles",
+  "groupNumber": 5,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "RE-MX-001",
+      "question": "In a row of 30 students, Riya is 12th from the left. What is her position from the right?",
+      "options": [
+        "19th",
+        "18th",
+        "20th",
+        "17th"
+      ],
+      "answerIndex": 0,
+      "topic": "Ranking and Order",
+      "difficulty": "hard",
+      "explanationHi": "30−12+1 = 19.",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-002",
+      "question": "A is taller than B, and B is taller than C. Who is the shortest?",
+      "options": [
+        "C",
+        "A",
+        "B",
+        "Cannot say"
+      ],
+      "answerIndex": 0,
+      "topic": "Logical Arrangement",
+      "difficulty": "easy",
+      "explanationHi": "A > B > C, इसलिए C सबसे छोटा है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-003",
+      "question": "P is older than Q but younger than R. Who is the oldest?",
+      "options": [
+        "R",
+        "P",
+        "Q",
+        "Cannot say"
+      ],
+      "answerIndex": 0,
+      "topic": "Calendar and Clock",
+      "difficulty": "easy",
+      "explanationHi": "R > P > Q, इसलिए R सबसे बड़ा है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-004",
+      "question": "If today is Monday, what day will it be after 17 days?",
+      "options": [
+        "Thursday",
+        "Wednesday",
+        "Friday",
+        "Tuesday"
+      ],
+      "answerIndex": 0,
+      "topic": "Inequality",
+      "difficulty": "medium",
+      "explanationHi": "17 को 7 से भाग देने पर शेष 3; सोमवार से 3 दिन बाद गुरुवार।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-005",
+      "question": "If 1 January is Wednesday, what day is 8 January?",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Tuesday",
+        "Friday"
+      ],
+      "answerIndex": 0,
+      "topic": "Alphabet and Word Logic",
+      "difficulty": "easy",
+      "explanationHi": "7 दिन बाद वही वार आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-006",
+      "question": "At 3:00, what is the angle between the clock hands?",
+      "options": [
+        "90°",
+        "60°",
+        "120°",
+        "180°"
+      ],
+      "answerIndex": 0,
+      "topic": "Ranking and Order",
+      "difficulty": "easy",
+      "explanationHi": "3 बजे मिनट की सुई 12 और घंटे की 3 पर होती है; कोण 90°।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-007",
+      "question": "At 6:00, what is the angle between the clock hands?",
+      "options": [
+        "180°",
+        "90°",
+        "150°",
+        "120°"
+      ],
+      "answerIndex": 0,
+      "topic": "Logical Arrangement",
+      "difficulty": "medium",
+      "explanationHi": "6 बजे दोनों सुइयाँ आमने-सामने होती हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-008",
+      "question": "If yesterday was Friday, what day is tomorrow?",
+      "options": [
+        "Sunday",
+        "Saturday",
+        "Monday",
+        "Thursday"
+      ],
+      "answerIndex": 0,
+      "topic": "Calendar and Clock",
+      "difficulty": "hard",
+      "explanationHi": "कल शुक्रवार था, आज शनिवार और कल रविवार होगा।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-009",
+      "question": "In a queue, Mohan is 8th from front and 11th from back. How many people are there?",
+      "options": [
+        "18",
+        "19",
+        "17",
+        "20"
+      ],
+      "answerIndex": 0,
+      "topic": "Inequality",
+      "difficulty": "easy",
+      "explanationHi": "कुल = 8 + 11 − 1 = 18।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-010",
+      "question": "Five people sit in a row. A is left of B; C is right of B. Which is certainly true?",
+      "options": [
+        "A is left of C",
+        "C is left of A",
+        "A is right of B",
+        "B is right of C"
+      ],
+      "answerIndex": 0,
+      "topic": "Alphabet and Word Logic",
+      "difficulty": "medium",
+      "explanationHi": "A, B के बाएँ और C, B के दाएँ है; इसलिए A, C के बाएँ है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-011",
+      "question": "If ‘+’ means ‘×’ and ‘×’ means ‘−’, find 6 + 3 × 4.",
+      "options": [
+        "14",
+        "22",
+        "18",
+        "10"
+      ],
+      "answerIndex": 0,
+      "topic": "Ranking and Order",
+      "difficulty": "easy",
+      "explanationHi": "चिह्न बदलें: 6 × 3 − 4 = 18 − 4 = 14।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-012",
+      "question": "If ‘−’ means ‘+’, find 18 − 7.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "10"
+      ],
+      "answerIndex": 0,
+      "topic": "Logical Arrangement",
+      "difficulty": "easy",
+      "explanationHi": "− का अर्थ + है; 18 + 7 = 25।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-013",
+      "question": "Which is the correct order from smallest to largest: 0.5, 1/4, 0.75, 0.6?",
+      "options": [
+        "1/4, 0.5, 0.6, 0.75",
+        "0.5, 1/4, 0.6, 0.75",
+        "0.75, 0.6, 0.5, 1/4",
+        "1/4, 0.6, 0.5, 0.75"
+      ],
+      "answerIndex": 0,
+      "topic": "Calendar and Clock",
+      "difficulty": "medium",
+      "explanationHi": "1/4 = 0.25; फिर 0.5, 0.6 और 0.75।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-014",
+      "question": "If all roses are flowers and all flowers are plants, which conclusion follows?",
+      "options": [
+        "All roses are plants",
+        "All plants are roses",
+        "No rose is a plant",
+        "Some plants are not flowers"
+      ],
+      "answerIndex": 0,
+      "topic": "Inequality",
+      "difficulty": "easy",
+      "explanationHi": "दोनों कथनों से roses, flowers और plants के भीतर आते हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-015",
+      "question": "Find the missing term: AZ, BY, CX, DW, ?",
+      "options": [
+        "EV",
+        "EU",
+        "FV",
+        "EW"
+      ],
+      "answerIndex": 0,
+      "topic": "Alphabet and Word Logic",
+      "difficulty": "hard",
+      "explanationHi": "पहला अक्षर आगे A,B,C,D,E; दूसरा पीछे Z,Y,X,W,V।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-016",
+      "question": "Find the missing pair: AB, DE, GH, JK, ?",
+      "options": [
+        "MN",
+        "LM",
+        "NO",
+        "OP"
+      ],
+      "answerIndex": 0,
+      "topic": "Ranking and Order",
+      "difficulty": "medium",
+      "explanationHi": "हर जोड़ी के पहले अक्षर में 3 की वृद्धि: A,D,G,J,M।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-017",
+      "question": "If the letters of TABLE are arranged alphabetically, which letter is third?",
+      "options": [
+        "L",
+        "B",
+        "E",
+        "T"
+      ],
+      "answerIndex": 0,
+      "topic": "Logical Arrangement",
+      "difficulty": "easy",
+      "explanationHi": "वर्णक्रम: A, B, E, L, T; तीसरा E है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-018",
+      "question": "How many letters are between M and T in the English alphabet?",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "answerIndex": 0,
+      "topic": "Calendar and Clock",
+      "difficulty": "easy",
+      "explanationHi": "N, O, P, Q, R, S — कुल 6 अक्षर।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-019",
+      "question": "A is 5th from left and 9th from right in a row. Total persons?",
+      "options": [
+        "13",
+        "14",
+        "12",
+        "15"
+      ],
+      "answerIndex": 0,
+      "topic": "Inequality",
+      "difficulty": "medium",
+      "explanationHi": "कुल = 5 + 9 − 1 = 13।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-020",
+      "question": "If 15 August is Friday, what day is 22 August?",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Thursday",
+        "Sunday"
+      ],
+      "answerIndex": 0,
+      "topic": "Alphabet and Word Logic",
+      "difficulty": "easy",
+      "explanationHi": "सात दिन बाद वही वार होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-021",
+      "question": "Which number is the odd one out? 8, 27, 64, 100, 125",
+      "options": [
+        "100",
+        "8",
+        "27",
+        "64"
+      ],
+      "answerIndex": 0,
+      "topic": "Ranking and Order",
+      "difficulty": "easy",
+      "explanationHi": "8, 27, 64 और 125 पूर्ण घन हैं; 100 नहीं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-022",
+      "question": "Choose the pair with the same relationship: Bird : Nest",
+      "options": [
+        "Bee : Hive",
+        "Fish : Sky",
+        "Dog : Stable",
+        "Cow : Web"
+      ],
+      "answerIndex": 0,
+      "topic": "Logical Arrangement",
+      "difficulty": "hard",
+      "explanationHi": "पक्षी घोंसले में रहता है; मधुमक्खी छत्ते में।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-023",
+      "question": "If SOUTH is written as HTUOS, how is NORTH written?",
+      "options": [
+        "HTRON",
+        "NROTH",
+        "HRTON",
+        "HTNOR"
+      ],
+      "answerIndex": 0,
+      "topic": "Calendar and Clock",
+      "difficulty": "easy",
+      "explanationHi": "शब्द के अक्षर उल्टे क्रम में लिखे गए हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-024",
+      "question": "A, B, C, D stand in a line. B is immediately right of A; C is immediately right of B. Who is second from left?",
+      "options": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ],
+      "answerIndex": 0,
+      "topic": "Inequality",
+      "difficulty": "easy",
+      "explanationHi": "क्रम A, B, C, D होगा; दूसरा B है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-025",
+      "question": "If P > Q, Q = R and R > S, which is definitely true?",
+      "options": [
+        "P > S",
+        "S > P",
+        "P = S",
+        "Q < S"
+      ],
+      "answerIndex": 0,
+      "topic": "Alphabet and Word Logic",
+      "difficulty": "medium",
+      "explanationHi": "P > Q = R > S, इसलिए P > S।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-026",
+      "question": "Which word cannot be formed from the letters of ‘COMPUTER’?",
+      "options": [
+        "MOUSE",
+        "COME",
+        "PURE",
+        "TERM"
+      ],
+      "answerIndex": 0,
+      "topic": "Ranking and Order",
+      "difficulty": "easy",
+      "explanationHi": "COMPUTER में S अक्षर नहीं है, इसलिए MOUSE नहीं बन सकता।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-027",
+      "question": "A clock is 15 minutes slow. It shows 4:00. What is the actual time?",
+      "options": [
+        "4:15",
+        "3:45",
+        "4:00",
+        "4:30"
+      ],
+      "answerIndex": 0,
+      "topic": "Logical Arrangement",
+      "difficulty": "easy",
+      "explanationHi": "घड़ी 15 मिनट पीछे है; वास्तविक समय 4:15 है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-028",
+      "question": "If the day before yesterday was Tuesday, what day will it be the day after tomorrow?",
+      "options": [
+        "Saturday",
+        "Friday",
+        "Sunday",
+        "Thursday"
+      ],
+      "answerIndex": 0,
+      "topic": "Calendar and Clock",
+      "difficulty": "medium",
+      "explanationHi": "परसों मंगलवार था: कल बुधवार, आज गुरुवार, कल शुक्रवार, परसों शनिवार।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-029",
+      "question": "In a class, Neha ranks 7th from top and 18th from bottom. How many students?",
+      "options": [
+        "24",
+        "25",
+        "23",
+        "26"
+      ],
+      "answerIndex": 0,
+      "topic": "Inequality",
+      "difficulty": "hard",
+      "explanationHi": "कुल = 7 + 18 − 1 = 24।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-030",
+      "question": "Which comes next: 2A, 4C, 6E, 8G, ?",
+      "options": [
+        "10I",
+        "10H",
+        "9I",
+        "12I"
+      ],
+      "answerIndex": 0,
+      "topic": "Alphabet and Word Logic",
+      "difficulty": "easy",
+      "explanationHi": "संख्या 2-2 बढ़ती है और अक्षर B के अंतर से A,C,E,G,I।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-031",
+      "question": "If ‘PAPER’ is coded by shifting each letter one step forward, what is the code?",
+      "options": [
+        "QBQFS",
+        "QBPFS",
+        "QBQER",
+        "P BQFS"
+      ],
+      "answerIndex": 0,
+      "topic": "Ranking and Order",
+      "difficulty": "medium",
+      "explanationHi": "P→Q, A→B, P→Q, E→F, R→S।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-032",
+      "question": "Which pair does not follow the same rule?",
+      "options": [
+        "2–6",
+        "3–9",
+        "4–16",
+        "5–25"
+      ],
+      "answerIndex": 0,
+      "topic": "Logical Arrangement",
+      "difficulty": "easy",
+      "explanationHi": "बाकी में दूसरी संख्या पहली संख्या का वर्ग है; 2 का वर्ग 4 होता है, 6 नहीं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-033",
+      "question": "If 4 people shake hands with each other exactly once, how many handshakes occur?",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "12"
+      ],
+      "answerIndex": 0,
+      "topic": "Calendar and Clock",
+      "difficulty": "easy",
+      "explanationHi": "हैंडशेक = 4×3÷2 = 6।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-034",
+      "question": "A is facing north. He turns 90° clockwise, then 180° anticlockwise. Which direction now?",
+      "options": [
+        "West",
+        "East",
+        "North",
+        "South"
+      ],
+      "answerIndex": 0,
+      "topic": "Inequality",
+      "difficulty": "medium",
+      "explanationHi": "उत्तर से 90° दाएँ = पूर्व; 180° उल्टा = पश्चिम।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-035",
+      "question": "Which statement is equivalent to ‘No students are absent’?",
+      "options": [
+        "All students are present",
+        "Some students are absent",
+        "All absent people are students",
+        "No student is present"
+      ],
+      "answerIndex": 0,
+      "topic": "Alphabet and Word Logic",
+      "difficulty": "easy",
+      "explanationHi": "यदि कोई विद्यार्थी अनुपस्थित नहीं है, तो सभी उपस्थित हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-036",
+      "question": "Find the next number: 3, 6, 11, 18, 27, ?",
+      "options": [
+        "38",
+        "36",
+        "37",
+        "40"
+      ],
+      "answerIndex": 0,
+      "topic": "Ranking and Order",
+      "difficulty": "hard",
+      "explanationHi": "अंतर 3,5,7,9 हैं; अगला अंतर 11, इसलिए 27+11=38।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-037",
+      "question": "If the 1st day of a month is Sunday, what is the 15th day?",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Saturday",
+        "Friday"
+      ],
+      "answerIndex": 0,
+      "topic": "Logical Arrangement",
+      "difficulty": "medium",
+      "explanationHi": "14 दिन का अंतर है; 14 दिन बाद वही वार होगा।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-038",
+      "question": "In a family, X is the mother of Y; Y is the brother of Z. How is X related to Z?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "answerIndex": 0,
+      "topic": "Calendar and Clock",
+      "difficulty": "easy",
+      "explanationHi": "Y और Z भाई-बहन हैं; X, Y की माँ है, इसलिए Z की भी माँ है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-039",
+      "question": "A is heavier than B. C is heavier than A. D is lighter than B. Who is heaviest?",
+      "options": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "answerIndex": 0,
+      "topic": "Inequality",
+      "difficulty": "easy",
+      "explanationHi": "C > A > B > D, इसलिए C सबसे भारी है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-MX-040",
+      "question": "If the letters in ‘TRAIN’ are reversed and then alphabetically arranged, which is the first letter?",
+      "options": [
+        "A",
+        "N",
+        "R",
+        "T"
+      ],
+      "answerIndex": 0,
+      "topic": "Alphabet and Word Logic",
+      "difficulty": "medium",
+      "explanationHi": "उल्टा करने पर N,I,A,R,T; वर्णक्रम में A सबसे पहले है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
