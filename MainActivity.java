@@ -1502,14 +1502,20 @@ public class MainActivity extends Activity {
             card.addView(choice);
             choice.setOnClickListener(v -> {
                 if (answered[0]) return;
-                answered[0] = true;
                 boolean correct = opts[q[0]][option].equals(answers[q[0]]);
-                if (correct) score[0]++;
-                feedback.setText((correct ? "⭐ शाबाश! सही जवाब। " : "कोई बात नहीं। सही जवाब: " + answers[q[0]] + "। ")
-                        + explain[q[0]]);
-                feedback.setTextColor(correct ? GREEN : RED);
-                ttsSpeakKids(explain[q[0]]);
-                choice.setBackground(rounded(correct ? Color.rgb(220,247,231) : Color.rgb(255,232,232), 16));
+                if (correct) {
+                    answered[0] = true;
+                    score[0]++;
+                    feedback.setText("⭐ शाबाश! सही जवाब। " + explain[q[0]]);
+                    feedback.setTextColor(GREEN);
+                    choice.setBackground(rounded(Color.rgb(220,247,231), 16));
+                    ttsSpeakKids(explain[q[0]]);
+                } else {
+                    feedback.setText("अच्छी कोशिश! एक बार फिर सोचें और दूसरा विकल्प चुनें।");
+                    feedback.setTextColor(RED);
+                    choice.setBackground(rounded(Color.rgb(255,232,232), 16));
+                    ttsSpeakKids("Try again. " + explain[q[0]]);
+                }
             });
         }
         addCard(card);
