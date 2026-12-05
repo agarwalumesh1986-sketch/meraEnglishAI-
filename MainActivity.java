@@ -15,6 +15,9 @@ import android.os.Build;
 import android.content.ContentValues;
 import android.provider.MediaStore;
 import android.graphics.Typeface;
+import android.text.Layout;
+import android.text.StaticLayout;
+import android.text.TextPaint;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
 import android.os.CountDownTimer;
@@ -1202,7 +1205,9 @@ public class MainActivity extends Activity {
         private Canvas canvas;
         private int pageNumber = 0;
         private float y = 48;
-        private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+        private final TextPaint textPaint = new TextPaint(Paint.ANTI_ALIAS_FLAG);
+        private final Typeface regularTypeface = Typeface.create("sans-serif", Typeface.NORMAL);
+        private final Typeface boldTypeface = Typeface.create("sans-serif", Typeface.BOLD);
 
         PdfPageWriter(PdfDocument document, String subject) {
             this.document = document;
@@ -1214,45 +1219,42 @@ public class MainActivity extends Activity {
             page = document.startPage(info);
             canvas = page.getCanvas();
             y = 48;
-            paint.setTypeface(Typeface.create("sans-serif", Typeface.NORMAL));
+            // StaticLayout delegates complex-script shaping and fallback glyph selection
+            // (including Devanagari) to Android's text layout engine.
+        }
+
+        private StaticLayout makeLayout(String value, float size, int color, boolean bold) {
+            textPaint.setTextSize(size);
+            textPaint.setColor(color);
+            textPaint.setTypeface(bold ? boldTypeface : regularTypeface);
+            return StaticLayout.Builder.obtain(value, 0, value.length(), textPaint, 510)
+                    .setAlignment(Layout.Alignment.ALIGN_NORMAL)
+                    .setIncludePad(true)
+                    .setLineSpacing(2f, 1.08f)
+                    .build();
+        }
+
+        private void drawLayout(String value, float size, int color, boolean bold, float extraGap) {
+            if (value == null || value.trim().isEmpty()) return;
+            StaticLayout layout = makeLayout(value, size, color, bold);
+            ensureSpace(layout.getHeight() + extraGap);
+            canvas.save();
+            canvas.translate(42, y);
+            layout.draw(canvas);
+            canvas.restore();
+            y += layout.getHeight() + extraGap;
         }
 
         void drawTitle(String value) {
-            paint.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
-            paint.setTextSize(22);
-            paint.setColor(Color.rgb(45, 48, 105));
-            canvas.drawText(value, 42, y, paint);
-            y += 34;
-            paint.setTypeface(Typeface.create("sans-serif", Typeface.NORMAL));
+            drawLayout(value, 22, Color.rgb(45, 48, 105), true, 10);
         }
 
         void drawText(String value, float size, int color, float lineHeight) {
-            paint.setTextSize(size);
-            paint.setColor(color);
-            canvas.drawText(value, 42, y, paint);
-            y += lineHeight;
+            drawLayout(value, size, color, false, Math.max(2, lineHeight - size));
         }
 
         void drawParagraph(String value, float size, int color, float lineHeight) {
-            paint.setTextSize(size);
-            paint.setColor(color);
-            StringBuilder line = new StringBuilder();
-            for (String word : value.split("\\s+")) {
-                String candidate = line.length() == 0 ? word : line + " " + word;
-                if (paint.measureText(candidate) > 510 && line.length() > 0) {
-                    ensureSpace(lineHeight + 8);
-                    canvas.drawText(line.toString(), 42, y, paint);
-                    y += lineHeight;
-                    line = new StringBuilder(word);
-                } else {
-                    line = new StringBuilder(candidate);
-                }
-            }
-            if (line.length() > 0) {
-                ensureSpace(lineHeight + 8);
-                canvas.drawText(line.toString(), 42, y, paint);
-                y += lineHeight;
-            }
+            drawLayout(value, size, color, false, Math.max(5, lineHeight - size + 5));
         }
 
         void ensureSpace(float needed) {
