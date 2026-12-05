@@ -3204,3 +3204,252 @@ D. No one answered the question.
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language foundation manuscript now contains fifteen chapters. Vocabulary, idioms and phrasal verbs, reading comprehension, cloze tests, para jumbles, and larger timed mock papers remain planned. This manuscript is still a draft and requires expert review, syllabus mapping, proofreading, and professional bilingual PDF typesetting before publication.
+
+
+# Chapter 16 — Vocabulary: Word Formation, Synonyms and Antonyms
+# अध्याय 16 — Vocabulary: Word Formation, Synonyms और Antonyms (शब्द-भंडार)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Build vocabulary through roots, prefixes, suffixes, context, and word families.
+- **हिंदी:** Root, prefix, suffix, context और word families के माध्यम से शब्द-भंडार बढ़ाना।
+- **English:** Distinguish synonyms, antonyms, and commonly confused words.
+- **हिंदी:** Synonyms, antonyms और अक्सर भ्रमित करने वाले शब्दों में अंतर करना।
+
+## 16.1 Learn words in context / संदर्भ में शब्द सीखें
+
+**English:** A word may have more than one meaning. Read the surrounding sentence to identify the intended sense. Learn a new word with its part of speech, common collocations, and an example sentence.
+
+**हिंदी:** एक शब्द के एक से अधिक अर्थ हो सकते हैं। सही अर्थ पहचानने के लिए उसके आसपास का वाक्य पढ़ें। नया शब्द उसके part of speech, सामान्य word combinations और उदाहरण सहित सीखें।
+
+- “Light” can mean not heavy, pale in colour, or illumination. / “Light” का अर्थ हल्का, हल्के रंग का या रोशनी हो सकता है।
+- “The bag is light.” / बैग हल्का है।
+- “Turn on the light.” / लाइट जलाइए।
+
+## 16.2 Prefixes / Prefix
+
+**English:** A prefix is added to the beginning of a word and changes or adjusts its meaning.
+
+**हिंदी:** Prefix किसी शब्द के शुरू में जुड़कर उसका अर्थ बदलता या उसमें विशेषता जोड़ता है।
+
+| Prefix | General meaning | Example | हिंदी संकेत |
+|---|---|---|---|
+| un- | not/opposite | unhappy | खुश नहीं |
+| dis- | opposite/reversal | disagree | असहमत होना |
+| re- | again | rewrite | दोबारा लिखना |
+| pre- | before | preview | पहले से देखना |
+| mis- | wrongly | misunderstand | गलत समझना |
+| inter- | between | international | देशों के बीच/अंतरराष्ट्रीय |
+| anti- | against | anti-war | युद्ध-विरोधी |
+
+**Note / ध्यान दें:** Prefix meaning is a useful clue, not a guarantee. The meaning of the complete word must still be checked. / Prefix अर्थ का संकेत देता है, लेकिन पूरे शब्द का अर्थ संदर्भ से जाँचें।
+
+## 16.3 Suffixes and parts of speech / Suffix और Parts of Speech
+
+**English:** A suffix is added to the end of a word. It may change the word's grammatical category or meaning.
+
+**हिंदी:** Suffix शब्द के अंत में जुड़ता है। इससे शब्द की grammatical category या अर्थ बदल सकता है।
+
+| Suffix | Common function | Example | हिंदी |
+|---|---|---|---|
+| -ness | noun | kindness | दयालुता |
+| -ment | noun | development | विकास |
+| -er | person/agent | teacher | शिक्षक |
+| -ful | adjective | helpful | मददगार |
+| -less | adjective | careless | लापरवाह |
+| -ly | often adverb | quickly | जल्दी से |
+| -able | adjective | readable | पढ़ने योग्य |
+| -tion | noun | education | शिक्षा |
+
+## 16.4 Word families / Word Family
+
+**English:** A word family contains related forms built from the same root. Learn how the form changes in a sentence.
+
+**हिंदी:** Word family में एक ही root से बने संबंधित शब्द होते हैं। वाक्य में इनके रूप और प्रयोग को समझें।
+
+| Noun | Verb | Adjective | Adverb |
+|---|---|---|---|
+| success | succeed | successful | successfully |
+| beauty | beautify | beautiful | beautifully |
+| care | care | careful/careless | carefully/carelessly |
+| decision | decide | decisive | decisively |
+
+Example / उदाहरण:
+- Her success encouraged us. / उसकी सफलता ने हमें प्रोत्साहित किया।
+- She succeeded through hard work. / वह मेहनत से सफल हुई।
+- She is successful. / वह सफल है।
+- She completed the task successfully. / उसने काम सफलतापूर्वक पूरा किया।
+
+## 16.5 Synonyms / समानार्थी शब्द
+
+**English:** Synonyms have similar meanings, but they are not always interchangeable. Formality, intensity, and context can differ.
+
+**हिंदी:** Synonyms के अर्थ मिलते-जुलते हैं, लेकिन वे हर वाक्य में एक-दूसरे के स्थान पर नहीं आ सकते। Formality, तीव्रता और संदर्भ अलग हो सकते हैं।
+
+| Word | Near synonym | हिंदी अर्थ |
+|---|---|---|
+| begin | start | शुरू करना |
+| assist | help | सहायता करना |
+| purchase | buy | खरीदना |
+| rapid | swift | तेज |
+| accurate | correct | सही/सटीक |
+| vacant | empty | खाली |
+| ancient | very old | प्राचीन |
+| cautious | careful | सावधान |
+| brief | short | संक्षिप्त |
+| enormous | huge | विशाल |
+
+## 16.6 Antonyms / विलोम शब्द
+
+**English:** Antonyms express opposite meanings. Some opposites are gradable (hot/cold); others are complementary (present/absent).
+
+**हिंदी:** Antonyms विपरीत अर्थ बताते हैं। कुछ में बीच की अवस्थाएँ संभव हैं (hot/cold), जबकि कुछ में दो विपरीत स्थितियाँ होती हैं (present/absent)।
+
+| Word | Antonym | हिंदी अर्थ |
+|---|---|---|
+| expand | contract | फैलना / सिकुड़ना |
+| accept | reject | स्वीकार / अस्वीकार |
+| ancient | modern | प्राचीन / आधुनिक |
+| scarce | abundant | कम / प्रचुर |
+| permanent | temporary | स्थायी / अस्थायी |
+| transparent | opaque | पारदर्शी / अपारदर्शी |
+| generous | selfish | उदार / स्वार्थी |
+| victory | defeat | जीत / हार |
+| include | exclude | शामिल / बाहर रखना |
+| artificial | natural | कृत्रिम / प्राकृतिक |
+
+## 16.7 Commonly confused words / अक्सर भ्रमित करने वाले शब्द
+
+- **Accept** = receive or agree to / स्वीकार करना; **Except** = excluding / को छोड़कर।
+- **Advice** = noun / सलाह; **Advise** = verb / सलाह देना।
+- **Affect** = usually a verb meaning influence / प्रभावित करना; **Effect** = usually a noun meaning result / प्रभाव या परिणाम।
+- **Lose** = fail to keep / खो देना; **Loose** = not tight / ढीला।
+- **Principal** = head or main / प्रधान या मुख्य; **Principle** = rule or belief / सिद्धांत।
+- **Stationary** = not moving / स्थिर; **Stationery** = writing materials / लेखन-सामग्री।
+- **Complement** = something that completes / पूरक; **Compliment** = praise / प्रशंसा।
+- **Beside** = next to / बगल में; **Besides** = in addition to / इसके अलावा।
+
+## 16.8 Collocations / सामान्य शब्द-युग्म
+
+**English:** A collocation is a combination of words that commonly occur together. Learning the full combination helps natural speaking and accurate exam usage.
+
+**हिंदी:** Collocation ऐसे शब्दों का सामान्य मेल है जो अक्सर साथ प्रयोग होते हैं। पूरे combination को सीखने से स्वाभाविक बोलना और सही प्रयोग करना आसान होता है।
+
+- make a decision / निर्णय लेना
+- take a break / विराम लेना
+- do homework / गृहकार्य करना
+- heavy rain / तेज बारिश
+- strong tea / कड़क चाय
+- pay attention / ध्यान देना
+- keep a promise / वादा निभाना
+- catch a bus / बस पकड़ना
+
+## 16.9 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the synonym of “cautious”. / “Cautious” का समानार्थी चुनिए।
+A. careless
+B. careful
+C. noisy
+D. rapid
+
+**Answer / उत्तर:** B. careful.  
+**English explanation:** “Cautious” means taking care to avoid danger or mistakes.  
+**हिंदी व्याख्या:** “Cautious” का अर्थ खतरे या गलती से बचने के लिए सावधान रहना है।
+
+**Example 2 / उदाहरण 2**  
+Choose the antonym of “scarce”. / “Scarce” का विलोम चुनिए।
+A. rare
+B. limited
+C. abundant
+D. insufficient
+
+**Answer / उत्तर:** C. abundant.  
+**English explanation:** “Scarce” means not enough or hard to find; “abundant” means plentiful.  
+**हिंदी व्याख्या:** “Scarce” का अर्थ कम/दुर्लभ और “abundant” का अर्थ प्रचुर है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct word: “Please ___ my invitation.” / सही शब्द चुनिए।
+A. except
+B. accept
+C. effect
+D. affect
+
+**Answer / उत्तर:** B. accept.  
+**English explanation:** “Accept” means receive or agree to something.  
+**हिंदी व्याख्या:** “Accept” का अर्थ किसी चीज को स्वीकार करना है।
+
+## 16.10 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the synonym of “brief”. / “Brief” का समानार्थी चुनिए।
+A. lengthy
+B. short
+C. distant
+D. difficult
+
+**Q2.** Choose the antonym of “expand”. / “Expand” का विलोम चुनिए।
+A. enlarge
+B. extend
+C. contract
+D. increase
+
+**Q3.** Choose the correct word: “The school ___ addressed the assembly.” / सही शब्द चुनिए।
+A. principle
+B. principal
+C. principally
+D. principled
+
+**Q4.** Choose the correct word: “Please give me some useful ___.” / सही शब्द चुनिए।
+A. advise
+B. advice
+C. advices
+D. advised
+
+**Q5.** Choose the correct collocation. / सही शब्द-युग्म चुनिए।
+A. do a decision
+B. make a decision
+C. take a decisioning
+D. create a decide
+
+**Q6.** What does the prefix “re-” commonly mean in “rewrite”? / “Rewrite” में “re-” का सामान्य अर्थ क्या है?
+A. before
+B. against
+C. again
+D. not
+
+## 16.11 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. short.**  
+**English:** “Brief” means short in duration or length.  
+**हिंदी:** “Brief” का अर्थ अवधि या लंबाई में संक्षिप्त है।
+
+**Q2 — C. contract.**  
+**English:** “Contract” means become smaller or reduce in size; it contrasts with “expand”.  
+**हिंदी:** “Contract” का अर्थ सिकुड़ना या आकार कम होना है; यह “expand” का विलोम है।
+
+**Q3 — B. principal.**  
+**English:** “Principal” can mean the head of a school. “Principle” means a rule or belief.  
+**हिंदी:** “Principal” का अर्थ विद्यालय का प्रधान/प्रधानाचार्य हो सकता है। “Principle” का अर्थ सिद्धांत है।
+
+**Q4 — B. advice.**  
+**English:** “Advice” is the noun. “Advise” is the verb. In standard English, “advice” is uncountable.  
+**हिंदी:** “Advice” संज्ञा है और “advise” क्रिया। Standard English में “advice” uncountable है।
+
+**Q5 — B. make a decision.**  
+**English:** “Make a decision” is the standard collocation.  
+**हिंदी:** “Make a decision” मानक collocation है।
+
+**Q6 — C. again.**  
+**English:** “Rewrite” means write again.  
+**हिंदी:** “Rewrite” का अर्थ दोबारा लिखना है।
+
+## 16.12 Quick revision / त्वरित पुनरावृत्ति
+- Prefix comes at the beginning; suffix at the end. / Prefix शुरुआत में, suffix अंत में।
+- Learn word families and parts of speech. / Word family और parts of speech सीखें।
+- Synonyms are similar, not always interchangeable. / समानार्थी शब्द हर जगह समान रूप से नहीं लगते।
+- Learn antonyms in context. / विलोम शब्द संदर्भ सहित सीखें।
+- Memorise collocations as complete phrases. / Collocation पूरे phrase के रूप में याद करें।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language foundation manuscript now contains sixteen chapters. Remaining major work includes idioms and phrasal verbs, reading comprehension, cloze tests, para jumbles, vocabulary revision banks, and timed mock papers. This manuscript remains a draft requiring expert review, syllabus mapping, proofreading, and professional bilingual PDF production.
