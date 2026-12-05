@@ -252,3 +252,223 @@ A. अनिवार्य रूप से वंशानुगत / Necessar
 Before publication, verify these facts against the official text of the Constitution of India, the Government of India's Legislative Department, and authoritative Parliament/constitutional sources. This initial draft has not yet received independent legal or subject-expert approval.
 
 **संपादकीय स्थिति / Editorial status:** यह General Awareness पुस्तक का पहला अध्याय है। इतिहास, भूगोल, अर्थव्यवस्था, विज्ञान, पर्यावरण, कला-संस्कृति, दिनांकित समसामयिकी, विस्तृत अभ्यास और पूर्ण मॉक टेस्ट अभी शेष हैं।
+
+
+---
+
+# अध्याय 2 — प्रस्तावना, मौलिक अधिकार और मौलिक कर्तव्य
+# Chapter 2 — Preamble, Fundamental Rights and Fundamental Duties
+
+## 2.1 प्रस्तावना का महत्व / Importance of the Preamble
+
+**हिंदी:** प्रस्तावना संविधान के मूल आदर्शों और उद्देश्यों को व्यक्त करती है। यह संविधान को समझने में मार्गदर्शक है। प्रस्तावना को संविधान के साथ पढ़ना चाहिए; यह अपने आप में सरकार की अलग-अलग शक्तियों का विस्तृत प्रावधान नहीं है।
+
+**English:** The Preamble expresses the Constitution's basic ideals and objectives. It is a guide to understanding the Constitution. It should be read with the Constitution; it is not, by itself, a detailed grant of governmental powers.
+
+### प्रस्तावना के मुख्य आदर्श / Key ideals in the Preamble
+
+- **न्याय / Justice:** सामाजिक, आर्थिक और राजनीतिक।
+- **स्वतंत्रता / Liberty:** विचार, अभिव्यक्ति, विश्वास, धर्म और उपासना।
+- **समता / Equality:** प्रतिष्ठा और अवसर की समानता।
+- **बंधुता / Fraternity:** व्यक्ति की गरिमा तथा राष्ट्र की एकता और अखंडता।
+
+## 2.2 मौलिक अधिकार / Fundamental Rights
+
+**हिंदी:** मौलिक अधिकार संविधान के भाग III में दिए गए हैं। ये व्यक्ति की स्वतंत्रता, समानता और गरिमा की रक्षा करते हैं। अधिकार पूर्णतः असीमित नहीं होते; संविधान के अनुसार उन पर उचित प्रतिबंध लागू हो सकते हैं।
+
+**English:** Fundamental Rights are contained in Part III of the Constitution. They protect liberty, equality and human dignity. These rights are not all unlimited; constitutionally valid reasonable restrictions may apply.
+
+### मौलिक अधिकारों की छह व्यापक श्रेणियाँ / Six broad categories
+
+| श्रेणी / Category | संबंधित अनुच्छेद / Articles | सरल परिचय / Simple description |
+|---|---|---|
+| समानता का अधिकार / Right to Equality | 14–18 | कानून के समक्ष समानता और भेदभाव-विरोधी संरक्षण सहित। / Equality before law and protections against specified forms of discrimination. |
+| स्वतंत्रता का अधिकार / Right to Freedom | 19–22 | कुछ स्वतंत्रताएँ, अपराधों के संबंध में संरक्षण और जीवन/व्यक्तिगत स्वतंत्रता आदि। / Certain freedoms, protections in respect of conviction, and life/personal liberty. |
+| शोषण के विरुद्ध अधिकार / Right against Exploitation | 23–24 | मानव तस्करी, बलात् श्रम और कुछ प्रकार के बाल श्रम पर रोक। / Prohibits trafficking, forced labour and specified child labour. |
+| धर्म की स्वतंत्रता का अधिकार / Right to Freedom of Religion | 25–28 | धर्म मानने, आचरण और प्रचार की संवैधानिक स्वतंत्रताएँ, निर्धारित सीमाओं के अधीन। / Religious freedoms subject to constitutional limits. |
+| सांस्कृतिक और शैक्षिक अधिकार / Cultural and Educational Rights | 29–30 | भाषा, लिपि, संस्कृति और अल्पसंख्यक शैक्षिक संस्थाओं से जुड़े संरक्षण। / Protections relating to language, script, culture and minority educational institutions. |
+| संवैधानिक उपचारों का अधिकार / Right to Constitutional Remedies | 32 | मौलिक अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जाने का अधिकार। / Right to approach the Supreme Court for enforcement of Fundamental Rights. |
+
+**महत्वपूर्ण / Important:** संपत्ति का अधिकार अब मौलिक अधिकार नहीं है। यह अनुच्छेद 300A के अंतर्गत संवैधानिक अधिकार है। / The Right to Property is no longer a Fundamental Right; it is a constitutional right under Article 300A.
+
+## 2.3 कुछ महत्वपूर्ण अनुच्छेद / Selected important Articles
+
+- **अनुच्छेद 14 / Article 14:** कानून के समक्ष समानता और कानूनों का समान संरक्षण। / Equality before law and equal protection of laws.
+- **अनुच्छेद 17 / Article 17:** अस्पृश्यता का उन्मूलन। / Abolition of untouchability.
+- **अनुच्छेद 19 / Article 19:** नागरिकों को निर्दिष्ट स्वतंत्रताएँ, संवैधानिक प्रतिबंधों के अधीन। / Specified freedoms for citizens, subject to constitutional restrictions.
+- **अनुच्छेद 21 / Article 21:** जीवन और व्यक्तिगत स्वतंत्रता का संरक्षण। / Protection of life and personal liberty.
+- **अनुच्छेद 21A / Article 21A:** 6 से 14 वर्ष के बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा का अधिकार, कानून के अनुसार। / Right to free and compulsory education for children aged 6–14, as provided by law.
+- **अनुच्छेद 23 / Article 23:** मानव तस्करी और बलात् श्रम का निषेध। / Prohibition of trafficking and forced labour.
+- **अनुच्छेद 24 / Article 24:** 14 वर्ष से कम आयु के बच्चों को कारखानों, खानों और अन्य खतरनाक रोजगार में नियोजित करने पर रोक। / Prohibits employment of children below 14 in factories, mines and other hazardous employment.
+- **अनुच्छेद 32 / Article 32:** मौलिक अधिकारों के प्रवर्तन हेतु सर्वोच्च न्यायालय में जाने का अधिकार। / Right to move the Supreme Court for enforcement of Fundamental Rights.
+
+## 2.4 मौलिक कर्तव्य / Fundamental Duties
+
+**हिंदी:** मौलिक कर्तव्य संविधान के भाग IVA और अनुच्छेद 51A में दिए गए हैं। ये नागरिकों को राष्ट्र, संविधान, समाज और पर्यावरण के प्रति जिम्मेदारियों की याद दिलाते हैं। वर्तमान में 11 मौलिक कर्तव्य हैं।
+
+**English:** Fundamental Duties are in Part IVA, Article 51A. They remind citizens of responsibilities towards the nation, Constitution, society and environment. There are currently 11 Fundamental Duties.
+
+कुछ प्रमुख कर्तव्य / Some key duties:
+1. संविधान, उसके आदर्शों, संस्थाओं, राष्ट्रीय ध्वज और राष्ट्रगान का सम्मान करना। / Respect the Constitution, its ideals and institutions, the National Flag and National Anthem.
+2. स्वतंत्रता संग्राम के उच्च आदर्शों का पालन करना। / Cherish the noble ideals of the freedom struggle.
+3. भारत की संप्रभुता, एकता और अखंडता की रक्षा करना। / Uphold and protect India's sovereignty, unity and integrity.
+4. देश की रक्षा करना और आवश्यकता पड़ने पर राष्ट्रीय सेवा देना। / Defend the country and render national service when called upon.
+5. सद्भाव और भाईचारे की भावना बढ़ाना तथा महिलाओं के सम्मान के विरुद्ध प्रथाओं का त्याग करना। / Promote harmony and renounce practices derogatory to the dignity of women.
+6. प्राकृतिक पर्यावरण की रक्षा और सुधार करना। / Protect and improve the natural environment.
+7. वैज्ञानिक दृष्टिकोण, मानवतावाद और जिज्ञासा की भावना विकसित करना। / Develop scientific temper, humanism and the spirit of inquiry.
+8. सार्वजनिक संपत्ति की रक्षा और हिंसा से दूर रहना। / Safeguard public property and abjure violence.
+9. उत्कृष्टता की ओर प्रयास करना। / Strive towards excellence.
+10. माता-पिता/अभिभावक का 6–14 वर्ष के बच्चे को शिक्षा का अवसर देना। / A parent or guardian must provide opportunities for education to a child aged 6–14.
+
+**नोट / Note:** ऊपर 10 कर्तव्यों के सार दिए गए हैं; मौलिक कर्तव्यों की कुल संख्या 11 है। पूरी सूची को अनुच्छेद 51A के आधिकारिक पाठ से पढ़ें। / Ten duties are summarised above; the total number is 11. Read the official text of Article 51A for the complete list.
+
+## 2.5 हल किए उदाहरण / Worked examples
+
+### उदाहरण 1 / Example 1
+**प्रश्न:** मौलिक अधिकार संविधान के किस भाग में हैं? / In which Part are Fundamental Rights found?
+
+**उत्तर:** भाग III / Part III.
+
+**हिंदी व्याख्या:** भाग III में अनुच्छेद 12 से 35 तक मौलिक अधिकारों से संबंधित प्रावधान हैं।  
+**English explanation:** Part III contains provisions relating to Fundamental Rights in Articles 12 to 35.
+
+### उदाहरण 2 / Example 2
+**प्रश्न:** समानता का अधिकार मुख्यतः किन अनुच्छेदों में है? / Which Articles cover the Right to Equality?
+
+**उत्तर:** अनुच्छेद 14 से 18 / Articles 14–18.
+
+**हिंदी व्याख्या:** इनमें कानून के समक्ष समानता, भेदभाव पर रोक, अवसर की समानता और अस्पृश्यता/उपाधियों के उन्मूलन से जुड़े प्रावधान हैं।  
+**English explanation:** These provisions address equality before law, specified anti-discrimination protections, equality of opportunity, and abolition of untouchability and titles.
+
+### उदाहरण 3 / Example 3
+**प्रश्न:** जीवन और व्यक्तिगत स्वतंत्रता किस अनुच्छेद में संरक्षित हैं? / Which Article protects life and personal liberty?
+
+**उत्तर:** अनुच्छेद 21 / Article 21.
+
+**हिंदी व्याख्या:** अनुच्छेद 21 कहता है कि कानून द्वारा स्थापित प्रक्रिया के अनुसार ही किसी व्यक्ति को जीवन या व्यक्तिगत स्वतंत्रता से वंचित किया जा सकता है।  
+**English explanation:** Article 21 protects life and personal liberty except according to procedure established by law.
+
+### उदाहरण 4 / Example 4
+**प्रश्न:** 6 से 14 वर्ष के बच्चों की शिक्षा किस अनुच्छेद से जुड़ी है? / Which Article concerns education for children aged 6–14?
+
+**उत्तर:** अनुच्छेद 21A / Article 21A.
+
+**हिंदी व्याख्या:** यह आयु-वर्ग के बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा का अधिकार प्रदान करता है, कानून के अनुसार।  
+**English explanation:** Article 21A provides for free and compulsory education for children in this age group, as provided by law.
+
+### उदाहरण 5 / Example 5
+**प्रश्न:** मौलिक कर्तव्य किस अनुच्छेद में दिए गए हैं? / Which Article contains Fundamental Duties?
+
+**उत्तर:** अनुच्छेद 51A / Article 51A.
+
+**हिंदी व्याख्या:** मौलिक कर्तव्य संविधान के भाग IVA में दिए गए हैं।  
+**English explanation:** Fundamental Duties are contained in Part IVA of the Constitution.
+
+### उदाहरण 6 / Example 6
+**प्रश्न:** वर्तमान में मौलिक कर्तव्यों की संख्या कितनी है? / How many Fundamental Duties are there currently?
+
+**उत्तर:** 11.
+
+**हिंदी व्याख्या:** अनुच्छेद 51A में 11 कर्तव्य सूचीबद्ध हैं।  
+**English explanation:** Article 51A lists 11 Fundamental Duties.
+
+### उदाहरण 7 / Example 7
+**प्रश्न:** संपत्ति का अधिकार किस अनुच्छेद में संवैधानिक अधिकार के रूप में है? / Under which Article is the Right to Property a constitutional right?
+
+**उत्तर:** अनुच्छेद 300A / Article 300A.
+
+**हिंदी व्याख्या:** संपत्ति का अधिकार अब भाग III का मौलिक अधिकार नहीं है।  
+**English explanation:** The Right to Property is no longer a Part III Fundamental Right.
+
+### उदाहरण 8 / Example 8
+**प्रश्न:** मौलिक अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जाने का अधिकार किस अनुच्छेद में है? / Which Article provides the right to move the Supreme Court for enforcement of Fundamental Rights?
+
+**उत्तर:** अनुच्छेद 32 / Article 32.
+
+**हिंदी व्याख्या:** डॉ. आंबेडकर ने अनुच्छेद 32 को संविधान का “हृदय और आत्मा” कहा था—यह एक प्रसिद्ध संवैधानिक संदर्भ है।  
+**English explanation:** Dr B. R. Ambedkar famously described Article 32 as the “heart and soul” of the Constitution.
+
+## 2.6 अभ्यास प्रश्न / Practice questions
+
+**Q1.** मौलिक अधिकार संविधान के किस भाग में हैं? / Fundamental Rights are in which Part?  
+A. भाग II / Part II  B. भाग III / Part III  C. भाग IV / Part IV  D. भाग IVA / Part IVA
+
+**Q2.** समानता का अधिकार किन अनुच्छेदों में है? / Right to Equality is covered by which Articles?  
+A. 12–13  B. 14–18  C. 19–22  D. 25–28
+
+**Q3.** अस्पृश्यता का उन्मूलन किस अनुच्छेद में है? / Which Article abolishes untouchability?  
+A. 14  B. 17  C. 19  D. 21
+
+**Q4.** जीवन और व्यक्तिगत स्वतंत्रता किस अनुच्छेद में है? / Which Article protects life and personal liberty?  
+A. 19  B. 20  C. 21  D. 22
+
+**Q5.** शिक्षा का अधिकार किस अनुच्छेद में है? / Right to Education is under which Article?  
+A. 21  B. 21A  C. 24  D. 32
+
+**Q6.** शोषण के विरुद्ध अधिकार में कौन-से अनुच्छेद शामिल हैं? / Which Articles cover the Right against Exploitation?  
+A. 14–18  B. 19–22  C. 23–24  D. 25–28
+
+**Q7.** धर्म की स्वतंत्रता का अधिकार किन अनुच्छेदों में है? / Right to Freedom of Religion is covered by which Articles?  
+A. 19–22  B. 23–24  C. 25–28  D. 29–30
+
+**Q8.** सांस्कृतिक और शैक्षिक अधिकार किन अनुच्छेदों में हैं? / Cultural and Educational Rights are in which Articles?  
+A. 14–18  B. 25–28  C. 29–30  D. 32–35
+
+**Q9.** मौलिक अधिकारों के प्रवर्तन हेतु सर्वोच्च न्यायालय जाने का अधिकार किस अनुच्छेद में है? / Which Article allows moving the Supreme Court to enforce Fundamental Rights?  
+A. 21  B. 25  C. 32  D. 51A
+
+**Q10.** मौलिक कर्तव्य किस भाग में हैं? / Fundamental Duties are in which Part?  
+A. भाग III  B. भाग IV  C. भाग IVA  D. भाग V
+
+**Q11.** मौलिक कर्तव्यों की वर्तमान संख्या कितनी है? / How many Fundamental Duties are there?  
+A. 9  B. 10  C. 11  D. 12
+
+**Q12.** संपत्ति का अधिकार अब किस अनुच्छेद में है? / The Right to Property is now under which Article?  
+A. 19  B. 21  C. 32  D. 300A
+
+**Q13.** प्राकृतिक पर्यावरण की रक्षा करना किस प्रकार का प्रावधान है? / Protecting the natural environment is what kind of provision?  
+A. मौलिक कर्तव्य / Fundamental Duty  B. केवल चुनावी अधिकार / Only an electoral right  C. कर / Tax  D. न्यायिक पद / Judicial office
+
+**Q14.** अनुच्छेद 23 किससे संबंधित है? / Article 23 relates to what?  
+A. शिक्षा / Education  B. मानव तस्करी और बलात् श्रम का निषेध / Prohibition of trafficking and forced labour  C. धर्म / Religion  D. संपत्ति / Property
+
+**Q15.** अनुच्छेद 24 किससे संबंधित है? / Article 24 relates to what?  
+A. निर्दिष्ट खतरनाक रोजगार में बाल श्रम पर रोक / Prohibition of child employment in specified hazardous work  B. मतदान / Voting  C. भाषा / Language  D. राष्ट्रपति / President
+
+## 2.7 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | B | मौलिक अधिकार भाग III में हैं। | Fundamental Rights are in Part III. |
+| 2 | B | समानता का अधिकार अनुच्छेद 14–18 में है। | Articles 14–18 cover the Right to Equality. |
+| 3 | B | अनुच्छेद 17 अस्पृश्यता समाप्त करता है। | Article 17 abolishes untouchability. |
+| 4 | C | अनुच्छेद 21 जीवन और व्यक्तिगत स्वतंत्रता की रक्षा करता है। | Article 21 protects life and personal liberty. |
+| 5 | B | अनुच्छेद 21A शिक्षा के अधिकार से संबंधित है। | Article 21A concerns the Right to Education. |
+| 6 | C | अनुच्छेद 23 और 24 शोषण के विरुद्ध अधिकार में हैं। | Articles 23 and 24 concern the Right against Exploitation. |
+| 7 | C | अनुच्छेद 25–28 धर्म की स्वतंत्रता से संबंधित हैं। | Articles 25–28 concern religious freedom. |
+| 8 | C | अनुच्छेद 29–30 सांस्कृतिक और शैक्षिक अधिकारों से संबंधित हैं। | Articles 29–30 concern cultural and educational rights. |
+| 9 | C | अनुच्छेद 32 मौलिक अधिकारों के प्रवर्तन हेतु उपचार देता है। | Article 32 provides a remedy for enforcing Fundamental Rights. |
+| 10 | C | मौलिक कर्तव्य भाग IVA में हैं। | Fundamental Duties are in Part IVA. |
+| 11 | C | वर्तमान संख्या 11 है। | The current number is 11. |
+| 12 | D | संपत्ति का अधिकार अनुच्छेद 300A में है। | The Right to Property is under Article 300A. |
+| 13 | A | पर्यावरण संरक्षण अनुच्छेद 51A(g) में मौलिक कर्तव्य है। | Environmental protection is a Fundamental Duty under Article 51A(g). |
+| 14 | B | अनुच्छेद 23 मानव तस्करी और बलात् श्रम को प्रतिबंधित करता है। | Article 23 prohibits trafficking and forced labour. |
+| 15 | A | अनुच्छेद 24 निर्दिष्ट खतरनाक रोजगार में 14 वर्ष से कम आयु के बच्चों के नियोजन पर रोक लगाता है। | Article 24 bars employment of children below 14 in specified hazardous work. |
+
+## 2.8 त्वरित पुनरावृत्ति / Quick revision
+
+- मौलिक अधिकार — भाग III, अनुच्छेद 12–35। / Fundamental Rights — Part III, Articles 12–35.
+- समानता — अनुच्छेद 14–18। / Equality — Articles 14–18.
+- जीवन और व्यक्तिगत स्वतंत्रता — अनुच्छेद 21। / Life and personal liberty — Article 21.
+- शिक्षा — अनुच्छेद 21A। / Education — Article 21A.
+- संवैधानिक उपचार — अनुच्छेद 32। / Constitutional remedies — Article 32.
+- मौलिक कर्तव्य — भाग IVA, अनुच्छेद 51A; कुल 11। / Fundamental Duties — Part IVA, Article 51A; total 11.
+- संपत्ति का अधिकार — अनुच्छेद 300A। / Right to Property — Article 300A.
+
+## 2.9 स्रोत और संपादकीय समीक्षा / Sources and editorial review
+
+प्रकाशन से पहले अनुच्छेदों की संख्या, वर्तमान पाठ और संशोधनों को भारत के संविधान के आधिकारिक पाठ तथा भारत सरकार के विधायी विभाग से पुनः मिलाएँ। यह अध्याय अध्ययन हेतु प्रारंभिक सामग्री है, कानूनी सलाह नहीं। स्वतंत्र संवैधानिक विशेषज्ञ समीक्षा अभी बाकी है।
+
+Before publication, re-check Article numbers, current text and amendments against the official Constitution of India and the Government of India's Legislative Department. This is introductory study material, not legal advice. Independent constitutional expert review remains pending.
+
+**अध्याय स्थिति / Chapter status:** प्रस्तावना, मौलिक अधिकार और मौलिक कर्तव्य पर द्विभाषी अध्याय उदाहरणों, 15 अभ्यास प्रश्नों और व्याख्याओं सहित जोड़ा गया है। शेष GK विषय, दिनांकित समसामयिकी, मिश्रित अभ्यास, मॉक टेस्ट और स्वतंत्र तथ्य-जाँच बाकी हैं।
