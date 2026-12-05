@@ -1514,3 +1514,439 @@ D. He went on the room.
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language manuscript now contains seven foundation chapters. It remains a draft. It still needs further syllabus-aligned chapters, a larger graded question bank, timed mock tests, independent language/subject review, source mapping, PDF typesetting with a verified embedded Devanagari font, and device testing. It must not yet be described as a finished 150–200 page book.
+
+
+# Chapter 8 — Modal Auxiliary Verbs
+# अध्याय 8 — Modal Auxiliary Verbs (मोडल सहायक क्रियाएँ)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Use modals to express ability, permission, possibility, obligation, advice, and willingness.
+- **हिंदी:** क्षमता, अनुमति, संभावना, बाध्यता, सलाह और इच्छा व्यक्त करने के लिए modals का प्रयोग करना।
+- **English:** Recognise modal meaning from context and avoid common form errors.
+- **हिंदी:** संदर्भ के अनुसार modal का अर्थ पहचानना और सामान्य गलतियों से बचना।
+
+## 8.1 Form of modal verbs / Modal की रचना
+
+**English:** A central modal is normally followed by the base form of a verb, without “to”: can swim, should study, must leave. Modals do not take -s with he/she/it. Questions and negatives are generally formed by placing the modal before the subject or adding “not” after it.
+
+**हिंदी:** मुख्य modal के बाद सामान्यतः verb का मूल रूप आता है और उसके पहले “to” नहीं लगता: can swim, should study, must leave। He/She/It के साथ modal में -s नहीं जुड़ता। प्रश्न में modal को subject से पहले और नकारात्मक वाक्य में उसके बाद “not” रखा जाता है।
+
+- English: She can drive. / हिंदी: वह गाड़ी चला सकती है।
+- English: Can she drive? / हिंदी: क्या वह गाड़ी चला सकती है?
+- English: She cannot drive. / हिंदी: वह गाड़ी नहीं चला सकती।
+- Incorrect: He cans swim. / Correct: He can swim.
+- गलत: He cans swim. / सही: He can swim.
+
+## 8.2 Ability: can, could, be able to / क्षमता
+
+**English:** “Can” commonly expresses present ability. “Could” can express general past ability or a polite request. “Be able to” can be used in a wider range of tenses.
+
+**हिंदी:** “Can” सामान्यतः वर्तमान क्षमता बताता है। “Could” भूतकाल की सामान्य क्षमता या विनम्र अनुरोध व्यक्त कर सकता है। “Be able to” कई अलग-अलग कालों में प्रयोग किया जा सकता है।
+
+- English: I can solve this puzzle. / हिंदी: मैं यह पहेली हल कर सकता/सकती हूँ।
+- English: When she was young, she could run very fast. / हिंदी: जब वह छोटी थी, वह बहुत तेज दौड़ सकती थी।
+- English: We will be able to help tomorrow. / हिंदी: हम कल मदद कर सकेंगे।
+
+## 8.3 Permission and requests: can, could, may / अनुमति और अनुरोध
+
+**English:** “Can” is common in everyday permission requests. “Could” often sounds more polite. “May” is a more formal way to ask or grant permission.
+
+**हिंदी:** रोजमर्रा की अनुमति माँगने में “can” सामान्य है। “Could” अधिक विनम्र लग सकता है। “May” अनुमति माँगने या देने का अधिक औपचारिक तरीका है।
+
+- Can I use your pen? / क्या मैं आपका पेन इस्तेमाल कर सकता/सकती हूँ?
+- Could you open the window, please? / क्या आप कृपया खिड़की खोल देंगे?
+- May I come in? / क्या मैं अंदर आ सकता/सकती हूँ?
+
+## 8.4 Possibility: may, might, could / संभावना
+
+**English:** May, might, and could can express possibility. Their strength is context-dependent; do not assume a rigid percentage difference. “Might” can sound more tentative in many contexts.
+
+**हिंदी:** May, might और could संभावना व्यक्त कर सकते हैं। इनकी निश्चित प्रतिशत-आधारित ताकत नहीं होती; अर्थ संदर्भ से तय होता है। कई संदर्भों में “might” अधिक अनिश्चित संभावना जैसा लगता है।
+
+- It may rain this evening. / आज शाम बारिश हो सकती है।
+- The parcel might arrive tomorrow. / पार्सल कल पहुँच सकता है।
+- This answer could be correct. / यह उत्तर सही हो सकता है।
+
+## 8.5 Obligation and necessity: must, have to, need to / बाध्यता और आवश्यकता
+
+**English:** “Must” often expresses strong obligation or the speaker's strong conclusion. “Have to” commonly expresses a requirement or necessity, often imposed by circumstances or rules. “Need to” expresses necessity.
+
+**हिंदी:** “Must” अक्सर कड़ी बाध्यता या वक्ता का मजबूत निष्कर्ष बताता है। “Have to” सामान्यतः नियमों या परिस्थितियों से उत्पन्न आवश्यकता बताता है। “Need to” भी आवश्यकता व्यक्त करता है।
+
+- You must wear a helmet. / आपको हेलमेट अवश्य पहनना चाहिए।
+- I have to submit the form today. / मुझे आज फॉर्म जमा करना है।
+- We need to check the answers. / हमें उत्तर जाँचने की जरूरत है।
+
+**Important contrast / महत्वपूर्ण अंतर**
+- **Must not / नहीं करना चाहिए, मनाही:** You must not enter this room. / आपको इस कमरे में प्रवेश नहीं करना चाहिए।
+- **Do not have to / जरूरी नहीं:** You do not have to come early. / आपका जल्दी आना जरूरी नहीं है।
+
+These meanings are different. / दोनों अर्थ अलग हैं।
+
+## 8.6 Advice and expectation: should, ought to, had better / सलाह और अपेक्षा
+
+**English:** “Should” and “ought to” commonly express advice, recommendation, or expectation. “Had better” gives strong advice, often with an implied warning about a consequence.
+
+**हिंदी:** “Should” और “ought to” सामान्यतः सलाह, सुझाव या अपेक्षा बताते हैं। “Had better” अपेक्षाकृत कड़ी सलाह देता है और कई बार परिणाम की चेतावनी भी निहित होती है।
+
+- You should revise every day. / आपको रोज पुनरावृत्ति करनी चाहिए।
+- We ought to respect others. / हमें दूसरों का सम्मान करना चाहिए।
+- You had better leave now, or you may miss the bus. / आपको अभी निकल जाना बेहतर होगा, नहीं तो बस छूट सकती है।
+
+## 8.7 Will, would, shall / इच्छा, भविष्य और विनम्रता
+
+**English:** “Will” can express future intention, willingness, or prediction. “Would” can express polite requests, hypothetical situations, or past habits. “Shall” is used in some offers and suggestions, especially with I/we, though usage varies by variety of English.
+
+**हिंदी:** “Will” भविष्य की मंशा, इच्छा या अनुमान व्यक्त कर सकता है। “Would” विनम्र अनुरोध, काल्पनिक स्थिति या भूतकाल की आदत बता सकता है। “Shall” कुछ प्रस्तावों और सुझावों में, विशेषकर I/we के साथ, आता है; इसका प्रयोग अंग्रेजी की शैली के अनुसार बदल सकता है।
+
+- I will help you. / मैं आपकी मदद करूँगा/करूँगी।
+- Would you please wait? / क्या आप कृपया प्रतीक्षा करेंगे?
+- When we were children, we would play outside. / जब हम बच्चे थे, हम बाहर खेला करते थे।
+- Shall we begin? / क्या हम शुरू करें?
+
+## 8.8 Modal + have + V3 / Modal के बाद Have + V3
+
+**English:** A modal followed by “have + past participle” can refer to past possibility, deduction, regret, or criticism.
+
+**हिंदी:** Modal के बाद “have + V3” आने पर भूतकाल की संभावना, निष्कर्ष, पछतावा या आलोचना व्यक्त हो सकती है।
+
+- She may have missed the bus. / संभव है उसकी बस छूट गई हो।
+- He must have forgotten the meeting. / अवश्य ही वह बैठक भूल गया होगा।
+- You should have called me. / आपको मुझे फोन करना चाहिए था।
+- They could have won the match. / वे मैच जीत सकते थे।
+
+## 8.9 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the correct form: “You ___ not park here; it is prohibited.” / सही modal चुनिए।
+A. must  
+B. might  
+C. would  
+D. could
+
+**Answer / उत्तर:** A. must.  
+**English explanation:** The sentence expresses a rule or prohibition. “Must not” expresses that an action is not allowed.  
+**हिंदी व्याख्या:** वाक्य नियम/मनाही बताता है। “Must not” का अर्थ है कि काम करने की अनुमति नहीं है।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct form: “___ you please help me?” / सही modal चुनिए।
+A. Could  
+B. Must  
+C. Need  
+D. Shall
+
+**Answer / उत्तर:** A. Could.  
+**English explanation:** “Could you please…?” is a conventional polite request.  
+**हिंदी व्याख्या:** “Could you please…?” विनम्र अनुरोध का प्रचलित रूप है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct meaning of “You do not have to attend.” / वाक्य का सही अर्थ चुनिए।
+A. Attendance is forbidden. / उपस्थित होना मना है।
+B. Attendance is not necessary. / उपस्थित होना जरूरी नहीं है।
+C. Attendance is compulsory. / उपस्थित होना अनिवार्य है।
+D. Attendance is impossible. / उपस्थित होना असंभव है।
+
+**Answer / उत्तर:** B. Attendance is not necessary.  
+**English explanation:** “Do not have to” expresses absence of necessity, not prohibition.  
+**हिंदी व्याख्या:** “Do not have to” आवश्यकता न होने का अर्थ देता है, मनाही का नहीं।
+
+## 8.10 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct form: “She ___ speak three languages.” / सही modal चुनिए।
+A. cans  
+B. can  
+C. can to  
+D. is can
+
+**Q2.** Choose the best modal: “You ___ consult a doctor if the pain continues.” / सबसे उपयुक्त modal चुनिए।
+A. should  
+B. might not  
+C. would  
+D. can to
+
+**Q3.** Choose the correct meaning: “You must not share your password.” / सही अर्थ चुनिए।
+A. Sharing is optional. / साझा करना वैकल्पिक है।
+B. Sharing is prohibited. / साझा करना मना है।
+C. Sharing is unnecessary only. / साझा करना केवल अनावश्यक है।
+D. Sharing is likely. / साझा करना संभावित है।
+
+**Q4.** Choose the correct form: “He ___ have left already; his car is gone.” / सही modal phrase चुनिए।
+A. must  
+B. must to  
+C. must have  
+D. must has
+
+**Q5.** Choose the polite request. / विनम्र अनुरोध चुनिए।
+A. Open the door now.
+B. You must open the door.
+C. Could you open the door, please?
+D. You open the door.
+
+**Q6.** Choose the correct form: “We ___ finish the project by Friday; the client has fixed the deadline.” / सही विकल्प चुनिए।
+A. have to  
+B. has to  
+C. having to  
+D. had tos
+
+## 8.11 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. can.**  
+**English:** A modal does not take -s with “she”; use the base modal “can”, followed by the base verb “speak”.  
+**हिंदी:** “She” के साथ modal में -s नहीं लगता; “can” के बाद verb का मूल रूप “speak” आता है।
+
+**Q2 — A. should.**  
+**English:** “Should” expresses advice or recommendation.  
+**हिंदी:** “Should” सलाह या सुझाव व्यक्त करता है।
+
+**Q3 — B. Sharing is prohibited.**  
+**English:** “Must not” expresses prohibition.  
+**हिंदी:** “Must not” मनाही व्यक्त करता है।
+
+**Q4 — C. must have.**  
+**English:** “Must have + V3” expresses a strong deduction about a past event. The full sentence is “He must have left already.”  
+**हिंदी:** “Must have + V3” भूतकाल की घटना के बारे में मजबूत निष्कर्ष बताता है। पूरा वाक्य है “He must have left already.”
+
+**Q5 — C. Could you open the door, please?**  
+**English:** This is a conventional polite request using “could”.  
+**हिंदी:** यह “could” से बना विनम्र अनुरोध है।
+
+**Q6 — A. have to.**  
+**English:** The subject “we” takes “have to”; the stated deadline makes the obligation clear.  
+**हिंदी:** “We” के साथ “have to” आता है; दी गई deadline आवश्यकता/बाध्यता बताती है।
+
+## 8.12 Quick revision / त्वरित पुनरावृत्ति
+- Modal + base verb: can speak, should study, must go. / Modal के बाद मूल verb।
+- Can = ability/permission; could = past ability/polite request/possibility. / क्षमता, अनुमति, विनम्र अनुरोध आदि।
+- May/might/could can express possibility. / संभावना व्यक्त कर सकते हैं।
+- Must not = prohibition; do not have to = no necessity. / मनाही और आवश्यकता न होना अलग अर्थ हैं।
+- Should/ought to = advice; had better = strong advice. / सलाह के रूप।
+- Modal + have + V3 can refer to past events. / भूतकाल के संदर्भ में modal + have + V3।
+
+---
+
+# Chapter 9 — Non-finite Verbs: Infinitives, Gerunds and Participles
+# अध्याय 9 — Non-finite Verbs: Infinitive, Gerund और Participle
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Distinguish finite and non-finite verb forms.
+- **हिंदी:** Finite और non-finite क्रिया रूपों में अंतर करना।
+- **English:** Use infinitives, gerunds, and participles in common sentence patterns.
+- **हिंदी:** Infinitive, gerund और participle का सामान्य वाक्य-रचनाओं में सही प्रयोग करना।
+
+## 9.1 Finite and non-finite verbs / Finite और Non-finite क्रियाएँ
+
+**English:** A finite verb is marked for tense and/or agrees with its subject: “She works”; “They work”; “She worked”. A non-finite verb form does not independently show tense agreement with the subject. It may function as a noun-like, adjective-like, or adverb-like element.
+
+**हिंदी:** Finite verb में काल का संकेत होता है और/या वह कर्ता के अनुसार बदलती है: “She works”, “They work”, “She worked”। Non-finite रूप अपने आप कर्ता के अनुसार काल-सामंजस्य नहीं दिखाता। यह संज्ञा, विशेषण या क्रिया-विशेषण जैसी भूमिका निभा सकता है।
+
+Example / उदाहरण:
+- English: She wants **to learn** English.
+- हिंदी: वह अंग्रेजी **सीखना** चाहती है।
+- “wants” is finite; “to learn” is non-finite. / “wants” finite है; “to learn” non-finite है।
+
+## 9.2 Infinitives / Infinitive
+
+**English:** The to-infinitive has the form “to + base verb”: to read, to write, to understand. A bare infinitive has the base verb without “to”: read, write, understand. Infinitives can express purpose, complete a verb pattern, or act as a subject/complement.
+
+**हिंदी:** To-infinitive का रूप “to + verb का मूल रूप” होता है: to read, to write, to understand। Bare infinitive में “to” नहीं होता: read, write, understand। Infinitive उद्देश्य बताने, किसी verb pattern को पूरा करने या वाक्य में subject/complement बनने के लिए आ सकता है।
+
+- English: I went to the library to study. / हिंदी: मैं पढ़ने के लिए पुस्तकालय गया/गई। (purpose / उद्देश्य)
+- English: To forgive is difficult. / हिंदी: माफ करना कठिन है। (subject / कर्ता)
+- English: She wants to improve. / हिंदी: वह सुधार करना चाहती है। (verb complement / क्रिया के बाद पूरक)
+
+**Bare infinitive / बिना To वाला Infinitive**
+- English: You must follow the rules. / हिंदी: आपको नियमों का पालन करना चाहिए।
+- English: Let him speak. / हिंदी: उसे बोलने दीजिए।
+- English: I saw her cross the road. / हिंदी: मैंने उसे सड़क पार करते देखा।
+
+## 9.3 Gerunds / Gerund
+
+**English:** A gerund is an -ing verb form functioning as a noun-like element. It can be the subject, object, or complement of a sentence. Do not assume every -ing form is a gerund; it may also be part of a continuous verb or a participle phrase.
+
+**हिंदी:** Gerund, verb का -ing रूप है जो संज्ञा जैसी भूमिका निभाता है। यह वाक्य का subject, object या complement हो सकता है। हर -ing रूप gerund नहीं होता; वह continuous tense का हिस्सा या participle phrase भी हो सकता है।
+
+- English: **Swimming** is good exercise. / हिंदी: **तैरना** अच्छा व्यायाम है। (subject / कर्ता)
+- English: I enjoy **reading**. / हिंदी: मुझे **पढ़ना** पसंद है। (object / कर्म)
+- English: Her hobby is **painting**. / हिंदी: उसका शौक **चित्रकारी करना** है। (complement / पूरक)
+
+## 9.4 Verbs commonly followed by gerunds / Gerund लेने वाली सामान्य क्रियाएँ
+
+**English:** Common verbs followed by gerunds include enjoy, avoid, finish, suggest, consider, mind, and practise/practice (depending on variety and spelling convention).
+
+**हिंदी:** Enjoy, avoid, finish, suggest, consider, mind और practise/practice के बाद सामान्यतः gerund आता है।
+
+- English: He enjoys playing chess. / हिंदी: उसे शतरंज खेलना पसंद है।
+- English: Avoid making careless mistakes. / हिंदी: लापरवाही से गलतियाँ करने से बचें।
+- English: She suggested taking a short break. / हिंदी: उसने छोटा विराम लेने का सुझाव दिया।
+
+## 9.5 Verbs commonly followed by infinitives / Infinitive लेने वाली सामान्य क्रियाएँ
+
+**English:** Common verbs followed by a to-infinitive include decide, hope, plan, promise, refuse, want, and learn.
+
+**हिंदी:** Decide, hope, plan, promise, refuse, want और learn के बाद सामान्यतः to-infinitive आता है।
+
+- English: They decided to leave early. / हिंदी: उन्होंने जल्दी निकलने का निर्णय लिया।
+- English: I hope to see you soon. / हिंदी: मुझे आशा है कि आपसे जल्द मिलूँगा/मिलूँगी।
+- English: She refused to answer. / हिंदी: उसने उत्तर देने से मना कर दिया।
+
+## 9.6 Verbs followed by object + infinitive / Object + Infinitive वाली रचना
+
+**English:** Some verbs use an object before the infinitive: ask someone to do, tell someone to do, advise someone to do, encourage someone to do.
+
+**हिंदी:** कुछ क्रियाओं में infinitive से पहले object आता है: ask someone to do, tell someone to do, advise someone to do, encourage someone to do।
+
+- English: The teacher advised us to revise.
+- हिंदी: शिक्षक ने हमें दोहराने की सलाह दी।
+- English: She asked him to wait.
+- हिंदी: उसने उससे प्रतीक्षा करने को कहा।
+
+## 9.7 Gerund or infinitive: meaning can change / Gerund या Infinitive: अर्थ बदल सकता है
+
+Some verbs can take both forms, sometimes with a change in meaning.  
+कुछ verbs के बाद दोनों रूप आ सकते हैं और कभी-कभी अर्थ बदल जाता है।
+
+- **Stop doing:** end an activity. / किसी काम को बंद करना।
+  - English: He stopped smoking. / हिंदी: उसने धूम्रपान करना छोड़ दिया।
+- **Stop to do:** pause another activity in order to do something. / किसी दूसरे काम को रोककर कोई काम करने के लिए रुकना।
+  - English: He stopped to answer the phone. / हिंदी: वह फोन का उत्तर देने के लिए रुक गया।
+- **Remember doing:** recall a past experience. / पहले किए काम को याद करना।
+  - English: I remember meeting her. / हिंदी: मुझे उससे मिलना याद है।
+- **Remember to do:** not forget a task that must be done. / किए जाने वाले काम को याद रखना।
+  - English: Remember to lock the door. / हिंदी: दरवाजा बंद करना याद रखना।
+
+## 9.8 Participles / Participle
+
+**English:** A present participle has an -ing form and can describe a noun or form continuous constructions. A past participle is commonly the V3 form and can be used in perfect/passive constructions or as an adjective.
+
+**हिंदी:** Present participle का रूप -ing होता है; यह संज्ञा की विशेषता बता सकता है या continuous रचना में आ सकता है। Past participle सामान्यतः V3 रूप होता है; यह perfect/passive रचना या विशेषण के रूप में प्रयुक्त हो सकता है।
+
+- English: The crying baby needs attention. / हिंदी: रोता हुआ बच्चा ध्यान चाहता है। (present participle / वर्तमान कृदंत)
+- English: The broken window was repaired. / हिंदी: टूटी हुई खिड़की की मरम्मत की गई। (past participle / भूत कृदंत)
+- English: Having finished the work, she went home. / हिंदी: काम पूरा कर लेने के बाद वह घर गई। (perfect participle / पूर्ण कृदंत)
+
+## 9.9 Common errors / सामान्य गलतियाँ
+
+- Incorrect: I enjoy to read. Correct: I enjoy reading.  
+  गलत: I enjoy to read. सही: I enjoy reading.  
+  Reason / कारण: “Enjoy” is normally followed by a gerund.
+
+- Incorrect: She decided going home. Correct: She decided to go home.  
+  गलत: She decided going home. सही: She decided to go home.  
+  Reason / कारण: “Decide” is normally followed by a to-infinitive.
+
+- Incorrect: He made me to wait. Correct: He made me wait.  
+  गलत: He made me to wait. सही: He made me wait.  
+  Reason / कारण: In the active causative pattern “make + object”, use a bare infinitive. In the passive, “to” returns: “I was made to wait.”  
+  कारण: Active causative “make + object” में bare infinitive आता है; passive में “to” आता है।
+
+## 9.10 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Identify the gerund: “Reading improves vocabulary.” / Gerund पहचानिए।
+A. improves  
+B. vocabulary  
+C. Reading  
+D. none
+
+**Answer / उत्तर:** C. Reading.  
+**English explanation:** “Reading” is an -ing form functioning as the subject of the sentence.  
+**हिंदी व्याख्या:** “Reading” -ing रूप है और वाक्य में subject की भूमिका निभा रहा है।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct form: “They hope ___ the competition.” / सही रूप चुनिए।
+A. winning  
+B. to win  
+C. won  
+D. wins
+
+**Answer / उत्तर:** B. to win.  
+**English explanation:** “Hope” is commonly followed by a to-infinitive.  
+**हिंदी व्याख्या:** “Hope” के बाद सामान्यतः to-infinitive आता है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct meaning: “She stopped to drink water.” / सही अर्थ चुनिए।
+A. She gave up drinking water. / उसने पानी पीना छोड़ दिया।
+B. She paused another activity in order to drink water. / वह पानी पीने के लिए अपना दूसरा काम रोककर रुकी।
+C. She never drinks water. / वह कभी पानी नहीं पीती।
+D. She continued drinking without stopping. / वह बिना रुके पानी पीती रही।
+
+**Answer / उत्तर:** B.  
+**English explanation:** “Stopped to drink” means she stopped what she was doing so that she could drink.  
+**हिंदी व्याख्या:** “Stopped to drink” का अर्थ है कि उसने पानी पीने के लिए अपना पहले का काम रोका।
+
+## 9.11 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct form: “He avoids ___ late.” / सही रूप चुनिए।
+A. arrive  
+B. to arrive  
+C. arriving  
+D. arrived
+
+**Q2.** Choose the correct form: “We plan ___ a new course.” / सही रूप चुनिए।
+A. starting  
+B. to start  
+C. started  
+D. starts
+
+**Q3.** Identify the participle: “The exhausted players rested.” / Participle पहचानिए।
+A. The  
+B. exhausted  
+C. players  
+D. rested
+
+**Q4.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. The teacher made him to apologise.
+B. The teacher made him apologise.
+C. The teacher made him apologised.
+D. The teacher made him apologises.
+
+**Q5.** Choose the correct meaning: “Remember to send the email.” / सही अर्थ चुनिए।
+A. Recall that you sent it in the past. / याद करें कि आपने पहले भेजा था।
+B. Do not forget to send it. / इसे भेजना न भूलें।
+C. Stop sending emails. / ईमेल भेजना बंद करें।
+D. The email has already been deleted. / ईमेल पहले ही हटाया जा चुका है।
+
+**Q6.** In “Having completed the test, Riya left the room,” the phrase “Having completed the test” is a:
+“Having completed the test, Riya left the room” में यह phrase क्या है?
+A. finite verb phrase / finite क्रिया-समूह
+B. perfect participle phrase / पूर्ण कृदंत वाक्यांश
+C. noun clause / संज्ञा उपवाक्य
+D. preposition phrase / preposition वाक्यांश
+
+## 9.12 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — C. arriving.**  
+**English:** “Avoid” is normally followed by a gerund.  
+**हिंदी:** “Avoid” के बाद सामान्यतः gerund आता है।
+
+**Q2 — B. to start.**  
+**English:** “Plan” is commonly followed by a to-infinitive.  
+**हिंदी:** “Plan” के बाद सामान्यतः to-infinitive आता है।
+
+**Q3 — B. exhausted.**  
+**English:** “Exhausted” is a past participle used adjectivally to describe “players”.  
+**हिंदी:** “Exhausted” past participle है, जो “players” की विशेषता बता रहा है।
+
+**Q4 — B. The teacher made him apologise.**  
+**English:** The active pattern “make + object + bare infinitive” does not use “to”.  
+**हिंदी:** Active रचना “make + object + bare infinitive” में “to” नहीं आता।
+
+**Q5 — B. Do not forget to send it.**  
+**English:** “Remember to do” refers to a task that must not be forgotten.  
+**हिंदी:** “Remember to do” ऐसे काम को बताता है जिसे करना न भूलें।
+
+**Q6 — B. perfect participle phrase.**  
+**English:** “Having + V3” is a perfect participle construction showing that the test was completed before Riya left.  
+**हिंदी:** “Having + V3” पूर्ण कृदंत रचना है; यह बताती है कि रिया के जाने से पहले परीक्षा पूरी हो चुकी थी।
+
+## 9.13 Quick revision / त्वरित पुनरावृत्ति
+- Finite verbs show tense/agreement; non-finite forms do not independently do so. / Finite में काल/सामंजस्य; non-finite में स्वतंत्र रूप से नहीं।
+- To-infinitive = to + base verb; bare infinitive = base verb without to. / To-infinitive और bare infinitive का अंतर याद रखें।
+- Gerund = -ing form functioning like a noun. / संज्ञा जैसी भूमिका वाला -ing रूप।
+- Participles can describe nouns or form verb constructions. / Participle विशेषण या क्रिया-रचना में आ सकता है।
+- Learn verb patterns: enjoy doing, decide to do, make someone do. / Verb patterns याद करें।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language manuscript now contains nine foundation chapters. The next work should cover active/passive voice, direct/indirect speech, conditionals, question tags, sentence correction, vocabulary, reading comprehension, and larger graded tests. The manuscript still needs expert review, syllabus mapping, and professional PDF production.
