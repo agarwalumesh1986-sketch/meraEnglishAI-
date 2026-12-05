@@ -30,7 +30,7 @@
 2. Verify each answer key independently and check ambiguous grammar questions against context and accepted usage.
 3. Expand the manuscript toward the planned 150–200-page target with substantive bilingual teaching, worked examples, graded exercises, and revision material—not filler.
 4. Complete current official syllabus mapping before making exam-coverage claims.
-5. Implement a PDF pipeline with an embedded Devanagari font and test conjuncts, matras, mixed Hindi-English text, search, and copy on Android and desktop.
+5. The Android PDF writer now uses TextPaint and StaticLayout for Android's complex-script shaping and multiline layout. This is an improvement, not proof of embedded-font portability. Add a bundled, licensed Devanagari font if consistent cross-device rendering is required, then test conjuncts, matras, mixed Hindi-English text, search, and copy on Android and desktop.
 6. Integrate book content into the Android app and test navigation, offline access, downloads, and readable typography on a real device.
 
 ## Review status
@@ -43,5 +43,6 @@
 | Full manuscript expert review | Pending |
 | Official syllabus mapping | Pending |
 | 150–200-page complete book | Not complete |
+| Hindi PDF shaping improvement (StaticLayout) | Implemented; device QA pending |
 | Embedded-font bilingual PDF | Not complete |
 | Android book integration/device QA | Pending |
