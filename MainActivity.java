@@ -7,6 +7,13 @@ import android.content.pm.PackageManager;
 import android.graphics.Color;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.pdf.PdfDocument;
+import android.net.Uri;
+import android.os.Build;
+import android.content.ContentValues;
+import android.provider.MediaStore;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
@@ -1000,6 +1007,12 @@ public class MainActivity extends Activity {
             lp.bottomMargin = dp(10);
             body.addView(card, lp);
         }
+        TextView downloadPdf = actionButton("📄  PDF डाउनलोड करें", PURPLE, Color.WHITE);
+        LinearLayout.LayoutParams pdfParams = params(-1, -2);
+        pdfParams.topMargin = dp(4);
+        pdfParams.bottomMargin = dp(12);
+        body.addView(downloadPdf, pdfParams);
+        downloadPdf.setOnClickListener(v -> createStudyPdf(subject, chapters));
     }
 
     private void showComputerAwarenessBook() {
@@ -1021,11 +1034,154 @@ public class MainActivity extends Activity {
         LinearLayout practice = vertical();
         practice.addView(label("अभ्यास के लिए तैयार?", 18, DARK, true));
         space(practice, 6);
-        practice.addView(label("इस स्क्रीन पर पाँच अध्यायों के नोट्स ऑफलाइन पढ़ सकते हैं। PDF डाउनलोड सुविधा अभी इस संस्करण में उपलब्ध नहीं है।", 13, MUTED, false));
+        practice.addView(label("पाँच अध्याय ऑफलाइन पढ़ें या पूरी किताब PDF में सेव करें।", 13, MUTED, false));
         addCard(practice);
+        TextView downloadPdf = actionButton("📄  PDF डाउनलोड करें", PURPLE, Color.WHITE);
+        body.addView(downloadPdf);
+        downloadPdf.setOnClickListener(v -> createStudyPdf("Computer Awareness", chapters));
+        space(body, 10);
         TextView back = actionButton("Back to Digital Library", PURPLE, Color.WHITE);
         body.addView(back);
         back.setOnClickListener(v -> showDigitalLibrary());
+    }
+
+    // Creates a real, offline PDF from the same chapter content shown in the app.
+    // Android 10+ saves it in the public Downloads collection.
+    private void createStudyPdf(String subject, String[][] chapters) {
+        if (Build.VERSION.SDK_INT < 29) {
+            Toast.makeText(this, "PDF डाउनलोड के लिए Android 10 या नया संस्करण आवश्यक है।",
+                    Toast.LENGTH_LONG).show();
+            return;
+        }
+        PdfDocument document = new PdfDocument();
+        PdfPageWriter writer = new PdfPageWriter(document, subject);
+        try {
+            writer.startPage();
+            writer.drawTitle(subject + " - Study Book");
+            writer.drawText("Mera English AI | Offline Study Material", 11, Color.GRAY, 18);
+            writer.drawText("Hindi explanations with topic-wise learning notes", 10, Color.GRAY, 25);
+            for (String[] chapter : chapters) {
+                writer.ensureSpace(62);
+                writer.drawText(chapter[0], 16, Color.rgb(48, 55, 105), 25);
+                writer.drawParagraph(chapter[1], 12, Color.rgb(45, 48, 60), 19);
+                writer.addGap(12);
+            }
+            writer.finish();
+            String safeName = subject.replaceAll("[^A-Za-z0-9]+", "_");
+            String fileName = "Mera_English_AI_" + safeName + "_Study_Book.pdf";
+            ContentValues values = new ContentValues();
+            values.put(MediaStore.Downloads.DISPLAY_NAME, fileName);
+            values.put(MediaStore.Downloads.MIME_TYPE, "application/pdf");
+            values.put(MediaStore.Downloads.RELATIVE_PATH, "Download/Mera English AI");
+            values.put(MediaStore.Downloads.IS_PENDING, 1);
+            Uri collection = MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY);
+            Uri fileUri = getContentResolver().insert(collection, values);
+            if (fileUri == null) throw new IllegalStateException("Download location unavailable");
+            try (java.io.OutputStream output = getContentResolver().openOutputStream(fileUri)) {
+                if (output == null) throw new IllegalStateException("Cannot open PDF output");
+                document.writeTo(output);
+            }
+            values.clear();
+            values.put(MediaStore.Downloads.IS_PENDING, 0);
+            getContentResolver().update(fileUri, values, null, null);
+            Toast.makeText(this, "PDF डाउनलोड हो गई: Downloads/Mera English AI", Toast.LENGTH_LONG).show();
+            Intent open = new Intent(Intent.ACTION_VIEW);
+            open.setDataAndType(fileUri, "application/pdf");
+            open.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            try {
+                startActivity(Intent.createChooser(open, "PDF खोलने के लिए ऐप चुनें"));
+            } catch (Exception ignored) {
+                Toast.makeText(this, "PDF आपके Downloads फ़ोल्डर में सेव है।", Toast.LENGTH_LONG).show();
+            }
+        } catch (Exception error) {
+            Toast.makeText(this, "PDF नहीं बन सकी। कृपया दोबारा प्रयास करें।", Toast.LENGTH_LONG).show();
+        } finally {
+            document.close();
+        }
+    }
+
+    private class PdfPageWriter {
+        private final PdfDocument document;
+        private final String subject;
+        private PdfDocument.Page page;
+        private Canvas canvas;
+        private int pageNumber = 0;
+        private float y = 48;
+        private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+        PdfPageWriter(PdfDocument document, String subject) {
+            this.document = document;
+            this.subject = subject;
+        }
+
+        void startPage() {
+            PdfDocument.PageInfo info = new PdfDocument.PageInfo.Builder(595, 842, ++pageNumber).create();
+            page = document.startPage(info);
+            canvas = page.getCanvas();
+            y = 48;
+            paint.setTypeface(Typeface.create("sans-serif", Typeface.NORMAL));
+        }
+
+        void drawTitle(String value) {
+            paint.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));
+            paint.setTextSize(22);
+            paint.setColor(Color.rgb(45, 48, 105));
+            canvas.drawText(value, 42, y, paint);
+            y += 34;
+            paint.setTypeface(Typeface.create("sans-serif", Typeface.NORMAL));
+        }
+
+        void drawText(String value, float size, int color, float lineHeight) {
+            paint.setTextSize(size);
+            paint.setColor(color);
+            canvas.drawText(value, 42, y, paint);
+            y += lineHeight;
+        }
+
+        void drawParagraph(String value, float size, int color, float lineHeight) {
+            paint.setTextSize(size);
+            paint.setColor(color);
+            StringBuilder line = new StringBuilder();
+            for (String word : value.split("\\s+")) {
+                String candidate = line.length() == 0 ? word : line + " " + word;
+                if (paint.measureText(candidate) > 510 && line.length() > 0) {
+                    canvas.drawText(line.toString(), 42, y, paint);
+                    y += lineHeight;
+                    ensureSpace(lineHeight + 8);
+                    line = new StringBuilder(word);
+                } else {
+                    line = new StringBuilder(candidate);
+                }
+            }
+            if (line.length() > 0) {
+                canvas.drawText(line.toString(), 42, y, paint);
+                y += lineHeight;
+            }
+        }
+
+        void ensureSpace(float needed) {
+            if (y + needed > 790) {
+                canvas.drawText("Mera English AI · " + subject + " · Page " + pageNumber,
+                        42, 818, footerPaint());
+                document.finishPage(page);
+                startPage();
+            }
+        }
+
+        void addGap(float amount) { y += amount; }
+
+        Paint footerPaint() {
+            Paint footer = new Paint(Paint.ANTI_ALIAS_FLAG);
+            footer.setTextSize(9);
+            footer.setColor(Color.GRAY);
+            return footer;
+        }
+
+        void finish() {
+            canvas.drawText("Mera English AI · " + subject + " · Page " + pageNumber,
+                    42, 818, footerPaint());
+            document.finishPage(page);
+        }
     }
 
     private void showKidsZone() {
