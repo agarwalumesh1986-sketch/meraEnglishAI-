@@ -1304,6 +1304,41 @@ public class MainActivity extends Activity {
             };
         }
 
+        // Load reviewed offline General Awareness question banks.
+        if ("General Awareness".equals(subject)) {
+            try {
+                java.util.ArrayList<String> bankQuestions = new java.util.ArrayList<>();
+                java.util.ArrayList<String[]> bankOptions = new java.util.ArrayList<>();
+                java.util.ArrayList<Integer> bankAnswers = new java.util.ArrayList<>();
+                java.util.ArrayList<String> bankExplanations = new java.util.ArrayList<>();
+                String[] bankFiles = {"exam/general_awareness_india_basics_40.json"};
+                for (String bankFile : bankFiles) {
+                    try (InputStream input = getAssets().open(bankFile)) {
+                        byte[] bytes = new byte[input.available()]; int offset = 0;
+                        while (offset < bytes.length) { int count = input.read(bytes, offset, bytes.length - offset); if (count < 0) break; offset += count; }
+                        JSONObject bank = new JSONObject(new String(bytes, "UTF-8"));
+                        JSONArray items = bank.getJSONArray("questions");
+                        for (int index = 0; index < items.length(); index++) {
+                            JSONObject item = items.getJSONObject(index);
+                            bankQuestions.add(item.getString("question"));
+                            JSONArray choices = item.getJSONArray("options"); String[] choiceArray = new String[choices.length()];
+                            for (int option = 0; option < choices.length(); option++) choiceArray[option] = choices.getString(option);
+                            bankOptions.add(choiceArray); bankAnswers.add(item.getInt("answerIndex")); bankExplanations.add(item.getString("explanationHi"));
+                        }
+                    }
+                }
+                String[] combinedQuestions = new String[questions.length + bankQuestions.size()]; System.arraycopy(questions,0,combinedQuestions,0,questions.length);
+                for (int i=0;i<bankQuestions.size();i++) combinedQuestions[questions.length+i]=bankQuestions.get(i);
+                String[][] combinedOptions = new String[options.length + bankOptions.size()][]; System.arraycopy(options,0,combinedOptions,0,options.length);
+                for (int i=0;i<bankOptions.size();i++) combinedOptions[options.length+i]=bankOptions.get(i);
+                int[] combinedAnswers = new int[answers.length + bankAnswers.size()]; System.arraycopy(answers,0,combinedAnswers,0,answers.length);
+                for (int i=0;i<bankAnswers.size();i++) combinedAnswers[answers.length+i]=bankAnswers.get(i);
+                String[] combinedExplanations = new String[explanations.length + bankExplanations.size()]; System.arraycopy(explanations,0,combinedExplanations,0,explanations.length);
+                for (int i=0;i<bankExplanations.size();i++) combinedExplanations[explanations.length+i]=bankExplanations.get(i);
+                questions=combinedQuestions; options=combinedOptions; answers=combinedAnswers; explanations=combinedExplanations;
+            } catch (Exception error) { Toast.makeText(this, "General Awareness प्रश्न बैंक नहीं खुल पाया: " + error.getMessage(), Toast.LENGTH_LONG).show(); }
+        }
+
         // Load reviewed English question banks from local Android assets.
         // The JSON files are bundled in the APK, so practice works offline.
         if ("English Language".equals(subject)) {
