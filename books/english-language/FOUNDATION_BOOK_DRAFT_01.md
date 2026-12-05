@@ -1284,3 +1284,233 @@ D. were
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language foundation manuscript now contains six chapters. It is still an in-progress draft, not a complete exam book, not independently proofread, and not yet converted into a bilingual PDF. The next installment should cover articles and prepositions in greater depth, modals, non-finite verbs, voice, narration, conditionals, sentence correction, vocabulary, comprehension, chapter tests and mock tests.
+
+
+# Chapter 7 — Articles and Prepositions
+# अध्याय 7 — Articles और Prepositions
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Select a, an, and the using sound, specificity, and common fixed patterns.
+- **हिंदी:** ध्वनि, निश्चितता और सामान्य निश्चित प्रयोग के आधार पर a, an और the चुनना।
+- **English:** Use common prepositions of time, place, direction, and movement.
+- **हिंदी:** समय, स्थान, दिशा और गति बताने वाले सामान्य prepositions का प्रयोग करना।
+
+## 7.1 Indefinite articles: a and an / अनिश्चित उपपद: A और An
+
+**English:** Use a/an with a singular countable noun when it is not identified as a particular one, or when mentioning something for the first time. The choice depends on the first sound, not simply the first letter.
+
+**हिंदी:** जब एकवचन गणनीय संज्ञा किसी निश्चित वस्तु/व्यक्ति को न बताए या पहली बार उसका उल्लेख हो, तो a/an आता है। चुनाव पहले उच्चरित sound से होता है, केवल पहले लिखे अक्षर से नहीं।
+
+- a teacher, a European country, a one-rupee coin
+- an umbrella, an engineer, an MBA graduate
+- हिंदी अर्थ: एक शिक्षक, एक यूरोपीय देश, एक छाते, एक इंजीनियर, एक MBA स्नातक।
+
+**English:** “European” begins with a /y/ sound, and “one” begins with a /w/ sound, so “a” is used. “MBA” is pronounced beginning with the vowel sound /em/, so “an” is used.  
+**हिंदी:** “European” की शुरुआत /y/ ध्वनि और “one” की शुरुआत /w/ ध्वनि से होती है, इसलिए “a” आता है। “MBA” का उच्चारण /em/ से शुरू होता है, इसलिए “an” आता है।
+
+## 7.2 Definite article: the / निश्चित उपपद: The
+
+**English:** Use “the” when the noun is identifiable from the context, has already been mentioned, is unique in the relevant context, or belongs to a conventional named category that takes “the”.
+
+**हिंदी:** जब संज्ञा संदर्भ से पहचानी जा सकती हो, पहले उसका उल्लेख हो चुका हो, संबंधित संदर्भ में वह अद्वितीय हो या किसी ऐसे नामित वर्ग में आती हो जिसके साथ परंपरागत रूप से “the” लगता है, तब “the” आता है।
+
+- English: I saw a dog. The dog was hungry.
+- हिंदी: मैंने एक कुत्ता देखा। वह कुत्ता भूखा था।
+- English: The sun gives us light.
+- हिंदी: सूर्य हमें प्रकाश देता है।
+- English: Please close the door.
+- हिंदी: कृपया दरवाजा बंद कर दीजिए। (संदर्भ में पहचाना हुआ दरवाजा)
+
+## 7.3 Zero article / बिना Article का प्रयोग
+
+**English:** Articles are often omitted with plural or uncountable nouns used in a general sense, most personal names, and many language and subject names.
+
+**हिंदी:** सामान्य अर्थ में प्रयुक्त बहुवचन या अगणनीय संज्ञाओं, अधिकांश व्यक्तियों के नामों तथा अनेक भाषाओं और विषयों के नामों के साथ article प्रायः नहीं आता।
+
+- English: Books are useful. / हिंदी: किताबें उपयोगी होती हैं।
+- English: Milk contains nutrients. / हिंदी: दूध में पोषक तत्व होते हैं।
+- English: She speaks Hindi. / हिंदी: वह हिंदी बोलती है।
+- English: Mathematics is an important subject. / हिंदी: गणित एक महत्वपूर्ण विषय है।
+
+**Contrast / अंतर**
+- English: I like music. (music in general)
+- हिंदी: मुझे संगीत पसंद है। (सामान्य रूप से संगीत)
+- English: The music in this film is beautiful. (specific music)
+- हिंदी: इस फिल्म का संगीत सुंदर है। (विशिष्ट संगीत)
+
+## 7.4 Prepositions of time: at, on, in / समय के Prepositions
+
+**At**
+- **English:** Use at for a precise clock time and certain fixed points: at 6 p.m., at noon, at midnight.
+- **हिंदी:** निश्चित घड़ी के समय और कुछ निश्चित समय-बिंदुओं के लिए at: शाम 6 बजे, दोपहर में, आधी रात को।
+
+**On**
+- **English:** Use on for days and dates: on Monday, on 5 December, on my birthday.
+- **हिंदी:** दिनों और तारीखों के लिए on: सोमवार को, 5 दिसंबर को, मेरे जन्मदिन पर।
+
+**In**
+- **English:** Use in for months, years, seasons, centuries, and longer periods: in July, in 2026, in winter, in the 21st century.
+- **हिंदी:** महीनों, वर्षों, ऋतुओं, शताब्दियों और लंबी अवधियों के लिए in: जुलाई में, 2026 में, सर्दियों में, 21वीं शताब्दी में।
+
+**Compare / तुलना**
+- English: The meeting starts **at** 10 a.m. **on** Tuesday **in** December.
+- हिंदी: बैठक दिसंबर में मंगलवार को सुबह 10 बजे शुरू होती है।
+
+## 7.5 Prepositions of place: at, on, in / स्थान के Prepositions
+
+**English:** These are useful general patterns, but context and conventional expressions matter.
+
+**हिंदी:** ये सामान्य उपयोगी नियम हैं, लेकिन संदर्भ और प्रचलित अभिव्यक्तियाँ भी महत्वपूर्ण हैं।
+
+- **At:** a point or specific location — at the bus stop, at the entrance. / किसी बिंदु या निश्चित स्थान पर।
+- **On:** a surface or line — on the table, on the wall, on the road. / सतह या रेखा पर।
+- **In:** an enclosed space or area — in the room, in Agra, in India. / किसी घिरे स्थान या क्षेत्र में।
+
+Examples / उदाहरण:
+- English: She is at the station.
+- हिंदी: वह स्टेशन पर है।
+- English: The phone is on the desk.
+- हिंदी: फोन मेज़ पर है।
+- English: They live in Agra.
+- हिंदी: वे आगरा में रहते हैं।
+
+## 7.6 Prepositions of movement / गति और दिशा के Prepositions
+
+- **To:** movement towards a destination — go to school. / किसी गंतव्य की ओर जाना।
+- **Into:** movement from outside to inside — walk into the room. / बाहर से अंदर जाना।
+- **Onto:** movement to a surface — jump onto the platform. / किसी सतह पर चढ़ना/कूदना।
+- **Across:** from one side to the other — walk across the road. / एक ओर से दूसरी ओर जाना।
+- **Through:** movement within and out of an enclosed space — pass through the tunnel. / किसी अंदरूनी रास्ते से होकर गुजरना।
+- **Towards:** in the direction of — move towards the gate. / किसी दिशा की ओर बढ़ना।
+
+**Common distinction / सामान्य अंतर:** “In” describes location; “into” usually describes movement to the inside.  
+“In” सामान्यतः स्थान बताता है; “into” सामान्यतः अंदर जाने की गति बताता है।
+
+## 7.7 Common dependent prepositions / प्रचलित निश्चित Prepositions
+
+Some adjectives, verbs, and nouns are conventionally followed by particular prepositions. Learn them as complete combinations.  
+कुछ adjectives, verbs और nouns के बाद परंपरागत रूप से निश्चित prepositions आते हैं। इन्हें पूरे combination के रूप में सीखें।
+
+| Combination | Example / उदाहरण | Hindi meaning / हिंदी अर्थ |
+|---|---|---|
+| interested in | interested in science | विज्ञान में रुचि |
+| good at | good at mathematics | गणित में अच्छा |
+| afraid of | afraid of dogs | कुत्तों से डरना |
+| depend on | depend on evidence | प्रमाण पर निर्भर होना |
+| listen to | listen to music | संगीत सुनना |
+| belong to | belong to the school | स्कूल का होना |
+| apply for | apply for a job | नौकरी के लिए आवेदन करना |
+| responsible for | responsible for the task | काम के लिए जिम्मेदार |
+
+## 7.8 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the correct article: “She is ___ university student.” / सही article चुनिए।
+A. an  
+B. a  
+C. the only  
+D. no article
+
+**Answer / उत्तर:** B. a.  
+**English explanation:** “University” begins with the consonant /y/ sound, so “a” is used.  
+**हिंदी व्याख्या:** “University” की शुरुआत /y/ व्यंजन ध्वनि से होती है, इसलिए “a” आएगा।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct preposition: “The exam is ___ Monday.” / सही preposition चुनिए।
+A. at  
+B. in  
+C. on  
+D. into
+
+**Answer / उत्तर:** C. on.  
+**English explanation:** “On” is used with days of the week.  
+**हिंदी व्याख्या:** सप्ताह के दिनों के साथ “on” का प्रयोग होता है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct preposition: “The child ran ___ the room.” (movement from outside to inside)  
+सही preposition चुनिए: बच्चा कमरे के ___ दौड़कर गया। (बाहर से अंदर की ओर गति)
+
+A. in  
+B. into  
+C. at  
+D. on
+
+**Answer / उत्तर:** B. into.  
+**English explanation:** “Into” expresses movement from outside to the inside of a space.  
+**हिंदी व्याख्या:** “Into” किसी स्थान के बाहर से अंदर जाने की गति बताता है।
+
+## 7.9 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct article: “He bought ___ umbrella.” / सही article चुनिए।
+A. a  
+B. an  
+C. the only  
+D. no article
+
+**Q2.** Choose the correct article: “___ Ganga is a major river of India.” / सही article चुनिए।
+A. A  
+B. An  
+C. The  
+D. No article
+
+**Q3.** Choose the correct preposition: “Our class begins ___ 8:30 a.m.” / सही preposition चुनिए।
+A. in  
+B. on  
+C. at  
+D. into
+
+**Q4.** Choose the correct preposition: “The picture is ___ the wall.” / सही preposition चुनिए।
+A. in  
+B. on  
+C. at  
+D. into
+
+**Q5.** Choose the correct combination: “She is interested ___ learning languages.” / सही combination चुनिए।
+A. on  
+B. at  
+C. in  
+D. for
+
+**Q6.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. He went in the room. (intended meaning: entered the room)  
+B. He went into the room.  
+C. He went at the room.  
+D. He went on the room.
+
+## 7.10 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. an.**  
+**English:** “Umbrella” begins with a vowel sound, so “an” is used.  
+**हिंदी:** “Umbrella” की शुरुआत vowel ध्वनि से होती है, इसलिए “an” आएगा।
+
+**Q2 — C. The.**  
+**English:** Names of rivers conventionally take “the” in standard English: the Ganga, the Nile.  
+**हिंदी:** मानक अंग्रेजी में नदियों के नाम के साथ परंपरागत रूप से “the” आता है: the Ganga, the Nile।
+
+**Q3 — C. at.**  
+**English:** “At” is used for a precise clock time.  
+**हिंदी:** घड़ी के निश्चित समय के लिए “at” आता है।
+
+**Q4 — B. on.**  
+**English:** The picture is attached to or positioned on a surface, the wall.  
+**हिंदी:** तस्वीर दीवार की सतह पर लगी है; इसलिए “on” आएगा।
+
+**Q5 — C. in.**  
+**English:** The standard combination is “interested in”.  
+**हिंदी:** मानक combination “interested in” है।
+
+**Q6 — B. He went into the room.**  
+**English:** “Into” clearly expresses movement from outside to the inside. “In” can occur in other constructions, but “went into” is the expected form for the stated meaning.  
+**हिंदी:** “Into” बाहर से अंदर जाने की गति स्पष्ट करता है। “In” दूसरे वाक्य-प्रयोगों में आ सकता है, लेकिन दिए गए अर्थ के लिए “went into” अपेक्षित है।
+
+## 7.11 Quick revision / त्वरित पुनरावृत्ति
+- A/an depends on the first sound; the identifies a specific noun. / A/an पहली ध्वनि पर; the निश्चित संज्ञा के लिए।
+- General plural/uncountable nouns often take no article. / सामान्य बहुवचन/अगणनीय संज्ञाओं के साथ अक्सर article नहीं आता।
+- At = precise time/point; on = day/date/surface; in = month/year/area. / At = निश्चित समय/बिंदु; on = दिन/तारीख/सतह; in = महीना/वर्ष/क्षेत्र।
+- Into expresses movement to the inside; in commonly expresses location. / Into अंदर जाने की गति; in सामान्यतः स्थान।
+- Learn dependent prepositions as fixed word combinations. / निश्चित prepositions को शब्द-समूह के रूप में याद करें।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language manuscript now contains seven foundation chapters. It remains a draft. It still needs further syllabus-aligned chapters, a larger graded question bank, timed mock tests, independent language/subject review, source mapping, PDF typesetting with a verified embedded Devanagari font, and device testing. It must not yet be described as a finished 150–200 page book.
