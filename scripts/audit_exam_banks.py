@@ -108,20 +108,20 @@ print("Topic coverage:")
 for (subject, topic), count in sorted(topic_counts.items()):
     print(f"  - {subject} / {topic}: {count}")
 
-print("\\nEDITORIAL RELEASE-REVIEW QUEUE (not structural errors):")
+print()\nprint("EDITORIAL RELEASE-REVIEW QUEUE (not structural errors):")
 print(f"  - Questions without verifiable source/provenance metadata: {missing_provenance}")
 print(f"  - Questions without verified exam-track mapping: {missing_track_mapping}")
 print(f"  - Questions without review flag: {missing_review_flag}")
 print("  - Do not describe unmapped items as official PYQs or exam-specific questions.")
 
 if warnings:
-    print(f"\\nWARNINGS ({sum(warnings.values())}):")
+    print()\n    print(f"WARNINGS ({sum(warnings.values())}):")
     for category, count in sorted(warnings.items()):
         print(f"  - {category}: {count}")
 if errors:
-    print(f"\\nERRORS ({len(errors)}):")
+    print()\n    print(f"ERRORS ({len(errors)}):")
     for item in errors:
         print("  - " + item)
     sys.exit(1)
 
-print("\\nStructural audit passed. Editorial review queue must be cleared before exam-preparation claims.")
+print()\nprint("Structural audit passed. Editorial review queue must be cleared before exam-preparation claims.")
