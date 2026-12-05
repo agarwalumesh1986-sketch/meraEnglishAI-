@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Audit exam-bank structure and report curriculum coverage gaps.
+"""Audit exam-bank structure and report editorial verification gaps.
 
-This checks data integrity, not factual correctness. Human subject-matter review
-and official syllabus/source verification are still required before publication.
+This checks data integrity, not factual correctness. Missing source attribution or
+exam-track mapping is reported as a release-review queue, never fabricated.
 """
 from collections import Counter
 from pathlib import Path
@@ -12,12 +12,15 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 BANK_DIR = ROOT / "curriculum" / "exam"
 files = sorted(BANK_DIR.glob("*.json"))
-errors, warnings = [], []
+errors, warnings = [], Counter()
 seen_ids, seen_questions = set(), set()
 subject_counts = Counter()
 topic_counts = Counter()
 difficulty_counts = Counter()
 total = 0
+missing_provenance = 0
+missing_track_mapping = 0
+missing_review_flag = 0
 
 if not files:
     errors.append("No exam bank JSON files found.")
@@ -65,30 +68,34 @@ for path in files:
         if not prompt:
             errors.append(f"{where}: empty question")
         elif prompt in seen_questions:
-            warnings.append(f"{where}: duplicate/near-duplicate prompt text")
+            warnings["duplicate/near-duplicate prompt"] += 1
         seen_questions.add(prompt)
 
         if not isinstance(options, list) or len(options) < 2 or any(not str(x).strip() for x in options):
             errors.append(f"{where}: invalid options")
         elif len(set(str(x).strip().casefold() for x in options)) != len(options):
-            warnings.append(f"{where}: duplicate options")
+            warnings["duplicate options"] += 1
 
-        if not isinstance(answer, int) or isinstance(answer, bool) or not isinstance(options, list) or not 0 <= answer < len(options):
+        if (not isinstance(answer, int) or isinstance(answer, bool)
+                or not isinstance(options, list) or not 0 <= answer < len(options)):
             errors.append(f"{where}: invalid answerIndex")
         if not explanation:
             errors.append(f"{where}: missing Hindi explanation")
         if not topic:
-            warnings.append(f"{where}: missing topic tag")
+            warnings["missing topic tag"] += 1
         else:
             topic_counts[(subject, topic)] += 1
         if difficulty not in {"easy", "medium", "hard"}:
-            warnings.append(f"{where}: missing/unknown difficulty")
+            warnings["missing/unknown difficulty"] += 1
         else:
             difficulty_counts[(subject, difficulty)] += 1
+
         if not q.get("source") and not q.get("sourceType"):
-            warnings.append(f"{where}: no provenance/source metadata")
+            missing_provenance += 1
         if not q.get("examTracks"):
-            warnings.append(f"{where}: no verified exam-track mapping")
+            missing_track_mapping += 1
+        if not q.get("reviewFlag"):
+            missing_review_flag += 1
 
 print(f"Exam-bank audit: {len(files)} files, {total} questions")
 print("Questions by subject:")
@@ -101,16 +108,20 @@ print("Topic coverage:")
 for (subject, topic), count in sorted(topic_counts.items()):
     print(f"  - {subject} / {topic}: {count}")
 
+print("\\nEDITORIAL RELEASE-REVIEW QUEUE (not structural errors):")
+print(f"  - Questions without verifiable source/provenance metadata: {missing_provenance}")
+print(f"  - Questions without verified exam-track mapping: {missing_track_mapping}")
+print(f"  - Questions without review flag: {missing_review_flag}")
+print("  - Do not describe unmapped items as official PYQs or exam-specific questions.")
+
 if warnings:
-    print(f"\nWARNINGS ({len(warnings)}):")
-    for item in warnings[:80]:
-        print("  - " + item)
-    if len(warnings) > 80:
-        print(f"  ... and {len(warnings) - 80} more")
+    print(f"\\nWARNINGS ({sum(warnings.values())}):")
+    for category, count in sorted(warnings.items()):
+        print(f"  - {category}: {count}")
 if errors:
-    print(f"\nERRORS ({len(errors)}):")
+    print(f"\\nERRORS ({len(errors)}):")
     for item in errors:
         print("  - " + item)
     sys.exit(1)
 
-print("\nStructural audit passed. Warning items require editorial review; this is not a factual/content approval.")
+print("\\nStructural audit passed. Editorial review queue must be cleared before exam-preparation claims.")
