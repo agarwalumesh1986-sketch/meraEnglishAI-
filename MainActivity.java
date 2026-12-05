@@ -909,6 +909,22 @@ public class MainActivity extends Activity {
         bookParams.bottomMargin = dp(14);
         body.addView(book, bookParams);
 
+        LinearLayout englishBank = vertical();
+        englishBank.setBackground(rounded(Color.rgb(239, 241, 255), 18));
+        englishBank.setPadding(dp(16), dp(16), dp(16), dp(16));
+        englishBank.addView(label("ENGLISH LANGUAGE · QUESTION BANK", 10, PURPLE, true));
+        space(englishBank, 7);
+        englishBank.addView(label("अंग्रेज़ी भाषा के 80 अभ्यास प्रश्न", 18, DARK, true));
+        space(englishBank, 5);
+        englishBank.addView(label("Grammar और Vocabulary के दो समूह · चार विकल्प · हिंदी में उत्तर की व्याख्या · ऑफलाइन अभ्यास", 13, MUTED, false));
+        space(englishBank, 12);
+        TextView practiseEnglish = actionButton("अभी अभ्यास शुरू करें  →", PURPLE, Color.WHITE);
+        englishBank.addView(practiseEnglish);
+        practiseEnglish.setOnClickListener(v -> showExamSubjectPractice("English Language"));
+        LinearLayout.LayoutParams englishParams = params(-1, -2);
+        englishParams.bottomMargin = dp(14);
+        body.addView(englishBank, englishParams);
+
         LinearLayout coming = vertical();
         coming.addView(label("आगे आने वाली पुस्तकें", 17, DARK, true));
         space(coming, 8);
