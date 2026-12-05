@@ -1,0 +1,610 @@
+{
+  "subject": "Quantitative Aptitude",
+  "group": "Geometry, Algebra and Applied Arithmetic",
+  "groupNumber": 3,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "MA-GA-001",
+      "question": "एक आयत की लंबाई 15 cm और चौड़ाई 8 cm है। परिमाप?",
+      "options": [
+        "46 cm",
+        "23 cm",
+        "120 cm",
+        "60 cm"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "hard",
+      "explanationHi": "परिमाप = 2×(15+8) = 46 cm।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-002",
+      "question": "एक वृत्त की त्रिज्या 7 cm है। परिधि (π=22/7)?",
+      "options": [
+        "44 cm",
+        "22 cm",
+        "154 cm",
+        "49 cm"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "explanationHi": "परिधि = 2πr = 2×22/7×7 = 44 cm।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-003",
+      "question": "त्रिज्या 7 cm वाले वृत्त का क्षेत्रफल (π=22/7)?",
+      "options": [
+        "154 cm²",
+        "44 cm²",
+        "49 cm²",
+        "308 cm²"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "explanationHi": "क्षेत्रफल = πr² = 22/7×49 = 154 cm²।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-004",
+      "question": "घन की भुजा 4 cm है। आयतन?",
+      "options": [
+        "64 cm³",
+        "16 cm³",
+        "48 cm³",
+        "32 cm³"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "explanationHi": "घन का आयतन = भुजा³ = 4³ = 64 cm³।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-005",
+      "question": "घनाभ की लंबाई 5, चौड़ाई 4 और ऊँचाई 3 cm है। आयतन?",
+      "options": [
+        "60 cm³",
+        "20 cm³",
+        "47 cm³",
+        "12 cm³"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "explanationHi": "आयतन = l×b×h = 5×4×3 = 60 cm³।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-006",
+      "question": "एक वर्ग का क्षेत्रफल 121 cm² है। भुजा?",
+      "options": [
+        "11 cm",
+        "12 cm",
+        "10 cm",
+        "13 cm"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "explanationHi": "भुजा = √121 = 11 cm।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-007",
+      "question": "किसी त्रिभुज के कोण 50° और 60° हैं। तीसरा कोण?",
+      "options": [
+        "70°",
+        "80°",
+        "90°",
+        "60°"
+      ],
+      "answerIndex": 0,
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "explanationHi": "त्रिभुज के कोणों का योग 180°; तीसरा = 180−110 = 70°।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-008",
+      "question": "समकोण का माप कितना होता है?",
+      "options": [
+        "90°",
+        "45°",
+        "180°",
+        "360°"
+      ],
+      "answerIndex": 0,
+      "topic": "Geometry",
+      "difficulty": "easy",
+      "explanationHi": "समकोण का माप 90° होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-009",
+      "question": "एक सीधी रेखा पर बने दो संलग्न कोणों में एक 65° है। दूसरा?",
+      "options": [
+        "115°",
+        "125°",
+        "105°",
+        "95°"
+      ],
+      "answerIndex": 0,
+      "topic": "Geometry",
+      "difficulty": "easy",
+      "explanationHi": "रेखीय युग्म का योग 180°; 180−65 = 115°।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-010",
+      "question": "एक चतुर्भुज के तीन कोण 90°, 80°, 100° हैं। चौथा?",
+      "options": [
+        "90°",
+        "80°",
+        "100°",
+        "110°"
+      ],
+      "answerIndex": 0,
+      "topic": "Geometry",
+      "difficulty": "hard",
+      "explanationHi": "चतुर्भुज के कोणों का योग 360°; चौथा 360−270=90°।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-011",
+      "question": "2x + 5 = 17, x = ?",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "2x=12; x=6।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-012",
+      "question": "3x − 7 = 11, x = ?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "3x=18; x=6।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-013",
+      "question": "यदि x/4 = 7, तो x?",
+      "options": [
+        "28",
+        "21",
+        "11",
+        "32"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "explanationHi": "दोनों पक्षों को 4 से गुणा करें: x=28।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-014",
+      "question": "यदि 2x + 3 = 3x − 4, तो x?",
+      "options": [
+        "7",
+        "1",
+        "4",
+        "−7"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "3+4 = 3x−2x; x=7।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-015",
+      "question": "(a+b)² का सही विस्तार?",
+      "options": [
+        "a²+2ab+b²",
+        "a²+b²",
+        "a²−2ab+b²",
+        "2a+2b"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "सूत्र: (a+b)² = a² + 2ab + b²।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-016",
+      "question": "(a−b)² का सही विस्तार?",
+      "options": [
+        "a²−2ab+b²",
+        "a²+2ab+b²",
+        "a²−b²",
+        "a²+b²"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "explanationHi": "सूत्र: (a−b)² = a² − 2ab + b²।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-017",
+      "question": "x² − 9 का गुणनखंड?",
+      "options": [
+        "(x−3)(x+3)",
+        "(x−9)(x+1)",
+        "(x−3)²",
+        "(x+9)(x−1)"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "यह वर्गों का अंतर है: x²−3²=(x−3)(x+3)।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-018",
+      "question": "5x + 2x − 3x को सरल करें।",
+      "options": [
+        "4x",
+        "10x",
+        "x",
+        "7x"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "समान पद जोड़ें: (5+2−3)x = 4x।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-019",
+      "question": "यदि x=3 और y=2, तो 2x+3y?",
+      "options": [
+        "12",
+        "10",
+        "11",
+        "13"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "hard",
+      "explanationHi": "2×3 + 3×2 = 6+6 = 12।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-020",
+      "question": "एक संख्या का दोगुना 26 है। संख्या?",
+      "options": [
+        "13",
+        "12",
+        "14",
+        "15"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "संख्या = 26÷2 = 13।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-021",
+      "question": "एक वस्तु ₹500 की है। कीमत 10% बढ़ी, नई कीमत?",
+      "options": [
+        "₹550",
+        "₹510",
+        "₹600",
+        "₹525"
+      ],
+      "answerIndex": 0,
+      "topic": "Percentage",
+      "difficulty": "easy",
+      "explanationHi": "10% of 500 = 50; नई कीमत 550।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-022",
+      "question": "किसी संख्या में 25% कमी करने पर 90 मिलता है। मूल संख्या?",
+      "options": [
+        "120",
+        "100",
+        "110",
+        "125"
+      ],
+      "answerIndex": 0,
+      "topic": "Percentage",
+      "difficulty": "medium",
+      "explanationHi": "मूल का 75% = 90; मूल = 90×100÷75 = 120।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-023",
+      "question": "₹1,200 पर 15% छूट कितनी है?",
+      "options": [
+        "₹180",
+        "₹150",
+        "₹200",
+        "₹160"
+      ],
+      "answerIndex": 0,
+      "topic": "Discount",
+      "difficulty": "easy",
+      "explanationHi": "छूट = 1200×15/100 = ₹180।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-024",
+      "question": "₹640 में 25% लाभ पर विक्रय मूल्य?",
+      "options": [
+        "₹800",
+        "₹760",
+        "₹820",
+        "₹840"
+      ],
+      "answerIndex": 0,
+      "topic": "Profit and Loss",
+      "difficulty": "easy",
+      "explanationHi": "लाभ ₹160; विक्रय मूल्य ₹640+₹160 = ₹800।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-025",
+      "question": "₹900 की वस्तु ₹765 में बेची। हानि प्रतिशत?",
+      "options": [
+        "15%",
+        "10%",
+        "12%",
+        "18%"
+      ],
+      "answerIndex": 0,
+      "topic": "Profit and Loss",
+      "difficulty": "medium",
+      "explanationHi": "हानि ₹135; 135/900×100 = 15%।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-026",
+      "question": "किसी राशि पर 2 वर्ष में 10% वार्षिक साधारण ब्याज ₹400 है। मूलधन?",
+      "options": [
+        "₹2,000",
+        "₹1,500",
+        "₹2,500",
+        "₹4,000"
+      ],
+      "answerIndex": 0,
+      "topic": "Simple Interest",
+      "difficulty": "easy",
+      "explanationHi": "P = SI×100/(R×T)=400×100/(10×2)=₹2,000।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-027",
+      "question": "₹5,000 पर 2 वर्ष के लिए 8% वार्षिक साधारण ब्याज?",
+      "options": [
+        "₹800",
+        "₹400",
+        "₹600",
+        "₹900"
+      ],
+      "answerIndex": 0,
+      "topic": "Simple Interest",
+      "difficulty": "easy",
+      "explanationHi": "SI=5000×8×2/100=₹800।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-028",
+      "question": "एक वस्तु का अंकित मूल्य ₹2,000 है, 10% छूट के बाद मूल्य?",
+      "options": [
+        "₹1,800",
+        "₹1,900",
+        "₹1,700",
+        "₹1,600"
+      ],
+      "answerIndex": 0,
+      "topic": "Discount",
+      "difficulty": "hard",
+      "explanationHi": "छूट ₹200; शुद्ध मूल्य ₹1,800।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-029",
+      "question": "किसी संख्या का 12.5% कितना भिन्न है?",
+      "options": [
+        "1/8",
+        "1/4",
+        "1/5",
+        "1/10"
+      ],
+      "answerIndex": 0,
+      "topic": "Fractions",
+      "difficulty": "easy",
+      "explanationHi": "12.5/100 = 0.125 = 1/8।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-030",
+      "question": "0.04 को प्रतिशत में बदलें।",
+      "options": [
+        "4%",
+        "0.4%",
+        "40%",
+        "0.04%"
+      ],
+      "answerIndex": 0,
+      "topic": "Decimals",
+      "difficulty": "easy",
+      "explanationHi": "प्रतिशत = 0.04×100 = 4%।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-031",
+      "question": "3.6 × 2.5 = ?",
+      "options": [
+        "9",
+        "8",
+        "9.5",
+        "7.5"
+      ],
+      "answerIndex": 0,
+      "topic": "Decimals",
+      "difficulty": "medium",
+      "explanationHi": "36×25=900; दो दशमलव स्थान हटाने पर 9।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-032",
+      "question": "15 का 40% और 20 का 25% जोड़ें।",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "15"
+      ],
+      "answerIndex": 0,
+      "topic": "Percentage",
+      "difficulty": "easy",
+      "explanationHi": "15×0.4=6 और 20×0.25=5; योग 11।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-033",
+      "question": "यदि 7 पेन की कीमत ₹84 है, तो 5 पेन की कीमत?",
+      "options": [
+        "₹60",
+        "₹64",
+        "₹56",
+        "₹70"
+      ],
+      "answerIndex": 0,
+      "topic": "Unitary Method",
+      "difficulty": "easy",
+      "explanationHi": "एक पेन ₹12; पाँच पेन ₹60।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-034",
+      "question": "12 मजदूर 10 दिन में काम करते हैं। समान गति से 6 मजदूर कितने दिन लेंगे?",
+      "options": [
+        "20 दिन",
+        "15 दिन",
+        "10 दिन",
+        "5 दिन"
+      ],
+      "answerIndex": 0,
+      "topic": "Work",
+      "difficulty": "medium",
+      "explanationHi": "कुल कार्य 120 मजदूर-दिन; 120÷6=20 दिन।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-035",
+      "question": "एक ट्रेन 90 km/h से 4 घंटे चलती है। दूरी?",
+      "options": [
+        "360 km",
+        "320 km",
+        "400 km",
+        "340 km"
+      ],
+      "answerIndex": 0,
+      "topic": "Time Speed Distance",
+      "difficulty": "easy",
+      "explanationHi": "दूरी = गति×समय = 90×4 = 360 km।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-036",
+      "question": "एक कार 240 km दूरी 4 घंटे में तय करती है। गति?",
+      "options": [
+        "60 km/h",
+        "50 km/h",
+        "70 km/h",
+        "80 km/h"
+      ],
+      "answerIndex": 0,
+      "topic": "Time Speed Distance",
+      "difficulty": "easy",
+      "explanationHi": "गति = 240÷4 = 60 km/h।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-037",
+      "question": "एक वस्तु 20% लाभ पर ₹720 में बेची। क्रय मूल्य?",
+      "options": [
+        "₹600",
+        "₹620",
+        "₹580",
+        "₹640"
+      ],
+      "answerIndex": 0,
+      "topic": "Profit and Loss",
+      "difficulty": "hard",
+      "explanationHi": "विक्रय मूल्य = 120%; CP = 720×100÷120 = ₹600।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-038",
+      "question": "यदि 4:5 = x:35, तो x?",
+      "options": [
+        "28",
+        "30",
+        "25",
+        "32"
+      ],
+      "answerIndex": 0,
+      "topic": "Ratio",
+      "difficulty": "easy",
+      "explanationHi": "5 भाग = 35, एक भाग 7; x=4×7=28।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-039",
+      "question": "20, 25, 30, 35 और 40 का औसत?",
+      "options": [
+        "30",
+        "25",
+        "35",
+        "32"
+      ],
+      "answerIndex": 0,
+      "topic": "Average",
+      "difficulty": "easy",
+      "explanationHi": "योग 150; 150÷5 = 30।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-GA-040",
+      "question": "एक संख्या को 7 से भाग देने पर भागफल 12 और शेष 3 है। संख्या?",
+      "options": [
+        "87",
+        "84",
+        "90",
+        "81"
+      ],
+      "answerIndex": 0,
+      "topic": "Number System",
+      "difficulty": "medium",
+      "explanationHi": "भाज्य = भाजक×भागफल + शेष = 7×12+3 = 87।",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
