@@ -1950,3 +1950,207 @@ D. preposition phrase / preposition वाक्यांश
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language manuscript now contains nine foundation chapters. The next work should cover active/passive voice, direct/indirect speech, conditionals, question tags, sentence correction, vocabulary, reading comprehension, and larger graded tests. The manuscript still needs expert review, syllabus mapping, and professional PDF production.
+
+
+# Chapter 10 — Active and Passive Voice
+# अध्याय 10 — Active और Passive Voice (कर्तृवाच्य और कर्मवाच्य)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Identify the subject, verb, and object and understand when passive voice is useful.
+- **हिंदी:** Subject, verb और object पहचानना तथा passive voice के उपयोग को समझना।
+- **English:** Convert common active constructions into passive forms while preserving tense and meaning.
+- **हिंदी:** काल और अर्थ सुरक्षित रखते हुए सामान्य active वाक्यों को passive में बदलना।
+
+## 10.1 What is voice? / Voice क्या है?
+
+**English:** Voice describes the relationship between the subject and the action. In the active voice, the subject performs the action. In the passive voice, the subject receives or is affected by the action.
+
+**हिंदी:** Voice वाक्य के subject और काम के बीच संबंध बताता है। Active voice में subject काम करता है। Passive voice में subject पर काम होता है या वह काम से प्रभावित होता है।
+
+- Active: The teacher praised the student.  
+  कर्तृवाच्य: शिक्षक ने विद्यार्थी की प्रशंसा की।
+- Passive: The student was praised by the teacher.  
+  कर्मवाच्य: विद्यार्थी की प्रशंसा शिक्षक द्वारा की गई।
+
+## 10.2 Basic passive structure / Passive की मूल रचना
+
+**English:** A common passive pattern is: object of the active sentence + an appropriate form of “be” + past participle (V3) + optional “by” phrase. The tense is carried by the form of “be”; the main verb appears as V3.
+
+**हिंदी:** Passive की सामान्य रचना है: Active वाक्य का object + “be” का उपयुक्त रूप + past participle (V3) + जरूरत होने पर “by” phrase। काल का संकेत “be” के रूप से मिलता है; मुख्य verb V3 में रहती है।
+
+Example / उदाहरण:
+- Active: The chef cooks the meal.
+- Passive: The meal is cooked by the chef.
+- हिंदी: रसोइया भोजन पकाता है। → भोजन रसोइए द्वारा पकाया जाता है।
+
+## 10.3 Tense patterns / अलग-अलग कालों में रचना
+
+| Tense / काल | Active example / Active उदाहरण | Passive example / Passive उदाहरण |
+|---|---|---|
+| Present simple | They clean the room. | The room is cleaned. |
+| Past simple | They cleaned the room. | The room was cleaned. |
+| Future simple | They will clean the room. | The room will be cleaned. |
+| Present continuous | They are cleaning the room. | The room is being cleaned. |
+| Past continuous | They were cleaning the room. | The room was being cleaned. |
+| Present perfect | They have cleaned the room. | The room has been cleaned. |
+| Past perfect | They had cleaned the room. | The room had been cleaned. |
+| Modal | They must clean the room. | The room must be cleaned. |
+
+**हिंदी अर्थ:** वे कमरा साफ करते हैं/कर रहे थे/कर चुके हैं आदि; passive में ध्यान कमरे पर आ जाता है—कमरा साफ किया जाता है/किया गया/किया जा चुका है आदि।
+
+**Caution / सावधानी:** Passive forms of some continuous perfect tenses can be grammatically possible but are often awkward and uncommon. Competitive exam questions generally focus on standard, natural patterns. Do not create a passive form mechanically if it becomes unnatural.
+
+कुछ continuous perfect कालों के passive रूप व्याकरण की दृष्टि से संभव हो सकते हैं, लेकिन अक्सर अस्वाभाविक और कम प्रयुक्त होते हैं। परीक्षा में सामान्य और स्वाभाविक रचनाओं पर ध्यान दें। केवल नियम लगाकर अस्वाभाविक वाक्य न बनाएँ।
+
+## 10.4 When the “by” phrase is omitted / By Phrase कब हटाते हैं?
+
+**English:** Omit the agent when it is unknown, obvious, unimportant, or deliberately not mentioned. Keep it when the doer is important.
+
+**हिंदी:** जब काम करने वाला अज्ञात, स्पष्ट, महत्वहीन हो या जानबूझकर न बताना हो, तो “by” phrase हटाया जा सकता है। जब काम करने वाला महत्वपूर्ण हो, उसे रखें।
+
+- English: My phone was stolen. / हिंदी: मेरा फोन चोरी हो गया। (The thief is unknown.)
+- English: The road is being repaired. / हिंदी: सड़क की मरम्मत की जा रही है। (The workers need not be named.)
+- English: The novel was written by Premchand. / हिंदी: उपन्यास प्रेमचंद द्वारा लिखा गया था। (The author matters.)
+
+## 10.5 Verbs that do not normally form passive / जिन क्रियाओं का सामान्यतः Passive नहीं बनता
+
+**English:** Intransitive verbs do not have a direct object, so they normally cannot be changed into a standard passive sentence: arrive, sleep, happen, exist. Always check whether the active verb has an object.
+
+**हिंदी:** अकर्मक क्रियाओं का direct object नहीं होता, इसलिए उनका सामान्य passive नहीं बनता: arrive, sleep, happen, exist। रूपांतरण से पहले देखें कि active verb का object है या नहीं।
+
+- Active: The baby slept. / बच्चा सोया।
+- No ordinary passive form. / इसका सामान्य passive रूप नहीं बनेगा।
+
+## 10.6 Two objects / दो Objects वाले वाक्य
+
+**English:** Some verbs take both an indirect object and a direct object. Either object may sometimes become the subject of a passive sentence, depending on emphasis and naturalness.
+
+**हिंदी:** कुछ क्रियाओं के साथ indirect object और direct object दोनों आते हैं। जोर और स्वाभाविकता के अनुसार कभी-कभी दोनों में से किसी एक को passive का subject बनाया जा सकता है।
+
+- Active: The manager gave Rina a certificate.
+- Passive 1: Rina was given a certificate by the manager.
+- Passive 2: A certificate was given to Rina by the manager.
+- हिंदी: प्रबंधक ने रीना को प्रमाणपत्र दिया। → रीना को प्रमाणपत्र दिया गया / प्रमाणपत्र रीना को दिया गया।
+
+## 10.7 Imperatives and questions / आज्ञार्थक वाक्य और प्रश्न
+
+**English:** Passive forms of imperatives often use “Let + object + be + V3”, though other natural constructions are common. Questions preserve question order and use the appropriate auxiliary.
+
+**हिंदी:** आज्ञार्थक वाक्य के passive में “Let + object + be + V3” आ सकता है, हालांकि अन्य स्वाभाविक रचनाएँ भी होती हैं। प्रश्नों में प्रश्नवाचक क्रम और उचित सहायक क्रिया बनाए रखें।
+
+- Active: Open the door. / दरवाजा खोलिए।
+- Passive: Let the door be opened. / दरवाजा खोला जाए।
+- Active: Did she write the letter? / क्या उसने पत्र लिखा?
+- Passive: Was the letter written by her? / क्या पत्र उसके द्वारा लिखा गया था?
+
+## 10.8 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Change into passive: “The police arrested the thief.” / Passive में बदलिए।
+A. The thief arrested the police.
+B. The thief was arrested by the police.
+C. The thief is arrested by the police.
+D. The police was arrested.
+
+**Answer / उत्तर:** B. The thief was arrested by the police.  
+**English explanation:** The active verb is past simple (“arrested”). Move the object “the thief” to subject position and use “was + V3”.  
+**हिंदी व्याख्या:** Active verb past simple है। Object “the thief” को subject बनाकर “was + V3” लगाएँ।
+
+**Example 2 / उदाहरण 2**  
+Choose the passive form: “They are building a bridge.” / Passive रूप चुनिए।
+A. A bridge is built.
+B. A bridge was being built.
+C. A bridge is being built.
+D. A bridge has built.
+
+**Answer / उत्तर:** C. A bridge is being built.  
+**English explanation:** Present continuous passive uses “am/is/are + being + V3”.  
+**हिंदी व्याख्या:** Present continuous passive में “am/is/are + being + V3” आता है।
+
+**Example 3 / उदाहरण 3**  
+Which sentence cannot normally be changed into a standard passive? / किस वाक्य का सामान्य passive नहीं बनेगा?
+A. She wrote a letter.
+B. They repaired the road.
+C. The child slept.
+D. He opened the window.
+
+**Answer / उत्तर:** C. The child slept.  
+**English explanation:** “Slept” is intransitive here and has no direct object to become the passive subject.  
+**हिंदी व्याख्या:** यहाँ “slept” अकर्मक क्रिया है और इसका direct object नहीं है जिसे passive का subject बनाया जा सके।
+
+## 10.9 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the passive form: “The company will launch a product.” / Passive रूप चुनिए।
+A. A product will be launched by the company.
+B. A product is launched by the company.
+C. A product has launched by the company.
+D. A product will launched by the company.
+
+**Q2.** Choose the passive form: “Someone has stolen my bicycle.” / Passive रूप चुनिए।
+A. My bicycle has been stolen.
+B. My bicycle had stolen.
+C. My bicycle is stealing.
+D. My bicycle has stole.
+
+**Q3.** Choose the passive form: “The workers are painting the walls.” / Passive रूप चुनिए।
+A. The walls are painted.
+B. The walls are being painted.
+C. The walls were painted.
+D. The walls have painting.
+
+**Q4.** Which verb is normally intransitive in the sentence given? / किस वाक्य में क्रिया सामान्यतः अकर्मक है?
+A. She opened the box.
+B. They built a house.
+C. The guests arrived.
+D. He wrote a report.
+
+**Q5.** Choose the correct passive form of “They must obey the rules.” / सही passive रूप चुनिए।
+A. The rules must obey.
+B. The rules must be obeyed.
+C. The rules must been obeyed.
+D. The rules are must obeyed.
+
+**Q6.** Choose the correct passive question: “Did the teacher check the papers?” / सही passive प्रश्न चुनिए।
+A. Did the papers checked by the teacher?
+B. Were the papers checked by the teacher?
+C. Are the papers check by the teacher?
+D. Have the papers checked by the teacher?
+
+## 10.10 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — A. A product will be launched by the company.**  
+**English:** Future simple passive uses “will be + V3”.  
+**हिंदी:** Future simple passive में “will be + V3” आता है।
+
+**Q2 — A. My bicycle has been stolen.**  
+**English:** Present perfect passive uses “has/have been + V3”. The agent “someone” is unknown and can be omitted.  
+**हिंदी:** Present perfect passive में “has/have been + V3” आता है। “Someone” अज्ञात है, इसलिए उसे हटाया जा सकता है।
+
+**Q3 — B. The walls are being painted.**  
+**English:** Present continuous passive uses “are being + V3” because “walls” is plural.  
+**हिंदी:** “Walls” बहुवचन है और present continuous passive में “are being + V3” आएगा।
+
+**Q4 — C. The guests arrived.**  
+**English:** “Arrived” has no direct object in this sentence. The other verbs take direct objects.  
+**हिंदी:** इस वाक्य में “arrived” का direct object नहीं है। बाकी क्रियाओं के साथ direct object है।
+
+**Q5 — B. The rules must be obeyed.**  
+**English:** Modal passive uses modal + be + V3.  
+**हिंदी:** Modal passive में modal + be + V3 आता है।
+
+**Q6 — B. Were the papers checked by the teacher?**  
+**English:** The active question is past simple. The passive question uses “were + subject + V3”.  
+**हिंदी:** Active प्रश्न past simple में है। Passive प्रश्न में “were + subject + V3” आएगा।
+
+## 10.11 Quick revision / त्वरित पुनरावृत्ति
+- Active: subject performs the action. / कर्ता काम करता है।
+- Passive: subject receives the action. / कर्ता पर काम होता है।
+- Basic passive: be + V3. / मूल passive रचना।
+- Preserve tense using the correct form of “be”. / “Be” के सही रूप से काल सुरक्षित रखें।
+- Omit “by” when the agent is unknown or unimportant. / काम करने वाला अज्ञात/अमहत्वपूर्ण हो तो by phrase हटाएँ।
+- Check for a direct object before attempting passive conversion. / Passive बनाने से पहले direct object जाँचें।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language manuscript now contains ten chapters. The next chapters should cover direct/indirect speech, conditionals, question tags, sentence correction, vocabulary, reading comprehension, graded practice sets, and timed mock tests. This manuscript remains a draft and requires expert review and syllabus mapping before being labelled exam-ready.
