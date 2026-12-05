@@ -1,0 +1,610 @@
+{
+  "subject": "Reasoning",
+  "group": "Analogy and Classification",
+  "groupNumber": 1,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "RE-AC-001",
+      "question": "Book is to Read as Food is to ___.",
+      "options": [
+        "Cook",
+        "Eat",
+        "Buy",
+        "Serve"
+      ],
+      "answerIndex": 1,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "किताब पढ़ी जाती है; भोजन खाया जाता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-002",
+      "question": "Bird is to Nest as Bee is to ___.",
+      "options": [
+        "Den",
+        "Hive",
+        "Web",
+        "Stable"
+      ],
+      "answerIndex": 1,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "पक्षी घोंसले में और मधुमक्खी छत्ते में रहती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-003",
+      "question": "Doctor is to Hospital as Teacher is to ___.",
+      "options": [
+        "Court",
+        "School",
+        "Farm",
+        "Bank"
+      ],
+      "answerIndex": 1,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "डॉक्टर अस्पताल में और शिक्षक स्कूल में काम करता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-004",
+      "question": "Puppy is to Dog as Kitten is to ___.",
+      "options": [
+        "Cow",
+        "Cat",
+        "Goat",
+        "Horse"
+      ],
+      "answerIndex": 1,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "Puppy कुत्ते का बच्चा है; kitten बिल्ली का बच्चा है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-005",
+      "question": "Eye is to See as Ear is to ___.",
+      "options": [
+        "Smell",
+        "Touch",
+        "Hear",
+        "Taste"
+      ],
+      "answerIndex": 2,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "आँख से देखते हैं और कान से सुनते हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-006",
+      "question": "Pen is to Writer as Brush is to ___.",
+      "options": [
+        "Painter",
+        "Singer",
+        "Driver",
+        "Tailor"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "लेखक पेन और चित्रकार ब्रश का उपयोग करता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-007",
+      "question": "Fish is to Water as Camel is to ___.",
+      "options": [
+        "Forest",
+        "Desert",
+        "Mountain",
+        "River"
+      ],
+      "answerIndex": 1,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "मछली पानी में रहती है; ऊँट रेगिस्तान के लिए अनुकूलित है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-008",
+      "question": "January is to Month as Monday is to ___.",
+      "options": [
+        "Week",
+        "Day",
+        "Year",
+        "Hour"
+      ],
+      "answerIndex": 1,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "जनवरी एक महीना है और सोमवार सप्ताह का एक दिन है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-009",
+      "question": "Square is to Four as Pentagon is to ___.",
+      "options": [
+        "Three",
+        "Five",
+        "Six",
+        "Eight"
+      ],
+      "answerIndex": 1,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "वर्ग की चार भुजाएँ और पंचभुज की पाँच भुजाएँ होती हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-010",
+      "question": "Hot is to Cold as Light is to ___.",
+      "options": [
+        "Bright",
+        "Dark",
+        "Sun",
+        "Lamp"
+      ],
+      "answerIndex": 1,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "Hot-Cold विपरीत शब्द हैं; Light-Dark भी विपरीत हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-011",
+      "question": "Find the odd one out.",
+      "options": [
+        "Apple",
+        "Mango",
+        "Carrot",
+        "Banana"
+      ],
+      "answerIndex": 2,
+      "topic": "Classification",
+      "difficulty": "easy",
+      "explanationHi": "Carrot सब्जी है; बाकी फल हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-012",
+      "question": "Find the odd one out.",
+      "options": [
+        "Circle",
+        "Triangle",
+        "Square",
+        "Cube"
+      ],
+      "answerIndex": 3,
+      "topic": "Classification",
+      "difficulty": "easy",
+      "explanationHi": "Cube त्रि-आयामी आकृति है; बाकी समतल आकृतियाँ हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-013",
+      "question": "Find the odd one out.",
+      "options": [
+        "Copper",
+        "Iron",
+        "Silver",
+        "Plastic"
+      ],
+      "answerIndex": 3,
+      "topic": "Classification",
+      "difficulty": "easy",
+      "explanationHi": "Plastic धातु नहीं है; बाकी धातुएँ हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-014",
+      "question": "Find the odd one out.",
+      "options": [
+        "Monday",
+        "Wednesday",
+        "January",
+        "Friday"
+      ],
+      "answerIndex": 2,
+      "topic": "Classification",
+      "difficulty": "easy",
+      "explanationHi": "January महीना है; बाकी सप्ताह के दिन हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-015",
+      "question": "Find the odd one out.",
+      "options": [
+        "Lion",
+        "Tiger",
+        "Leopard",
+        "Cow"
+      ],
+      "answerIndex": 3,
+      "topic": "Classification",
+      "difficulty": "easy",
+      "explanationHi": "Cow पालतू शाकाहारी पशु है; बाकी जंगली बड़ी बिल्लियाँ हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-016",
+      "question": "Find the odd one out.",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "9"
+      ],
+      "answerIndex": 3,
+      "topic": "Number classification",
+      "difficulty": "easy",
+      "explanationHi": "2, 3 और 5 अभाज्य संख्याएँ हैं; 9 अभाज्य नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-017",
+      "question": "Find the odd one out.",
+      "options": [
+        "AB",
+        "CD",
+        "EF",
+        "GI"
+      ],
+      "answerIndex": 3,
+      "topic": "Letter classification",
+      "difficulty": "medium",
+      "explanationHi": "पहले तीन जोड़े लगातार अक्षरों के हैं; G के बाद H होना चाहिए।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-018",
+      "question": "Find the odd one out.",
+      "options": [
+        "January",
+        "March",
+        "May",
+        "June"
+      ],
+      "answerIndex": 3,
+      "topic": "Classification",
+      "difficulty": "easy",
+      "explanationHi": "January, March और May में 31 दिन हैं; June में 30।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-019",
+      "question": "Find the odd one out.",
+      "options": [
+        "Inch",
+        "Centimetre",
+        "Kilogram",
+        "Metre"
+      ],
+      "answerIndex": 2,
+      "topic": "Classification",
+      "difficulty": "easy",
+      "explanationHi": "Kilogram भार/द्रव्यमान की इकाई है; बाकी लंबाई की इकाइयाँ हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-020",
+      "question": "Find the odd one out.",
+      "options": [
+        "Rose",
+        "Lotus",
+        "Lily",
+        "Wheat"
+      ],
+      "answerIndex": 3,
+      "topic": "Classification",
+      "difficulty": "easy",
+      "explanationHi": "Wheat अनाज की फसल है; बाकी फूल हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-021",
+      "question": "Complete the analogy: 3 : 9 :: 5 : ___.",
+      "options": [
+        "10",
+        "15",
+        "25",
+        "30"
+      ],
+      "answerIndex": 2,
+      "topic": "Number analogy",
+      "difficulty": "easy",
+      "explanationHi": "पहली संख्या का वर्ग दूसरी संख्या है: 3²=9 और 5²=25।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-022",
+      "question": "Complete the analogy: 4 : 16 :: 7 : ___.",
+      "options": [
+        "21",
+        "28",
+        "49",
+        "56"
+      ],
+      "answerIndex": 2,
+      "topic": "Number analogy",
+      "difficulty": "easy",
+      "explanationHi": "4²=16; इसी प्रकार 7²=49।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-023",
+      "question": "Complete the analogy: 2 : 8 :: 3 : ___.",
+      "options": [
+        "9",
+        "12",
+        "18",
+        "27"
+      ],
+      "answerIndex": 3,
+      "topic": "Number analogy",
+      "difficulty": "medium",
+      "explanationHi": "पहली संख्या का घन दूसरी संख्या है: 2³=8 और 3³=27।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-024",
+      "question": "Complete the analogy: 10 : 100 :: 12 : ___.",
+      "options": [
+        "120",
+        "124",
+        "144",
+        "160"
+      ],
+      "answerIndex": 2,
+      "topic": "Number analogy",
+      "difficulty": "easy",
+      "explanationHi": "संख्या का वर्ग लिया गया है: 12²=144।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-025",
+      "question": "Complete the analogy: 6 : 36 :: 9 : ___.",
+      "options": [
+        "18",
+        "27",
+        "72",
+        "81"
+      ],
+      "answerIndex": 3,
+      "topic": "Number analogy",
+      "difficulty": "easy",
+      "explanationHi": "6²=36; 9²=81।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-026",
+      "question": "Complete the analogy: 8 : 4 :: 18 : ___.",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "answerIndex": 2,
+      "topic": "Number analogy",
+      "difficulty": "easy",
+      "explanationHi": "पहली संख्या को 2 से भाग दिया गया है: 18÷2=9।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-027",
+      "question": "Complete the analogy: 7 : 14 :: 11 : ___.",
+      "options": [
+        "18",
+        "21",
+        "22",
+        "28"
+      ],
+      "answerIndex": 2,
+      "topic": "Number analogy",
+      "difficulty": "easy",
+      "explanationHi": "पहली संख्या को 2 से गुणा किया गया है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-028",
+      "question": "Complete the analogy: 15 : 12 :: 20 : ___.",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "answerIndex": 1,
+      "topic": "Number analogy",
+      "difficulty": "medium",
+      "explanationHi": "पहली संख्या में से 3 घटाया गया है: 20−3=17।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-029",
+      "question": "Complete the analogy: 1 : 1 :: 4 : ___.",
+      "options": [
+        "8",
+        "12",
+        "16",
+        "20"
+      ],
+      "answerIndex": 2,
+      "topic": "Number analogy",
+      "difficulty": "medium",
+      "explanationHi": "संख्या का वर्ग लिया गया है: 1²=1 और 4²=16।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-030",
+      "question": "Complete the analogy: 5 : 25 :: 8 : ___.",
+      "options": [
+        "32",
+        "40",
+        "64",
+        "80"
+      ],
+      "answerIndex": 2,
+      "topic": "Number analogy",
+      "difficulty": "easy",
+      "explanationHi": "संख्या का वर्ग लिया गया है: 8²=64।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-031",
+      "question": "Choose the pair with the same relationship as Seed : Plant.",
+      "options": [
+        "Egg : Bird",
+        "Water : River",
+        "Leaf : Soil",
+        "Book : Paper"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "medium",
+      "explanationHi": "बीज से पौधा विकसित होता है; अंडे से पक्षी विकसित होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-032",
+      "question": "Choose the pair with the same relationship as Author : Book.",
+      "options": [
+        "Singer : Song",
+        "Driver : Road",
+        "Chef : Plate",
+        "Farmer : Market"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "लेखक पुस्तक लिखता है; गायक गीत गाता/प्रस्तुत करता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-033",
+      "question": "Choose the pair with the same relationship as Inch : Length.",
+      "options": [
+        "Litre : Volume",
+        "Gram : Time",
+        "Hour : Distance",
+        "Celsius : Weight"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "medium",
+      "explanationHi": "इंच लंबाई मापता है; लीटर आयतन मापता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-034",
+      "question": "Choose the pair with the same relationship as Thermometer : Temperature.",
+      "options": [
+        "Barometer : Pressure",
+        "Clock : Speed",
+        "Scale : Height",
+        "Compass : Weight"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "medium",
+      "explanationHi": "थर्मामीटर तापमान मापता है; बैरोमीटर वायुदाब मापता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-035",
+      "question": "Choose the pair with the same relationship as Key : Lock.",
+      "options": [
+        "Password : Account",
+        "Pen : Paper",
+        "Shoe : Foot",
+        "Cup : Tea"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "medium",
+      "explanationHi": "चाबी ताला खोलती है; पासवर्ड खाते तक पहुँच देता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-036",
+      "question": "Choose the pair with the same relationship as Bird : Fly.",
+      "options": [
+        "Fish : Swim",
+        "Dog : Bark",
+        "Cow : Milk",
+        "Snake : Crawl"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "पक्षी उड़ता है; मछली तैरती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-037",
+      "question": "Choose the pair with the same relationship as Island : Ocean.",
+      "options": [
+        "Oasis : Desert",
+        "Mountain : Valley",
+        "Road : Car",
+        "Cloud : Rain"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "medium",
+      "explanationHi": "द्वीप समुद्र से घिरा होता है; मरूद्यान रेगिस्तान में स्थित होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-038",
+      "question": "Choose the pair with the same relationship as Soldier : Army.",
+      "options": [
+        "Player : Team",
+        "Teacher : Book",
+        "Farmer : Crop",
+        "Pilot : Airport"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "सैनिक सेना का सदस्य होता है; खिलाड़ी टीम का सदस्य होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-039",
+      "question": "Choose the pair with the same relationship as Skin : Body.",
+      "options": [
+        "Bark : Tree",
+        "Cover : Book",
+        "Roof : House",
+        "All of these"
+      ],
+      "answerIndex": 3,
+      "topic": "Verbal analogy",
+      "difficulty": "medium",
+      "explanationHi": "त्वचा शरीर का बाहरी आवरण है; छाल, कवर और छत भी अपने-अपने ढाँचे के आवरण हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-AC-040",
+      "question": "Choose the pair with the same relationship as Fuel : Engine.",
+      "options": [
+        "Food : Body",
+        "Water : Glass",
+        "Book : Student",
+        "Cloth : Needle"
+      ],
+      "answerIndex": 0,
+      "topic": "Verbal analogy",
+      "difficulty": "easy",
+      "explanationHi": "ईंधन इंजन को ऊर्जा देता है; भोजन शरीर को ऊर्जा देता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
