@@ -773,3 +773,303 @@ D. most shorter
 
 ## Draft progress / मसौदे की प्रगति
 This file now contains four foundation chapters. It is still not a complete book, not yet independently proofread, not syllabus-mapped, and not a 150–200 page PDF. Continue with verbs and tenses, subject–verb agreement, articles/prepositions, voice, narration, non-finites, conditionals, vocabulary, comprehension, graded practice and mock tests.
+
+
+# Chapter 5 — Verbs and Tenses
+# अध्याय 5 — क्रिया और काल
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Distinguish main verbs, auxiliary verbs, and linking verbs.
+- **हिंदी:** मुख्य क्रिया, सहायक क्रिया और linking verb में अंतर करना।
+- **English:** Select tense forms according to time, meaning, and context.
+- **हिंदी:** समय, अर्थ और संदर्भ के अनुसार सही काल चुनना।
+
+## 5.1 Main and auxiliary verbs / मुख्य और सहायक क्रियाएँ
+
+**English:** A main verb carries the central meaning of the verb phrase: write, play, know, become. An auxiliary verb helps form tense, questions, negatives, passive voice, or emphasis. The primary auxiliaries are be, have, and do; modal auxiliaries include can, could, may, might, must, shall, should, will, and would.
+
+**हिंदी:** Main verb क्रिया-समूह का मुख्य अर्थ बताती है: write, play, know, become। Auxiliary verb काल, प्रश्न, नकारात्मक वाक्य, passive voice या जोर देने में सहायता करती है। मुख्य सहायक क्रियाएँ be, have और do हैं; modal auxiliaries में can, could, may, might, must, shall, should, will और would आते हैं।
+
+Examples / उदाहरण:
+- English: She **is reading** a book. / हिंदी: वह किताब **पढ़ रही है**। (“is” auxiliary; “reading” main verb / “is” सहायक; “reading” मुख्य क्रिया।)
+- English: **Do** you understand? / हिंदी: क्या आप समझते हैं? (“Do” forms the question / “Do” प्रश्न बनाने में सहायक है।)
+- English: They **have finished** the task. / हिंदी: उन्होंने काम पूरा कर लिया है। (“have” auxiliary; “finished” main verb / “have” सहायक; “finished” मुख्य क्रिया।)
+
+## 5.2 The three time references / समय के तीन मुख्य संदर्भ
+
+**English:** English tense forms commonly express present, past, and future time. The choice is not based only on a calendar time word; it also depends on whether an action is habitual, in progress, completed, or continuing up to a point.
+
+**हिंदी:** अंग्रेजी के काल सामान्यतः वर्तमान, भूत और भविष्य के समय को व्यक्त करते हैं। सही रूप केवल समय बताने वाले शब्द से तय नहीं होता; यह भी देखना होता है कि काम आदत है, जारी है, पूरा हो चुका है या किसी समय तक जारी रहा है।
+
+## 5.3 Present forms / वर्तमान काल के रूप
+
+### Present simple / सामान्य वर्तमान
+
+**Form / रचना:** Subject + base verb (add -s/-es with he, she, it or a singular third-person subject).  
+**हिंदी:** He/She/It या एकवचन third-person subject के साथ सामान्यतः verb में -s/-es जुड़ता है।
+
+**Use / प्रयोग:** habits, facts, routines, and stable situations. / आदत, तथ्य, दिनचर्या और स्थिर स्थिति।
+
+- English: She works in a bank.
+- हिंदी: वह बैंक में काम करती है।
+- English: Water boils at 100°C at standard atmospheric pressure.
+- हिंदी: मानक वायुमंडलीय दाब पर पानी 100°C पर उबलता है।
+
+**Negative / नकारात्मक:** Subject + do/does + not + base verb.  
+Example: He does not work here. / वह यहाँ काम नहीं करता है।  
+After does, use the base form “work”, not “works”. / does के बाद मूल रूप “work” आएगा, “works” नहीं।
+
+### Present continuous / अपूर्ण वर्तमान
+
+**Form / रचना:** am/is/are + verb-ing.  
+**Use / प्रयोग:** an action happening now or around the present period; also some arranged future plans. / अभी या वर्तमान अवधि में जारी काम; कुछ निश्चित भविष्य योजनाएँ।
+
+- English: I am studying now.
+- हिंदी: मैं अभी पढ़ रहा/रही हूँ।
+- English: We are meeting the teacher tomorrow.
+- हिंदी: हम कल शिक्षक से मिल रहे हैं।
+
+### Present perfect / पूर्ण वर्तमान
+
+**Form / रचना:** has/have + past participle (V3).  
+**Use / प्रयोग:** a past action connected to the present, experience, or a result that matters now. / भूतकाल का ऐसा काम जिसका वर्तमान से संबंध, अनुभव या वर्तमान परिणाम हो।
+
+- English: She has completed her assignment.
+- हिंदी: उसने अपना कार्य पूरा कर लिया है।
+- English: I have visited Jaipur twice.
+- हिंदी: मैं जयपुर दो बार जा चुका/चुकी हूँ।
+
+**Important / महत्वपूर्ण:** In standard exam usage, do not normally combine the present perfect with a finished past-time expression such as “yesterday” or “last year”. Use the simple past: “I saw him yesterday.”  
+मानक परीक्षा-प्रयोग में present perfect के साथ “yesterday” या “last year” जैसे समाप्त भूतकाल के समय-सूचक शब्द सामान्यतः नहीं लगते। Simple past लिखें: “I saw him yesterday.”
+
+### Present perfect continuous / पूर्ण अपूर्ण वर्तमान
+
+**Form / रचना:** has/have been + verb-ing.  
+**Use / प्रयोग:** an activity that began in the past and continues to the present, often with for or since. / ऐसा काम जो भूतकाल में शुरू हुआ और वर्तमान तक जारी है; अक्सर for या since के साथ।
+
+- English: They have been waiting for an hour.
+- हिंदी: वे एक घंटे से इंतज़ार कर रहे हैं।
+- English: She has been working here since 2022.
+- हिंदी: वह 2022 से यहाँ काम कर रही है।
+
+## 5.4 Past forms / भूतकाल के रूप
+
+### Past simple / सामान्य भूतकाल
+
+**Form / रचना:** regular verb + -ed; irregular verbs use their V2 form.  
+**Use / प्रयोग:** a completed action at a finished time in the past. / भूतकाल में समाप्त हुआ काम।
+
+- English: We watched a film last night.
+- हिंदी: हमने कल रात फिल्म देखी।
+- English: He went to Delhi yesterday.
+- हिंदी: वह कल दिल्ली गया।
+
+### Past continuous / अपूर्ण भूतकाल
+
+**Form / रचना:** was/were + verb-ing.  
+**Use / प्रयोग:** an action in progress at a particular past time, or a longer action interrupted by a shorter one. / भूतकाल के किसी समय पर जारी काम या ऐसा लंबा काम जिसे छोटे काम ने बीच में रोका।
+
+- English: I was reading at 8 p.m.
+- हिंदी: मैं रात आठ बजे पढ़ रहा/रही था/थी।
+- English: They were playing when it started to rain.
+- हिंदी: जब बारिश शुरू हुई, तब वे खेल रहे थे।
+
+### Past perfect / पूर्ण भूतकाल
+
+**Form / रचना:** had + V3.  
+**Use / प्रयोग:** an action completed before another past event or past reference point. / भूतकाल की किसी दूसरी घटना या संदर्भ समय से पहले पूरा हुआ काम।
+
+- English: The train had left before we reached the station.
+- हिंदी: हमारे स्टेशन पहुँचने से पहले ट्रेन जा चुकी थी।
+- English: She had finished dinner when I called.
+- हिंदी: जब मैंने फोन किया, तब वह खाना खा चुकी थी।
+
+### Past perfect continuous / पूर्ण अपूर्ण भूतकाल
+
+**Form / रचना:** had been + verb-ing.  
+**Use / प्रयोग:** an activity continuing for a period before a past reference point. / भूतकाल के किसी संदर्भ समय से पहले एक अवधि तक जारी रहा काम।
+
+- English: He had been studying for two hours before the power went out.
+- हिंदी: बिजली जाने से पहले वह दो घंटे से पढ़ रहा था।
+- English: They had been living there for years before they moved.
+- हिंदी: वहाँ से जाने से पहले वे कई वर्षों से वहाँ रह रहे थे।
+
+## 5.5 Future forms / भविष्य काल के रूप
+
+### Future simple / सामान्य भविष्य
+
+**Form / रचना:** will + base verb.  
+**Use / प्रयोग:** predictions, decisions made at the moment of speaking, promises, and offers. / अनुमान, बोलते समय लिया गया निर्णय, वादा और प्रस्ताव।
+
+- English: I will call you tonight.
+- हिंदी: मैं आज रात आपको फोन करूँगा/करूँगी।
+- English: I think it will rain.
+- हिंदी: मुझे लगता है बारिश होगी।
+
+### Be going to / योजना या संकेत पर आधारित भविष्य
+
+**Form / रचना:** am/is/are going to + base verb.  
+**Use / प्रयोग:** prior intentions/plans or predictions based on present evidence. / पहले से बनाई योजना या वर्तमान संकेतों पर आधारित अनुमान।
+
+- English: We are going to start a new course.
+- हिंदी: हम नया कोर्स शुरू करने वाले हैं।
+- English: Look at those clouds; it is going to rain.
+- हिंदी: उन बादलों को देखिए; बारिश होने वाली है।
+
+### Future continuous / अपूर्ण भविष्य
+
+**Form / रचना:** will be + verb-ing.  
+**Use / प्रयोग:** an action that will be in progress at a future time. / भविष्य के किसी समय पर जारी रहने वाला काम।
+
+- English: This time tomorrow, I will be travelling.
+- हिंदी: कल इसी समय मैं यात्रा कर रहा/रही होऊँगा/होऊँगी।
+
+### Future perfect / पूर्ण भविष्य
+
+**Form / रचना:** will have + V3.  
+**Use / प्रयोग:** an action completed before a specified future time. / भविष्य के किसी निश्चित समय से पहले पूरा हो चुका होगा ऐसा काम।
+
+- English: By Friday, she will have submitted the form.
+- हिंदी: शुक्रवार तक वह फॉर्म जमा कर चुकी होगी।
+
+## 5.6 For and since / For और Since
+
+**English:** “For” describes a duration (for two hours, for three days). “Since” identifies the starting point (since Monday, since 2021).  
+**हिंदी:** “For” समय की अवधि बताता है (दो घंटे से, तीन दिनों से)। “Since” शुरुआत का समय बताता है (सोमवार से, 2021 से)।
+
+- English: I have known him for five years.
+- हिंदी: मैं उसे पाँच वर्षों से जानता/जानती हूँ।
+- English: I have known him since 2021.
+- हिंदी: मैं उसे 2021 से जानता/जानती हूँ।
+
+## 5.7 Common exam errors / परीक्षा में सामान्य गलतियाँ
+
+1. **Incorrect:** He do not like tea. **Correct:** He does not like tea.  
+   **गलत:** He do not like tea. **सही:** He does not like tea.  
+   **Reason / कारण:** With he/she/it, use “does”; after does, use the base verb. / He/she/it के साथ does आता है और उसके बाद verb का मूल रूप आता है।
+
+2. **Incorrect:** She is knowing the answer. **Usually correct:** She knows the answer.  
+   **गलत:** She is knowing the answer. **सामान्यतः सही:** She knows the answer.  
+   **Reason / कारण:** “Know” is usually a stative verb and is not normally used in the continuous form. / “Know” सामान्यतः अवस्था बताने वाली क्रिया है और continuous रूप में प्रायः नहीं आता।
+
+3. **Incorrect:** I have met him yesterday. **Correct:** I met him yesterday.  
+   **गलत:** I have met him yesterday. **सही:** I met him yesterday.  
+   **Reason / कारण:** “Yesterday” is a finished past-time expression, so simple past is used. / “Yesterday” समाप्त भूतकाल का समय है, इसलिए simple past आता है।
+
+4. **Incorrect:** They has finished. **Correct:** They have finished.  
+   **गलत:** They has finished. **सही:** They have finished.  
+   **Reason / कारण:** “They” takes “have”. / “They” के साथ “have” आता है।
+
+## 5.8 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the correct form: “My father ___ to work every day.” / सही रूप चुनिए।
+A. go  
+B. goes  
+C. going  
+D. gone
+
+**Answer / उत्तर:** B. goes.  
+**English explanation:** “Every day” indicates a routine. The subject “my father” is third-person singular, so the present simple verb takes -es.  
+**हिंदी व्याख्या:** “Every day” दिनचर्या बताता है। “My father” third-person singular है, इसलिए present simple में verb के साथ -es आएगा।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct form: “At 9 p.m. yesterday, we ___ dinner.” / सही रूप चुनिए।
+A. have  
+B. are having  
+C. were having  
+D. will have
+
+**Answer / उत्तर:** C. were having.  
+**English explanation:** The sentence describes an activity in progress at a particular past time; past continuous is suitable.  
+**हिंदी व्याख्या:** वाक्य भूतकाल के एक निश्चित समय पर जारी काम बताता है; इसलिए past continuous उपयुक्त है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct form: “By next month, she ___ the course.” / सही रूप चुनिए।
+A. completes  
+B. completed  
+C. will have completed  
+D. has complete
+
+**Answer / उत्तर:** C. will have completed.  
+**English explanation:** “By next month” sets a future deadline before which the course will be complete; use future perfect.  
+**हिंदी व्याख्या:** “By next month” भविष्य की समय-सीमा बताता है जिसके पहले कोर्स पूरा हो जाएगा; इसलिए future perfect आएगा।
+
+## 5.9 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct form: “The earth ___ around the sun.” / सही रूप चुनिए।
+A. revolve  
+B. revolves  
+C. is revolve  
+D. revolving
+
+**Q2.** Choose the correct form: “I ___ my homework already.” / सही रूप चुनिए।
+A. have finished  
+B. has finished  
+C. finishing  
+D. finish yesterday
+
+**Q3.** Choose the correct form: “When the phone rang, she ___.” / सही रूप चुनिए।
+A. sleeps  
+B. was sleeping  
+C. has slept  
+D. will sleep
+
+**Q4.** Choose the correct form: “He ___ here since 2020.” / सही रूप चुनिए।
+A. lives  
+B. lived  
+C. has lived  
+D. living
+
+**Q5.** Choose the correct form: “By 6 p.m. tomorrow, they ___ the work.” / सही रूप चुनिए।
+A. complete  
+B. completed  
+C. will have completed  
+D. have completing
+
+**Q6.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. She does not likes coffee.  
+B. She do not like coffee.  
+C. She does not like coffee.  
+D. She not does like coffee.
+
+## 5.10 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. revolves.**  
+**English:** This is a general scientific fact, so present simple is used. “The earth” is third-person singular.  
+**हिंदी:** यह सामान्य वैज्ञानिक तथ्य है, इसलिए present simple आता है। “The earth” third-person singular है।
+
+**Q2 — A. have finished.**  
+**English:** “Already” commonly indicates a completed action with present relevance; “I” takes “have”.  
+**हिंदी:** “Already” वर्तमान से जुड़े पूरे हो चुके काम का संकेत देता है; “I” के साथ “have” आता है।
+
+**Q3 — B. was sleeping.**  
+**English:** Sleeping was in progress when the phone rang; past continuous expresses the longer background action.  
+**हिंदी:** फोन बजने के समय सोने का काम जारी था; लंबे जारी काम के लिए past continuous आता है।
+
+**Q4 — C. has lived.**  
+**English:** “Since 2020” gives a starting point and the situation continues to the present; present perfect is suitable.  
+**हिंदी:** “Since 2020” शुरुआत का समय बताता है और स्थिति वर्तमान तक जारी है; present perfect उपयुक्त है।
+
+**Q5 — C. will have completed.**  
+**English:** The work will be complete before a specified future time; use future perfect.  
+**हिंदी:** काम भविष्य के निश्चित समय से पहले पूरा हो जाएगा; इसलिए future perfect चाहिए।
+
+**Q6 — C. She does not like coffee.**  
+**English:** Use “does” with a third-person singular subject and the base verb “like” after it.  
+**हिंदी:** third-person singular subject के साथ “does” आता है और उसके बाद verb का मूल रूप “like” आता है।
+
+## 5.11 Quick revision / त्वरित पुनरावृत्ति
+- Present simple: habits and facts. / आदत और तथ्य।
+- Present continuous: action in progress. / जारी काम।
+- Present perfect: past action connected to now. / वर्तमान से जुड़ा भूतकालीन काम।
+- Past simple: completed past action. / भूतकाल में पूरा काम।
+- Past continuous: action in progress at a past time. / भूतकाल में जारी काम।
+- Past perfect: completed before another past reference. / भूतकाल की दूसरी घटना से पहले पूरा काम।
+- Future perfect: completed before a future time. / भविष्य के समय से पहले पूरा काम।
+- For = duration; since = starting point. / For = अवधि; Since = शुरुआत का समय।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language foundation draft now contains five chapters. It remains a developing manuscript, not a finished 150–200 page book or a final exam-ready publication. The next chapters should cover subject–verb agreement, articles and prepositions in depth, modals, non-finite verbs, voice, narration, conditionals, vocabulary, reading comprehension, graded chapter tests and mock papers.
