@@ -4862,3 +4862,227 @@ D. seprate
 | 0–12 | Return to the foundation chapters and practise without a timer first. / मूल अध्यायों पर लौटें और पहले बिना समय-सीमा अभ्यास करें। |
 
 **Editorial note / संपादकीय टिप्पणी:** This is an original practice set, not an official SSC/IBPS paper. Independent subject-expert review is still required before publication.
+
+# Chapter 24 — Chapter-wise Foundation Practice Bank 1
+# अध्याय 24 — अध्यायवार आधारभूत अभ्यास प्रश्न-संग्रह 1
+
+**Coverage / विषय:** Chapters 1–5: Parts of Speech, Nouns, Pronouns, Adjectives and Adverbs, Verbs and Tenses.  
+**कवरेज:** अध्याय 1–5: शब्द-भेद, संज्ञा, सर्वनाम, विशेषण और क्रिया-विशेषण, क्रिया और काल।
+
+**Instructions / निर्देश:** Attempt all 25 questions before checking the key. Each question carries one mark. / उत्तर-कुंजी देखने से पहले सभी 25 प्रश्न हल करें। प्रत्येक प्रश्न एक अंक का है।
+
+## Set A — Parts of Speech / शब्द-भेद
+
+**Q1.** In “The children laughed loudly,” which word is an adverb? / “The children laughed loudly.” में क्रिया-विशेषण कौन-सा है?
+A. children
+B. laughed
+C. loudly
+D. the
+
+**Q2.** In “Swimming is good exercise,” the word “Swimming” functions as a: / इस वाक्य में “Swimming” किस रूप में प्रयुक्त है?
+A. noun
+B. adjective
+C. preposition
+D. conjunction
+
+**Q3.** Identify the conjunction: “We stayed indoors because it was raining.” / Conjunction पहचानिए।
+A. stayed
+B. indoors
+C. because
+D. raining
+
+**Q4.** Which group is a clause? / कौन-सा समूह उपवाक्य है?
+A. near the station
+B. after the meeting
+C. while the baby slept
+D. under the bridge
+
+**Q5.** In “The soup smells delicious,” “delicious” is a: / “delicious” कौन-सा शब्द-भेद है?
+A. adverb
+B. adjective
+C. verb
+D. pronoun
+
+## Set B — Nouns / संज्ञा
+
+**Q6.** Choose the abstract noun. / भाववाचक संज्ञा चुनिए।
+A. honesty
+B. chair
+C. river
+D. teacher
+
+**Q7.** Choose the correct plural of “analysis”. / “Analysis” का सही बहुवचन चुनिए।
+A. analysises
+B. analysis
+C. analyses
+D. analysi
+
+**Q8.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. The furniture are new.
+B. The furniture is new.
+C. A furniture is new.
+D. Furnitures are new.
+
+**Q9.** Which is a proper noun? / व्यक्तिवाचक संज्ञा कौन-सी है?
+A. city
+B. mountain
+C. river
+D. Yamuna
+
+**Q10.** Choose the correct possessive form for “the room of the children”. / “बच्चों का कमरा” के लिए सही possessive रूप चुनिए।
+A. childrens room
+B. children's room
+C. childrens' room
+D. childrens's room
+
+## Set C — Pronouns / सर्वनाम
+
+**Q11.** Choose the correct pronoun: “Rita and ___ are classmates.” / सही pronoun चुनिए।
+A. me
+B. I
+C. mine
+D. myself
+
+**Q12.** Choose the correct relative pronoun: “The woman ___ called you is my aunt.” / सही relative pronoun चुनिए।
+A. which
+B. who
+C. whom
+D. whose
+
+**Q13.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. Each student must bring their identity card.
+B. Each student must brings their identity card.
+C. Each students must bring his card.
+D. Each student must brought their card.
+
+**Q14.** Choose the reflexive pronoun: “He taught himself to play the guitar.” / Reflexive pronoun पहचानिए।
+A. He
+B. taught
+C. himself
+D. guitar
+
+**Q15.** Choose the correct pronoun: “This book is not yours; it is ___.” / सही pronoun चुनिए।
+A. my
+B. me
+C. mine
+D. myself
+
+## Set D — Adjectives and Adverbs / विशेषण और क्रिया-विशेषण
+
+**Q16.** Choose the correct comparative form of “good”. / “Good” का सही comparative रूप चुनिए।
+A. gooder
+B. more good
+C. best
+D. better
+
+**Q17.** Choose the correct word: “She completed the work ___.” / सही शब्द चुनिए।
+A. careful
+B. carefully
+C. care
+D. caring
+
+**Q18.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. He is the most tallest boy in the class.
+B. He is taller than any other boy in the class.
+C. He is more taller than any boy.
+D. He is tallest than the boys.
+
+**Q19.** Choose the correct adjective: “There is ___ water in the bottle.” / सही adjective चुनिए।
+A. many
+B. few
+C. little
+D. several
+
+**Q20.** In “The train arrived very late,” the word “very” modifies: / “very” किसकी विशेषता बता रहा है?
+A. train
+B. arrived
+C. late
+D. the
+
+## Set E — Verbs and Tenses / क्रिया और काल
+
+**Q21.** Choose the correct form: “She ___ to school every day.” / सही verb form चुनिए।
+A. go
+B. goes
+C. going
+D. gone
+
+**Q22.** Choose the correct tense: “They ___ dinner when the lights went out.” / सही tense चुनिए।
+A. have
+B. were having
+C. are having
+D. had have
+
+**Q23.** Choose the correct form: “I ___ him yesterday.” / सही verb form चुनिए।
+A. meet
+B. have met
+C. met
+D. am meeting
+
+**Q24.** Choose the correct form: “By the time you arrive, we ___ the work.” / सही verb form चुनिए।
+A. finish
+B. finished
+C. will have finished
+D. have finishing
+
+**Q25.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. He does not knows the answer.
+B. He do not know the answer.
+C. He does not know the answer.
+D. He not know the answer.
+
+## Answer key / उत्तर-कुंजी
+
+| Question / प्रश्न | Answer / उत्तर | Question / प्रश्न | Answer / उत्तर |
+|---|---|---|---|
+| 1 | C | 14 | C |
+| 2 | A | 15 | C |
+| 3 | C | 16 | D |
+| 4 | C | 17 | B |
+| 5 | B | 18 | B |
+| 6 | A | 19 | C |
+| 7 | C | 20 | C |
+| 8 | B | 21 | B |
+| 9 | D | 22 | B |
+| 10 | B | 23 | C |
+| 11 | B | 24 | C |
+| 12 | B | 25 | C |
+| 13 | A |  |  |
+
+## Explanations / व्याख्याएँ
+
+- **Q1 — C:** “Loudly” tells how the children laughed; it modifies the verb. / “Loudly” बताता है कि बच्चे कैसे हँसे; यह क्रिया की विशेषता है।
+- **Q2 — A:** “Swimming” is a gerund functioning as the subject, so it functions as a noun. / “Swimming” gerund है और यहाँ subject यानी संज्ञा का काम कर रहा है।
+- **Q3 — C:** “Because” introduces the reason clause. / “Because” कारण बताने वाला उपवाक्य जोड़ता है।
+- **Q4 — C:** “The baby” is the subject and “slept” is the verb. / “The baby” कर्ता और “slept” क्रिया है; इसलिए यह clause है।
+- **Q5 — B:** “Delicious” describes the subject complement “soup” through the linking verb “smells”; it is an adjective. / Linking verb “smells” के बाद “delicious” सूप की विशेषता बताता है, इसलिए विशेषण है।
+- **Q6 — A:** Honesty is a quality or idea, so it is an abstract noun. / Honesty गुण/विचार है, इसलिए भाववाचक संज्ञा है।
+- **Q7 — C:** The plural of “analysis” is “analyses”. / “Analysis” का बहुवचन “analyses” है।
+- **Q8 — B:** “Furniture” is normally an uncountable singular noun and takes “is”. / “Furniture” सामान्यतः uncountable singular noun है, इसलिए “is” आएगा।
+- **Q9 — D:** “Yamuna” is the specific name of a river. / “Yamuna” नदी का विशेष नाम है।
+- **Q10 — B:** The plural noun “children” forms its possessive with apostrophe + s: “children's”. / “Children” का possessive “children's” होता है।
+- **Q11 — B:** The pronoun is part of the compound subject “Rita and I”. / यह compound subject “Rita and I” का हिस्सा है, इसलिए “I”।
+- **Q12 — B:** “Who” is the subject relative pronoun referring to “the woman”. / “Who” यहाँ “the woman” के लिए subject relative pronoun है।
+- **Q13 — A:** Singular “each student” can take singular “must”; singular “they/their” is widely accepted for an unspecified person. / “Each student” के साथ “must” सही है; अज्ञात व्यक्ति के लिए singular they/their आधुनिक मान्य प्रयोग है।
+- **Q14 — C:** “Himself” refers back to the subject “He”. / “Himself” वापस subject “He” की ओर संकेत करता है।
+- **Q15 — C:** “Mine” is an independent possessive pronoun; “my” must be followed by a noun. / “Mine” स्वतंत्र possessive pronoun है; “my” के बाद संज्ञा चाहिए।
+- **Q16 — D:** The irregular comparative of “good” is “better”. / “Good” का अनियमित comparative “better” है।
+- **Q17 — B:** The adverb “carefully” modifies the verb “completed”. / “Carefully” क्रिया “completed” की विशेषता बताता है।
+- **Q18 — B:** “Taller than any other boy” is a correct comparative construction when the subject belongs to the comparison group. / तुलना वाले समूह में subject शामिल हो तो “taller than any other boy” सही रचना है।
+- **Q19 — C:** “Water” is uncountable; “little” indicates a small amount. / “Water” uncountable है; “little” कम मात्रा बताता है।
+- **Q20 — C:** “Very” is an adverb of degree modifying “late”. / “Very”, “late” की मात्रा/तीव्रता बताने वाला adverb है।
+- **Q21 — B:** A third-person singular subject in the simple present takes “goes”. / Simple present में third-person singular के साथ “goes” आता है।
+- **Q22 — B:** The ongoing past action is interrupted by another past event; use past continuous. / जारी past action के बीच दूसरी घटना हुई, इसलिए past continuous।
+- **Q23 — C:** “Yesterday” indicates a completed past time; use simple past “met”. / “Yesterday” पूर्ण भूतकाल बताता है, इसलिए “met”।
+- **Q24 — C:** “By the time” with a future reference can take future perfect for an action completed before that point. / भविष्य के किसी समय से पहले काम पूरा होने के लिए future perfect उपयुक्त है।
+- **Q25 — C:** After “does not”, use the base form “know”. / “Does not” के बाद verb का मूल रूप “know” आता है।
+
+## Review checklist / पुनरावृत्ति सूची
+
+- Identify a word by its function in context. / शब्द का वर्ग संदर्भ में उसके काम से पहचानें।
+- Learn irregular noun plurals and uncountable nouns. / अनियमित बहुवचन और uncountable nouns याद करें।
+- Distinguish subject, object, reflexive, and possessive pronouns. / Subject, object, reflexive और possessive pronouns में अंतर करें।
+- Compare adjectives and adverbs carefully. / विशेषण और क्रिया-विशेषण का अंतर समझें।
+- Use time expressions to identify tense. / काल पहचानने के लिए समय बताने वाले शब्द देखें।
+
+**Editorial note / संपादकीय टिप्पणी:** This bank expands practice for Chapters 1–5 only. It does not replace the need for further chapter-wise questions, expert review, and syllabus mapping. / यह प्रश्न-संग्रह केवल अध्याय 1–5 का अभ्यास बढ़ाता है। अन्य अध्यायों के प्रश्न, विशेषज्ञ समीक्षा और पाठ्यक्रम से मिलान अभी बाकी हैं।
