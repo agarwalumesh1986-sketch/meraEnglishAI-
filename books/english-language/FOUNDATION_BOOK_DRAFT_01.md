@@ -5310,3 +5310,227 @@ D. The teacher praised the student.
 - Check tense and object before changing active to passive. / Active से passive बनाते समय tense और object जाँचें।
 
 **Editorial note / संपादकीय टिप्पणी:** This bank covers Chapters 6–10 only. It is an educational draft and requires independent subject review before commercial publication. / यह प्रश्न-संग्रह केवल अध्याय 6–10 को कवर करता है। व्यावसायिक प्रकाशन से पहले स्वतंत्र विषय-विशेषज्ञ समीक्षा आवश्यक है।
+
+# Chapter 26 — Chapter-wise Foundation Practice Bank 3
+# अध्याय 26 — अध्यायवार आधारभूत अभ्यास प्रश्न-संग्रह 3
+
+**Coverage / विषय:** Chapters 11–15: Direct and Indirect Speech, Conditionals, Question Tags, Sentence Correction and Error Detection, Sentence Transformation.  
+**कवरेज:** अध्याय 11–15: प्रत्यक्ष और अप्रत्यक्ष कथन, Conditional वाक्य, Question Tags, वाक्य सुधार और त्रुटि पहचान, वाक्य रूपांतरण।
+
+**Instructions / निर्देश:** Choose one best answer. Attempt all questions before reading the explanations. / एक सही उत्तर चुनिए। व्याख्या पढ़ने से पहले सभी प्रश्न हल करें।
+
+## Set A — Direct and Indirect Speech / प्रत्यक्ष और अप्रत्यक्ष कथन
+
+**Q1.** Choose the correct indirect speech: Rohan said, “I am tired.” / सही indirect speech चुनिए।
+A. Rohan said that I am tired.
+B. Rohan said that he was tired.
+C. Rohan told that he is tired.
+D. Rohan says that he had tired.
+
+**Q2.** Choose the correct indirect speech: She said to me, “Where do you live?” / सही indirect speech चुनिए।
+A. She asked me where did I live.
+B. She asked me where I lived.
+C. She told me where I live?
+D. She asked where do I lived.
+
+**Q3.** Choose the correct reported command: The officer said to the guard, “Open the gate.” / सही reported command चुनिए।
+A. The officer ordered the guard to open the gate.
+B. The officer said the guard open the gate.
+C. The officer told that open the gate.
+D. The officer ordered that the guard opened the gate.
+
+**Q4.** Choose the correct indirect speech: He said, “I have finished my work.” / सही रूप चुनिए।
+A. He said that he has finish his work.
+B. He said that he had finished his work.
+C. He said that I had finished my work.
+D. He says that he finished tomorrow.
+
+**Q5.** Choose the correct reported request: Mother said to the child, “Please do not touch the hot pan.” / सही reported request चुनिए।
+A. Mother requested the child not to touch the hot pan.
+B. Mother said the child do not touch the hot pan.
+C. Mother requested that the child did not touched the pan.
+D. Mother told to the child please not touch.
+
+## Set B — Conditional Sentences / Conditional वाक्य
+
+**Q6.** Choose the correct form: “If water reaches 100°C at standard atmospheric pressure, it ___.” / सही रूप चुनिए।
+A. boiled
+B. boils
+C. will boiled
+D. would boil
+
+**Q7.** Choose the correct form: “If it rains tomorrow, we ___ at home.” / सही रूप चुनिए।
+A. stayed
+B. would stayed
+C. will stay
+D. had stayed
+
+**Q8.** Choose the correct form: “If I had more free time, I ___ another language.” / सही रूप चुनिए।
+A. learn
+B. will learn
+C. would learn
+D. would have learned
+
+**Q9.** Choose the correct form: “If they had left earlier, they ___ the train.” / सही रूप चुनिए।
+A. catch
+B. would catch
+C. would have caught
+D. will have caught
+
+**Q10.** Choose the sentence with the same meaning: “Unless you hurry, you will miss the bus.” / समान अर्थ वाला वाक्य चुनिए।
+A. If you do not hurry, you will miss the bus.
+B. If you hurry, you will miss the bus.
+C. If you did not hurry, you missed the bus.
+D. Unless you do not hurry, you will miss the bus.
+
+## Set C — Question Tags / प्रश्नसूचक Tags
+
+**Q11.** Choose the correct tag: “They are ready, ___?” / सही tag चुनिए।
+A. are they
+B. aren't they
+C. do they
+D. don't they
+
+**Q12.** Choose the correct tag: “He never tells lies, ___?” / सही tag चुनिए।
+A. doesn't he
+B. does he
+C. is he
+D. isn't he
+
+**Q13.** Choose the correct tag: “I am late, ___?” / सही tag चुनिए।
+A. am I
+B. amn't I
+C. aren't I
+D. isn't I
+
+**Q14.** Choose the correct tag: “Close the window, ___?” / सामान्य विनम्र अनुरोध के लिए सही tag चुनिए।
+A. do you
+B. will you
+C. are you
+D. have you
+
+**Q15.** Choose the correct tag: “Let's take a short break, ___?” / सही tag चुनिए।
+A. shall we
+B. will you
+C. do we
+D. aren't we
+
+## Set D — Sentence Correction and Error Detection / वाक्य सुधार और त्रुटि पहचान
+
+**Q16.** Choose the grammatically correct sentence. / व्याकरण की दृष्टि से सही वाक्य चुनिए।
+A. She is senior than me.
+B. She is senior to me.
+C. She is more senior than to me.
+D. She senior to I.
+
+**Q17.** Identify the error in: “Each of the boys have submitted the form.” / त्रुटि पहचानिए।
+A. Each
+B. of the boys
+C. have
+D. the form
+
+**Q18.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. I prefer tea than coffee.
+B. I prefer tea to coffee.
+C. I prefer tea from coffee.
+D. I am prefer tea to coffee.
+
+**Q19.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. Despite of the rain, the match continued.
+B. Despite the rain, the match continued.
+C. Although the rain, the match continued.
+D. In spite the rain, the match continued.
+
+**Q20.** Identify the incorrect part: “Neither the manager nor the employees was available.” / गलत भाग पहचानिए।
+A. Neither
+B. nor
+C. employees
+D. was
+
+## Set E — Sentence Transformation / वाक्य रूपांतरण
+
+**Q21.** Choose the equivalent sentence: “As soon as the bell rang, the students left.” / समान अर्थ वाला वाक्य चुनिए।
+A. No sooner did the bell ring than the students left.
+B. No sooner the bell rang when the students left.
+C. Hardly the bell rang than students left.
+D. The students left before the bell rang.
+
+**Q22.** Choose the equivalent sentence: “He is so weak that he cannot lift the box.” / समान अर्थ वाला वाक्य चुनिए।
+A. He is too weak to lift the box.
+B. He is too strong to lift the box.
+C. He is weak enough to lift the box.
+D. He cannot lift the box because it is light.
+
+**Q23.** Choose the correct transformation: “Only a brave person can face this danger.” / समान अर्थ वाला वाक्य चुनिए।
+A. None but a brave person can face this danger.
+B. Everyone can face this danger.
+C. A brave person cannot face this danger.
+D. Only danger can face a brave person.
+
+**Q24.** Choose the sentence closest in meaning: “In spite of being ill, she attended the meeting.” / समान अर्थ वाला वाक्य चुनिए।
+A. Although she was ill, she attended the meeting.
+B. Because she was ill, she attended the meeting.
+C. She attended only after she recovered.
+D. She did not attend the meeting.
+
+**Q25.** Choose the correct transformation: “The moment he saw the police, he ran away.” / समान अर्थ वाला वाक्य चुनिए।
+A. Hardly had he seen the police when he ran away.
+B. Hardly he saw the police than he ran away.
+C. No sooner he had seen the police when he ran away.
+D. He ran away long before he saw the police.
+
+## Answer key / उत्तर-कुंजी
+
+| Question / प्रश्न | Answer / उत्तर | Question / प्रश्न | Answer / उत्तर |
+|---|---|---|---|
+| 1 | B | 14 | B |
+| 2 | B | 15 | A |
+| 3 | A | 16 | B |
+| 4 | B | 17 | C |
+| 5 | A | 18 | B |
+| 6 | B | 19 | B |
+| 7 | C | 20 | D |
+| 8 | C | 21 | A |
+| 9 | C | 22 | A |
+| 10 | A | 23 | A |
+| 11 | B | 24 | A |
+| 12 | B | 25 | A |
+| 13 | C |  |  |
+
+## Explanations / व्याख्याएँ
+
+- **Q1 — B:** In a normal backshifted report, “am” changes to “was” and “I” changes to “he”. / सामान्य reported speech में “am” से “was” और “I” से “he” होता है।
+- **Q2 — B:** An indirect question uses statement word order: subject before verb, without question-mark inversion. / अप्रत्यक्ष प्रश्न में सामान्य statement क्रम होता है; subject पहले और verb बाद में।
+- **Q3 — A:** An order can be reported with “ordered + object + to-infinitive”. / आदेश को ordered + object + to-infinitive से बताते हैं।
+- **Q4 — B:** Present perfect normally backshifts to past perfect when the reporting verb is past and the context requires it. / Past reporting verb के साथ संदर्भ के अनुसार present perfect से past perfect बनता है।
+- **Q5 — A:** A polite negative request can be reported with “requested + object + not to + base verb”. / विनम्र नकारात्मक अनुरोध में requested + object + not to + base verb आता है।
+- **Q6 — B:** A general scientific truth uses the zero conditional: present simple in both clauses. / सामान्य वैज्ञानिक सत्य के लिए zero conditional में present simple आता है।
+- **Q7 — C:** First conditional uses if + present simple and will + base verb for a likely future result. / First conditional में if के बाद present simple और परिणाम में will + base verb आता है।
+- **Q8 — C:** Second conditional describes an unreal or unlikely present/future situation: if + past simple, would + base verb. / Second conditional अवास्तविक/कम संभावित वर्तमान या भविष्य की स्थिति बताता है।
+- **Q9 — C:** Third conditional uses if + past perfect and would have + past participle. / Third conditional में if + past perfect और would have + V3 आता है।
+- **Q10 — A:** “Unless” means “if…not”. / “Unless” का अर्थ “if…not” है।
+- **Q11 — B:** A positive statement takes a negative tag; the auxiliary “are” is repeated. / सकारात्मक कथन के साथ negative tag और वही auxiliary “are” आता है।
+- **Q12 — B:** “Never” is negative in meaning, so the tag is positive. / “Never” नकारात्मक अर्थ देता है, इसलिए tag सकारात्मक होगा।
+- **Q13 — C:** The conventional tag for “I am” is “aren't I?” / “I am” का प्रचलित question tag “aren't I?” है।
+- **Q14 — B:** Imperatives commonly take “will you?” as a request tag. / आदेश/अनुरोध के साथ सामान्यतः “will you?” आता है।
+- **Q15 — A:** “Let's” suggestions take “shall we?” / “Let's” वाले सुझाव के साथ “shall we?” आता है।
+- **Q16 — B:** “Senior” takes “to”, not “than”, in this comparison. / “Senior” के साथ तुलना में “to” आता है, “than” नहीं।
+- **Q17 — C:** “Each” is singular, so “have” should be “has”. / “Each” एकवचन है, इसलिए “have” के स्थान पर “has” होगा।
+- **Q18 — B:** The standard construction is “prefer X to Y”. / मानक रचना “prefer X to Y” है।
+- **Q19 — B:** “Despite” is followed directly by a noun phrase; do not add “of”. / “Despite” के बाद सीधे noun phrase आता है; “of” नहीं।
+- **Q20 — D:** With “neither…nor”, the verb commonly agrees with the nearer subject; “employees” is plural, so use “were”. / “Neither…nor” में verb निकटतम subject से सहमत होता है; “employees” plural है, इसलिए “were”।
+- **Q21 — A:** “No sooner…than” expresses that the second event followed immediately; the auxiliary “did” is used for simple past inversion. / “No sooner…than” तुरंत बाद हुई घटना बताता है; simple past inversion में “did” आता है।
+- **Q22 — A:** “So…that…cannot” can be transformed into “too…to” with the same meaning. / “So…that…cannot” को समान अर्थ में “too…to” बनाया जा सकता है।
+- **Q23 — A:** “Only” in this meaning can be expressed as “none but”. / इस अर्थ में “Only” को “None but” से व्यक्त कर सकते हैं।
+- **Q24 — A:** “In spite of” expresses contrast and can be changed to “although” + clause. / “In spite of” विरोध बताता है और इसे “although” वाले clause में बदला जा सकता है।
+- **Q25 — A:** “Hardly…when” expresses that the second event followed immediately; past perfect inversion is used. / “Hardly…when” तुरंत बाद हुई घटना बताता है और past perfect inversion आता है।
+
+## Review checklist / पुनरावृत्ति सूची
+
+- In reported questions, use statement word order. / Reported questions में statement वाला शब्द-क्रम रखें।
+- Match conditional forms to the time and likelihood. / समय और संभावना के अनुसार conditional चुनें।
+- Negative adverbs such as “never” affect question tags. / “Never” जैसे negative adverbs question tag को प्रभावित करते हैं।
+- Check fixed prepositions and agreement patterns. / निश्चित prepositions और agreement के नियम जाँचें।
+- Preserve meaning when transforming a sentence. / वाक्य बदलते समय मूल अर्थ सुरक्षित रखें।
+
+**Editorial note / संपादकीय टिप्पणी:** This practice bank covers Chapters 11–15 only. Some grammar patterns can vary by context and register; the material requires expert review before publication. / यह अभ्यास-संग्रह केवल अध्याय 11–15 को कवर करता है। कुछ व्याकरणिक प्रयोग संदर्भ और शैली के अनुसार बदल सकते हैं; प्रकाशन से पहले विशेषज्ञ समीक्षा आवश्यक है।
