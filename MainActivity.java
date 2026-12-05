@@ -1282,6 +1282,177 @@ public class MainActivity extends Activity {
             });
             addCard(card);
         }
+
+        LinearLayout fun = vertical();
+        fun.addView(label("🎮 PLAY & LEARN", 13, PURPLE, true));
+        space(fun, 6);
+        fun.addView(label("खेल, कविताओं और मज़ेदार रिदम से English सीखें।", 17, DARK, true));
+        space(fun, 12);
+        TextView games = actionButton("🎯  English Games खेलें", PALE, PURPLE);
+        fun.addView(games);
+        games.setOnClickListener(v -> showKidsGames());
+        space(fun, 9);
+        TextView poems = actionButton("📖  छोटी English Poems सुनें", PALE, PURPLE);
+        fun.addView(poems);
+        poems.setOnClickListener(v -> showKidsPoems());
+        space(fun, 9);
+        TextView songs = actionButton("🎵  Rhymes और English Songs", PALE, PURPLE);
+        fun.addView(songs);
+        songs.setOnClickListener(v -> showKidsSongs());
+        addCard(fun);
+    }
+
+    private void showKidsGames() {
+        makeScreen("Kids English Games", "खेलते-खेलते नए English शब्द सीखें।", 2);
+        final String[] qs = {
+                "Which one is a fruit?", "Which animal says “meow”?",
+                "Choose the correct colour: The sky is usually…",
+                "Complete: I ___ a student.", "What is the opposite of “big”?"
+        };
+        final String[][] opts = {
+                {"Apple", "Chair", "Pencil", "Book"},
+                {"Dog", "Cat", "Cow", "Lion"},
+                {"Blue", "Table", "Seven", "Happy"},
+                {"am", "is", "are", "be"},
+                {"Tall", "Small", "Fast", "Long"}
+        };
+        final String[] answers = {"Apple", "Cat", "Blue", "am", "Small"};
+        final String[] explain = {
+                "Apple का अर्थ सेब है। यह एक फल है।",
+                "Cat यानी बिल्ली meow की आवाज़ करती है।",
+                "Blue का अर्थ नीला है। साफ़ दिन में आसमान नीला दिखता है।",
+                "I के साथ am आता है: I am a student.",
+                "Big का opposite small होता है।"
+        };
+        final int[] q = {0}, score = {0};
+        TextView counter = label("प्रश्न 1 / " + qs.length, 13, PURPLE, true);
+        addCard(counter);
+        LinearLayout card = vertical();
+        TextView question = label(qs[0], 21, DARK, true);
+        card.addView(question);
+        space(card, 12);
+        TextView feedback = label("सही जवाब चुनें।", 15, MUTED, false);
+        card.addView(feedback);
+        final boolean[] answered = {false};
+        for (int i = 0; i < 4; i++) {
+            final int option = i;
+            space(card, 8);
+            TextView choice = actionButton(opts[0][i], PALE, PURPLE);
+            card.addView(choice);
+            choice.setOnClickListener(v -> {
+                if (answered[0]) return;
+                answered[0] = true;
+                boolean correct = opts[q[0]][option].equals(answers[q[0]]);
+                if (correct) score[0]++;
+                feedback.setText((correct ? "⭐ शाबाश! सही जवाब। " : "कोई बात नहीं। सही जवाब: " + answers[q[0]] + "। ")
+                        + explain[q[0]]);
+                feedback.setTextColor(correct ? GREEN : RED);
+                ttsSpeakKids(explain[q[0]]);
+                choice.setBackground(rounded(correct ? Color.rgb(220,247,231) : Color.rgb(255,232,232), 16));
+            });
+        }
+        addCard(card);
+        TextView next = actionButton("अगला सवाल  →", PURPLE, Color.WHITE);
+        next.setOnClickListener(v -> {
+            if (!answered[0]) {
+                Toast.makeText(this, "पहले एक जवाब चुनिए।", Toast.LENGTH_SHORT).show();
+                return;
+            }
+            if (q[0] == qs.length - 1) {
+                makeScreen("Game complete!", "आपने " + score[0] + " / " + qs.length + " सही जवाब दिए।", 2);
+                TextView again = actionButton("फिर से खेलें", PURPLE, Color.WHITE);
+                again.setOnClickListener(w -> showKidsGames());
+                addCard(again);
+                TextView back = actionButton("Kids Zone पर वापस जाएँ", PALE, PURPLE);
+                back.setOnClickListener(w -> showKidsZone());
+                addCard(back);
+                return;
+            }
+            q[0]++;
+            answered[0] = false;
+            counter.setText("प्रश्न " + (q[0] + 1) + " / " + qs.length);
+            question.setText(qs[q[0]]);
+            feedback.setText("सही जवाब चुनें।");
+            feedback.setTextColor(MUTED);
+            for (int j = 0; j < card.getChildCount(); j++) {
+                View child = card.getChildAt(j);
+                if (child instanceof TextView && j > 2) {
+                    ((TextView) child).setText(opts[q[0]][j - 3]);
+                    child.setBackground(rounded(PALE, 16));
+                }
+            }
+        });
+        addCard(next);
+    }
+
+    private void showKidsPoems() {
+        makeScreen("Little English Poems", "छोटी मौलिक कविताएँ सुनें और दोहराएँ।", 2);
+        String[] titles = {"My Little Sun", "My Happy School", "My Little Friend"};
+        String[] poems = {
+                "Good morning, little sun,\\nShine on everyone.\\nI smile and say hello,\\nNow I am ready to go.",
+                "I go to school each day,\\nI learn, I read, I play.\\nI share and help my friend,\\nA happy day till the end.",
+                "A little bird can sing,\\nA little bell can ring.\\nI learn a word today,\\nAnd use it when I play."
+        };
+        String[] meanings = {
+                "सुप्रभात, प्यारे सूरज। सब पर रोशनी करो। मैं मुस्कुराकर नमस्ते कहता हूँ और जाने के लिए तैयार हूँ।",
+                "मैं रोज़ स्कूल जाता हूँ। सीखता, पढ़ता और खेलता हूँ। दोस्त के साथ बाँटता और मदद करता हूँ।",
+                "छोटी चिड़िया गा सकती है, छोटी घंटी बज सकती है। मैं आज एक शब्द सीखता हूँ और खेलते समय उसका उपयोग करता हूँ।"
+        };
+        for (int i = 0; i < titles.length; i++) {
+            final String poem = poems[i].replace("\\n", " ");
+            LinearLayout card = vertical();
+            card.addView(label(titles[i], 19, DARK, true));
+            space(card, 8);
+            card.addView(label(poems[i].replace("\\n", "\n"), 17, PURPLE, true));
+            space(card, 8);
+            card.addView(label( "हिंदी अर्थ: " + meanings[i], 14, MUTED, false));
+            space(card, 10);
+            TextView listen = actionButton("▶ कविता सुनें", PALE, PURPLE);
+            card.addView(listen);
+            listen.setOnClickListener(v -> ttsSpeakKids(poem));
+            addCard(card);
+        }
+        TextView back = actionButton("Kids Zone पर वापस जाएँ", PURPLE, Color.WHITE);
+        back.setOnClickListener(v -> showKidsZone());
+        addCard(back);
+    }
+
+    private void showKidsSongs() {
+        makeScreen("English Rhymes & Songs", "मौलिक छोटी रिदम के साथ शब्द याद करें।", 2);
+        String[] titles = {"Hello, Hello!", "Clap Your Hands", "ABC Word Beat"};
+        String[] songs = {
+                "Hello, hello, how are you?\\nI am happy, how about you?\\nGood morning, good day,\\nLet us learn and play!",
+                "Clap your hands, one, two, three,\\nJump up high and count with me.\\nTurn around and touch the ground,\\nEnglish words are all around!",
+                "A is for apple, B is for ball,\\nC is for cat, come one and all.\\nD is for dog, E is for egg,\\nSay each letter, use your head!"
+        };
+        for (int i = 0; i < titles.length; i++) {
+            final String chant = songs[i].replace("\\n", " ");
+            LinearLayout card = vertical();
+            card.addView(label("🎵 " + titles[i], 19, DARK, true));
+            space(card, 8);
+            card.addView(label(songs[i].replace("\\n", "\n"), 17, PURPLE, true));
+            space(card, 10);
+            card.addView(label("यह हमारी अपनी बनाई हुई छोटी English rhyme है। फोन की आवाज़ इसे बोलकर सुनाएगी; असली गाने की धुन/सिंगिंग अभी शामिल नहीं है।",
+                    13, MUTED, false));
+            space(card, 10);
+            TextView listen = actionButton("▶ रिदम सुनें", PALE, PURPLE);
+            card.addView(listen);
+            listen.setOnClickListener(v -> ttsSpeakKids(chant));
+            addCard(card);
+        }
+        TextView back = actionButton("Kids Zone पर वापस जाएँ", PURPLE, Color.WHITE);
+        back.setOnClickListener(v -> showKidsZone());
+        addCard(back);
+    }
+
+    private void ttsSpeakKids(String text) {
+        if (ttsReady && tts != null) {
+            tts.setSpeechRate(0.78f);
+            tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "kids_fun");
+        } else {
+            Toast.makeText(this, "फोन में English (India) Text-to-Speech voice उपलब्ध नहीं है।",
+                    Toast.LENGTH_LONG).show();
+        }
     }
 
     private void showExamSubjectPractice(String subject) {
