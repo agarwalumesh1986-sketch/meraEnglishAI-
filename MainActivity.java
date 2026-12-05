@@ -834,6 +834,27 @@ public class MainActivity extends Activity {
                 13, MUTED, false));
         space(body, 12);
 
+        LinearLayout learningFlow = vertical();
+        learningFlow.setBackground(gradient(Color.rgb(237, 239, 255),
+                Color.rgb(225, 231, 255), 20));
+        learningFlow.setPadding(dp(16), dp(15), dp(16), dp(15));
+        learningFlow.addView(label("हर पाठ कैसे पढ़ें?", 17, DARK, true));
+        space(learningFlow, 7);
+        learningFlow.addView(label(
+                "1. पहले वाक्य और उसका हिंदी अर्थ पढ़ें।\\n" +
+                "2. Listen बटन से सही उच्चारण सुनें।\\n" +
+                "3. वाक्य को 2–3 बार ज़ोर से दोहराएँ।\\n" +
+                "4. Practice में माइक्रोफोन से बोलें या उपलब्ध होने पर टाइप करें।\\n" +
+                "5. अपनी गलती देखकर वाक्य फिर से बोलें।",
+                13, MUTED, false));
+        space(learningFlow, 7);
+        learningFlow.addView(label(
+                "सलाह: रोज़ 15 मिनट अभ्यास करें। पहले A1 पूरा करें, फिर A2, B1 और B2 पर जाएँ।",
+                12, PURPLE, true));
+        LinearLayout.LayoutParams flowParams = params(-1, -2);
+        flowParams.bottomMargin = dp(14);
+        body.addView(learningFlow, flowParams);
+
         String[][] lessons = {
                 {"A1 · BEGINNER", "Greetings & introductions", "बुनियादी अभिवादन और परिचय",
                         "20 guided speaking prompts", "👋", "0"},
