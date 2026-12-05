@@ -2663,7 +2663,7 @@ public class MainActivity extends Activity {
         weekly.addView(label("THIS WEEK'S GOAL", 10, PURPLE, true));
         space(weekly, 8);
         LinearLayout weeklyHeader = horizontal();
-        weeklyHeader.addView(label("Words practiced", 15, DARK, true));
+        weeklyHeader.addView(label("Words recognized", 15, DARK, true));
         View weeklySpacer = new View(this);
         weeklyHeader.addView(weeklySpacer, new LinearLayout.LayoutParams(0, 1, 1));
         weeklyHeader.addView(label(weeklyWords + " / 50", 14, PURPLE, true));
@@ -2675,7 +2675,7 @@ public class MainActivity extends Activity {
         weeklyBar.setProgress(Math.min(50, weeklyWords));
         weekly.addView(weeklyBar, params(-1, dp(9)));
         space(weekly, 7);
-        weekly.addView(label("हर सप्ताह 50 शब्दों का अभ्यास करने का लक्ष्य रखें।",
+        weekly.addView(label("यह गिनती बोलने पर फोन द्वारा पहचाने गए शब्दों की है; गलत पहचाने गए शब्द भी इसमें जुड़ सकते हैं। हर सप्ताह 50 शब्द बोलने का लक्ष्य रखें।",
                 12, MUTED, false));
         addCard(weekly);
 
@@ -2687,11 +2687,11 @@ public class MainActivity extends Activity {
                 new LinearLayout.LayoutParams(0, -2, 1));
         View firstGap = new View(this);
         firstRow.addView(firstGap, params(dp(10), 1));
-        firstRow.addView(statBox(String.valueOf(words), "Words practiced"),
+        firstRow.addView(statBox(String.valueOf(words), "Words recognized"),
                 new LinearLayout.LayoutParams(0, -2, 1));
         stats.addView(firstRow);
         space(stats, 10);
-        stats.addView(statBox(String.valueOf(sessions), "Practice sessions"));
+        stats.addView(statBox(String.valueOf(sessions), "Speaking attempts"));
         addCard(stats);
     }
 
