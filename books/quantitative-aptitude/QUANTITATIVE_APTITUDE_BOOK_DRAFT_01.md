@@ -672,3 +672,168 @@ A. 50%  B. 55%  C. 60%  D. 65%
 - उत्तर के साथ इकाई और संदर्भ भी लिखें। / Include the unit and context with your answer.
 
 **अध्याय स्थिति / Chapter status:** प्रतिशत का द्विभाषी अध्याय उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्याओं सहित जोड़ा गया है। अंतिम पुस्तक के लिए अन्य विषय, कठिन स्तर, मिश्रित अभ्यास, मॉक टेस्ट और स्वतंत्र समीक्षा बाकी हैं।
+
+
+# अध्याय 4: अनुपात और समानुपात / Ratio and Proportion
+
+## 4.1 सीखने के लक्ष्य / Learning objectives
+
+इस अध्याय के बाद आप दो या अधिक राशियों की तुलना अनुपात में करना, अनुपात को सरल करना, कुल राशि को दिए गए अनुपात में बाँटना और समानुपात के अज्ञात पद को निकालना सीखेंगे। / After this chapter, you will be able to compare quantities using ratios, simplify ratios, divide a total in a given ratio, and find an unknown term in a proportion.
+
+## 4.2 अनुपात का अर्थ / Meaning of ratio
+
+एक ही प्रकार की दो राशियों की तुलना भाग देकर की जाती है। इसे अनुपात कहते हैं। अनुपात को a:b के रूप में लिखते हैं। / A ratio compares two quantities of the same kind by division. It is written as a:b.
+
+उदाहरण: 10 लड़के और 15 लड़कियाँ हों, तो लड़कों और लड़कियों का अनुपात 10:15 = 2:3 होगा। / If there are 10 boys and 15 girls, the ratio of boys to girls is 10:15 = 2:3.
+
+**ध्यान दें / Remember:** अनुपात बनाने से पहले इकाइयाँ समान करें। जैसे 2 मीटर : 50 सेंटीमीटर = 200:50 = 4:1। / Convert units to the same unit before forming a ratio. For example, 2 metres : 50 centimetres = 200:50 = 4:1.
+
+## 4.3 अनुपात को सरल करना / Simplifying a ratio
+
+अनुपात के दोनों पदों को उनके महत्तम समापवर्तक (HCF) से भाग दें। / Divide both terms by their highest common factor (HCF).
+
+उदाहरण: 24:36 = 24÷12 : 36÷12 = 2:3। / Example: 24:36 = 2:3 after dividing both terms by 12.
+
+## 4.4 समानुपात / Proportion
+
+जब दो अनुपात बराबर हों, तो वे समानुपात में होते हैं। जैसे 2:3 = 4:6। इसे 2:3 :: 4:6 भी लिखते हैं। / When two ratios are equal, they are in proportion. For example, 2:3 = 4:6.
+
+यदि a:b = c:d, तो a×d = b×c। इसे cross multiplication कहते हैं। / If a:b = c:d, then a×d = b×c. This is called cross multiplication.
+
+## 4.5 हल किए गए उदाहरण / Solved examples
+
+**उदाहरण 1 / Example 1:** 18:24 को सरल करें। / Simplify 18:24.
+
+हल: 18 और 24 का HCF 6 है। 18÷6 : 24÷6 = 3:4। / Solution: The HCF of 18 and 24 is 6. Therefore, the simplified ratio is 3:4.
+
+**उदाहरण 2 / Example 2:** ₹600 को 2:3 के अनुपात में बाँटें। / Divide ₹600 in the ratio 2:3.
+
+हल: कुल भाग = 2+3=5। एक भाग = 600÷5=₹120। हिस्से = 2×120=₹240 और 3×120=₹360। / Solution: Total parts = 5. One part = ₹120. The shares are ₹240 and ₹360.
+
+**उदाहरण 3 / Example 3:** 3:5 के समानुपात में यदि पहला पद 12 हो, तो दूसरा पद क्या होगा? / In the ratio 3:5, if the first term is 12, find the second term.
+
+हल: 3 से 12 बनने के लिए 4 से गुणा किया। इसलिए 5×4=20। उत्तर 20 है। / Solution: 3 is multiplied by 4 to get 12. Multiply 5 by 4; the answer is 20.
+
+**उदाहरण 4 / Example 4:** यदि 4:7 = x:21, तो x ज्ञात करें। / If 4:7 = x:21, find x.
+
+हल: 4/7=x/21। x=4×21÷7=12। / Solution: x = 4×21÷7 = 12.
+
+**उदाहरण 5 / Example 5:** दो संख्याओं का अनुपात 5:8 है और उनका योग 65 है। संख्याएँ ज्ञात करें। / Two numbers are in the ratio 5:8 and their sum is 65. Find the numbers.\n\nहल: कुल भाग=5+8=13। एक भाग=65÷13=5। संख्याएँ=25 और 40। / Solution: Total parts=13; one part=5. The numbers are 25 and 40. 
+
+
+**उदाहरण 6 / Example 6:** दो संख्याओं का अनुपात 7:4 है और अंतर 18 है। संख्याएँ ज्ञात करें। / Two numbers are in the ratio 7:4 and their difference is 18. Find them.
+
+हल: अंतर के भाग=7−4=3। एक भाग=18÷3=6। संख्याएँ 42 और 24 हैं। / Solution: Difference in parts=3. One part=6. The numbers are 42 and 24.
+
+**उदाहरण 7 / Example 7:** 2 घंटे और 30 मिनट का अनुपात ज्ञात करें। / Find the ratio of 2 hours to 30 minutes.
+
+हल: 2 घंटे=120 मिनट। अनुपात=120:30=4:1। / Solution: 2 hours=120 minutes. Ratio=120:30=4:1.
+
+**उदाहरण 8 / Example 8:** यदि A:B=2:3 और B:C=4:5, तो A:B:C ज्ञात करें। / If A:B=2:3 and B:C=4:5, find A:B:C.
+
+हल: B को समान करें। पहले अनुपात को 4 से गुणा: 8:12। दूसरे को 3 से गुणा: 12:15। अतः A:B:C=8:12:15। / Solution: Make B equal. Multiply 2:3 by 4 to get 8:12; multiply 4:5 by 3 to get 12:15. Thus A:B:C=8:12:15.
+
+**उदाहरण 9 / Example 9:** 6 पेन की कीमत ₹90 है। उसी दर से 10 पेन की कीमत कितनी होगी? / Six pens cost ₹90. At the same rate, what is the cost of 10 pens?
+
+हल: एक पेन=90÷6=₹15। 10 पेन=10×15=₹150। / Solution: Cost per pen=₹15. Cost of 10 pens=₹150.
+
+**उदाहरण 10 / Example 10:** यदि 5: x = 15:27, तो x ज्ञात करें। / If 5:x = 15:27, find x.
+
+हल: 5/x=15/27। 15x=5×27। x=135÷15=9। / Solution: 15x=135, so x=9.
+
+## 4.6 अभ्यास प्रश्न / Practice questions
+
+**Q1.** 15:25 का सरलतम रूप क्या है? / Simplify 15:25.  
+A. 2:5  B. 3:5  C. 5:3  D. 3:4
+
+**Q2.** 3:7 के दोनों पदों को 4 से गुणा करने पर अनुपात क्या होगा? / Multiply both terms of 3:7 by 4.  
+A. 7:11  B. 12:28  C. 6:14  D. 9:28
+
+**Q3.** ₹800 को 3:5 में बाँटने पर छोटा हिस्सा कितना होगा? / Divide ₹800 in the ratio 3:5. Find the smaller share.  
+A. ₹200  B. ₹300  C. ₹400  D. ₹500
+
+**Q4.** 2:5 = 8:x में x क्या है? / Find x if 2:5 = 8:x.  
+A. 10  B. 15  C. 20  D. 25
+
+**Q5.** 1.5 मीटर : 50 सेंटीमीटर का अनुपात क्या है? / Find the ratio of 1.5 metres to 50 centimetres.  
+A. 1:3  B. 2:1  C. 3:1  D. 5:2
+
+**Q6.** दो संख्याओं का अनुपात 4:9 और योग 78 है। छोटी संख्या क्या है? / Two numbers are in the ratio 4:9 and their sum is 78. Find the smaller number. 
+
+
+**Q7.** दो संख्याओं का अनुपात 5:2 और अंतर 21 है। बड़ी संख्या क्या है? / Two numbers are in the ratio 5:2 and their difference is 21. Find the larger number.  
+A. 25  B. 30  C. 35  D. 42
+
+**Q8.** यदि A:B=3:4 और B:C=2:5, तो A:B:C क्या होगा? / If A:B=3:4 and B:C=2:5, find A:B:C.  
+A. 3:2:5  B. 3:4:10  C. 6:4:5  D. 3:8:10
+
+**Q9.** 45 मिनट : 2 घंटे का अनुपात क्या है? / Find the ratio of 45 minutes to 2 hours.  
+A. 3:8  B. 8:3  C. 1:2  D. 2:5
+
+**Q10.** 7:9 के समान अनुपात में पहला पद 21 हो, तो दूसरा पद क्या होगा? / In an equivalent ratio to 7:9, if the first term is 21, find the second.  
+A. 24  B. 27  C. 30  D. 36
+
+**Q11.** 12:18 = x:9 में x क्या है? / Find x if 12:18 = x:9.  
+A. 4  B. 6  C. 8  D. 9
+
+**Q12.** 24 विद्यार्थियों में लड़के और लड़कियों का अनुपात 5:3 है। लड़कियाँ कितनी हैं? / In a group of 24 students, boys:girls=5:3. How many girls are there?  
+A. 8  B. 9  C. 10  D. 15
+
+**Q13.** 4, 6, 8 और 12 समानुपात में हैं या नहीं? / Are 4, 6, 8 and 12 in proportion?  
+A. हाँ / Yes  B. नहीं / No  C. निर्धारित नहीं / Cannot say  D. इनमें से कोई नहीं / None
+
+**Q14.** यदि x:12 = 5:6, तो x क्या है? / If x:12 = 5:6, find x.  
+A. 8  B. 10  C. 12  D. 15
+
+**Q15.** ₹1,200 को 1:2:3 में बाँटें। सबसे बड़ा हिस्सा कितना होगा? / Divide ₹1,200 in the ratio 1:2:3. Find the largest share.  
+A. ₹200  B. ₹400  C. ₹500  D. ₹600
+
+**Q16.** 2 किलो : 500 ग्राम का अनुपात क्या है? / Find the ratio of 2 kilograms to 500 grams.  
+A. 2:1  B. 4:1  C. 1:4  D. 5:2
+
+**Q17.** यदि 8:x = 4:7, तो x क्या है? / If 8:x = 4:7, find x.  
+A. 12  B. 14  C. 16  D. 18
+
+**Q18.** A और B की आय का अनुपात 7:5 है। यदि B की आय ₹25,000 है, तो A की आय कितनी है? / A:B income=7:5. If B earns ₹25,000, find A's income.  
+A. ₹30,000  B. ₹32,000  C. ₹35,000  D. ₹40,000
+
+**Q19.** 9:12 का सरलतम रूप क्या है? / Simplify 9:12.  
+A. 2:3  B. 3:4  C. 4:3  D. 5:6
+
+**Q20.** 5 मशीनें 4 घंटे में 100 वस्तुएँ बनाती हैं। समान गति पर 10 मशीनें 4 घंटे में कितनी वस्तुएँ बनाएँगी? / Five machines make 100 items in 4 hours. At the same rate, how many will 10 machines make in 4 hours?  
+A. 150  B. 180  C. 200  D. 250
+
+## 4.7 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | B (3:5) | 15 और 25 को 5 से भाग दें। | Divide both terms by 5. |
+| 2 | B (12:28) | 3×4:7×4 = 12:28। | Multiply both terms by 4. |
+| 3 | B (₹300) | कुल भाग 8; एक भाग ₹100; छोटा हिस्सा 3×100=₹300। | Total parts=8; one part=₹100; smaller share=₹300. |
+| 4 | C (20) | 2/5=8/x; 2x=40; x=20। | Cross multiplication gives x=20. |
+| 5 | C (3:1) | 1.5 मीटर=150 सेमी; 150:50=3:1। | Convert to centimetres: 150:50=3:1. |
+| 6 | B (24) | कुल भाग 13; एक भाग 6; छोटी संख्या 4×6=24। | Total parts=13; one part=6; smaller number=24. |
+| 7 | C (35) | अंतर के 3 भाग=21; एक भाग=7; बड़ी संख्या=5×7=35। | One part=7; larger number=35. |
+| 8 | B (3:4:10) | B समान करने पर 3:4 और 4:10 मिलता है। | Equalise B: 3:4 and 4:10, giving 3:4:10. |
+| 9 | A (3:8) | 2 घंटे=120 मिनट; 45:120=3:8। | Convert to minutes and simplify 45:120. |
+| 10 | B (27) | 7 को 3 से गुणा किया, इसलिए 9×3=27। | Multiply the second term by the same factor, 3. |
+| 11 | B (6) | 12/18=x/9; x=12×9/18=6। | Cross multiplication gives x=6. |
+| 12 | B (9) | कुल भाग 8; एक भाग 3; लड़कियाँ=3×3=9। | One part=24÷8=3; girls=9. |
+| 13 | A (हाँ / Yes) | 4/6=8/12=2/3। | Both ratios simplify to 2:3. |
+| 14 | B (10) | x/12=5/6; x=60/6=10। | Cross multiplication gives x=10. |
+| 15 | D (₹600) | कुल भाग 6; एक भाग ₹200; बड़ा हिस्सा 3×200=₹600। | One part=₹200; largest share=₹600. |
+| 16 | B (4:1) | 2 किलो=2,000 ग्राम; 2,000:500=4:1। | Convert to grams: 2,000:500=4:1. |
+| 17 | B (14) | 8/x=4/7; 4x=56; x=14। | Cross multiplication gives x=14. |
+| 18 | C (₹35,000) | 5 भाग=₹25,000; एक भाग ₹5,000; A=7×5,000। | One part=₹5,000; A earns ₹35,000. |
+| 19 | B (3:4) | 9 और 12 को 3 से भाग दें। | Divide both terms by 3. |
+| 20 | C (200) | मशीनें दोगुनी, समय समान; उत्पादन भी दोगुना=200। | Doubling machines at the same time doubles output. |
+
+## 4.8 परीक्षा रणनीति / Exam strategy
+
+- अनुपात में तुलना करने से पहले इकाइयाँ समान करें। / Convert units before comparing quantities.
+- कुल राशि बाँटते समय अनुपात के सभी पद जोड़ें। / When dividing a total, add all ratio terms first.
+- दो अनुपात जोड़कर तीन पदों का अनुपात बनाने में बीच वाला पद समान करें। / To combine two ratios, make the common middle term equal.
+- समानुपात में cross multiplication सावधानी से करें। / Use cross multiplication carefully in proportions.
+- उत्तर के साथ रुपये, मिनट, किलो जैसी इकाई अवश्य लिखें। / Always include units such as rupees, minutes or kilograms.
+
+**अध्याय स्थिति / Chapter status:** अनुपात और समानुपात का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। पूरी पुस्तक अभी अधूरी है; अन्य अध्याय, मिश्रित अभ्यास, मॉक टेस्ट, स्वतंत्र समीक्षा और PDF जाँच बाकी हैं।
