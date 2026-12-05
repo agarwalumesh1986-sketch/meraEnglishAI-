@@ -992,3 +992,164 @@ A. ₹2,300  B. ₹2,350  C. ₹2,400  D. ₹2,450
 - गणना के बाद रुपये की इकाई लिखें। / Write the rupee unit after calculating.
 
 **अध्याय स्थिति / Chapter status:** साधारण ब्याज का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। पुस्तक अभी मसौदा है; स्वतंत्र समीक्षा और मॉक टेस्ट बाकी हैं।
+
+
+# अध्याय 6: लाभ, हानि और छूट / Profit, Loss and Discount
+
+## 6.1 मुख्य अवधारणाएँ / Key concepts
+
+क्रय मूल्य (CP) वह मूल्य है जिस पर वस्तु खरीदी जाती है। विक्रय मूल्य (SP) वह मूल्य है जिस पर वस्तु बेची जाती है। / Cost Price (CP) is the price paid to buy an item. Selling Price (SP) is the price received when it is sold.
+
+- SP > CP होने पर लाभ होता है। / If SP > CP, there is a profit.
+- SP < CP होने पर हानि होती है। / If SP < CP, there is a loss.
+- लाभ = SP − CP। / Profit = SP − CP.
+- हानि = CP − SP। / Loss = CP − SP.
+- लाभ प्रतिशत = (लाभ ÷ CP) × 100। / Profit % = (Profit ÷ CP) × 100.
+- हानि प्रतिशत = (हानि ÷ CP) × 100। / Loss % = (Loss ÷ CP) × 100.
+- छूट = अंकित मूल्य − विक्रय मूल्य। / Discount = Marked Price − Selling Price.
+- छूट प्रतिशत = (छूट ÷ अंकित मूल्य) × 100। / Discount % = (Discount ÷ Marked Price) × 100.
+
+**ध्यान दें / Remember:** लाभ और हानि प्रतिशत सामान्यतः क्रय मूल्य पर निकाले जाते हैं, जबकि छूट प्रतिशत अंकित मूल्य पर निकाला जाता है। / Profit and loss percentages are generally calculated on cost price, while discount percentage is calculated on marked price.
+
+## 6.2 हल किए गए उदाहरण / Solved examples
+
+**उदाहरण 1 / Example 1:** एक वस्तु ₹500 में खरीदी और ₹600 में बेची। लाभ और लाभ प्रतिशत ज्ञात करें। / An item is bought for ₹500 and sold for ₹600. Find profit and profit percentage.
+
+हल: लाभ=600−500=₹100। लाभ%=100÷500×100=20%। / Solution: Profit=₹100; profit percentage=20%.
+
+**उदाहरण 2 / Example 2:** एक वस्तु ₹800 में खरीदी और ₹680 में बेची। हानि प्रतिशत ज्ञात करें। / An item is bought for ₹800 and sold for ₹680. Find loss percentage.
+
+हल: हानि=800−680=₹120। हानि%=120÷800×100=15%। / Solution: Loss=₹120; loss percentage=15%.
+
+**उदाहरण 3 / Example 3:** ₹1,000 की वस्तु पर 25% लाभ चाहिए। विक्रय मूल्य क्या होगा? / An item costs ₹1,000. Find the selling price for a 25% profit.
+
+हल: लाभ=₹250। SP=1000+250=₹1,250। / Solution: SP=1000×1.25=₹1,250.
+
+**उदाहरण 4 / Example 4:** ₹1,500 की वस्तु 10% हानि पर बेची गई। विक्रय मूल्य ज्ञात करें। / An item costing ₹1,500 is sold at a 10% loss. Find SP.
+
+हल: SP=1500×90/100=₹1,350। / Solution: SP=₹1,350.
+
+**उदाहरण 5 / Example 5:** किसी वस्तु का अंकित मूल्य ₹2,000 है। 15% छूट के बाद विक्रय मूल्य कितना होगा? / The marked price is ₹2,000. Find the selling price after a 15% discount.
+
+हल: छूट=₹300। SP=2000−300=₹1,700। / Solution: Discount=₹300; SP=₹1,700.
+
+**उदाहरण 6 / Example 6:** ₹900 में खरीदी वस्तु ₹1,080 में बेची गई। लाभ प्रतिशत ज्ञात करें। / An item bought for ₹900 is sold for ₹1,080. Find profit percentage.
+
+हल: लाभ=₹180। लाभ%=180÷900×100=20%। / Solution: Profit percentage=20%.
+
+**उदाहरण 7 / Example 7:** ₹1,200 की वस्तु पर 20% हानि होती है। हानि और विक्रय मूल्य ज्ञात करें। / An item costing ₹1,200 incurs a 20% loss. Find the loss and selling price.
+
+हल: हानि=₹240। SP=1200−240=₹960। / Solution: Loss=₹240; SP=₹960.
+
+**उदाहरण 8 / Example 8:** ₹1,600 अंकित मूल्य पर 10% छूट दी गई। छूट की राशि क्या है? / A 10% discount is given on a marked price of ₹1,600. Find the discount.
+
+हल: छूट=1600×10/100=₹160। / Solution: Discount=₹160.
+
+**उदाहरण 9 / Example 9:** एक वस्तु ₹720 में बेचने पर 20% लाभ होता है। क्रय मूल्य ज्ञात करें। / An item sells for ₹720 at a 20% profit. Find CP.
+
+हल: SP, CP का 120% है। CP=720×100/120=₹600। / Solution: CP=₹600.
+
+**उदाहरण 10 / Example 10:** 25% छूट के बाद वस्तु ₹900 में बिकती है। अंकित मूल्य ज्ञात करें। / An item sells for ₹900 after a 25% discount. Find its marked price.
+
+हल: SP अंकित मूल्य का 75% है। MP=900×100/75=₹1,200। / Solution: MP=₹1,200.
+
+## 6.3 अभ्यास प्रश्न / Practice questions
+
+**Q1.** ₹400 में खरीदी वस्तु ₹500 में बेची। लाभ प्रतिशत कितना है? / An item bought for ₹400 is sold for ₹500. Find profit %.  
+A. 20%  B. 25%  C. 30%  D. 35%
+
+**Q2.** ₹600 की वस्तु ₹540 में बेची गई। हानि प्रतिशत कितना है? / An item costing ₹600 is sold for ₹540. Find loss %.  
+A. 5%  B. 10%  C. 12%  D. 15%
+
+**Q3.** ₹800 की वस्तु पर 15% लाभ हो तो SP कितना होगा? / Find SP on an ₹800 item at 15% profit.  
+A. ₹900  B. ₹920  C. ₹940  D. ₹960
+
+**Q4.** ₹1,000 की वस्तु 20% हानि पर बेची गई। SP कितना है? / Find SP after a 20% loss on ₹1,000.  
+A. ₹700  B. ₹750  C. ₹800  D. ₹850
+
+**Q5.** ₹2,000 अंकित मूल्य पर 10% छूट कितनी होगी? / Find 10% discount on ₹2,000.  
+A. ₹100  B. ₹150  C. ₹200  D. ₹250
+
+**Q6.** ₹750 में खरीदी वस्तु ₹900 में बेची। लाभ कितना है? / Find profit when CP=₹750 and SP=₹900.  
+A. ₹100  B. ₹125  C. ₹150  D. ₹175
+
+**Q7.** ₹1,200 की वस्तु 25% हानि पर बेची। SP कितना है? / Find SP after 25% loss on ₹1,200.  
+A. ₹800  B. ₹850  C. ₹900  D. ₹950
+
+**Q8.** ₹1,500 अंकित मूल्य पर 20% छूट के बाद SP कितना होगा? / Find SP after 20% discount on ₹1,500.  
+A. ₹1,100  B. ₹1,200  C. ₹1,250  D. ₹1,300
+
+**Q9.** ₹660 में बेचने पर 10% लाभ होता है। CP कितना है? / SP is ₹660 at 10% profit. Find CP.  
+A. ₹550  B. ₹600  C. ₹610  D. ₹620
+
+**Q10.** 20% छूट के बाद वस्तु ₹800 में बिकती है। MP कितना है? / After 20% discount, an item sells for ₹800. Find MP.  
+A. ₹900  B. ₹950  C. ₹1,000  D. ₹1,100
+
+**Q11.** ₹900 में खरीदी वस्तु ₹810 में बेची। हानि कितनी है? / Find loss when CP=₹900 and SP=₹810.  
+A. ₹70  B. ₹80  C. ₹90  D. ₹100
+
+**Q12.** ₹2,500 की वस्तु पर 12% लाभ हो तो SP कितना है? / Find SP on ₹2,500 at 12% profit.  
+A. ₹2,700  B. ₹2,750  C. ₹2,800  D. ₹2,850
+
+**Q13.** ₹1,600 में खरीदी वस्तु ₹2,000 में बेची। लाभ प्रतिशत कितना है? / Find profit % when CP=₹1,600 and SP=₹2,000.  
+A. 20%  B. 22%  C. 25%  D. 30%
+
+**Q14.** ₹2,400 अंकित मूल्य पर 15% छूट कितनी है? / Find 15% discount on ₹2,400.  
+A. ₹300  B. ₹320  C. ₹340  D. ₹360
+
+**Q15.** ₹1,000 में बेचने पर 20% हानि होती है। CP कितना है? / SP is ₹1,000 at 20% loss. Find CP.  
+A. ₹1,100  B. ₹1,200  C. ₹1,250  D. ₹1,300
+
+**Q16.** ₹500 की वस्तु पर 8% लाभ हो तो लाभ कितना है? / Find profit on CP ₹500 at 8%.  
+A. ₹30  B. ₹35  C. ₹40  D. ₹45
+
+**Q17.** ₹1,800 अंकित मूल्य पर 25% छूट के बाद SP कितना है? / Find SP after 25% discount on ₹1,800.  
+A. ₹1,250  B. ₹1,300  C. ₹1,350  D. ₹1,400
+
+**Q18.** ₹700 में बेचने पर 30% लाभ होता है। CP कितना है? / SP is ₹700 at 30% profit. Find CP.  
+A. ₹538.46  B. ₹525  C. ₹550  D. ₹575
+
+**Q19.** ₹1,400 की वस्तु ₹1,190 में बेची गई। हानि प्रतिशत कितना है? / Find loss % when CP=₹1,400 and SP=₹1,190.  
+A. 10%  B. 12%  C. 15%  D. 18%
+
+**Q20.** ₹2,000 अंकित मूल्य पर 5% छूट के बाद SP कितना है? / Find SP after 5% discount on ₹2,000.  
+A. ₹1,800  B. ₹1,850  C. ₹1,900  D. ₹1,950
+
+## 6.4 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | B (25%) | लाभ=100; 100÷400×100=25%। | Profit percentage=25%. |
+| 2 | B (10%) | हानि=60; 60÷600×100=10%। | Loss percentage=10%. |
+| 3 | B (₹920) | 800×115/100=₹920। | SP=₹920. |
+| 4 | C (₹800) | 1000×80/100=₹800। | SP=₹800. |
+| 5 | C (₹200) | 2000×10/100=₹200। | Discount=₹200. |
+| 6 | C (₹150) | 900−750=₹150। | Profit=₹150. |
+| 7 | C (₹900) | 1200×75/100=₹900। | SP=₹900. |
+| 8 | B (₹1,200) | 1500×80/100=₹1,200। | SP=₹1,200. |
+| 9 | B (₹600) | CP=660×100/110=₹600। | CP=₹600. |
+| 10 | C (₹1,000) | MP=800×100/80=₹1,000। | MP=₹1,000. |
+| 11 | C (₹90) | 900−810=₹90। | Loss=₹90. |
+| 12 | C (₹2,800) | 2500×112/100=₹2,800। | SP=₹2,800. |
+| 13 | C (25%) | लाभ=400; 400÷1600×100=25%। | Profit percentage=25%. |
+| 14 | D (₹360) | 2400×15/100=₹360। | Discount=₹360. |
+| 15 | C (₹1,250) | SP, CP का 80%; CP=1000×100/80=₹1,250। | CP=₹1,250. |
+| 16 | C (₹40) | 500×8/100=₹40। | Profit=₹40. |
+| 17 | C (₹1,350) | 1800×75/100=₹1,350। | SP=₹1,350. |
+| 18 | A (₹500) | CP=700×100/130=₹538.46; दिए गए विकल्पों में सही उत्तर नहीं है। | CP is ₹538.46; none of the listed options is correct. |
+| 19 | C (15%) | हानि=210; 210÷1400×100=15%। | Loss percentage=15%. |
+| 20 | C (₹1,900) | 2000×95/100=₹1,900। | SP=₹1,900. |
+
+## 6.5 संपादकीय सुधार / Editorial correction
+
+Q18 में सही गणना ₹538.46 आती है, इसलिए मूल विकल्पों में सही उत्तर नहीं था। प्रश्न को ठीक करने के लिए विकल्प A को ₹538.46 किया गया है। / Q18 calculates to ₹538.46, so none of the original options was correct. Option A has been corrected to ₹538.46.
+
+## 6.6 परीक्षा रणनीति / Exam strategy
+
+- लाभ/हानि प्रतिशत में आधार हमेशा CP पहचानें। / Use CP as the base for profit/loss percentage.
+- छूट प्रतिशत में आधार MP होता है। / Use MP as the base for discount percentage.
+- 20% हानि का अर्थ SP, CP का 80% है। / A 20% loss means SP is 80% of CP.
+- 25% छूट का अर्थ SP, MP का 75% है। / A 25% discount means SP is 75% of MP.
+- अंतिम उत्तर में रुपये और प्रतिशत को अलग-अलग पहचानें। / Distinguish rupee amounts from percentages in the final answer.
+
+**अध्याय स्थिति / Chapter status:** लाभ, हानि और छूट का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। स्वतंत्र समीक्षा अभी बाकी है।
