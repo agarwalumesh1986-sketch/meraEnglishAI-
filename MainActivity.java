@@ -1311,7 +1311,7 @@ public class MainActivity extends Activity {
                 java.util.ArrayList<String[]> bankOptions = new java.util.ArrayList<>();
                 java.util.ArrayList<Integer> bankAnswers = new java.util.ArrayList<>();
                 java.util.ArrayList<String> bankExplanations = new java.util.ArrayList<>();
-                String[] bankFiles = {"exam/general_awareness_india_basics_40.json", "exam/general_awareness_world_science_40.json", "exam/general_awareness_culture_heritage_40.json"};
+                String[] bankFiles = {"exam/general_awareness_india_basics_40.json", "exam/general_awareness_world_science_40.json", "exam/general_awareness_culture_heritage_40.json", "exam/general_awareness_geography_history_40.json"};
                 for (String bankFile : bankFiles) {
                     try (InputStream input = getAssets().open(bankFile)) {
                         byte[] bytes = new byte[input.available()]; int offset = 0;
