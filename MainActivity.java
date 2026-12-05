@@ -820,7 +820,7 @@ public class MainActivity extends Activity {
         makeScreen("Learning paths", "अपनी level के अनुसार सीखें।", 2);
         body.addView(label("Choose your level", 18, DARK, true));
         space(body, 5);
-        body.addView(label("हर स्तर में सुनने, बोलने और अभ्यास के लिए 4 prompts हैं।",
+        body.addView(label("हर स्तर में सुनने, बोलने और अभ्यास के लिए 20 prompts हैं।",
                 13, MUTED, false));
         space(body, 12);
 
