@@ -909,6 +909,22 @@ public class MainActivity extends Activity {
         bookParams.bottomMargin = dp(14);
         body.addView(book, bookParams);
 
+        LinearLayout englishBank = vertical();
+        englishBank.setBackground(rounded(Color.rgb(239, 241, 255), 18));
+        englishBank.setPadding(dp(16), dp(16), dp(16), dp(16));
+        englishBank.addView(label("ENGLISH LANGUAGE · QUESTION BANK", 10, PURPLE, true));
+        space(englishBank, 7);
+        englishBank.addView(label("अंग्रेज़ी भाषा के 80 अभ्यास प्रश्न", 18, DARK, true));
+        space(englishBank, 5);
+        englishBank.addView(label("Grammar और Vocabulary के दो समूह · चार विकल्प · हिंदी में उत्तर की व्याख्या · ऑफलाइन अभ्यास", 13, MUTED, false));
+        space(englishBank, 12);
+        TextView practiseEnglish = actionButton("अभी अभ्यास शुरू करें  →", PURPLE, Color.WHITE);
+        englishBank.addView(practiseEnglish);
+        practiseEnglish.setOnClickListener(v -> showExamSubjectPractice("English Language"));
+        LinearLayout.LayoutParams englishParams = params(-1, -2);
+        englishParams.bottomMargin = dp(14);
+        body.addView(englishBank, englishParams);
+
         LinearLayout coming = vertical();
         coming.addView(label("आगे आने वाली पुस्तकें", 17, DARK, true));
         space(coming, 8);
@@ -1245,7 +1261,8 @@ public class MainActivity extends Activity {
                 java.util.ArrayList<String> loadedExplanations = new java.util.ArrayList<>();
                 String[] bankFiles = {
                     "exam/english_language_grammar_40.json",
-                    "exam/english_language_vocabulary_40.json"
+                    "exam/english_language_vocabulary_40.json",
+                    "exam/english_language_sentence_usage_40.json"
                 };
                 for (String bankFile : bankFiles) {
                     try (InputStream input = getAssets().open(bankFile)) {
@@ -1306,6 +1323,9 @@ public class MainActivity extends Activity {
         }
         addCard(label("इस अभ्यास में " + questions.length
                 + " प्रश्न हैं। हर प्रश्न का उत्तर चुनें।", 14, MUTED, false));
+        final int[] answerKey = answers;
+        final String[][] optionText = options;
+        final String[] explanationText = explanations;
         for (int q = 0; q < questions.length; q++) {
             final int questionIndex = q;
             LinearLayout questionCard = vertical();
@@ -1321,13 +1341,13 @@ public class MainActivity extends Activity {
                 choiceParams.bottomMargin = dp(7);
                 questionCard.addView(choice, choiceParams);
                 choice.setOnClickListener(v -> {
-                    if (optionIndex == answers[questionIndex]) {
-                        feedback.setText("बिल्कुल सही! " + explanations[questionIndex]);
+                    if (optionIndex == answerKey[questionIndex]) {
+                        feedback.setText("बिल्कुल सही! " + explanationText[questionIndex]);
                         feedback.setTextColor(GREEN);
                     } else {
                         feedback.setText("यह सही उत्तर नहीं है। सही उत्तर: "
-                                + options[questionIndex][answers[questionIndex]] + ". "
-                                + explanations[questionIndex]);
+                                 + optionText[questionIndex][answerKey[questionIndex]] + ". "
+                                + explanationText[questionIndex]);
                         feedback.setTextColor(RED);
                     }
                     for (int k = 0; k < questionCard.getChildCount(); k++) {
