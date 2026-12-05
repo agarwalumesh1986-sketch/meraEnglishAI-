@@ -1073,3 +1073,214 @@ D. She not does like coffee.
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language foundation draft now contains five chapters. It remains a developing manuscript, not a finished 150–200 page book or a final exam-ready publication. The next chapters should cover subject–verb agreement, articles and prepositions in depth, modals, non-finite verbs, voice, narration, conditionals, vocabulary, reading comprehension, graded chapter tests and mock papers.
+
+
+# Chapter 6 — Subject–Verb Agreement
+# अध्याय 6 — कर्ता और क्रिया का सामंजस्य
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Match a finite verb with its subject in person and number.
+- **हिंदी:** Finite verb को कर्ता के पुरुष और वचन के अनुसार रखना।
+- **English:** Handle collective nouns, indefinite pronouns, correlative conjunctions, and intervening phrases in exam sentences.
+- **हिंदी:** समूहवाचक संज्ञा, अनिश्चित सर्वनाम, युग्म संयोजक और बीच में आए वाक्यांशों वाले वाक्यों में सही क्रिया चुनना।
+
+## 6.1 The basic rule / मूल नियम
+
+**English:** A singular subject generally takes a singular verb; a plural subject generally takes a plural verb. In the present simple tense, a third-person singular subject usually takes a verb ending in -s or -es. The verb “be” has special forms: am, is, are, was, were.
+
+**हिंदी:** एकवचन कर्ता के साथ सामान्यतः एकवचन क्रिया और बहुवचन कर्ता के साथ बहुवचन क्रिया आती है। Present simple में third-person singular कर्ता के साथ सामान्यतः verb में -s या -es लगता है। “Be” क्रिया के विशेष रूप am, is, are, was, were हैं।
+
+- English: The boy plays. / हिंदी: लड़का खेलता है।
+- English: The boys play. / हिंदी: लड़के खेलते हैं।
+- English: She is ready. / हिंदी: वह तैयार है।
+- English: They are ready. / हिंदी: वे तैयार हैं।
+
+## 6.2 Ignore misleading intervening phrases / बीच के भटकाने वाले वाक्यांशों से सावधान रहें
+
+**English:** The verb agrees with the grammatical subject, not with a noun inside a phrase that comes between the subject and verb.
+
+**हिंदी:** क्रिया का सामंजस्य वास्तविक grammatical subject से होता है, न कि subject और verb के बीच आए किसी वाक्यांश की संज्ञा से।
+
+- English: The bouquet of roses **is** beautiful.
+- हिंदी: गुलाबों का गुलदस्ता सुंदर है।
+- Explanation: The subject is “bouquet” (singular), not “roses”. / कर्ता “bouquet” (एकवचन) है, “roses” नहीं।
+
+## 6.3 Each, every, everyone and similar words / Each, Every और समान शब्द
+
+**English:** Each, every, everyone, everybody, someone, somebody, anyone, anybody, no one, and nobody are normally treated as singular in standard exam grammar.
+
+**हिंदी:** मानक परीक्षा-व्याकरण में each, every, everyone, everybody, someone, somebody, anyone, anybody, no one और nobody को सामान्यतः एकवचन माना जाता है।
+
+- English: Every student **has** an identity card.
+- हिंदी: प्रत्येक विद्यार्थी के पास पहचान-पत्र है।
+- English: Everyone **is** welcome.
+- हिंदी: सभी का स्वागत है।
+
+## 6.4 Either…or and neither…nor / Either…or और Neither…nor
+
+**English:** In the traditional proximity rule used in many competitive-exam questions, the verb agrees with the subject nearest to it when subjects are joined by either…or or neither…nor. Keep both subjects parallel and avoid awkward constructions.
+
+**हिंदी:** अनेक प्रतियोगी परीक्षाओं में पढ़ाए जाने वाले proximity rule के अनुसार either…or या neither…nor से जुड़े दो कर्ताओं में क्रिया अपने सबसे निकट वाले कर्ता के अनुसार आती है। दोनों कर्ताओं की बनावट समान रखें।
+
+- English: Either the teacher or the students **are** attending.
+- हिंदी: या तो शिक्षक या विद्यार्थी उपस्थित हो रहे हैं।
+- English: Neither the students nor the teacher **is** absent.
+- हिंदी: न विद्यार्थी और न ही शिक्षक अनुपस्थित है।
+
+## 6.5 Subjects joined by and / And से जुड़े कर्ता
+
+**English:** Two distinct singular subjects joined by “and” normally take a plural verb. However, when the words refer to one combined idea, one person, or one unit, a singular verb may be appropriate.
+
+**हिंदी:** “And” से जुड़े दो अलग-अलग एकवचन कर्ता सामान्यतः बहुवचन क्रिया लेते हैं। लेकिन जब वे एक संयुक्त विचार, एक व्यक्ति या एक इकाई को दर्शाते हैं, तो एकवचन क्रिया उपयुक्त हो सकती है।
+
+- English: Riya and Aman **are** friends.
+- हिंदी: रिया और अमन मित्र हैं।
+- English: Bread and butter **is** my usual breakfast.
+- हिंदी: ब्रेड और मक्खन मेरा सामान्य नाश्ता है। (एक संयुक्त भोजन के अर्थ में)
+
+## 6.6 Collective nouns / समूहवाचक संज्ञाएँ
+
+**English:** A collective noun may take a singular verb when the group is considered as one unit. In some varieties of English, a plural verb is possible when members are considered individually. Follow the convention expected by the exam and maintain consistency.
+
+**हिंदी:** समूहवाचक संज्ञा के साथ समूह को एक इकाई मानने पर एकवचन क्रिया आती है। अंग्रेजी की कुछ शैलियों में सदस्यों को अलग-अलग मानने पर बहुवचन क्रिया भी संभव है। परीक्षा में अपेक्षित मानक का पालन करें और पूरे वाक्य में एकरूपता रखें।
+
+- English: The committee **has** made its decision. (one unit)
+- हिंदी: समिति ने अपना निर्णय ले लिया है। (एक इकाई)
+- English: The team **is** playing well. (team as one unit)
+- हिंदी: टीम अच्छा खेल रही है। (एक इकाई)
+
+## 6.7 Amounts, distances and periods as one unit / मात्रा, दूरी और अवधि एक इकाई के रूप में
+
+**English:** A sum of money, distance, or period of time considered as a single total often takes a singular verb.
+
+**हिंदी:** कुल राशि, दूरी या समय-अवधि को एक इकाई मानने पर अक्सर एकवचन क्रिया आती है।
+
+- English: Ten kilometres **is** a long distance to walk.
+- हिंदी: दस किलोमीटर पैदल चलना लंबी दूरी है।
+- English: Five years **is** a long time to wait.
+- हिंदी: पाँच वर्ष प्रतीक्षा करने के लिए लंबा समय है।
+
+## 6.8 There is / There are and titles / There is / There are और शीर्षक
+
+**English:** In “there is/are” constructions, the verb normally agrees with the real subject that follows. Titles of books, films, and works are generally treated as singular even if the title appears plural.
+
+**हिंदी:** “There is/are” वाले वाक्यों में क्रिया सामान्यतः बाद में आने वाले वास्तविक subject के अनुसार होती है। किताब, फिल्म या रचना के शीर्षक को सामान्यतः एकवचन माना जाता है, भले ही शीर्षक बहुवचन जैसा दिखे।
+
+- English: There **are** two chairs in the room.
+- हिंदी: कमरे में दो कुर्सियाँ हैं।
+- English: There **is** a chair near the door.
+- हिंदी: दरवाजे के पास एक कुर्सी है।
+- English: “Great Expectations” **is** a famous novel.
+- हिंदी: “Great Expectations” एक प्रसिद्ध उपन्यास है।
+
+## 6.9 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the correct verb: “The quality of these apples ___ excellent.” / सही क्रिया चुनिए।
+A. are  
+B. is  
+C. have  
+D. were
+
+**Answer / उत्तर:** B. is.  
+**English explanation:** The subject is “quality”, singular. “Of these apples” is a prepositional phrase and does not control the verb.  
+**हिंदी व्याख्या:** कर्ता “quality” एकवचन है। “Of these apples” केवल संबंधसूचक वाक्यांश है; यह क्रिया तय नहीं करता।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct verb: “Each of the candidates ___ a form.” / सही क्रिया चुनिए।
+A. have  
+B. has  
+C. are having  
+D. were
+
+**Answer / उत्तर:** B. has.  
+**English explanation:** “Each” is treated as singular in this construction.  
+**हिंदी व्याख्या:** इस रचना में “Each” को एकवचन माना जाता है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct verb: “Neither the manager nor the workers ___ available.” / सही क्रिया चुनिए।
+A. is  
+B. was  
+C. are  
+D. has
+
+**Answer / उत्तर:** C. are.  
+**English explanation:** Under the proximity rule, the verb agrees with the nearer subject “workers”, which is plural.  
+**हिंदी व्याख्या:** proximity rule के अनुसार क्रिया निकटतम कर्ता “workers” से मेल खाती है, जो बहुवचन है।
+
+## 6.10 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct verb: “The list of selected students ___ on the notice board.” / सही क्रिया चुनिए।
+A. are  
+B. is  
+C. have  
+D. were
+
+**Q2.** Choose the correct verb: “Everybody ___ invited to the meeting.” / सही क्रिया चुनिए।
+A. are  
+B. have  
+C. is  
+D. were
+
+**Q3.** Choose the correct verb: “A pen and a pencil ___ on the desk.” / सही क्रिया चुनिए।
+A. is  
+B. are  
+C. has  
+D. was
+
+**Q4.** Choose the correct verb: “There ___ several reasons for the delay.” / सही क्रिया चुनिए।
+A. is  
+B. are  
+C. has  
+D. was
+
+**Q5.** Choose the correct verb: “Twenty minutes ___ enough for this test.” / सही क्रिया चुनिए।
+A. are  
+B. have  
+C. is  
+D. were
+
+**Q6.** Choose the correct verb: “Either the players or the captain ___ responsible.” / सही क्रिया चुनिए।
+A. are  
+B. have  
+C. is  
+D. were
+
+## 6.11 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. is.**  
+**English:** The head noun is “list”, singular. “Of selected students” does not change the subject.  
+**हिंदी:** मुख्य संज्ञा “list” एकवचन है। “Of selected students” कर्ता को नहीं बदलता।
+
+**Q2 — C. is.**  
+**English:** “Everybody” is grammatically singular in standard exam usage.  
+**हिंदी:** मानक परीक्षा-प्रयोग में “Everybody” व्याकरण की दृष्टि से एकवचन है।
+
+**Q3 — B. are.**  
+**English:** A pen and a pencil are two distinct subjects joined by “and”, so a plural verb is used.  
+**हिंदी:** “A pen” और “a pencil” दो अलग कर्ता हैं और “and” से जुड़े हैं; इसलिए बहुवचन क्रिया आएगी।
+
+**Q4 — B. are.**  
+**English:** The real subject is “several reasons”, which is plural.  
+**हिंदी:** वास्तविक कर्ता “several reasons” है, जो बहुवचन है।
+
+**Q5 — C. is.**  
+**English:** The period “twenty minutes” is treated as one total amount of time.  
+**हिंदी:** “Twenty minutes” को कुल समय-अवधि की एक इकाई माना गया है।
+
+**Q6 — C. is.**  
+**English:** The nearer subject is “the captain”, singular; the proximity rule gives “is”.  
+**हिंदी:** निकटतम कर्ता “the captain” एकवचन है; proximity rule के अनुसार “is” आएगा।
+
+## 6.12 Quick revision / त्वरित पुनरावृत्ति
+- Find the true subject before choosing the verb. / क्रिया चुनने से पहले वास्तविक कर्ता पहचानें।
+- Ignore nouns inside intervening prepositional phrases. / बीच के prepositional phrase की संज्ञा से भ्रमित न हों।
+- Each/every/everyone are normally singular in standard exam grammar. / मानक परीक्षा-व्याकरण में each/every/everyone सामान्यतः एकवचन हैं।
+- Two separate subjects joined by and normally take a plural verb. / And से जुड़े दो अलग कर्ता सामान्यतः बहुवचन क्रिया लेते हैं।
+- With either…or/neither…nor, many exam questions apply the proximity rule. / Either…or और neither…nor में अनेक परीक्षाएँ proximity rule अपनाती हैं।
+- Collective nouns can depend on whether the group is viewed as one unit or as individuals. / समूहवाचक संज्ञा में समूह को इकाई या सदस्यों के रूप में देखने से प्रयोग बदल सकता है।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language foundation manuscript now contains six chapters. It is still an in-progress draft, not a complete exam book, not independently proofread, and not yet converted into a bilingual PDF. The next installment should cover articles and prepositions in greater depth, modals, non-finite verbs, voice, narration, conditionals, sentence correction, vocabulary, comprehension, chapter tests and mock tests.
