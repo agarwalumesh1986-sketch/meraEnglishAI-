@@ -420,10 +420,10 @@
         "17",
         "18"
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "topic": "Number analogy",
       "difficulty": "medium",
-      "explanationHi": "पहली संख्या में से 3 घटाया गया है: 20−3=17।",
+      "explanationHi": "15 से 12 बनने के लिए 3 घटाया गया है; उसी नियम से 20−3 = 17।",
       "reviewFlag": "reviewed-2026-12-05"
     },
     {
