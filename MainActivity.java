@@ -684,10 +684,16 @@ public class MainActivity extends Activity {
         space(resultCard, 8);
         resultCard.addView(label(heard.isEmpty() ? "आपके बोले हुए शब्द यहाँ दिखेंगे।" : heard,
                 16, DARK, false));
+        if (!heard.isEmpty()) {
+            space(resultCard, 7);
+            resultCard.addView(label("अभ्यास वाला सही वाक्य:", 12, MUTED, true));
+            space(resultCard, 3);
+            resultCard.addView(label(english[sentenceIndex], 14, DARK, true));
+        }
         space(resultCard, 8);
         feedbackView = label(heard.isEmpty()
                 ? "पहले sentence सुनें, फिर अपनी आवाज़ बोलकर रिकॉर्ड करें।"
-                : feedbackText(), 14, feedbackColor(), false);
+                : feedbackText() + " यह प्रतिशत केवल speech-to-text शब्द-मिलान है, उच्चारण की जाँच नहीं।", 14, feedbackColor(), false);
         resultCard.addView(feedbackView);
         space(resultCard, 5);
         resultCard.addView(label("यह अनुमान शब्दों के क्रम पर आधारित है, pronunciation या accent की जाँच नहीं।", 11, MUTED, false));
