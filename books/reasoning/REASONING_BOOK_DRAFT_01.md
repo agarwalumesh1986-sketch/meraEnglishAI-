@@ -650,3 +650,376 @@ A. DFH  B. DEG  C. EGI  D. FHI
 - Z के बाद A से क्रम जारी हो सकता है; प्रश्न के नियम को ध्यान से देखें। / A sequence may wrap from Z to A; follow the stated pattern carefully.
 
 **संपादकीय स्थिति / Editorial status:** यह Reasoning पुस्तक का दूसरा और तीसरा अध्याय जोड़ता है। पूरी पुस्तक, अन्य अध्याय, पर्याप्त कठिनाई-स्तर वाले अभ्यास, 3–5 पूर्ण मॉक टेस्ट, स्वतंत्र उत्तर-जाँच और PDF निर्माण अभी शेष हैं।
+
+
+---
+
+# अध्याय 4 — कोडिंग–डिकोडिंग
+# Chapter 4 — Coding–Decoding
+
+## 4.1 अवधारणा / Concept
+
+**हिंदी:** कोडिंग में किसी शब्द, अक्षर या संख्या को एक निश्चित नियम से बदला जाता है। डिकोडिंग में उसी नियम को समझकर मूल संदेश निकाला जाता है। सबसे पहले यह देखें कि अक्षर आगे/पीछे खिसके हैं, उलटे हुए हैं, या उनके स्थानों पर गणितीय क्रिया हुई है।
+
+**English:** In coding, a word, letter or number is transformed according to a rule. In decoding, you identify that rule and recover the message. First check whether letters have shifted forward/backward, been reversed, or had a mathematical operation applied to their positions.
+
+### अक्षर स्थान / Letter positions
+
+A=1, B=2, C=3, ... Z=26.  
+अक्षरों की स्थिति लिखने से नियम पहचानना आसान होता है। / Writing letter positions makes the pattern easier to identify.
+
+## 4.2 सामान्य प्रकार / Common types
+
+1. **अक्षर आगे बढ़ाना / Forward shift:** CAT को +1 करने पर DBU।
+2. **अक्षर पीछे करना / Backward shift:** DOG को −1 करने पर CNF।
+3. **उल्टा लिखना / Reversal:** STAR को RATS।
+4. **अक्षर-स्थान को संख्या में बदलना / Letter-to-number:** BAD = 2-1-4।
+5. **अक्षरों पर अलग-अलग नियम / Different shifts:** पहले अक्षर पर +1, दूसरे पर +2 आदि।
+6. **शब्द-प्रतिस्थापन / Substitution:** किसी शब्द के स्थान पर दूसरा संकेत दिया जाता है; ऐसे प्रश्नों में दिए गए कथनों की तुलना करें।
+
+## 4.3 हल किए उदाहरण / Worked examples
+
+### उदाहरण 1 / Example 1
+यदि CAT को DBU लिखा जाए, तो DOG को कैसे लिखेंगे?  
+If CAT is coded as DBU, how will DOG be coded?
+
+**उत्तर: EPH**
+
+**हिंदी:** हर अक्षर को एक स्थान आगे बढ़ाया गया है: C→D, A→B, T→U। इसलिए D→E, O→P, G→H।  
+**English:** Each letter moves one position forward. Thus D→E, O→P and G→H.
+
+### उदाहरण 2 / Example 2
+यदि PEN को ODM लिखा जाए, तो MAP का कोड क्या होगा?  
+If PEN is coded as ODM, what is the code for MAP?
+
+**उत्तर: LZO**
+
+**हिंदी:** प्रत्येक अक्षर एक स्थान पीछे है: P→O, E→D, N→M। इसलिए M→L, A→Z, P→O।  
+**English:** Each letter moves one position backward. Therefore M→L, A→Z and P→O.
+
+### उदाहरण 3 / Example 3
+यदि BOOK को KOOB लिखा जाए, तो TRAIN का कोड क्या होगा?  
+If BOOK is coded as KOOB, how is TRAIN coded?
+
+**उत्तर: NIART**
+
+**हिंदी:** शब्द को उल्टे क्रम में लिखा गया है। TRAIN उलटने पर NIART होगा।  
+**English:** The letters are written in reverse order. TRAIN becomes NIART.
+
+### उदाहरण 4 / Example 4
+यदि BAD = 2-1-4 है, तो FACE कैसे लिखा जाएगा?  
+If BAD = 2-1-4, how is FACE written?
+
+**उत्तर: 6-1-3-5**
+
+**हिंदी:** प्रत्येक अक्षर को वर्णमाला में उसके स्थान से बदला गया है: F=6, A=1, C=3, E=5।  
+**English:** Replace each letter with its alphabet position: F=6, A=1, C=3, E=5.
+
+### उदाहरण 5 / Example 5
+यदि ACE को BDF लिखा जाए, तो MNO का कोड क्या होगा?  
+If ACE is coded as BDF, what is the code for MNO?
+
+**उत्तर: NOP**
+
+**हिंदी:** हर अक्षर एक स्थान आगे बढ़ता है: A→B, C→D, E→F। इसलिए M→N, N→O, O→P।  
+**English:** Each letter shifts one position forward. Hence MNO becomes NOP.
+
+### उदाहरण 6 / Example 6
+यदि TABLE को ELBAT लिखा जाए, तो CHAIR कैसे लिखा जाएगा?  
+If TABLE is coded as ELBAT, how is CHAIR coded?
+
+**उत्तर: RIAHC**
+
+**हिंदी:** शब्द के अक्षरों का क्रम उलट दिया गया है।  
+**English:** The order of the letters is reversed.
+
+### उदाहरण 7 / Example 7
+एक कोड में SUN = 54 है, जहाँ अक्षरों के स्थानों का योग लिया जाता है। MOON का कोड क्या होगा?  
+In a code, SUN = 54 by adding the alphabet positions. What is the code for MOON?
+
+**उत्तर: 57**
+
+**हिंदी:** S=19, U=21, N=14; योग 54। MOON में M=13, O=15, O=15, N=14; कुल 13+15+15+14=57।  
+**English:** SUN gives 19+21+14=54. MOON gives 13+15+15+14=57.
+
+### उदाहरण 8 / Example 8
+यदि प्रत्येक अक्षर को दो स्थान आगे बढ़ाया जाए, तो KING का कोड क्या होगा?  
+If every letter is shifted two places forward, what is the code for KING?
+
+**उत्तर: MKPI**
+
+**हिंदी:** K→M, I→K, N→P, G→I।  
+**English:** K shifts to M, I to K, N to P and G to I.
+
+## 4.4 अभ्यास प्रश्न / Practice questions
+
+**Q1.** यदि BAT को CBU लिखा जाए, तो CAT का कोड क्या होगा? / If BAT is coded as CBU, how is CAT coded?  
+A. DBU  B. DZU  C. BZS  D. ECV
+
+**Q2.** यदि DOG को EPH लिखा जाए, तो CAT को कैसे लिखेंगे? / If DOG is coded as EPH, how is CAT coded?  
+A. DBU  B. BZS  C. DCT  D. ECV
+
+**Q3.** यदि LION को NOIL लिखा जाए, तो BEAR कैसे लिखा जाएगा? / If LION is coded as NOIL, how is BEAR coded?  
+A. RAEB  B. RABE  C. BERA  D. AERB
+
+**Q4.** यदि प्रत्येक अक्षर एक स्थान पीछे हो, तो MILK का कोड क्या होगा? / Shift each letter one place backward.  
+A. LHKJ  B. NJML  C. LHKK  D. KHKJ
+
+**Q5.** अक्षर-स्थान के अनुसार ACE का संख्यात्मक कोड क्या है? / Using alphabet positions, what is the code for ACE?  
+A. 1-2-3  B. 1-3-5  C. 2-4-6  D. 3-5-7
+
+**Q6.** यदि PEN = 35 (अक्षर-स्थानों का योग), तो INK का योग क्या होगा? / If the code is the sum of letter positions, find INK.  
+A. 30  B. 31  C. 32  D. 33
+
+**Q7.** +2 अक्षर-शिफ्ट में ROAD का कोड क्या होगा? / With a +2 letter shift, code ROAD.  
+A. TQCF  B. SPBE  C. TQCE  D. UQCF
+
+**Q8.** यदि CODE को EDOC लिखा जाए, तो MATH कैसे लिखा जाएगा? / If CODE becomes EDOC, how does MATH become?  
+A. HTAM  B. HTMA  C. MATH  D. TAMH
+
+**Q9.** यदि A=1, B=2 ... Z=26, तो ACE का कुल योग क्या है? / Find the sum for ACE.  
+A. 7  B. 8  C. 9  D. 10
+
+**Q10.** यदि प्रत्येक अक्षर एक स्थान आगे हो, तो XYZ का कोड क्या होगा? / Shift each letter one place forward.  
+A. YZA  B. YZB  C. WXY  D. ZAB
+
+**Q11.** यदि BOOK का कोड 2-15-15-11 है, तो PAGE का कोड क्या होगा? / Use alphabet positions.  
+A. 16-1-7-5  B. 15-1-6-5  C. 16-2-7-5  D. 16-1-8-5
+
+**Q12.** यदि प्रत्येक अक्षर दो स्थान पीछे हो, तो FISH का कोड क्या होगा? / Shift each letter two places backward.  
+A. DGQF  B. EHSG  C. HKUJ  D. DGRF
+
+**Q13.** यदि TRAIN को NIART लिखा जाता है, तो PLANE का कोड क्या होगा?  
+A. ENALP  B. EANLP  C. NELAP  D. PLANЕ
+
+**Q14.** यदि अक्षरों के स्थानों का योग कोड है, तो ACE का कोड क्या है? / Sum the letter positions.  
+A. 8  B. 9  C. 10  D. 11
+
+**Q15.** यदि SUN को TVO लिखा जाए, तो MOON का कोड क्या होगा? / Apply the same rule.  
+A. NPP O  B. NPPO  C. LNNM  D. OQQP
+
+## 4.5 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | A (DBU) | प्रत्येक अक्षर +1: CAT→DBU। | Shift each letter forward by one. |
+| 2 | A (DBU) | DOG→EPH में +1 है; CAT→DBU। | The same +1 shift gives DBU. |
+| 3 | A (RAEB) | शब्द उल्टा लिखा जाता है। | Reverse the word BEAR. |
+| 4 | A (LHKJ) | M→L, I→H, L→K, K→J। | Shift every letter backward by one. |
+| 5 | B (1-3-5) | A=1, C=3, E=5। | Use alphabet positions. |
+| 6 | C (34) | I=9, N=14, K=11; योग 34। विकल्पों में 34 नहीं है; प्रश्न त्रुटिपूर्ण है। | 9+14+11=34; no option matches, so the item is defective. |
+| 7 | A (TQCF) | R→T, O→Q, A→C, D→F। | Shift each letter forward by two. |
+| 8 | A (HTAM) | CODE उलटकर EDOC; MATH उलटकर HTAM। | Reverse the letters. |
+| 9 | C (9) | 1+3+5=9। | Add 1+3+5. |
+| 10 | A (YZA) | X→Y, Y→Z, Z→A। | Continue after Z from A. |
+| 11 | A (16-1-7-5) | P=16, A=1, G=7, E=5। | Convert each letter to its position. |
+| 12 | A (DGQF) | F→D, I→G, S→Q, H→F। | Shift each letter backward by two. |
+| 13 | A (ENALP) | PLANE को उल्टा लिखें। | Reverse PLANE. |
+| 14 | B (9) | A+C+E = 1+3+5=9। | Sum the positions. |
+| 15 | B (NPPO) | प्रत्येक अक्षर +1: M→N, O→P, O→P, N→O। | Shift every letter forward by one. |
+
+## 4.6 परीक्षा रणनीति / Exam strategy
+
+- पहले दो अक्षरों पर नियम जाँचें, फिर पूरे शब्द पर लागू करके पुष्टि करें। / Test the rule on the first two letters, then verify it across the whole word.
+- A और Z के आसपास आगे/पीछे जाने पर वर्णमाला के चक्र को ध्यान में रखें। / Remember alphabet wrap-around near A and Z.
+- संख्या-कोड में अक्षर-स्थान लिखकर गणना करें। / Write letter positions before calculating number codes.
+- यदि विकल्पों में सही उत्तर न हो, प्रश्न को त्रुटिपूर्ण चिह्नित करें; गलत विकल्प न चुनें। / If no option matches, flag the question as defective rather than choosing a wrong option.
+
+---
+
+# अध्याय 5 — दिशा और दूरी
+# Chapter 5 — Direction and Distance
+
+## 5.1 मूल दिशाएँ / Cardinal directions
+
+**हिंदी:** चार मुख्य दिशाएँ उत्तर, दक्षिण, पूर्व और पश्चिम हैं। सामान्य मानचित्र में उत्तर ऊपर, दक्षिण नीचे, पूर्व दाईं ओर और पश्चिम बाईं ओर माना जाता है।
+
+**English:** The four cardinal directions are North, South, East and West. On a standard map, North is at the top, South at the bottom, East to the right and West to the left.
+
+- उत्तर / North (N)
+- दक्षिण / South (S)
+- पूर्व / East (E)
+- पश्चिम / West (W)
+
+चार कोने की दिशाएँ / Intercardinal directions: उत्तर-पूर्व (NE), उत्तर-पश्चिम (NW), दक्षिण-पूर्व (SE), दक्षिण-पश्चिम (SW).
+
+## 5.2 दायाँ और बायाँ मोड़ / Right and left turns
+
+दायाँ-बायाँ हमेशा व्यक्ति जिस दिशा की ओर मुँह करके खड़ा है, उसके अनुसार तय होगा।  
+Right and left are always determined from the direction the person is facing.
+
+| मुँह की दिशा / Facing | दायाँ / Right | बायाँ / Left |
+|---|---|---|
+| उत्तर / North | पूर्व / East | पश्चिम / West |
+| दक्षिण / South | पश्चिम / West | पूर्व / East |
+| पूर्व / East | दक्षिण / South | उत्तर / North |
+| पश्चिम / West | उत्तर / North | दक्षिण / South |
+
+## 5.3 दूरी का हिसाब / Calculating distance
+
+**हिंदी:** यदि व्यक्ति पूर्व-पश्चिम और उत्तर-दक्षिण दोनों दिशाओं में चलता है, तो कुल चली दूरी और शुरुआती स्थान से सीधी दूरी अलग हो सकती हैं। सीधी दूरी के लिए समकोण त्रिभुज का नियम लगाएँ:
+
+[
+d=\sqrt{x^2+y^2}
+]
+
+यहाँ x क्षैतिज दूरी और y ऊर्ध्वाधर दूरी है।
+
+**English:** When a person moves both horizontally and vertically, the total path travelled may differ from the straight-line distance from the starting point. Use the right-triangle formula for the shortest distance:
+
+[
+d=\sqrt{x^2+y^2}
+]
+
+Here x is the horizontal displacement and y is the vertical displacement.
+
+## 5.4 हल किए उदाहरण / Worked examples
+
+### उदाहरण 1 / Example 1
+रवि 5 km उत्तर जाता है, फिर 3 km दक्षिण आता है। वह प्रारंभिक स्थान से किस दिशा में और कितनी दूर है?  
+Ravi walks 5 km north and then 3 km south. Where is he relative to the start?
+
+**उत्तर: 2 km उत्तर / 2 km North**
+
+**हिंदी:** विपरीत दिशाओं की दूरी घटाएँ: 5−3=2 km। उत्तर की दूरी अधिक है।  
+**English:** Subtract the opposite movements: 5−3=2 km north.
+
+### उदाहरण 2 / Example 2
+सीमा 4 km पूर्व और फिर 3 km उत्तर जाती है। शुरुआती स्थान से सीधी दूरी कितनी है?  
+Seema walks 4 km east and then 3 km north. Find her straight-line distance from the start.
+
+**उत्तर: 5 km**
+
+**हिंदी:** पाइथागोरस नियम: √(4²+3²)=√25=5 km।  
+**English:** By Pythagoras, √(4²+3²)=√25=5 km.
+
+### उदाहरण 3 / Example 3
+एक व्यक्ति उत्तर की ओर मुँह करके खड़ा है। वह दाएँ मुड़ता है। अब किस दिशा में है?  
+A person faces north and turns right. Which direction is the person facing?
+
+**उत्तर: पूर्व / East**
+
+**हिंदी:** उत्तर की ओर मुँह होने पर दायाँ हाथ पूर्व की ओर होता है।  
+**English:** When facing north, the right side is east.
+
+### उदाहरण 4 / Example 4
+मोहन पूर्व की ओर चलता है, फिर बाएँ मुड़ता है। अब वह किस दिशा में चल रहा है?  
+Mohan walks east and then turns left. Which direction is he walking?
+
+**उत्तर: उत्तर / North**
+
+**हिंदी:** पूर्व की ओर मुँह करके बायाँ मुड़ने पर उत्तर दिशा आती है।  
+**English:** A left turn from east points north.
+
+### उदाहरण 5 / Example 5
+एक महिला 6 m दक्षिण, फिर 8 m पश्चिम जाती है। शुरुआती स्थान से सीधी दूरी कितनी है?  
+A woman walks 6 m south and then 8 m west. Find her straight-line distance from the start.
+
+**उत्तर: 10 m**
+
+**हिंदी:** √(6²+8²)=√(36+64)=√100=10 m। वह दक्षिण-पश्चिम में है।  
+**English:** √(6²+8²)=10 m. Her final position is south-west of the start.
+
+### उदाहरण 6 / Example 6
+अमित पश्चिम की ओर मुँह करके खड़ा है। वह दाएँ मुड़ता है। अब किस दिशा में है?  
+Amit faces west and turns right. Which direction is he facing?
+
+**उत्तर: उत्तर / North**
+
+**हिंदी:** पश्चिम की ओर देखते समय दायाँ मोड़ उत्तर की ओर होगा।  
+**English:** A right turn while facing west points north.
+
+### उदाहरण 7 / Example 7
+रीना 7 km उत्तर, 7 km पूर्व और फिर 7 km दक्षिण जाती है। वह प्रारंभिक स्थान से कहाँ है?  
+Reena walks 7 km north, 7 km east and then 7 km south. Where is she from the starting point?
+
+**उत्तर: 7 km पूर्व / 7 km East**
+
+**हिंदी:** 7 km उत्तर और 7 km दक्षिण एक-दूसरे को समाप्त करते हैं। केवल 7 km पूर्व बचता है।  
+**English:** The north and south movements cancel out, leaving 7 km east.
+
+### उदाहरण 8 / Example 8
+एक व्यक्ति दक्षिण की ओर मुँह करके खड़ा है। वह दो बार दाएँ मुड़ता है। अब किस दिशा में है?  
+A person faces south and turns right twice. Which direction is the person facing?
+
+**उत्तर: उत्तर / North**
+
+**हिंदी:** दक्षिण से दायाँ मोड़ पश्चिम; फिर दायाँ मोड़ उत्तर।  
+**English:** From south, a right turn points west; a second right turn points north.
+
+## 5.5 अभ्यास प्रश्न / Practice questions
+
+**Q1.** एक व्यक्ति 8 m उत्तर और 3 m दक्षिण जाता है। वह प्रारंभ से कहाँ है? / Walks 8 m north, then 3 m south.  
+A. 5 m उत्तर / North  B. 5 m दक्षिण / South  C. 11 m उत्तर / North  D. 11 m दक्षिण / South
+
+**Q2.** 3 km पूर्व और 4 km उत्तर चलने पर सीधी दूरी कितनी होगी? / Walk 3 km east and 4 km north.  
+A. 5 km  B. 6 km  C. 7 km  D. 8 km
+
+**Q3.** उत्तर की ओर मुँह करके बाएँ मुड़ने पर दिशा क्या होगी? / Facing north, turn left.  
+A. पूर्व / East  B. पश्चिम / West  C. दक्षिण / South  D. उत्तर / North
+
+**Q4.** पूर्व की ओर मुँह करके दाएँ मुड़ने पर दिशा क्या होगी? / Facing east, turn right.  
+A. उत्तर / North  B. दक्षिण / South  C. पश्चिम / West  D. पूर्व / East
+
+**Q5.** 5 m दक्षिण और 12 m पश्चिम चलने पर सीधी दूरी कितनी होगी? / Walk 5 m south and 12 m west.  
+A. 13 m  B. 15 m  C. 17 m  D. 7 m
+
+**Q6.** पश्चिम की ओर मुँह करके बाएँ मुड़ने पर दिशा क्या होगी? / Facing west, turn left.  
+A. उत्तर / North  B. दक्षिण / South  C. पूर्व / East  D. पश्चिम / West
+
+**Q7.** 10 km पूर्व, फिर 4 km पश्चिम चलने पर अंतिम स्थिति क्या है? / Walk 10 km east, then 4 km west.  
+A. 6 km पूर्व / East  B. 6 km पश्चिम / West  C. 14 km पूर्व / East  D. 14 km पश्चिम / West
+
+**Q8.** दक्षिण की ओर मुँह करके बाएँ मुड़ने पर दिशा क्या होगी? / Facing south, turn left.  
+A. पूर्व / East  B. पश्चिम / West  C. उत्तर / North  D. दक्षिण / South
+
+**Q9.** 6 km उत्तर, 8 km पूर्व चलने पर सीधी दूरी क्या होगी? / Walk 6 km north and 8 km east.  
+A. 10 km  B. 12 km  C. 14 km  D. 16 km
+
+**Q10.** एक व्यक्ति उत्तर की ओर मुँह करके लगातार दो बार बाएँ मुड़ता है। अब वह किस दिशा में है? / Facing north, turn left twice.  
+A. पूर्व / East  B. पश्चिम / West  C. दक्षिण / South  D. उत्तर / North
+
+**Q11.** 9 m पश्चिम, फिर 9 m पूर्व चलने पर प्रारंभ से दूरी कितनी है? / Walk 9 m west and then 9 m east.  
+A. 0 m  B. 9 m  C. 18 m  D. 1 m
+
+**Q12.** एक व्यक्ति पूर्व की ओर 4 km और उत्तर की ओर 4 km चलता है। वह प्रारंभिक स्थान के किस दिशा-कोण में है? / Walk 4 km east and 4 km north.  
+A. उत्तर-पश्चिम / NW  B. दक्षिण-पूर्व / SE  C. उत्तर-पूर्व / NE  D. दक्षिण-पश्चिम / SW
+
+**Q13.** उत्तर की ओर मुँह करके दाएँ, फिर बाएँ मुड़ने पर अंतिम दिशा क्या होगी? / Facing north, turn right and then left.  
+A. उत्तर / North  B. दक्षिण / South  C. पूर्व / East  D. पश्चिम / West
+
+**Q14.** 7 m पूर्व, 7 m उत्तर, 7 m पश्चिम चलने पर प्रारंभ से कहाँ है? / Walk 7 m east, 7 m north, then 7 m west.  
+A. 7 m उत्तर / North  B. 7 m दक्षिण / South  C. 7 m पूर्व / East  D. प्रारंभ पर / At start
+
+**Q15.** 8 km दक्षिण और 15 km पूर्व चलने पर सीधी दूरी कितनी होगी? / Walk 8 km south and 15 km east.  
+A. 17 km  B. 18 km  C. 20 km  D. 23 km
+
+## 5.6 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | A (5 m उत्तर) | 8−3=5 m उत्तर। | Net displacement is 5 m north. |
+| 2 | A (5 km) | √(3²+4²)=5 km। | The 3-4-5 triangle gives 5 km. |
+| 3 | B (पश्चिम) | उत्तर से बायाँ पश्चिम होता है। | Left from north is west. |
+| 4 | B (दक्षिण) | पूर्व से दायाँ दक्षिण होता है। | Right from east is south. |
+| 5 | A (13 m) | √(5²+12²)=13 m। | The 5-12-13 triangle gives 13 m. |
+| 6 | B (दक्षिण) | पश्चिम से बायाँ दक्षिण होता है। | Left from west is south. |
+| 7 | A (6 km पूर्व) | 10−4=6 km पूर्व। | Net movement is 6 km east. |
+| 8 | A (पूर्व) | दक्षिण से बायाँ पूर्व होता है। | Left from south is east. |
+| 9 | A (10 km) | √(6²+8²)=10 km। | The 6-8-10 triangle gives 10 km. |
+| 10 | C (दक्षिण) | उत्तर से दो बाएँ मोड़ = दक्षिण। | Two left turns reverse north to south. |
+| 11 | A (0 m) | दोनों चालें बराबर और विपरीत हैं; व्यक्ति प्रारंभ पर लौटता है। | Equal opposite movements cancel out. |
+| 12 | C (उत्तर-पूर्व) | पूर्व और उत्तर दोनों ओर गया है। | The final position is north-east. |
+| 13 | A (उत्तर) | उत्तर→दायाँ पूर्व→बायाँ फिर उत्तर। | North, then right to east, then left to north. |
+| 14 | A (7 m उत्तर) | पूर्व-पश्चिम की 7 m चालें रद्द; 7 m उत्तर बचता है। | East and west cancel; 7 m north remains. |
+| 15 | A (17 km) | √(8²+15²)=√289=17 km। | The 8-15-17 triangle gives 17 km. |
+
+## 5.7 सामान्य गलतियाँ / Common mistakes
+
+- दायाँ-बायाँ व्यक्ति की वर्तमान दिशा के अनुसार बदलता है। / Right and left change with the direction the person is facing.
+- कुल चली दूरी को सीधी दूरी न समझें। / Do not confuse total path length with straight-line distance.
+- उत्तर-दक्षिण और पूर्व-पश्चिम की चालों को अलग-अलग जोड़ें/घटाएँ। / Combine north-south and east-west movements separately.
+- सीधी दूरी निकालते समय इकाइयाँ समान रखें। / Use consistent units when calculating straight-line distance.
+- रास्ते का छोटा नक्शा बनाना अक्सर सबसे सुरक्षित तरीका है। / Drawing a small route sketch is often the safest method.
+
+**अध्याय स्थिति / Chapter status:** अध्याय 4 और 5 का प्रारंभिक द्विभाषी मसौदा जोड़ा गया है। प्रकाशन से पहले प्रश्नों की स्वतंत्र जाँच और पूरे पाठ्यक्रम के अनुरूप कठिनाई-संतुलन आवश्यक है।
