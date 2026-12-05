@@ -9,7 +9,7 @@
 .wrap{max-width:560px;margin:auto;padding:14px 15px 24px}.top{display:flex;justify-content:space-between;align-items:center;margin:5px 2px 14px}.brand{font-size:12px;font-weight:800;color:var(--purple);letter-spacing:.06em}.status{font-size:12px;color:#168b68;font-weight:800}
 .hero{background:linear-gradient(145deg,#25294f,#5145a6);border-radius:26px;padding:15px;color:#fff;box-shadow:0 12px 30px #282c5322}
 .videoStage{height:clamp(340px,58vh,520px);min-height:340px;background:linear-gradient(145deg,#c5b8ff,#39336e);border-radius:24px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px #17193630}
-#agentVideo{display:block;position:relative;z-index:1;width:100%;height:100%;object-fit:cover;background:#27234d}
+#agentVideo{display:none;position:relative;z-index:1;width:100%;height:100%;object-fit:cover;background:transparent}
 #fallback{width:100%;height:100%;object-fit:cover;object-position:center 25%;position:absolute;inset:0;z-index:0}
 .pill{position:absolute;top:14px;left:14px;padding:9px 13px;border-radius:20px;background:#15152bcc;font-size:12px;font-weight:850;z-index:2}
 .name{font-size:25px;font-weight:900;margin:14px 2px 0}.desc{font-size:14px;color:#e6e3ff;margin:4px 2px}
@@ -66,7 +66,7 @@ function controls(on){$("mic").disabled=!on;$("send").disabled=!on;$("stop").dis
 function setBusy(v){busy=v;$("mic").disabled=!active||v;$("send").disabled=!active||v;$("send").textContent=v?"…":"Send ➜"}
 function getAppConfig(){try{return JSON.parse(window.CoachConfig.getConfig())}catch(e){return {}}}
 async function start(){
- err("");videoStream=null;$("agentVideo").srcObject=null;$("fallback").style.display="block";
+ err("");videoStream=null;$("agentVideo").srcObject=null;$("agentVideo").style.display="none";$("fallback").style.display="block";
  $("start").disabled=true;status("CONNECTING");caption("Connecting to your AI teacher…");
  try{
   const local=getAppConfig();const base=(local.backendUrl||"").replace(/\/+$/,"");
@@ -78,6 +78,7 @@ async function start(){
     videoStream=stream;
     const tracks=stream&&stream.getVideoTracks?stream.getVideoTracks():[];
     if(!tracks.length){err("D-ID से वीडियो ट्रैक नहीं मिला। Agent stream और D-ID credits जाँचने होंगे।");return;}
+    $("agentVideo").style.display="block";
     $("agentVideo").srcObject=stream;
     $("agentVideo").play().catch(e=>{err("वीडियो autoplay नहीं हो पाया: "+(e.message||"Play blocked")+".");});
    },
@@ -174,7 +175,7 @@ function startRecognition(){
 async function stop(){
  active=false;controls(false);if(recognition){try{recognition.stop()}catch(_){}recognition=null;}
  if(manager){try{await manager.disconnect()}catch(e){}manager=null;}
- $("agentVideo").srcObject=null;videoStream=null;$("agentVideo").onplaying=null;$("agentVideo").onerror=null;$("fallback").style.display="block";$("start").disabled=false;status("READY");caption("Lesson ended. Start again whenever you are ready.");
+ $("agentVideo").srcObject=null;$("agentVideo").style.display="none";videoStream=null;$("agentVideo").onplaying=null;$("agentVideo").onerror=null;$("fallback").style.display="block";$("start").disabled=false;status("READY");caption("Lesson ended. Start again whenever you are ready.");
 }
 $("start").addEventListener("click",start);$("mic").addEventListener("click",startRecognition);
 $("send").addEventListener("click",()=>sendMessage());$("message").addEventListener("keydown",e=>{if(e.key==="Enter")sendMessage()});
