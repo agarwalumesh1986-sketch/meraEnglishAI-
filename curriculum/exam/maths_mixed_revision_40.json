@@ -285,7 +285,7 @@
         "55",
         "60"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "topic": "Ages",
       "difficulty": "medium",
       "explanationHi": "5 वर्ष पहले पुत्र 10 था; पिता 40; वर्तमान पिता=45।",
@@ -405,7 +405,7 @@
         "₹1,010",
         "₹1,100"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "topic": "Discount and Tax",
       "difficulty": "hard",
       "explanationHi": "छूट के बाद ₹900; GST ₹90; कुल ₹990।",
@@ -420,7 +420,7 @@
         "₹40",
         "₹50"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "topic": "Profit and Loss",
       "difficulty": "medium",
       "explanationHi": "CP=₹120; SP=₹150; लाभ=₹30।",
