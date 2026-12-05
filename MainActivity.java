@@ -2438,6 +2438,33 @@ public class MainActivity extends Activity {
             addCard(card);
         }
 
+        LinearLayout studyBooks = vertical();
+        studyBooks.setBackground(rounded(Color.rgb(238, 240, 255), 18));
+        studyBooks.setPadding(dp(16), dp(16), dp(16), dp(16));
+        studyBooks.addView(label("📚 SUBJECT-WISE NOTES & PDF", 11, PURPLE, true));
+        space(studyBooks, 6);
+        studyBooks.addView(label("हर विषय की हिंदी Study Book खोलें और PDF डाउनलोड करें।",
+                14, DARK, true));
+        space(studyBooks, 10);
+        TextView englishNotes = actionButton("📄 English Language Notes + PDF", Color.WHITE, PURPLE);
+        studyBooks.addView(englishNotes);
+        englishNotes.setOnClickListener(v -> showStudyBook("English Language"));
+        space(studyBooks, 8);
+        TextView reasoningNotes = actionButton("📄 Reasoning Notes + PDF", Color.WHITE, PURPLE);
+        studyBooks.addView(reasoningNotes);
+        reasoningNotes.setOnClickListener(v -> showStudyBook("Reasoning"));
+        space(studyBooks, 8);
+        TextView mathsNotes = actionButton("📄 Maths Notes + PDF", Color.WHITE, PURPLE);
+        studyBooks.addView(mathsNotes);
+        mathsNotes.setOnClickListener(v -> showStudyBook("Maths"));
+        space(studyBooks, 8);
+        TextView gaNotes = actionButton("📄 General Awareness Notes + PDF", Color.WHITE, PURPLE);
+        studyBooks.addView(gaNotes);
+        gaNotes.setOnClickListener(v -> showStudyBook("General Awareness"));
+        LinearLayout.LayoutParams booksParams = params(-1, -2);
+        booksParams.bottomMargin = dp(14);
+        body.addView(studyBooks, booksParams);
+
         LinearLayout quiz = vertical();
         quiz.addView(label("QUICK PRACTICE · ENGLISH", 10, PURPLE, true));
         space(quiz, 8);
