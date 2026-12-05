@@ -1,0 +1,610 @@
+{
+  "subject": "English Language",
+  "group": "Sentence Structure and Usage",
+  "groupNumber": 3,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "EN-SU-001",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "She does not likes coffee.",
+        "She do not like coffee.",
+        "She does not like coffee.",
+        "She not like coffee."
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Does not के बाद verb का base form like आता है।",
+      "topic": "Subject-verb agreement",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-002",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Each of the boys have a book.",
+        "Each of the boys has a book.",
+        "Each boys has a book.",
+        "Each of boys have book."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Each singular होता है, इसलिए has प्रयोग होता है।",
+      "topic": "Subject-verb agreement",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-003",
+      "question": "Choose the correct form: If I ___ rich, I would travel the world.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "काल्पनिक स्थिति में If I were का प्रयोग standard subjunctive form है।",
+      "topic": "Conditionals",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-004",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "I have seen him yesterday.",
+        "I saw him yesterday.",
+        "I had see him yesterday.",
+        "I seen him yesterday."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Yesterday बीते निश्चित समय को बताता है, इसलिए Simple Past saw आएगा।",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-005",
+      "question": "Choose the correct conjunction: He was tired, ___ he continued working.",
+      "options": [
+        "because",
+        "yet",
+        "unless",
+        "so that"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Yet का अर्थ फिर भी है; यह विरोधाभास दिखाता है।",
+      "topic": "Conjunctions",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-006",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The news are good.",
+        "The news is good.",
+        "The news were good informations.",
+        "A news is good."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "News uncountable singular noun है, इसलिए is आएगा।",
+      "topic": "Nouns",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-007",
+      "question": "Choose the correct preposition: She is good ___ mathematics.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "किसी विषय या कौशल में अच्छा होने के लिए good at कहते हैं।",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-008",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He is senior than me.",
+        "He is senior to me.",
+        "He is more senior than me.",
+        "He senior to I."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Senior के साथ सामान्यतः to आता है, than नहीं।",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-009",
+      "question": "Choose the correct passive voice: They are repairing the road.",
+      "options": [
+        "The road repaired by them.",
+        "The road is repaired by them.",
+        "The road is being repaired by them.",
+        "The road has being repaired."
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Present Continuous passive: is/am/are being + V3।",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-010",
+      "question": "Choose the correct indirect speech: He said, “I am busy.”",
+      "options": [
+        "He said that I am busy.",
+        "He said that he was busy.",
+        "He says he was busy.",
+        "He told that he is busy."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Past reporting verb के साथ am सामान्यतः was बनता है और I, he में बदलता है।",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-011",
+      "question": "Choose the correct question tag: Let's go, ___?",
+      "options": [
+        "will we",
+        "shall we",
+        "do we",
+        "aren't we"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Let's वाले सुझाव के साथ shall we question tag आता है।",
+      "topic": "Question tags",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-012",
+      "question": "Choose the correct article: She plays ___ piano.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "वाद्य यंत्र बजाने के अर्थ में सामान्यतः the piano कहते हैं।",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-013",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "There is fewer water in the tank.",
+        "There is less water in the tank.",
+        "There are less water in tank.",
+        "There is few water in the tank."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Water uncountable है; मात्रा के लिए less प्रयोग होता है।",
+      "topic": "Determiners",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-014",
+      "question": "Choose the correct word: The medicine had no ___ effect.",
+      "options": [
+        "adverse",
+        "averse",
+        "averseful",
+        "adversely"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Adverse का अर्थ हानिकारक या प्रतिकूल होता है।",
+      "topic": "Word usage",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-015",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Despite of the rain, we played.",
+        "Despite the rain, we played.",
+        "Although the rain, we played.",
+        "In spite the rain, we played."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Despite के बाद of नहीं लगता; In spite के बाद of लगता है।",
+      "topic": "Sentence correction",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-016",
+      "question": "Choose the correct form: Neither the teacher nor the students ___ ready.",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "has"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Neither...nor में verb निकट subject students के अनुसार plural are होगा।",
+      "topic": "Subject-verb agreement",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-017",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "I prefer tea than coffee.",
+        "I prefer tea to coffee.",
+        "I am prefer tea over coffee.",
+        "I preferred tea from coffee."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Prefer के साथ पारंपरिक संरचना prefer X to Y है।",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-018",
+      "question": "Choose the correct verb: By next June, she ___ here for ten years.",
+      "options": [
+        "works",
+        "will work",
+        "will have worked",
+        "has worked"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "भविष्य के किसी समय तक अवधि पूरी होने पर Future Perfect प्रयोग होता है।",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-019",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "No sooner did he arrive when it rained.",
+        "No sooner had he arrived than it rained.",
+        "No sooner he arrived than it rained.",
+        "No sooner did he arrived than it rained."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "No sooner के साथ inversion और than का प्रयोग होता है।",
+      "topic": "Sentence structure",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-020",
+      "question": "Choose the correct form: The furniture ___ delivered today.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Furniture uncountable singular noun है; is आएगा।",
+      "topic": "Nouns",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-021",
+      "question": "Choose the correct word: Please ___ my apology.",
+      "options": [
+        "accept",
+        "except",
+        "expect",
+        "access"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Accept का अर्थ स्वीकार करना है; apology स्वीकार की जाती है।",
+      "topic": "Word usage",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-022",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The principal, along with teachers, are present.",
+        "The principal, along with teachers, is present.",
+        "The principal along with teachers were present.",
+        "The principal and along with teachers is present."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Along with मुख्य subject को plural नहीं बनाता; principal singular है।",
+      "topic": "Subject-verb agreement",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-023",
+      "question": "Choose the correct conjunction: You will not succeed ___ you work hard.",
+      "options": [
+        "if",
+        "unless",
+        "because",
+        "although"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Unless का अर्थ if not है; मेहनत किए बिना सफलता नहीं मिलेगी।",
+      "topic": "Conjunctions",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-024",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He asked me where was I going.",
+        "He asked me where I was going.",
+        "He asked where am I going.",
+        "He asked me where I am go."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Indirect question में subject पहले और verb बाद में आता है।",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-025",
+      "question": "Choose the correct comparative form.",
+      "options": [
+        "This is the most unique design.",
+        "This design is more unique than that.",
+        "This design is unique.",
+        "This is uniquer design."
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Unique का अर्थ ही one of a kind है; सामान्यतः इसे comparative नहीं बनाते।",
+      "topic": "Degrees",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-026",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The cattle is grazing.",
+        "The cattle are grazing.",
+        "A cattle are grazing.",
+        "Cattles are grazing."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Cattle plural अर्थ में प्रयुक्त होता है, इसलिए are आएगा।",
+      "topic": "Nouns",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-027",
+      "question": "Choose the correct preposition: He insisted ___ paying the bill.",
+      "options": [
+        "to",
+        "for",
+        "on",
+        "at"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Insist के साथ on + gerund का प्रयोग होता है।",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-028",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "I look forward to meet you.",
+        "I look forward to meeting you.",
+        "I am look forward meeting you.",
+        "I look forward for meeting you."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Look forward to में to preposition है, इसलिए इसके बाद meeting आएगा।",
+      "topic": "Gerunds",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-029",
+      "question": "Choose the correct form: Hardly had the train left ___ the storm began.",
+      "options": [
+        "than",
+        "when",
+        "then",
+        "that"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Hardly...when एक मानक paired construction है।",
+      "topic": "Conjunctions",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-030",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "One of my friend lives here.",
+        "One of my friends live here.",
+        "One of my friends lives here.",
+        "One of friends lives here."
+      ],
+      "answerIndex": 2,
+      "explanationHi": "One of के बाद plural noun और singular verb lives आता है।",
+      "topic": "Subject-verb agreement",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-031",
+      "question": "Choose the correct word: The new policy will ___ everyone.",
+      "options": [
+        "affect",
+        "effect",
+        "infect",
+        "effort"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Affect सामान्यतः verb है जिसका अर्थ प्रभाव डालना है।",
+      "topic": "Word usage",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-032",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "She is accustomed to wake early.",
+        "She is accustomed to waking early.",
+        "She accustomed waking early.",
+        "She is accustomed for waking early."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Be accustomed to में to preposition है; waking gerund आएगा।",
+      "topic": "Gerunds",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-033",
+      "question": "Choose the correct modal: You ___ wear a helmet while riding a motorcycle.",
+      "options": [
+        "might",
+        "must",
+        "would",
+        "could have"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "सुरक्षा के नियम या अनिवार्यता के लिए must उपयुक्त है।",
+      "topic": "Modals",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-034",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The committee have made its decision.",
+        "The committee has made its decision.",
+        "The committee are made its decision.",
+        "The committee making its decision."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "एक इकाई के रूप में committee singular verb has लेती है।",
+      "topic": "Collective nouns",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-035",
+      "question": "Choose the correct form: I wish I ___ speak French fluently.",
+      "options": [
+        "can",
+        "could",
+        "will",
+        "shall"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "वर्तमान की अवास्तविक इच्छा के लिए wish के बाद could उपयुक्त है।",
+      "topic": "Conditionals",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-036",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Unless you do not hurry, you will miss the bus.",
+        "Unless you hurry, you will miss the bus.",
+        "Unless you will hurry, you miss bus.",
+        "Unless hurry, you missed bus."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Unless में पहले से not का अर्थ शामिल है; अतिरिक्त not नहीं लगाते।",
+      "topic": "Conditionals",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-037",
+      "question": "Choose the correct word: The speaker gave a ___ explanation.",
+      "options": [
+        "comprehensive",
+        "comprehensiblely",
+        "comprehend",
+        "comprehension"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Comprehensive का अर्थ व्यापक और पूरा explanation है।",
+      "topic": "Word forms",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-038",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Having finished the work, the lights were switched off by Ravi.",
+        "Having finished the work, Ravi switched off the lights.",
+        "Having finish the work, Ravi the lights switched.",
+        "Finished the work, the lights Ravi switched."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "पहला participle phrase Ravi से संबंधित होना चाहिए; इससे dangling modifier नहीं बनता।",
+      "topic": "Modifiers",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-039",
+      "question": "Choose the correct form: This is the place ___ I was born.",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "स्थान बताने वाले relative clause में where आता है।",
+      "topic": "Relative clauses",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SU-040",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Scarcely had I sat down than the phone rang.",
+        "Scarcely had I sat down when the phone rang.",
+        "Scarcely I had sat down when phone rang.",
+        "Scarcely did I sat down when the phone rang."
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Scarcely...when मानक paired construction है; had के बाद V3 sat आता है।",
+      "topic": "Sentence structure",
+      "difficulty": "hard",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
