@@ -412,3 +412,364 @@ D. studentss' books
 - [ ] Replace any ambiguous or defective question before scoring.
 - [ ] Add chapter-level graded practice sets and a timed test in the next installment.
 - [ ] Map every chapter to the latest official exam syllabus before claiming coverage.
+
+
+# Chapter 3 — Pronouns and Determiners
+# अध्याय 3 — सर्वनाम और निर्धारक
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Choose pronouns according to person, number, gender, case, and reference.
+- **हिंदी:** पुरुष, वचन, लिंग, कारक और संदर्भ के अनुसार सही सर्वनाम चुनना।
+- **English:** Distinguish pronouns from determiners and use articles, demonstratives, and quantifiers accurately.
+- **हिंदी:** सर्वनाम और निर्धारक में अंतर करना तथा articles, demonstratives और quantifiers का सही प्रयोग करना।
+
+## 3.1 Personal pronouns / पुरुषवाचक सर्वनाम
+
+**English:** Personal pronouns refer to the speaker, the listener, or the person/thing being discussed. Their form may change according to grammatical case.
+
+**हिंदी:** Personal pronouns बोलने वाले, सुनने वाले या जिसके बारे में बात हो रही है, उसका संकेत देते हैं। वाक्य में उनकी भूमिका के अनुसार उनका रूप बदल सकता है।
+
+| Subject form / कर्ता रूप | Object form / कर्म रूप | Possessive adjective / अधिकारसूचक निर्धारक | Possessive pronoun / अधिकारवाचक सर्वनाम |
+|---|---|---|---|
+| I | me | my | mine |
+| we | us | our | ours |
+| you | you | your | yours |
+| he | him | his | his |
+| she | her | her | hers |
+| it | it | its | — |
+| they | them | their | theirs |
+
+**Examples / उदाहरण**
+- English: She invited us. / हिंदी: उसने हमें आमंत्रित किया। (“She” is the subject; “us” is the object. / “She” कर्ता है; “us” कर्म है।)
+- English: This is my notebook. / हिंदी: यह मेरी नोटबुक है। (“my” comes before the noun. / “my” संज्ञा से पहले आया है।)
+- English: This notebook is mine. / हिंदी: यह नोटबुक मेरी है। (“mine” stands independently. / “mine” स्वतंत्र रूप से प्रयुक्त हुआ है।)
+
+## 3.2 Reflexive and emphatic pronouns / निजवाचक और बलदर्शक सर्वनाम
+
+**English:** Reflexive pronouns (myself, yourself, himself, herself, itself, ourselves, yourselves, themselves) are used when the subject and object refer to the same person or thing. They can also add emphasis.
+
+**हिंदी:** Reflexive pronouns (myself, yourself आदि) तब आते हैं जब कर्ता और कर्म एक ही व्यक्ति/वस्तु को दर्शाते हैं। इन्हीं रूपों का प्रयोग जोर देने के लिए भी हो सकता है।
+
+- English: She blamed herself. / हिंदी: उसने स्वयं को दोष दिया। (Reflexive use / निजवाचक प्रयोग)
+- English: The principal herself welcomed us. / हिंदी: प्रधानाचार्या ने स्वयं हमारा स्वागत किया। (Emphatic use / बलदर्शक प्रयोग)
+
+**Common error / सामान्य गलती:** Do not use “myself” as a substitute for “I” or “me” merely to sound formal.  
+केवल औपचारिक दिखने के लिए “I” या “me” के स्थान पर “myself” न लगाएँ।
+
+## 3.3 Demonstrative and relative pronouns / संकेतवाचक और संबंधवाचक सर्वनाम
+
+**English:** This and these usually refer to things considered near; that and those often refer to things considered farther away. A relative pronoun introduces a relative clause and relates it to a noun.
+
+**हिंदी:** This और these सामान्यतः पास की वस्तुओं/व्यक्तियों की ओर संकेत करते हैं; that और those प्रायः दूर की वस्तुओं/व्यक्तियों के लिए आते हैं। Relative pronoun संबंधवाचक उपवाक्य शुरू करता है और उसे किसी संज्ञा से जोड़ता है।
+
+- English: These are my files. / हिंदी: ये मेरी फाइलें हैं।
+- English: The student who won the prize is my cousin. / हिंदी: जिस विद्यार्थी ने पुरस्कार जीता, वह मेरा चचेरा/ममेरा भाई है।
+- English: The book that you gave me is useful. / हिंदी: जो किताब आपने मुझे दी, वह उपयोगी है।
+
+## 3.4 Determiners / निर्धारक
+
+**English:** A determiner comes before a noun and helps identify or quantify it. Common groups include articles (a, an, the), demonstratives (this, that, these, those), possessives (my, your, their), and quantifiers (some, many, much, few, little, several).
+
+**हिंदी:** Determiner संज्ञा से पहले आकर यह स्पष्ट करता है कि किस वस्तु/व्यक्ति की बात हो रही है या उसकी मात्रा/संख्या कितनी है। इसके सामान्य समूह हैं—articles, संकेतवाचक, अधिकारसूचक और मात्रा/संख्या बताने वाले शब्द।
+
+**A, an and the / A, an और the**
+- **English:** Use “a” before a singular countable noun beginning with a consonant sound: a book, a university. Use “an” before a vowel sound: an apple, an hour. Use “the” when the listener can identify the particular person or thing, or in established specific uses.
+- **हिंदी:** एकवचन गणनीय संज्ञा के पहले consonant sound हो तो “a” लगाएँ: a book, a university। vowel sound हो तो “an” लगाएँ: an apple, an hour। किसी निश्चित/पहचानी हुई वस्तु या व्यक्ति के लिए “the” आता है।
+
+**Sound, not spelling / अक्षर नहीं, ध्वनि देखें:** “a university” begins with the /y/ consonant sound; “an hour” begins with a vowel sound because h is silent.  
+“a university” में शुरुआत /y/ व्यंजन ध्वनि से होती है; “an hour” में h मौन है और शुरुआत vowel ध्वनि से होती है।
+
+## 3.5 Some, any, much, many, few and little / मात्रा और संख्या बताने वाले शब्द
+
+- **Many** is generally used with plural countable nouns. / Many सामान्यतः बहुवचन गणनीय संज्ञाओं के साथ आता है।
+- **Much** is generally used with uncountable nouns. / Much सामान्यतः अगणनीय संज्ञाओं के साथ आता है।
+- **Few** means not many; **a few** means some. / Few का अर्थ बहुत कम/लगभग नहीं; a few का अर्थ कुछ होता है।
+- **Little** means not much; **a little** means some. / Little का अर्थ बहुत कम/लगभग नहीं; a little का अर्थ कुछ मात्रा होता है।
+- **Some** is common in affirmative statements; **any** is common in negatives and questions, though context can change this pattern. / Some सकारात्मक वाक्यों में और any नकारात्मक वाक्यों/प्रश्नों में सामान्य है, लेकिन संदर्भ के अनुसार अपवाद होते हैं।
+
+Examples / उदाहरण:
+- English: We have a few chairs. / हिंदी: हमारे पास कुछ कुर्सियाँ हैं।
+- English: There is little water left. / हिंदी: बहुत कम पानी बचा है।
+- English: How many questions did you solve? / हिंदी: आपने कितने प्रश्न हल किए?
+- English: How much time do we have? / हिंदी: हमारे पास कितना समय है?
+
+## 3.6 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the correct word: “This pen is ___.” / सही शब्द चुनिए: “This pen is ___.”
+A. my  
+B. mine  
+C. me  
+D. I
+
+**Answer / उत्तर:** B. mine.  
+**English explanation:** No noun follows the blank. “Mine” is a possessive pronoun that can stand alone. “My” must normally come before a noun.  
+**हिंदी व्याख्या:** रिक्त स्थान के बाद कोई संज्ञा नहीं है। “Mine” स्वतंत्र अधिकारवाचक सर्वनाम है। “My” सामान्यतः संज्ञा से पहले आता है।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct article: “She waited for ___ hour.” / सही article चुनिए: “She waited for ___ hour.”
+A. a  
+B. an  
+C. the only  
+D. no article
+
+**Answer / उत्तर:** B. an.  
+**English explanation:** The h in “hour” is silent; the word begins with a vowel sound.  
+**हिंदी व्याख्या:** “hour” में h का उच्चारण नहीं होता; शब्द की शुरुआत vowel ध्वनि से होती है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct form: “There are ___ students in the hall.” / सही रूप चुनिए: “There are ___ students in the hall.”
+A. much  
+B. many  
+C. little  
+D. any of
+
+**Answer / उत्तर:** B. many.  
+**English explanation:** “Students” is a plural countable noun; “many” is used with plural countable nouns.  
+**हिंदी व्याख्या:** “Students” बहुवचन गणनीय संज्ञा है; इसके साथ “many” का प्रयोग होता है।
+
+## 3.7 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct sentence. / सही वाक्य चुनिए।  
+A. This bag is my.  
+B. This bag is mine.  
+C. This bag is me.  
+D. This bag is I.
+
+**Q2.** Choose the correct article: “He is ___ honest man.” / सही article चुनिए।  
+A. a  
+B. an  
+C. the only  
+D. no article
+
+**Q3.** Choose the correct word: “How ___ sugar do you need?” / सही शब्द चुनिए।  
+A. many  
+B. much  
+C. few  
+D. several
+
+**Q4.** Identify the relative pronoun: “The woman who called you is here.” / संबंधवाचक सर्वनाम पहचानिए।  
+A. woman  
+B. called  
+C. who  
+D. here
+
+**Q5.** Choose the correct reflexive pronoun: “They prepared the meal ___.” / सही निजवाचक सर्वनाम चुनिए।  
+A. ourselves  
+B. themselves  
+C. their  
+D. them
+
+## 3.8 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. This bag is mine.**  
+**English:** “Mine” is a possessive pronoun and stands without a following noun. “My” would need a noun, as in “my bag”.  
+**हिंदी:** “Mine” अधिकारवाचक सर्वनाम है और इसके बाद संज्ञा की जरूरत नहीं होती। “My” के बाद संज्ञा चाहिए, जैसे “my bag”।
+
+**Q2 — B. an.**  
+**English:** “Honest” begins with a vowel sound because h is silent; therefore “an honest man” is correct.  
+**हिंदी:** “Honest” में h मौन है और शुरुआत vowel ध्वनि से होती है; इसलिए “an honest man” सही है।
+
+**Q3 — B. much.**  
+**English:** “Sugar” is normally uncountable, so “much” is used when asking about its quantity.  
+**हिंदी:** “Sugar” सामान्यतः अगणनीय है; इसकी मात्रा पूछने के लिए “much” आता है।
+
+**Q4 — C. who.**  
+**English:** “Who” introduces the relative clause “who called you” and refers to “the woman”.  
+**हिंदी:** “Who” संबंधवाचक उपवाक्य “who called you” शुरू करता है और “the woman” की ओर संकेत करता है।
+
+**Q5 — B. themselves.**  
+**English:** The subject “they” requires the matching plural reflexive form “themselves”.  
+**हिंदी:** कर्ता “they” बहुवचन है, इसलिए इसके अनुरूप निजवाचक रूप “themselves” होगा।
+
+## 3.9 Quick revision / त्वरित पुनरावृत्ति
+- Subject pronoun: I, we, he, she, they. Object pronoun: me, us, him, her, them. / कर्ता रूप और कर्म रूप अलग रखें।
+- My + noun; mine stands alone. / My के बाद संज्ञा आती है; mine स्वतंत्र आता है।
+- A/an depends on sound, not merely the first written letter. / A/an का चुनाव ध्वनि से होता है, केवल लिखे अक्षर से नहीं।
+- Many/few with countable nouns; much/little with uncountable nouns. / Many/few गणनीय के साथ; much/little अगणनीय के साथ।
+- Reflexive forms must agree with the subject. / निजवाचक सर्वनाम का रूप कर्ता के अनुसार होना चाहिए।
+
+# Chapter 4 — Adjectives and Adverbs
+# अध्याय 4 — विशेषण और क्रिया-विशेषण
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Identify adjective types and use comparison forms correctly.
+- **हिंदी:** विशेषण के प्रकार पहचानना और तुलना के रूपों का सही प्रयोग करना।
+- **English:** Form and place adverbs accurately; distinguish adjective and adverb uses.
+- **हिंदी:** क्रिया-विशेषण बनाना और उसका सही स्थान तय करना; विशेषण और क्रिया-विशेषण के प्रयोग में अंतर करना।
+
+## 4.1 Types of adjectives / विशेषण के प्रकार
+
+**English:** Adjectives describe or limit nouns and pronouns. Common teaching categories include quality (beautiful), quantity (some), number (three), demonstrative (this), and possessive (my). Modern grammar treats some of these words as determiners; exam terminology may vary by syllabus.
+
+**हिंदी:** विशेषण संज्ञा या सर्वनाम की विशेषता बताते या उसकी सीमा तय करते हैं। सामान्य शिक्षण वर्गों में गुणवाचक (beautiful), परिमाण (some), संख्यावाचक (three), संकेतवाचक (this) और अधिकारसूचक (my) शामिल किए जाते हैं। आधुनिक व्याकरण में इनमें से कुछ शब्दों को determiner माना जाता है; परीक्षा के पाठ्यक्रम के अनुसार शब्दावली बदल सकती है।
+
+Examples / उदाहरण:
+- Quality: a careful driver / सावधान चालक
+- Quantity: little milk / थोड़ा दूध
+- Number: five books / पाँच किताबें
+- Demonstrative: those houses / वे मकान
+- Possessive: her notebook / उसकी नोटबुक
+
+## 4.2 Degrees of comparison / तुलना की अवस्थाएँ
+
+**English:** The positive degree describes without comparison (tall). The comparative degree compares two (taller). The superlative degree identifies the highest or lowest within a group (tallest).
+
+**हिंदी:** Positive degree बिना तुलना के गुण बताता है (tall)। Comparative degree दो की तुलना करता है (taller)। Superlative degree समूह में सबसे अधिक/कम गुण बताता है (tallest)।
+
+Common patterns / सामान्य रूप:
+- tall — taller — tallest / लंबा — अधिक लंबा — सबसे लंबा
+- large — larger — largest / बड़ा — अधिक बड़ा — सबसे बड़ा
+- happy — happier — happiest / खुश — अधिक खुश — सबसे खुश
+- beautiful — more beautiful — most beautiful / सुंदर — अधिक सुंदर — सबसे सुंदर
+- good — better — best / अच्छा — बेहतर — सबसे अच्छा
+- bad — worse — worst / बुरा — अधिक बुरा — सबसे बुरा
+
+**Usage / प्रयोग**
+- English: Rohan is taller than Mohan.
+- हिंदी: रोहन, मोहन से लंबा है।
+- English: Riya is the tallest student in the group.
+- हिंदी: रिया समूह की सबसे लंबी विद्यार्थी है।
+
+**Exam caution / परीक्षा सावधानी:** Do not normally combine “more” with an -er comparative or “most” with an -est superlative: “more taller” and “most tallest” are incorrect in standard usage.  
+सामान्यतः -er वाले comparative के साथ “more” और -est वाले superlative के साथ “most” न लगाएँ; “more taller” और “most tallest” मानक प्रयोग में गलत हैं।
+
+## 4.3 Adverbs: formation and position / क्रिया-विशेषण: निर्माण और स्थान
+
+**English:** Many adverbs of manner are formed by adding -ly to an adjective (slow → slowly), but this is not a universal rule. Some words have the same adjective and adverb form (fast, hard, late). The position of an adverb depends on its type and the sentence structure.
+
+**हिंदी:** अनेक manner adverbs विशेषण में -ly जोड़कर बनते हैं (slow → slowly), लेकिन यह हर शब्द पर लागू नहीं होता। कुछ शब्द विशेषण और क्रिया-विशेषण दोनों रूपों में समान रहते हैं (fast, hard, late)। क्रिया-विशेषण का स्थान उसके प्रकार और वाक्य की बनावट पर निर्भर करता है।
+
+Examples / उदाहरण:
+- English: She answered politely. / हिंदी: उसने विनम्रता से उत्तर दिया।
+- English: The train arrived late. / हिंदी: ट्रेन देर से पहुँची।
+- English: He works hard. / हिंदी: वह मेहनत से काम करता है।
+- English: The fast train arrived. / हिंदी: तेज ट्रेन पहुँची। (“fast” adjective / विशेषण)
+- English: The train moves fast. / हिंदी: ट्रेन तेज चलती है। (“fast” adverb / क्रिया-विशेषण)
+
+## 4.4 Common confusing pairs / भ्रम पैदा करने वाले शब्द
+
+**Hard vs hardly**
+- English: He works hard. = He works with great effort.
+- हिंदी: वह बहुत मेहनत करता है।
+- English: He hardly works. = He does almost no work.
+- हिंदी: वह लगभग काम ही नहीं करता।
+  
+**Late vs lately**
+- English: She arrived late. = after the expected time.
+- हिंदी: वह देर से पहुँची।
+- English: I have not seen her lately. = recently.
+- हिंदी: मैंने उसे हाल में नहीं देखा है।
+
+**Near vs nearly**
+- English: The school is near. = close by.
+- हिंदी: स्कूल पास में है।
+- English: The work is nearly complete. = almost complete.
+- हिंदी: काम लगभग पूरा है।
+
+**Good vs well**
+- English: She is a good singer. (“good” describes the noun “singer”.)
+- हिंदी: वह अच्छी गायिका है।
+- English: She sings well. (“well” modifies the verb “sings”.)
+- हिंदी: वह अच्छा गाती है।
+
+## 4.5 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the correct form: “This is the ___ road in the village.” / सही रूप चुनिए।
+A. narrow  
+B. narrower  
+C. narrowest  
+D. more narrowest
+
+**Answer / उत्तर:** C. narrowest.  
+**English explanation:** “In the village” indicates comparison with the whole group of roads; the superlative is required.  
+**हिंदी व्याख्या:** “गाँव की सड़कों में” समूह से तुलना हो रही है; इसलिए superlative रूप चाहिए।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct word: “The child smiled ___.” / सही शब्द चुनिए।
+A. happy  
+B. happily  
+C. happiness  
+D. happier
+
+**Answer / उत्तर:** B. happily.  
+**English explanation:** The blank modifies the verb “smiled”; an adverb is needed.  
+**हिंदी व्याख्या:** रिक्त स्थान “smiled” क्रिया की विशेषता बता रहा है; इसलिए क्रिया-विशेषण चाहिए।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct sentence. / सही वाक्य चुनिए।
+A. He runs very fastly.  
+B. He runs very fast.  
+C. He very runs fast.  
+D. He runs fastly very.
+
+**Answer / उत्तर:** B. He runs very fast.  
+**English explanation:** “Fast” itself can function as an adverb; “fastly” is not the standard form in this meaning.  
+**हिंदी व्याख्या:** “Fast” स्वयं क्रिया-विशेषण के रूप में आ सकता है; इस अर्थ में “fastly” मानक रूप नहीं है।
+
+## 4.6 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct comparative: “This box is ___ than that one.” / सही comparative चुनिए।
+A. heavy  
+B. heavier  
+C. heaviest  
+D. most heavy
+
+**Q2.** Choose the correct adverb: “The students listened ___.” / सही क्रिया-विशेषण चुनिए।
+A. attentive  
+B. attention  
+C. attentively  
+D. more attentive
+
+**Q3.** Choose the correct word: “He has been very busy ___.” / सही शब्द चुनिए।
+A. lately  
+B. late  
+C. latest  
+D. laterly
+
+**Q4.** Which sentence uses “hard” as an adverb? / किस वाक्य में “hard” क्रिया-विशेषण है?
+A. This is a hard question.  
+B. The hard stone broke.  
+C. She works hard.  
+D. He bought a hard cover.
+
+**Q5.** Choose the correct superlative: “Of the three routes, this is the ___.” / सही superlative चुनिए।
+A. shorter  
+B. shortest  
+C. more short  
+D. most shorter
+
+## 4.7 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. heavier.**  
+**English:** The sentence compares two boxes, so the comparative form is required. For many adjectives ending in consonant + y, change y to i and add -er.  
+**हिंदी:** दो डिब्बों की तुलना है, इसलिए comparative चाहिए। consonant + y पर समाप्त अनेक विशेषणों में y बदलकर i और फिर -er लगाते हैं।
+
+**Q2 — C. attentively.**  
+**English:** The word modifies “listened”, a verb. “Attentively” is the adverb form.  
+**हिंदी:** यह “listened” क्रिया की विशेषता बता रहा है। “Attentively” इसका क्रिया-विशेषण रूप है।
+
+**Q3 — A. lately.**  
+**English:** “Lately” means recently and fits the present perfect construction. “Late” usually means after the expected time.  
+**हिंदी:** “Lately” का अर्थ हाल में होता है और present perfect के साथ उपयुक्त है। “Late” का अर्थ सामान्यतः देर से होता है।
+
+**Q4 — C. She works hard.**  
+**English:** “Hard” modifies the verb “works”, explaining the manner/effort. In option A and D it describes a noun.  
+**हिंदी:** “Hard”, “works” क्रिया के काम करने के तरीके/मेहनत को बताता है। विकल्प A और D में यह संज्ञा की विशेषता बताता है।
+
+**Q5 — B. shortest.**  
+**English:** Three routes are compared, so the superlative degree is required.  
+**हिंदी:** तीन रास्तों की तुलना है, इसलिए superlative degree चाहिए।
+
+## 4.8 Quick revision / त्वरित पुनरावृत्ति
+- Comparative usually compares two; superlative identifies one extreme in a group. / Comparative सामान्यतः दो की तुलना; superlative समूह में चरम स्थिति बताता है।
+- Do not write “more taller” or “most tallest”. / “more taller” और “most tallest” न लिखें।
+- An adjective describes a noun/pronoun; an adverb can modify a verb, adjective, or adverb. / विशेषण संज्ञा/सर्वनाम; क्रिया-विशेषण क्रिया/विशेषण/क्रिया-विशेषण को प्रभावित कर सकता है।
+- Hard ≠ hardly; late ≠ lately; near ≠ nearly. / इन जोड़ों के अर्थ अलग हैं।
+- Check the word's function in its sentence, not only its spelling. / केवल spelling नहीं, वाक्य में शब्द का काम देखें।
+
+---
+
+## Draft progress / मसौदे की प्रगति
+This file now contains four foundation chapters. It is still not a complete book, not yet independently proofread, not syllabus-mapped, and not a 150–200 page PDF. Continue with verbs and tenses, subject–verb agreement, articles/prepositions, voice, narration, non-finites, conditionals, vocabulary, comprehension, graded practice and mock tests.
