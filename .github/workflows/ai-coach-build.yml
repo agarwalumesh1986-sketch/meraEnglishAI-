@@ -38,7 +38,7 @@ jobs:
           scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, flags=re.S|re.I)
           if not scripts:
               raise SystemExit("No inline Live Coach JavaScript found")
-          Path("/tmp/live-coach-check.js").write_text("\\n".join(scripts), encoding="utf-8")
+          Path("/tmp/live-coach-check.js").write_text("\n".join(scripts), encoding="utf-8")
           PY
           node --input-type=module --check < /tmp/live-coach-check.js
           python3 -m py_compile integrate_ai_coach.py
