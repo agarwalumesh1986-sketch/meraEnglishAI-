@@ -2154,3 +2154,225 @@ D. Have the papers checked by the teacher?
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language manuscript now contains ten chapters. The next chapters should cover direct/indirect speech, conditionals, question tags, sentence correction, vocabulary, reading comprehension, graded practice sets, and timed mock tests. This manuscript remains a draft and requires expert review and syllabus mapping before being labelled exam-ready.
+
+
+# Chapter 11 — Direct and Indirect Speech
+# अध्याय 11 — Direct और Indirect Speech (प्रत्यक्ष और अप्रत्यक्ष कथन)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Distinguish direct speech from reported/indirect speech.
+- **हिंदी:** Direct speech और reported/indirect speech में अंतर करना।
+- **English:** Report statements, questions, commands, and requests with suitable reporting verbs and grammar.
+- **हिंदी:** कथन, प्रश्न, आदेश और अनुरोध को उपयुक्त reporting verb और व्याकरण के साथ बताना।
+
+## 11.1 Direct and indirect speech / प्रत्यक्ष और अप्रत्यक्ष कथन
+
+**English:** Direct speech gives the speaker's exact words, usually inside quotation marks. Indirect speech reports the meaning without quoting the exact words.
+
+**हिंदी:** Direct speech में वक्ता के ठीक वही शब्द quotation marks के भीतर लिखे जाते हैं। Indirect speech में ठीक वही शब्द दोहराए बिना उनका आशय बताया जाता है।
+
+- Direct: Riya said, “I am tired.”
+- Indirect: Riya said that she was tired.
+- हिंदी: रिया ने कहा, “मैं थकी हुई हूँ।” → रिया ने कहा कि वह थकी हुई थी।
+
+## 11.2 Reporting verbs and that / Reporting Verb और That
+
+**English:** “Said” and “told” are common reporting verbs. “Tell” normally needs an object (“told me”, “told the class”), while “say” does not take a personal object in the same way (“said to me”). “That” is often optional after “said” in reported statements.
+
+**हिंदी:** “Said” और “told” सामान्य reporting verbs हैं। “Tell” के साथ सामान्यतः object चाहिए (“told me”, “told the class”), जबकि “say” का प्रयोग उसी तरह personal object के बिना होता है (“said to me”)। Reported statement में “said” के बाद “that” अक्सर छोड़ा जा सकता है।
+
+- Correct: He told me that he was busy.
+- Correct: He said that he was busy.
+- Correct: He said to me, “I am busy.”
+- Incorrect: He told that he was busy. (object missing in this pattern)
+
+## 11.3 Backshift of tense / Tense का पीछे जाना
+
+**English:** When the reporting verb is in the past, the tense in the reported clause often shifts back, especially when reporting a statement from an earlier time. This is a common exam pattern, not an absolute rule for every context.
+
+**हिंदी:** जब reporting verb past में हो, तो reported clause का tense अक्सर एक स्तर पीछे चला जाता है, खासकर जब पहले कही गई बात बताई जा रही हो। यह परीक्षा में सामान्य pattern है, लेकिन हर संदर्भ में अनिवार्य नियम नहीं।
+
+| Direct speech | Common reported form | हिंदी संकेत |
+|---|---|---|
+| Present simple: “I work.” | He said he worked. | काम करता हूँ → काम करता था |
+| Present continuous: “I am working.” | He said he was working. | काम कर रहा हूँ → काम कर रहा था |
+| Present perfect: “I have worked.” | He said he had worked. | काम कर चुका हूँ → काम कर चुका था |
+| Past simple: “I worked.” | He said he had worked. | काम किया → काम कर चुका था |
+| Will: “I will work.” | He said he would work. | काम करूँगा → काम करता/करूँगा (संदर्भानुसार) |
+| Can: “I can work.” | He said he could work. | कर सकता हूँ → कर सकता था |
+
+**No automatic backshift / हर बार बदलाव जरूरी नहीं:** A fact that remains true or a statement still valid may retain its present tense depending on context: “The teacher said that the Earth moves around the Sun.”  
+जो तथ्य अब भी सत्य है, उसका present tense संदर्भ के अनुसार बना रह सकता है: “The teacher said that the Earth moves around the Sun.”
+
+## 11.4 Pronoun and time/place changes / सर्वनाम तथा समय-स्थान में बदलाव
+
+**English:** Pronouns and expressions such as today, tomorrow, yesterday, here, and now change only when the reporting context requires it. Do not change them mechanically if the time or place is still the same.
+
+**हिंदी:** Today, tomorrow, yesterday, here और now जैसे शब्द तथा सर्वनाम तभी बदलें जब reporting का समय या स्थान बदल गया हो। यदि समय/स्थान वही है तो यांत्रिक रूप से बदलाव न करें।
+
+Common possible changes / सामान्य संभावित बदलाव:
+- now → then / अब → तब
+- today → that day / आज → उस दिन
+- tomorrow → the next day / कल (आने वाला) → अगले दिन
+- yesterday → the previous day / कल (बीता हुआ) → पिछले दिन
+- here → there / यहाँ → वहाँ
+- this → that / यह → वह
+- these → those / ये → वे
+
+## 11.5 Reporting yes/no questions / Yes-No प्रश्न बताना
+
+**English:** Use “asked” and “if/whether”. Change the question into statement word order; do not retain question inversion.
+
+**हिंदी:** Yes/No प्रश्न को बताने के लिए “asked” के साथ “if/whether” लगाएँ। प्रश्न के शब्द-क्रम को कथन के शब्द-क्रम में बदलें; प्रश्न वाला उलटा क्रम न रखें।
+
+- Direct: He said to me, “Are you ready?”
+- Indirect: He asked me if I was ready.
+- हिंदी: उसने मुझसे पूछा, “क्या तुम तैयार हो?” → उसने मुझसे पूछा कि क्या मैं तैयार था/थी।
+
+## 11.6 Reporting wh-questions / Wh-प्रश्न बताना
+
+**English:** Keep the question word (what, where, why, when, how, who) and use statement word order. Do not add “if” to a wh-question.
+
+**हिंदी:** What, where, why, when, how, who जैसे प्रश्नवाचक शब्द बनाए रखें और कथन वाला शब्द-क्रम अपनाएँ। Wh-question में “if” न जोड़ें।
+
+- Direct: She asked, “Where do you live?”
+- Indirect: She asked where I lived.
+- हिंदी: उसने पूछा, “तुम कहाँ रहते हो?” → उसने पूछा कि मैं कहाँ रहता था/थी।
+
+## 11.7 Commands, requests and advice / आदेश, अनुरोध और सलाह
+
+**English:** Report commands and requests with a suitable verb such as told, ordered, requested, advised, or warned, followed by an object + to-infinitive. For negative commands, use not to + base verb.
+
+**हिंदी:** आदेश और अनुरोध बताने के लिए told, ordered, requested, advised या warned जैसे उपयुक्त verb के बाद object + to-infinitive लगाएँ। नकारात्मक आदेश में not to + verb का प्रयोग करें।
+
+- Direct: The teacher said to the students, “Sit down.”
+- Indirect: The teacher told the students to sit down.
+- हिंदी: शिक्षक ने विद्यार्थियों से कहा, “बैठ जाइए।” → शिक्षक ने विद्यार्थियों को बैठने को कहा।
+- Direct: Mother said to me, “Do not waste time.”
+- Indirect: Mother advised me not to waste time.
+- हिंदी: माँ ने कहा, “समय बर्बाद मत करो।” → माँ ने मुझे समय बर्बाद न करने की सलाह दी।
+
+## 11.8 Exclamations and wishes / विस्मय और शुभकामनाएँ
+
+**English:** Report exclamations by expressing the meaning, using reporting verbs such as exclaimed with joy/sorrow/surprise, as appropriate. Wishes and greetings may use wished or greeted.
+
+**हिंदी:** विस्मयादिबोधक वाक्य का अर्थ बताते हुए exclaimed with joy/sorrow/surprise जैसे reporting verbs का प्रयोग किया जा सकता है। शुभकामनाओं और अभिवादन के लिए wished या greeted आ सकता है।
+
+- Direct: She said, “What a beautiful view!”
+- Indirect: She exclaimed with admiration that it was a very beautiful view.
+- हिंदी: उसने कहा, “कितना सुंदर दृश्य है!” → उसने प्रशंसा के साथ कहा कि दृश्य बहुत सुंदर था।
+- Direct: He said, “May you succeed!”
+- Indirect: He wished that I might succeed.
+- हिंदी: उसने कहा, “तुम सफल हो!” → उसने मेरी सफलता की कामना की।
+
+## 11.9 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Change into indirect speech: He said, “I am hungry.” / Indirect में बदलिए।
+A. He said that I am hungry.
+B. He said that he was hungry.
+C. He told that he is hungry.
+D. He says that he was hungry.
+
+**Answer / उत्तर:** B. He said that he was hungry.  
+**English explanation:** With past reporting verb “said”, “am” commonly backshifts to “was”; “I” changes to “he” because the speaker is being reported.  
+**हिंदी व्याख्या:** Past reporting verb “said” के साथ “am” सामान्यतः “was” बनता है; वक्ता का “I” संदर्भ के अनुसार “he” हो जाता है।
+
+**Example 2 / उदाहरण 2**  
+Change into indirect speech: She asked me, “Do you know the answer?” / Indirect में बदलिए।
+A. She asked me that I knew the answer.
+B. She asked me if I knew the answer.
+C. She told me do I know the answer.
+D. She asked me where I knew the answer.
+
+**Answer / उत्तर:** B. She asked me if I knew the answer.  
+**English explanation:** This is a yes/no question, so use “if” and statement word order.  
+**हिंदी व्याख्या:** यह Yes/No प्रश्न है; इसलिए “if” और कथन वाला शब्द-क्रम प्रयोग होगा।
+
+**Example 3 / उदाहरण 3**  
+Report the command: The officer said to the driver, “Stop the car.” / आदेश को Indirect में बदलिए।
+A. The officer told the driver stop the car.
+B. The officer ordered the driver to stop the car.
+C. The officer said the driver that stop the car.
+D. The officer asked where the car stopped.
+
+**Answer / उत्तर:** B. The officer ordered the driver to stop the car.  
+**English explanation:** An order is reported with “ordered + object + to-infinitive”.  
+**हिंदी व्याख्या:** आदेश बताने के लिए “ordered + object + to-infinitive” रचना आती है।
+
+## 11.10 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct indirect form: Rohan said, “I have finished my work.” / सही indirect रूप चुनिए।
+A. Rohan said that he has finished his work.
+B. Rohan said that he had finished his work.
+C. Rohan told that I finished my work.
+D. Rohan said he finish his work.
+
+**Q2.** Choose the correct indirect form: She asked me, “Where are you going?” / सही indirect रूप चुनिए।
+A. She asked me where was I going.
+B. She asked me where I was going.
+C. She said where I am going.
+D. She asked me if where I was going.
+
+**Q3.** Choose the correct indirect form: The doctor said to him, “Do not smoke.” / सही indirect रूप चुनिए।
+A. The doctor advised him not to smoke.
+B. The doctor said him do not smoke.
+C. The doctor advised him to not smoking.
+D. The doctor asked him did not smoke.
+
+**Q4.** Choose the correct reporting verb: He said to me, “Can you help me?” / उपयुक्त reporting verb चुनिए।
+A. He ordered me if I could help him.
+B. He asked me if I could help him.
+C. He told me that can I help him.
+D. He exclaimed me to help.
+
+**Q5.** Choose the correct indirect form: The teacher said, “The Earth revolves around the Sun.” / सही indirect रूप चुनिए।
+A. The teacher said that the Earth revolved around the Sun.
+B. The teacher said that the Earth revolves around the Sun.
+C. The teacher told the Earth to revolve around the Sun.
+D. The teacher asked if the Earth revolve around the Sun.
+
+**Q6.** Choose the correct indirect form: He said to me, “Please wait here.” / सही indirect रूप चुनिए।
+A. He requested me to wait there.
+B. He said me please wait here.
+C. He requested that I waited here.
+D. He asked me if I wait there.
+
+## 11.11 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. Rohan said that he had finished his work.**  
+**English:** Present perfect “have finished” commonly backshifts to past perfect “had finished” after a past reporting verb. “I” changes to “he”.  
+**हिंदी:** Past reporting verb के बाद present perfect “have finished” सामान्यतः past perfect “had finished” बनता है। “I” संदर्भ के अनुसार “he” होता है।
+
+**Q2 — B. She asked me where I was going.**  
+**English:** Keep the wh-word “where” and use statement order: subject before verb.  
+**हिंदी:** Wh-word “where” बना रहता है और कथन का क्रम आता है: पहले subject, फिर verb।
+
+**Q3 — A. The doctor advised him not to smoke.**  
+**English:** Negative advice uses “advised + object + not to + base verb”.  
+**हिंदी:** नकारात्मक सलाह में “advised + object + not to + verb” आता है।
+
+**Q4 — B. He asked me if I could help him.**  
+**English:** It is a yes/no question. “Can” commonly backshifts to “could”, and “you/me” change according to the reporting context.  
+**हिंदी:** यह Yes/No प्रश्न है। “Can” सामान्यतः “could” बनता है और “you/me” संदर्भ के अनुसार बदलते हैं।
+
+**Q5 — B. The teacher said that the Earth revolves around the Sun.**  
+**English:** A general scientific fact remains true, so the present simple can be retained.  
+**हिंदी:** सामान्य वैज्ञानिक तथ्य अब भी सत्य है, इसलिए present simple बना रह सकता है।
+
+**Q6 — A. He requested me to wait there.**  
+**English:** “Please wait” is a request; use “requested + object + to-infinitive”. “Here” changes to “there” if the reporting location is different.  
+**हिंदी:** “Please wait” अनुरोध है; “requested + object + to-infinitive” आएगा। Reporting का स्थान अलग होने पर “here” बदलकर “there” हो सकता है।
+
+## 11.12 Quick revision / त्वरित पुनरावृत्ति
+- Direct speech quotes exact words; indirect speech reports meaning. / Direct में ठीक शब्द; indirect में आशय।
+- Past reporting verbs often cause tense backshift, but not always. / Past reporting verb पर tense अक्सर बदलता है, पर हर बार नहीं।
+- Check pronouns and time/place expressions in context. / सर्वनाम और समय/स्थान संदर्भ से बदलें।
+- Yes/no questions use if/whether; wh-questions keep the question word. / Yes/No में if/whether; Wh-question में प्रश्नवाचक शब्द।
+- Commands/requests: reporting verb + object + to-infinitive. / आदेश/अनुरोध में object + to-infinitive।
+- Negative command: not to + base verb. / नकारात्मक आदेश में not to + verb।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language foundation manuscript now contains eleven chapters. The next chapters should cover conditionals, question tags, sentence correction and transformation, vocabulary, reading comprehension, and larger graded chapter tests and mock papers. This remains an educational draft, not a final verified book or a 150–200 page PDF.
