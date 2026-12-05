@@ -1,0 +1,610 @@
+{
+  "subject": "Reasoning",
+  "group": "Coding-Decoding and Syllogism",
+  "groupNumber": 4,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "RE-CS-001",
+      "question": "If CAT is coded as DBU, how is DOG coded?",
+      "options": [
+        "EPH",
+        "EOG",
+        "FPH",
+        "DPH"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "हर अक्षर को एक स्थान आगे बढ़ाया गया है: D→E, O→P, G→H।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-002",
+      "question": "If PEN is coded as QFO, how is MAP coded?",
+      "options": [
+        "NBQ",
+        "NBO",
+        "MBQ",
+        "OBQ"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "हर अक्षर के बाद अगला अक्षर लिखा है: M→N, A→B, P→Q।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-003",
+      "question": "If SUN is coded as TVO, how is MOON coded?",
+      "options": [
+        "NPPO",
+        "NQPO",
+        "MPPO",
+        "OPPQ"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "हर अक्षर में 1 जोड़ने पर M→N, O→P, O→P, N→O होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-004",
+      "question": "If BOOK is coded as CPPL, how is TREE coded?",
+      "options": [
+        "USFF",
+        "USFE",
+        "TRFF",
+        "VSFF"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "हर अक्षर को alphabet में एक स्थान आगे किया गया है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-005",
+      "question": "If BAD is coded as 214, how is CAB coded using the same letter positions?",
+      "options": [
+        "312",
+        "321",
+        "213",
+        "123"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "explanationHi": "अक्षरों की वर्णमाला स्थिति लिखें: C=3, A=1, B=2।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-006",
+      "question": "If A=1, B=2, ..., Z=26, what is the code for ACE?",
+      "options": [
+        "135",
+        "153",
+        "315",
+        "531"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "A=1, C=3 और E=5; इसलिए कोड 135 है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-007",
+      "question": "In a code, each letter is replaced by the previous alphabet letter. How is DOG written?",
+      "options": [
+        "CNF",
+        "EPH",
+        "CNG",
+        "DNG"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "explanationHi": "D से पहले C, O से पहले N और G से पहले F आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-008",
+      "question": "If TABLE is coded as UBCMF, how is CHAIR coded?",
+      "options": [
+        "DIBJS",
+        "DIBIR",
+        "DHBJS",
+        "EIBJS"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "हर अक्षर एक स्थान आगे: C→D, H→I, A→B, I→J, R→S।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-009",
+      "question": "If ROAD is coded as URDG, how is MILK coded?",
+      "options": [
+        "PLON",
+        "PLOM",
+        "NILK",
+        "QMON"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "explanationHi": "हर अक्षर में 3 स्थान जोड़ें: M→P, I→L, L→O, K→N।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-010",
+      "question": "If FISH is coded as EHRG, how is BIRD coded?",
+      "options": [
+        "AHQC",
+        "CJSE",
+        "AHRC",
+        "ZHQD"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "explanationHi": "हर अक्षर एक स्थान पीछे किया गया है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-011",
+      "question": "If 123 means ABC and 456 means DEF, what does 261 mean?",
+      "options": [
+        "BFA",
+        "BAF",
+        "FAB",
+        "ABF"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "hard",
+      "explanationHi": "123=ABC से 2=B, 1=A; 456=DEF से 6=F। इसलिए 261 का कोड BFA है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-012",
+      "question": "If each letter is shifted two places forward, what is the code for ACE?",
+      "options": [
+        "CEG",
+        "BDG",
+        "CDF",
+        "DFH"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "explanationHi": "A→C, C→E और E→G; इसलिए CEG।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-013",
+      "question": "If DELHI is coded as 73541 and HIDE as 4173, what is the code for IDLE?",
+      "options": [
+        "1735",
+        "1375",
+        "1753",
+        "7135"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "hard",
+      "explanationHi": "DELHI से D=7,E=3,L=5,H=4,I=1; IDLE = 1,7,5,3।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-014",
+      "question": "If each letter of KING moves one step forward in the alphabet, what is its code?",
+      "options": [
+        "LJOH",
+        "LJPH",
+        "KJPH",
+        "MJOH"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "K→L, I→J, N→O और G→H; सही कोड LJOH है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-015",
+      "question": "If MANGO is written as NBOHP, how is APPLE written?",
+      "options": [
+        "BQQMF",
+        "BQQLE",
+        "CQQMF",
+        "BPPMF"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "हर अक्षर एक स्थान आगे: A→B, P→Q, P→Q, L→M, E→F।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-016",
+      "question": "If 5 is coded as 25 and 7 as 49, how is 9 coded?",
+      "options": [
+        "81",
+        "72",
+        "18",
+        "90"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "संख्या का वर्ग लिया गया है: 9×9=81।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-017",
+      "question": "If 2→6, 3→12, 4→20, then 5→?",
+      "options": [
+        "30",
+        "25",
+        "35",
+        "15"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "explanationHi": "नियम n×(n+1) है; 5×6=30।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-018",
+      "question": "If the letters of TRAIN are arranged alphabetically, which letter is in the middle?",
+      "options": [
+        "N",
+        "R",
+        "A",
+        "T"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "explanationHi": "A, I, N, R, T क्रम में तीसरा अक्षर N है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-019",
+      "question": "In a code, 'red blue' is 'ka na' and 'blue green' is 'na pa'. What is the code for blue?",
+      "options": [
+        "na",
+        "ka",
+        "pa",
+        "Cannot be determined"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "explanationHi": "दोनों वाक्यों में समान शब्द blue और समान कोड na है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-020",
+      "question": "If NORTH is written as OPSUI, how is SOUTH written?",
+      "options": [
+        "TPVUI",
+        "TPVTH",
+        "RNTUG",
+        "TPWUI"
+      ],
+      "answerIndex": 0,
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "explanationHi": "हर अक्षर एक स्थान आगे: S→T, O→P, U→V, T→U, H→I।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-021",
+      "question": "Statements: All roses are flowers. All flowers are plants. Conclusion: All roses are plants.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "Only some roses are plants",
+        "Cannot be determined"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "यदि सभी गुलाब फूल हैं और सभी फूल पौधे हैं, तो सभी गुलाब पौधे होंगे।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-022",
+      "question": "Statements: All cats are animals. Some animals are wild. Conclusion: Some cats are wild.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All animals are cats",
+        "None of these"
+      ],
+      "answerIndex": 1,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ जानवर जंगली हैं, लेकिन वे बिल्लियाँ हैं यह निश्चित नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-023",
+      "question": "Statements: No pen is a pencil. All pencils are stationery. Conclusion: No pencil is a pen.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All pens are pencils",
+        "Some pens are pencils"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "यदि कोई पेन पेंसिल नहीं है, तो कोई पेंसिल भी पेन नहीं हो सकती।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-024",
+      "question": "Statements: All doctors are educated. Some educated people are writers. Conclusion: Some doctors are writers.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All writers are doctors",
+        "No doctor is a writer"
+      ],
+      "answerIndex": 1,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ शिक्षित लोग लेखक हैं, पर वे डॉक्टर भी हैं यह नहीं बताया गया।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-025",
+      "question": "Statements: Some fruits are apples. All apples are red. Conclusion: Some fruits are red.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All fruits are red",
+        "No fruit is red"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "कुछ फल सेब हैं और सभी सेब लाल हैं; इसलिए कुछ फल लाल हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-026",
+      "question": "Statements: All buses are vehicles. No vehicle is a bird. Conclusion: No bus is a bird.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "Some buses are birds",
+        "All birds are buses"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "बस वाहन हैं और कोई वाहन पक्षी नहीं है; इसलिए कोई बस पक्षी नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-027",
+      "question": "Statements: Some students are athletes. All athletes are fit. Conclusion: Some students are fit.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All students are fit",
+        "No student is fit"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "कुछ विद्यार्थी खिलाड़ी हैं और सभी खिलाड़ी फिट हैं; इसलिए कुछ विद्यार्थी फिट हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-028",
+      "question": "Statements: All chairs are furniture. Some furniture is wooden. Conclusion: Some chairs are wooden.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All wooden things are chairs",
+        "No chair is wooden"
+      ],
+      "answerIndex": 1,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ फर्नीचर लकड़ी का है, पर वह कुर्सियाँ ही हैं यह निश्चित नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-029",
+      "question": "Statements: No fish is a mammal. All whales are mammals. Conclusion: No whale is a fish.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "Some whales are fish",
+        "All fish are whales"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "व्हेल स्तनधारी हैं और कोई मछली स्तनधारी नहीं है; इसलिए व्हेल मछली नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-030",
+      "question": "Statements: All squares are rectangles. All rectangles are shapes. Conclusion: All squares are shapes.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "Some shapes are not rectangles",
+        "No square is a shape"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "वर्ग आयत हैं और आयत आकृतियाँ हैं; इसलिए सभी वर्ग आकृतियाँ हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-031",
+      "question": "Statements: Some books are novels. No novel is a magazine. Conclusion: Some books are not magazines.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All books are magazines",
+        "No book is a novel"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ किताबें उपन्यास हैं और कोई उपन्यास पत्रिका नहीं है; वे किताबें पत्रिका नहीं हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-032",
+      "question": "Statements: All engineers are graduates. Some graduates are managers. Conclusion: Some engineers are managers.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All managers are engineers",
+        "No engineer is a manager"
+      ],
+      "answerIndex": 1,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ स्नातक प्रबंधक हैं, पर वे इंजीनियर हैं यह निश्चित नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-033",
+      "question": "Statements: Some cars are electric. All electric vehicles are quiet. Conclusion: Some cars are quiet.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All cars are quiet",
+        "No car is quiet"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "कुछ कारें इलेक्ट्रिक हैं और सभी इलेक्ट्रिक वाहन शांत हैं; इसलिए कुछ कारें शांत हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-034",
+      "question": "Statements: No artist is lazy. Some teachers are artists. Conclusion: Some teachers are not lazy.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All teachers are lazy",
+        "No teacher is an artist"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ शिक्षक कलाकार हैं और कोई कलाकार आलसी नहीं; इसलिए वे शिक्षक आलसी नहीं हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-035",
+      "question": "Statements: All cups are utensils. Some utensils are steel. Conclusion: Some cups are steel.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All steel things are cups",
+        "No cup is steel"
+      ],
+      "answerIndex": 1,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ बर्तन स्टील के हैं, पर वे कप हैं यह निश्चित नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-036",
+      "question": "Statements: Some flowers are yellow. Some yellow things are bright. Conclusion: Some flowers are bright.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All flowers are bright",
+        "No flower is bright"
+      ],
+      "answerIndex": 1,
+      "topic": "Syllogism",
+      "difficulty": "hard",
+      "explanationHi": "दोनों कथनों के पीले पदार्थ अलग-अलग हो सकते हैं; निष्कर्ष निश्चित नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-037",
+      "question": "Statements: All oranges are fruits. No fruit is a stone. Conclusion: No orange is a stone.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "Some oranges are stones",
+        "All stones are oranges"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "सभी संतरे फल हैं और कोई फल पत्थर नहीं; इसलिए संतरा पत्थर नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-038",
+      "question": "Statements: Some players are singers. All singers are creative. Conclusion: Some players are creative.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All players are creative",
+        "No player is creative"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ खिलाड़ी गायक हैं और सभी गायक रचनात्मक हैं; इसलिए कुछ खिलाड़ी रचनात्मक हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-039",
+      "question": "Statements: All laptops are computers. Some computers are expensive. Conclusion: Some laptops are expensive.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "All expensive things are laptops",
+        "No laptop is expensive"
+      ],
+      "answerIndex": 1,
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "explanationHi": "कुछ कंप्यूटर महँगे हैं, पर वे लैपटॉप ही हैं यह निश्चित नहीं है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-CS-040",
+      "question": "Statements: No metal is transparent. All gold is metal. Conclusion: No gold is transparent.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow",
+        "Some gold is transparent",
+        "All transparent things are gold"
+      ],
+      "answerIndex": 0,
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "explanationHi": "सोना धातु है और कोई धातु पारदर्शी नहीं; इसलिए सोना पारदर्शी नहीं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
