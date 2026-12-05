@@ -72,6 +72,7 @@ public class PronunciationPracticeActivity extends Activity {
     speak.addView(text("माइक्रोफोन दबाएँ और ऊपर लिखा अंग्रेज़ी वाक्य बोलें।",15,dark,false));gap(speak,12);
     TextView mic=button("🎙  बोलना शुरू करें",purple,Color.WHITE);speak.addView(mic);
     mic.setOnClickListener(v->listen());
+    root.addView(speak, new LinearLayout.LayoutParams(-1,-2));
     gap(root,14);
 
     LinearLayout result=card();result.addView(text("STEP 3 · आपका परिणाम",12,purple,true));gap(result,10);
@@ -83,6 +84,7 @@ public class PronunciationPracticeActivity extends Activity {
     matchText=text("—",15,muted,false);matchText.setPadding(0,dp(5),0,dp(8));result.addView(matchText);
     missingText=text("छूटे हुए शब्द: —",14,muted,false);result.addView(missingText);
     extraText=text("अलग से बोले गए शब्द: —",14,muted,false);result.addView(extraText);
+    root.addView(result, new LinearLayout.LayoutParams(-1,-2));
     gap(root,14);
     TextView retry=button("↻  फिर से बोलें",pale,purple);root.addView(retry);retry.setOnClickListener(v->listen());
     gap(root,9);
