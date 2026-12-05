@@ -841,7 +841,7 @@ public class MainActivity extends Activity {
                 {"Poet", "Painter", "Singer"},
                 {"A letter is written by Rita.", "A letter was written by Rita.", "A letter wrote Rita."}
             };
-            answers = new int[] {1,1,1,0,2,1,1,1,1,0,2,1,0,1,1,1,2,0,0,1};
+            answers = new int[] {1,1,1,0,2,1,1,1,1,0,2,1,1,1,1,1,2,0,0,1};
             explanations = new String[] {
                 "She के साथ Present Simple में goes आता है।",
                 "Rapid का अर्थ fast यानी तेज़ होता है।",
@@ -953,7 +953,7 @@ public class MainActivity extends Activity {
                 {"0.25", "0.5", "0.75"}, {"2 दिन", "5 दिन", "20 दिन"},
                 {"12 cm", "24 cm", "36 cm"}, {"4", "6", "8"}, {"40 km/h", "50 km/h", "60 km/h"}
             };
-            answers = new int[] {1,0,1,1,1,1,1,1,1,1,0,1,0,1,1,2,1,1,1,1};
+            answers = new int[] {1,0,1,1,1,1,1,1,1,1,0,1,2,2,1,2,1,1,1,1};
             explanations = new String[] {
                 "250 × 20 ÷ 100 = 50।",
                 "दोनों संख्याओं को 6 से भाग दें: 2:3।",
@@ -967,7 +967,7 @@ public class MainActivity extends Activity {
                 "त्रिभुज के आंतरिक कोणों का योग 180° है।",
                 "0.5 = 5/10 = 1/2।",
                 "साधारण ब्याज = 2000 × 5 × 1 ÷ 100 = ₹100।",
-                "24 और 36 का HCF 12? नहीं—सही HCF 12 है।",
+                "24 और 36 का महत्तम समापवर्तक 12 है।",
                 "7 × 8 + 4 = 56 + 4 = 60।",
                 "लाभ = विक्रय मूल्य − क्रय मूल्य = ₹20।",
                 "3 ÷ 4 = 0.75।",
