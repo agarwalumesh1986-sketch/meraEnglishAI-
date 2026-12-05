@@ -217,3 +217,214 @@ A. 1/2  B. 0.75  C. √2  D. −3
 ## संपादकीय स्थिति / Editorial status
 
 यह गणित पुस्तक का पहला अध्याय है। HCF-LCM, प्रतिशत, अनुपात, लाभ-हानि, ब्याज, समय-कार्य, चाल-दूरी, ज्यामिति, क्षेत्रमिति, DI, अध्यायवार अभ्यास और पूर्ण मॉक टेस्ट अभी जोड़ने हैं। उत्तरों की स्वतंत्र जाँच और आधिकारिक परीक्षा-पाठ्यक्रम से मिलान प्रकाशन से पहले आवश्यक है।
+
+
+---
+
+# अध्याय 2 — HCF और LCM
+# Chapter 2 — Highest Common Factor and Least Common Multiple
+
+## 2.1 HCF और LCM का अर्थ / Meaning of HCF and LCM
+
+**महत्तम समापवर्तक (HCF):** दो या अधिक संख्याओं को पूरी तरह विभाजित करने वाली सबसे बड़ी संख्या उनका HCF होती है।
+
+**Highest Common Factor (HCF):** The greatest number that divides each of the given numbers exactly.
+
+**लघुत्तम समापवर्त्य (LCM):** दो या अधिक संख्याओं का सबसे छोटा धनात्मक गुणज, जो सभी दी गई संख्याओं से पूरी तरह विभाजित हो, उनका LCM होता है।
+
+**Least Common Multiple (LCM):** The smallest positive number that is a multiple of each given number.
+
+**याद रखने की बात / Remember:**
+- HCF का संबंध समान गुणनखंडों से है। / HCF concerns common factors.
+- LCM का संबंध समान गुणजों से है। / LCM concerns common multiples.
+
+## 2.2 गुणनखंड और गुणज / Factors and multiples
+
+**हिंदी:** 12 के गुणनखंड 1, 2, 3, 4, 6 और 12 हैं, क्योंकि ये सभी 12 को पूरा विभाजित करते हैं। 12 के कुछ गुणज 12, 24, 36, 48 हैं।
+
+**English:** The factors of 12 are 1, 2, 3, 4, 6 and 12 because each divides 12 exactly. Some multiples of 12 are 12, 24, 36 and 48.
+
+## 2.3 HCF निकालने की विधियाँ / Methods to find HCF
+
+### विधि 1: गुणनखंड सूची / Listing factors
+हर संख्या के गुणनखंड लिखें और सबसे बड़ा समान गुणनखंड चुनें।  
+List the factors of each number and choose the greatest common one.
+
+### विधि 2: अभाज्य गुणनखंड / Prime factorisation
+संख्याओं को अभाज्य गुणनखंडों में तोड़ें। समान अभाज्य गुणनखंडों की सबसे छोटी घातों का गुणन करें।  
+Write prime factorisations and multiply the common primes using their smallest powers.
+
+## 2.4 LCM निकालने की विधियाँ / Methods to find LCM
+
+### विधि 1: गुणज सूची / Listing multiples
+प्रत्येक संख्या के गुणज लिखें और सबसे छोटा समान धनात्मक गुणज चुनें।  
+List multiples and choose the smallest common positive multiple.
+
+### विधि 2: अभाज्य गुणनखंड / Prime factorisation
+सभी आवश्यक अभाज्य गुणनखंडों की सबसे बड़ी घातों का गुणन करें।  
+Multiply each prime factor using its greatest power appearing in the factorisations.
+
+## 2.5 दो संख्याओं का महत्वपूर्ण संबंध / Important relation for two numbers
+
+दो धनात्मक पूर्णांकों a और b के लिए:
+
+\[
+HCF(a,b)\times LCM(a,b)=a\times b
+\]
+
+**हिंदी:** यह संबंध दो धनात्मक पूर्णांकों के लिए उपयोग करें। तीन या अधिक संख्याओं के लिए इसे सीधे इसी रूप में लागू न करें।
+
+**English:** This identity applies to two positive integers. Do not apply it directly in the same form to three or more numbers.
+
+## 2.6 हल किए उदाहरण / Worked examples
+
+### उदाहरण 1 / Example 1 — सूची विधि से HCF
+12 और 18 का HCF निकालिए। / Find the HCF of 12 and 18.
+
+**हल:** 12 के गुणनखंड: 1, 2, 3, 4, 6, 12। 18 के गुणनखंड: 1, 2, 3, 6, 9, 18। सबसे बड़ा समान गुणनखंड 6 है।
+
+**Solution:** The common factors are 1, 2, 3 and 6. The greatest is 6.
+
+**उत्तर / Answer: 6**
+
+### उदाहरण 2 / Example 2 — सूची विधि से LCM
+4 और 6 का LCM निकालिए। / Find the LCM of 4 and 6.
+
+**हल:** 4 के गुणज: 4, 8, 12, 16…; 6 के गुणज: 6, 12, 18…। सबसे छोटा समान गुणज 12 है।
+
+**Solution:** The first common positive multiple is 12.
+
+**उत्तर / Answer: 12**
+
+### उदाहरण 3 / Example 3 — अभाज्य गुणनखंड से HCF
+24 और 36 का HCF निकालिए। / Find the HCF of 24 and 36.
+
+**हल:** 24=2³×3 और 36=2²×3²। समान अभाज्य गुणनखंडों की छोटी घात लें: 2²×3=4×3=12।
+
+**Solution:** 24=2³×3 and 36=2²×3². Take the smaller powers of common primes: 2²×3=12.
+
+**उत्तर / Answer: 12**
+
+### उदाहरण 4 / Example 4 — अभाज्य गुणनखंड से LCM
+12 और 18 का LCM निकालिए। / Find the LCM of 12 and 18.
+
+**हल:** 12=2²×3 और 18=2×3²। बड़ी घात लें: 2²×3²=4×9=36।
+
+**Solution:** Take the greatest powers: 2²×3²=36.
+
+**उत्तर / Answer: 36**
+
+### उदाहरण 5 / Example 5 — तीन संख्याओं का HCF
+18, 24 और 30 का HCF निकालिए। / Find the HCF of 18, 24 and 30.
+
+**हल:** 18=2×3²; 24=2³×3; 30=2×3×5। सभी में समान अभाज्य गुणनखंड केवल 2 और 3 की न्यूनतम घात 1 है। HCF=2×3=6।
+
+**Solution:** The common prime factors with minimum powers are 2 and 3. Hence HCF=2×3=6.
+
+**उत्तर / Answer: 6**
+
+### उदाहरण 6 / Example 6 — तीन संख्याओं का LCM
+6, 8 और 12 का LCM निकालिए। / Find the LCM of 6, 8 and 12.
+
+**हल:** 6=2×3; 8=2³; 12=2²×3। अधिकतम घातें लें: 2³×3=24।
+
+**Solution:** Use the highest powers of all primes: 2³×3=24.
+
+**उत्तर / Answer: 24**
+
+### उदाहरण 7 / Example 7 — HCF-LCM संबंध
+दो संख्याओं का HCF 4 और LCM 60 है। यदि एक संख्या 12 है, तो दूसरी संख्या क्या होगी?  
+The HCF of two numbers is 4 and their LCM is 60. If one number is 12, find the other.
+
+**हल:** पहली संख्या × दूसरी संख्या = HCF × LCM। इसलिए 12×दूसरी संख्या=4×60=240। दूसरी संख्या=240÷12=20।
+
+**Solution:** Product of the two numbers = HCF×LCM = 240. The other number is 240÷12=20.
+
+**उत्तर / Answer: 20**
+
+### उदाहरण 8 / Example 8 — घंटी/समय का प्रश्न
+तीन घंटियाँ 6, 8 और 12 मिनट के अंतराल पर बजती हैं। वे फिर एक साथ कितने मिनट बाद बजेंगी?  
+Three bells ring at intervals of 6, 8 and 12 minutes. After how many minutes will they ring together again?
+
+**हल:** एक साथ दोबारा बजने का समय LCM होगा। 6=2×3, 8=2³, 12=2²×3। LCM=2³×3=24 मिनट।
+
+**Solution:** The next common ringing time is the LCM: 24 minutes.
+
+**उत्तर / Answer: 24 मिनट / 24 minutes**
+
+## 2.7 अभ्यास प्रश्न / Practice questions
+
+**Q1.** 8 और 12 का HCF क्या है? / Find the HCF of 8 and 12.  
+A. 2  B. 4  C. 6  D. 8
+
+**Q2.** 5 और 10 का LCM क्या है? / Find the LCM of 5 and 10.  
+A. 5  B. 10  C. 15  D. 20
+
+**Q3.** 15 और 25 का HCF क्या है? / Find the HCF of 15 and 25.  
+A. 3  B. 5  C. 10  D. 15
+
+**Q4.** 6 और 9 का LCM क्या है? / Find the LCM of 6 and 9.  
+A. 12  B. 15  C. 18  D. 27
+
+**Q5.** 16 और 24 का HCF क्या है? / Find the HCF of 16 and 24.  
+A. 4  B. 6  C. 8  D. 12
+
+**Q6.** 4, 6 और 8 का LCM क्या है? / Find the LCM of 4, 6 and 8.  
+A. 12  B. 18  C. 24  D. 48
+
+**Q7.** 12 और 30 का HCF क्या है? / Find the HCF of 12 and 30.  
+A. 3  B. 6  C. 12  D. 15
+
+**Q8.** 8 और 14 का LCM क्या है? / Find the LCM of 8 and 14.  
+A. 28  B. 42  C. 56  D. 112
+
+**Q9.** दो संख्याओं का HCF 3 और LCM 45 है। उनका गुणनफल क्या होगा? / HCF is 3 and LCM is 45. Find the product of the two numbers.  
+A. 48  B. 90  C. 135  D. 150
+
+**Q10.** 18, 27 और 36 का HCF क्या है? / Find the HCF of 18, 27 and 36.  
+A. 3  B. 6  C. 9  D. 18
+
+**Q11.** 3, 5 और 7 का LCM क्या है? / Find the LCM of 3, 5 and 7.  
+A. 35  B. 70  C. 105  D. 210
+
+**Q12.** दो घंटियाँ 4 और 6 मिनट पर बजती हैं। वे फिर कितने मिनट बाद साथ बजेंगी? / Bells ring every 4 and 6 minutes. When will they next ring together?  
+A. 8  B. 10  C. 12  D. 24
+
+**Q13.** 20 और 28 का HCF क्या है? / Find the HCF of 20 and 28.  
+A. 2  B. 4  C. 6  D. 8
+
+**Q14.** 9 और 12 का LCM क्या है? / Find the LCM of 9 and 12.  
+A. 18  B. 24  C. 36  D. 48
+
+**Q15.** दो संख्याओं का HCF 5, LCM 60 और एक संख्या 15 है। दूसरी संख्या क्या है? / HCF=5, LCM=60 and one number=15. Find the other.  
+A. 10  B. 15  C. 20  D. 25
+
+## 2.8 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | B (4) | 8 और 12 का सबसे बड़ा समान गुणनखंड 4 है। | The greatest common factor is 4. |
+| 2 | B (10) | 10, 5 और 10 दोनों का सबसे छोटा समान गुणज है। | 10 is the least common multiple. |
+| 3 | B (5) | 15 और 25 का सबसे बड़ा समान गुणनखंड 5 है। | Their greatest common factor is 5. |
+| 4 | C (18) | 6 के गुणज 6,12,18; 9 के 9,18; पहला समान 18। | The least common multiple is 18. |
+| 5 | C (8) | 16=2⁴ और 24=2³×3; HCF=2³=8। | The common prime power is 2³=8. |
+| 6 | C (24) | 4=2², 6=2×3, 8=2³; LCM=2³×3=24। | Take the highest prime powers: 24. |
+| 7 | B (6) | 12 और 30 का सबसे बड़ा समान गुणनखंड 6 है। | Their HCF is 6. |
+| 8 | C (56) | 8=2³, 14=2×7; LCM=2³×7=56। | Their LCM is 56. |
+| 9 | C (135) | दो संख्याओं का गुणनफल=HCF×LCM=3×45=135। | Product = HCF×LCM = 135. |
+| 10 | C (9) | 18, 27 और 36 का सबसे बड़ा समान गुणनखंड 9 है। | Their HCF is 9. |
+| 11 | C (105) | 3×5×7=105। | The numbers are pairwise coprime; LCM=105. |
+| 12 | C (12) | 4 और 6 का LCM 12 है। | Their next common interval is 12 minutes. |
+| 13 | B (4) | 20 और 28 का सबसे बड़ा समान गुणनखंड 4 है। | Their HCF is 4. |
+| 14 | C (36) | 9=3², 12=2²×3; LCM=2²×3²=36। | The LCM is 36. |
+| 15 | C (20) | दूसरी संख्या=(5×60)÷15=20। | Other number = (HCF×LCM)÷15 = 20. |
+
+## 2.9 परीक्षा में उपयोगी सावधानियाँ / Exam tips
+
+- “सबसे बड़ा जो पूरी तरह बाँटे” दिखे तो HCF पर विचार करें। / If asked for the greatest number that divides exactly, consider HCF.
+- “सबसे कम समय बाद साथ” या “सबसे छोटा समान गुणज” हो तो LCM देखें। / For the smallest time when events coincide, use LCM.
+- HCF में समान अभाज्य गुणनखंडों की छोटी घात लें। / For HCF, use the smaller powers of common primes.
+- LCM में सभी आवश्यक अभाज्य गुणनखंडों की बड़ी घात लें। / For LCM, use the greatest required powers of all primes.
+- HCF×LCM=a×b का सूत्र केवल दो धनात्मक संख्याओं के लिए सीधे लागू करें। / Apply HCF×LCM=a×b directly only to two positive integers.
+
+**अध्याय स्थिति / Chapter status:** यह द्विभाषी अध्याय अभ्यास और हल सहित जोड़ा गया है। अंतिम पुस्तक के लिए आगे के अध्याय, अधिक कठिन प्रश्न, मिश्रित अभ्यास, मॉक टेस्ट और स्वतंत्र विषय-विशेषज्ञ समीक्षा बाकी हैं।
