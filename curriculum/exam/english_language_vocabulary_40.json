@@ -1,0 +1,610 @@
+{
+  "subject": "English Language",
+  "group": "Vocabulary, Idioms and Usage",
+  "groupNumber": 2,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "EN-V-001",
+      "question": "Choose the synonym of 'abundant'.",
+      "options": [
+        "scarce",
+        "plentiful",
+        "empty",
+        "limited"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Abundant का अर्थ बहुत अधिक या plentiful होता है।",
+      "topic": "Synonyms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-002",
+      "question": "Choose the antonym of 'expand'.",
+      "options": [
+        "increase",
+        "extend",
+        "contract",
+        "enlarge"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Expand का opposite contract है, जिसका अर्थ सिकुड़ना है।",
+      "topic": "Antonyms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-003",
+      "question": "A person who writes poems is a ___.",
+      "options": [
+        "novelist",
+        "poet",
+        "editor",
+        "critic"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "कविता लिखने वाले को poet कहते हैं।",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-004",
+      "question": "Choose the synonym of 'brief'.",
+      "options": [
+        "short",
+        "lengthy",
+        "complex",
+        "distant"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Brief का अर्थ संक्षिप्त यानी short है।",
+      "topic": "Synonyms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-005",
+      "question": "Choose the antonym of 'optimistic'.",
+      "options": [
+        "hopeful",
+        "positive",
+        "pessimistic",
+        "confident"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Optimistic का opposite pessimistic है।",
+      "topic": "Antonyms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-006",
+      "question": "A person who cannot read or write is ___.",
+      "options": [
+        "illiterate",
+        "illegible",
+        "ineligible",
+        "immature"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "पढ़ने-लिखने में असमर्थ व्यक्ति illiterate कहलाता है।",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-007",
+      "question": "Choose the meaning of 'reluctant'.",
+      "options": [
+        "eager",
+        "unwilling",
+        "careless",
+        "joyful"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Reluctant का अर्थ अनिच्छुक या unwilling है।",
+      "topic": "Vocabulary",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-008",
+      "question": "Choose the synonym of 'accurate'.",
+      "options": [
+        "wrong",
+        "precise",
+        "vague",
+        "rough"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Accurate का अर्थ सही और precise होता है।",
+      "topic": "Synonyms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-009",
+      "question": "Choose the antonym of 'transparent'.",
+      "options": [
+        "clear",
+        "obvious",
+        "opaque",
+        "visible"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Opaque का अर्थ अपारदर्शी है; यह transparent का opposite है।",
+      "topic": "Antonyms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-010",
+      "question": "A speech delivered without preparation is ___.",
+      "options": [
+        "written",
+        "extempore",
+        "formal",
+        "silent"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "बिना तैयारी दिया गया भाषण extempore कहलाता है।",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-011",
+      "question": "Choose the correct meaning of 'once in a blue moon'.",
+      "options": [
+        "very often",
+        "very rarely",
+        "every night",
+        "at noon"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "इस idiom का अर्थ बहुत कम या कभी-कभार है।",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-012",
+      "question": "Choose the meaning of 'spill the beans'.",
+      "options": [
+        "cook food",
+        "reveal a secret",
+        "waste money",
+        "make a mess"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Spill the beans का अर्थ राज़ खोल देना है।",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-013",
+      "question": "Choose the meaning of 'break the ice'.",
+      "options": [
+        "damage something",
+        "start a friendly conversation",
+        "stop working",
+        "feel cold"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Break the ice का अर्थ शुरुआती झिझक दूर करके बातचीत शुरू करना है।",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-014",
+      "question": "Choose the meaning of 'hit the nail on the head'.",
+      "options": [
+        "hurt someone",
+        "say exactly the right thing",
+        "work as a carpenter",
+        "make a mistake"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "इसका अर्थ बिल्कुल सही बात कहना है।",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-015",
+      "question": "Choose the meaning of 'under the weather'.",
+      "options": [
+        "outside",
+        "feeling unwell",
+        "very happy",
+        "well prepared"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Under the weather का अर्थ अस्वस्थ महसूस करना है।",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-016",
+      "question": "Choose the correct phrasal verb: Please ___ the lights before leaving.",
+      "options": [
+        "turn off",
+        "turn into",
+        "turn up",
+        "turn over"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Turn off का अर्थ बंद करना है।",
+      "topic": "Phrasal verbs",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-017",
+      "question": "The meeting was ___ because the manager was ill.",
+      "options": [
+        "called off",
+        "called on",
+        "called up",
+        "called in"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Call off का अर्थ रद्द करना है।",
+      "topic": "Phrasal verbs",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-018",
+      "question": "I ___ an old friend at the market yesterday.",
+      "options": [
+        "came across",
+        "came after",
+        "came over",
+        "came out"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Come across का अर्थ अचानक मिल जाना है।",
+      "topic": "Phrasal verbs",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-019",
+      "question": "Please ___ the form carefully.",
+      "options": [
+        "fill in",
+        "fill out of",
+        "fill over",
+        "fill at"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Fill in का अर्थ फॉर्म में जानकारी भरना है।",
+      "topic": "Phrasal verbs",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-020",
+      "question": "The plane will ___ at 6 p.m.",
+      "options": [
+        "take after",
+        "take off",
+        "take in",
+        "take over"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Take off का अर्थ विमान का उड़ान भरना है।",
+      "topic": "Phrasal verbs",
+      "difficulty": "easy",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-021",
+      "question": "Choose the correctly spelt word.",
+      "options": [
+        "priviledge",
+        "privilege",
+        "privelege",
+        "privilage"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "सही spelling privilege है।",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-022",
+      "question": "Choose the correctly spelt word.",
+      "options": [
+        "separate",
+        "seperate",
+        "seprate",
+        "separrate"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Separate की सही spelling में बीच में a आता है।",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-023",
+      "question": "Choose the correctly spelt word.",
+      "options": [
+        "definately",
+        "definitely",
+        "definatly",
+        "definetely"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "सही spelling definitely है।",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-024",
+      "question": "Choose the correctly spelt word.",
+      "options": [
+        "occassion",
+        "occasion",
+        "ocassion",
+        "ocasion"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Occasion में double c और single s होता है।",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-025",
+      "question": "Choose the correctly spelt word.",
+      "options": [
+        "maintainance",
+        "maintenance",
+        "maintenence",
+        "maintanance"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "सही spelling maintenance है।",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-026",
+      "question": "Choose the correctly spelt word.",
+      "options": [
+        "committee",
+        "comittee",
+        "commitee",
+        "committe"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Committee में double m और double t आते हैं।",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-027",
+      "question": "Choose the correctly spelt word.",
+      "options": [
+        "embarrass",
+        "embarass",
+        "embarras",
+        "embarrase"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Embarrass में double r और double s होते हैं।",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-028",
+      "question": "Choose the correctly spelt word.",
+      "options": [
+        "environment",
+        "enviroment",
+        "envirnoment",
+        "enviornment"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "सही spelling environment है।",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-029",
+      "question": "Choose the correct word: The medicine had no ___ on him.",
+      "options": [
+        "affect",
+        "effect",
+        "effects",
+        "affection"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "यहाँ noun चाहिए, इसलिए effect सही है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-030",
+      "question": "Choose the correct word: Please ___ my apology.",
+      "options": [
+        "except",
+        "accept",
+        "expect",
+        "aspect"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Accept का अर्थ स्वीकार करना है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-031",
+      "question": "Choose the correct word: The school principal will ___ the ceremony.",
+      "options": [
+        "precede",
+        "proceed",
+        "process",
+        "precedent"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Precede का अर्थ किसी से पहले होना है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-032",
+      "question": "Choose the correct word: There are ___ students today.",
+      "options": [
+        "less",
+        "fewer",
+        "little",
+        "fewest of"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Countable plural noun students के साथ fewer आता है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-033",
+      "question": "Choose the correct word: I have ___ books than you.",
+      "options": [
+        "less",
+        "fewer",
+        "little",
+        "much"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Books countable हैं; तुलना में fewer सही है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-034",
+      "question": "Choose the correct word: The new rule will ___ everyone.",
+      "options": [
+        "effect",
+        "affect",
+        "effects",
+        "affection"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "यहाँ verb चाहिए; affect का अर्थ प्रभाव डालना है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-035",
+      "question": "Choose the correct word: The train remained ___ for an hour.",
+      "options": [
+        "stationary",
+        "stationery",
+        "station",
+        "stationed"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Stationary का अर्थ स्थिर है; stationery का अर्थ लेखन-सामग्री है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-036",
+      "question": "Choose the correct word: I need writing ___.",
+      "options": [
+        "stationary",
+        "stationery",
+        "station",
+        "stationed"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Writing stationery का अर्थ लिखने की सामग्री है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-037",
+      "question": "Choose the correct word: The company will ___ a new policy.",
+      "options": [
+        "adopt",
+        "adapt",
+        "adept",
+        "addict"
+      ],
+      "answerIndex": 0,
+      "explanationHi": "Adopt का अर्थ अपनाना है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-038",
+      "question": "Choose the correct word: Animals ___ to their environment.",
+      "options": [
+        "adopt",
+        "adapt",
+        "adept",
+        "addict"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Adapt का अर्थ परिस्थिति के अनुसार ढलना है।",
+      "topic": "Confusing words",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-039",
+      "question": "Choose the meaning of 'meticulous'.",
+      "options": [
+        "careless",
+        "very careful",
+        "angry",
+        "ordinary"
+      ],
+      "answerIndex": 1,
+      "explanationHi": "Meticulous का अर्थ बहुत सावधानीपूर्वक और बारीकियों पर ध्यान देने वाला है।",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-V-040",
+      "question": "Choose the antonym of 'temporary'.",
+      "options": [
+        "brief",
+        "short-lived",
+        "permanent",
+        "occasional"
+      ],
+      "answerIndex": 2,
+      "explanationHi": "Temporary का opposite permanent है।",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
