@@ -916,7 +916,7 @@ public class MainActivity extends Activity {
         space(englishBank, 7);
         englishBank.addView(label("अंग्रेज़ी भाषा के 200 अभ्यास प्रश्न", 18, DARK, true));
         space(englishBank, 5);
-        englishBank.addView(label("Grammar और Vocabulary के दो समूह · चार विकल्प · हिंदी में उत्तर की व्याख्या · ऑफलाइन अभ्यास", 13, MUTED, false));
+        englishBank.addView(label("Grammar, Vocabulary, Sentence Usage, Reading और Error Correction के 5 समूह · हिंदी व्याख्या · ऑफलाइन अभ्यास", 13, MUTED, false));
         space(englishBank, 12);
         TextView practiseEnglish = actionButton("अभी अभ्यास शुरू करें  →", PURPLE, Color.WHITE);
         englishBank.addView(practiseEnglish);
@@ -1021,7 +1021,7 @@ public class MainActivity extends Activity {
         LinearLayout practice = vertical();
         practice.addView(label("अभ्यास के लिए तैयार?", 18, DARK, true));
         space(practice, 6);
-        practice.addView(label("इस पुस्तक की PDF अलग से भी तैयार की गई है। इस ऐप स्क्रीन में अभी अध्यायों के नोट्स उपलब्ध हैं; PDF डाउनलोड सुविधा अगले चरण में जोड़ी जाएगी।", 13, MUTED, false));
+        practice.addView(label("इस स्क्रीन पर पाँच अध्यायों के नोट्स ऑफलाइन पढ़ सकते हैं। PDF डाउनलोड सुविधा अभी इस संस्करण में उपलब्ध नहीं है।", 13, MUTED, false));
         addCard(practice);
         TextView back = actionButton("Back to Digital Library", PURPLE, Color.WHITE);
         body.addView(back);
