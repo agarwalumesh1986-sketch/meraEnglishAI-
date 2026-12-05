@@ -758,7 +758,8 @@ A. 10  B. 15  C. 20  D. 25
 **Q5.** 1.5 मीटर : 50 सेंटीमीटर का अनुपात क्या है? / Find the ratio of 1.5 metres to 50 centimetres.  
 A. 1:3  B. 2:1  C. 3:1  D. 5:2
 
-**Q6.** दो संख्याओं का अनुपात 4:9 और योग 78 है। छोटी संख्या क्या है? / Two numbers are in the ratio 4:9 and their sum is 78. Find the smaller number. 
+**Q6.** दो संख्याओं का अनुपात 4:9 और योग 78 है। छोटी संख्या क्या है? / Two numbers are in the ratio 4:9 and their sum is 78. Find the smaller number.  
+A. 18  B. 24  C. 30  D. 36 
 
 
 **Q7.** दो संख्याओं का अनुपात 5:2 और अंतर 21 है। बड़ी संख्या क्या है? / Two numbers are in the ratio 5:2 and their difference is 21. Find the larger number.  
