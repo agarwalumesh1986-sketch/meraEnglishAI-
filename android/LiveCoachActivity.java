@@ -71,12 +71,18 @@ public class LiveCoachActivity extends Activity {
         note.setPadding(0, 4, 0, 8);
         root.addView(note);
 
+        // Keep technical backend credentials out of the normal customer screen.
+        // They remain available in a collapsed maintenance section for setup/support.
+        LinearLayout settingsPanel = new LinearLayout(this);
+        settingsPanel.setOrientation(LinearLayout.VERTICAL);
+        settingsPanel.setVisibility(android.view.View.GONE);
+
         backendInput = new EditText(this);
         backendInput.setSingleLine(true);
         backendInput.setTextSize(14);
         backendInput.setHint("Your HTTPS backend URL");
         backendInput.setText(backendUrl);
-        root.addView(backendInput, new LinearLayout.LayoutParams(-1, -2));
+        settingsPanel.addView(backendInput, new LinearLayout.LayoutParams(-1, -2));
 
         codeInput = new EditText(this);
         codeInput.setSingleLine(true);
@@ -84,12 +90,24 @@ public class LiveCoachActivity extends Activity {
         codeInput.setTextSize(14);
         codeInput.setHint("App access code (from backend setup)");
         codeInput.setText(appCode);
-        root.addView(codeInput, new LinearLayout.LayoutParams(-1, -2));
+        settingsPanel.addView(codeInput, new LinearLayout.LayoutParams(-1, -2));
 
         Button save = new Button(this);
         save.setText("Save backend settings");
-        root.addView(save);
+        settingsPanel.addView(save);
         save.setOnClickListener(v -> saveSettings(true));
+
+        Button settingsToggle = new Button(this);
+        settingsToggle.setText("⚙ Technical settings");
+        settingsToggle.setAllCaps(false);
+        settingsToggle.setTextSize(12);
+        settingsToggle.setOnClickListener(v -> {
+            boolean show = settingsPanel.getVisibility() != android.view.View.VISIBLE;
+            settingsPanel.setVisibility(show ? android.view.View.VISIBLE : android.view.View.GONE);
+            settingsToggle.setText(show ? "✕ Hide technical settings" : "⚙ Technical settings");
+        });
+        root.addView(settingsToggle, new LinearLayout.LayoutParams(-1, -2));
+        root.addView(settingsPanel, new LinearLayout.LayoutParams(-1, -2));
 
         webView = new WebView(this);
         webView.setBackgroundColor(Color.rgb(246,247,255));
