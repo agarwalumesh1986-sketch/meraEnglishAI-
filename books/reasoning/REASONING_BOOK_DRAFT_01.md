@@ -1023,3 +1023,160 @@ A. 17 km  B. 18 km  C. 20 km  D. 23 km
 - रास्ते का छोटा नक्शा बनाना अक्सर सबसे सुरक्षित तरीका है। / Drawing a small route sketch is often the safest method.
 
 **अध्याय स्थिति / Chapter status:** अध्याय 4 और 5 का प्रारंभिक द्विभाषी मसौदा जोड़ा गया है। प्रकाशन से पहले प्रश्नों की स्वतंत्र जाँच और पूरे पाठ्यक्रम के अनुरूप कठिनाई-संतुलन आवश्यक है।
+
+
+# अध्याय 6: रक्त संबंध / Blood Relations
+
+## 6.1 परिचय / Introduction
+
+रक्त संबंध के प्रश्नों में परिवार के सदस्यों के बीच रिश्ते पहचानने होते हैं। प्रश्न में दिए गए प्रत्येक वाक्य को ध्यान से पढ़ें और पुरुष/महिला संबंध स्पष्ट रखें। / Blood-relation questions test how family members are related. Read each statement carefully and track whether each person is male or female.
+
+**मुख्य रिश्ते / Common relationships**
+- पिता / Father; माता / Mother
+- पुत्र / Son; पुत्री / Daughter
+- भाई / Brother; बहन / Sister
+- पति / Husband; पत्नी / Wife
+- दादा / Paternal grandfather; दादी / Paternal grandmother
+- नाना / Maternal grandfather; नानी / Maternal grandmother
+- चाचा/ताऊ / Paternal uncle; मामा / Maternal uncle
+- भतीजा / Nephew; भतीजी / Niece
+- भांजा / Sister's son; भांजी / Sister's daughter
+
+## 6.2 हल किए गए उदाहरण / Solved examples
+
+**उदाहरण 1 / Example 1:** अमित, सीमा का भाई है। सीमा, रोहन की माँ है। अमित का रोहन से क्या संबंध है? / Amit is Seema's brother. Seema is Rohan's mother. How is Amit related to Rohan?
+
+हल: माँ का भाई मामा होता है। उत्तर: मामा। / Solution: The brother of one's mother is a maternal uncle. Answer: Maternal uncle.
+
+**उदाहरण 2 / Example 2:** पूजा, करण की बेटी है। करण, मोहन का बेटा है। पूजा का मोहन से क्या संबंध है? / Pooja is Karan's daughter. Karan is Mohan's son. How is Pooja related to Mohan?
+
+हल: मोहन, करण का पिता है; पूजा, मोहन की पोती है। / Solution: Mohan is Karan's father; Pooja is Mohan's granddaughter.
+
+**उदाहरण 3 / Example 3:** रवि, नेहा का पिता है। नेहा, अजय की बहन है। रवि का अजय से क्या संबंध है? / Ravi is Neha's father. Neha is Ajay's sister. How is Ravi related to Ajay?
+
+हल: नेहा और अजय भाई-बहन हैं; उनका पिता समान है। रवि, अजय का पिता है। / Solution: Neha and Ajay are siblings and share the same father. Ravi is Ajay's father.
+
+**उदाहरण 4 / Example 4:** रीना, मीना की माँ है। मीना, सोहन की पत्नी है। रीना का सोहन से क्या संबंध है? / Reena is Meena's mother. Meena is Sohan's wife. How is Reena related to Sohan?
+
+हल: पत्नी की माँ सास होती है। / Solution: The mother of one's wife is one's mother-in-law.
+
+**उदाहरण 5 / Example 5:** दीपक, नितिन का पुत्र है। नितिन, कविता का भाई है। कविता का दीपक से क्या संबंध है? / Deepak is Nitin's son. Nitin is Kavita's brother. How is Kavita related to Deepak?
+
+हल: पिता की बहन बुआ होती है। / Solution: The sister of one's father is a paternal aunt.
+
+**उदाहरण 6 / Example 6:** एक महिला की ओर इशारा करके राहुल कहता है, “वह मेरी माँ के इकलौते बेटे की पत्नी है।” महिला का राहुल से क्या संबंध है? / Pointing to a woman, Rahul says, “She is the wife of the only son of my mother.” How is the woman related to Rahul?
+
+हल: राहुल अपनी माँ का इकलौता बेटा है; उस बेटे की पत्नी राहुल की पत्नी है। / Solution: Rahul is the only son, so the woman is Rahul's wife.
+
+**उदाहरण 7 / Example 7:** अंशु, बबीता की बेटी है। बबीता, चंदन की बहन है। चंदन का अंशु से क्या संबंध है? / Anshu is Babita's daughter. Babita is Chandan's sister. How is Chandan related to Anshu?
+
+हल: माँ का भाई मामा होता है। / Solution: Chandan is Anshu's maternal uncle.
+
+**उदाहरण 8 / Example 8:** मोहित, सुमित का भाई है। सुमित, राधा का पिता है। मोहित का राधा से क्या संबंध है? / Mohit is Sumit's brother. Sumit is Radha's father. How is Mohit related to Radha?
+
+हल: पिता का भाई चाचा/ताऊ होता है। दिए गए तथ्य से उम्र का क्रम नहीं पता, इसलिए सामान्य उत्तर पितृ पक्ष का चाचा है। / Solution: The brother of one's father is a paternal uncle. The facts do not establish whether he is younger or older.
+
+**उदाहरण 9 / Example 9:** काजल, विनय की माँ है। विनय, लता का पिता है। काजल का लता से क्या संबंध है? / Kajal is Vinay's mother. Vinay is Lata's father. How is Kajal related to Lata?
+
+हल: पिता की माँ दादी होती है। / Solution: The mother of one's father is a paternal grandmother.
+
+**उदाहरण 10 / Example 10:** A, B की बहन है। B, C का पिता है। A का C से क्या संबंध है? / A is B's sister. B is C's father. How is A related to C?
+
+हल: पिता की बहन बुआ होती है। / Solution: The sister of one's father is a paternal aunt.
+
+## 6.3 अभ्यास प्रश्न / Practice questions
+
+**Q1.** मोहन, रीता का भाई है। रीता, सोनू की माँ है। मोहन का सोनू से क्या संबंध है? / Mohan is Rita's brother. Rita is Sonu's mother. How is Mohan related to Sonu?  
+A. पिता / Father  B. मामा / Maternal uncle  C. भाई / Brother  D. दादा / Grandfather
+
+**Q2.** सीमा, राज की बेटी है। राज, कमल का बेटा है। सीमा का कमल से क्या संबंध है? / Seema is Raj's daughter. Raj is Kamal's son. How is Seema related to Kamal?  
+A. पोती / Granddaughter  B. बहन / Sister  C. माँ / Mother  D. भतीजी / Niece
+
+**Q3.** अजय, विजय का पिता है। विजय, पूजा का भाई है। अजय का पूजा से क्या संबंध है? / Ajay is Vijay's father. Vijay is Pooja's brother. How is Ajay related to Pooja?  
+A. चाचा / Uncle  B. पिता / Father  C. भाई / Brother  D. नाना / Maternal grandfather
+
+**Q4.** राधा, गीता की माँ है। गीता, अमन की पत्नी है। राधा का अमन से क्या संबंध है? / Radha is Geeta's mother. Geeta is Aman's wife. How is Radha related to Aman?  
+A. बहन / Sister  B. सास / Mother-in-law  C. बेटी / Daughter  D. दादी / Grandmother
+
+**Q5.** करण, रोहित का पुत्र है। रोहित, मीना का भाई है। मीना का करण से क्या संबंध है? / Karan is Rohit's son. Rohit is Meena's brother. How is Meena related to Karan?  
+A. माँ / Mother  B. बुआ / Paternal aunt  C. बहन / Sister  D. पुत्री / Daughter
+
+**Q6.** नीलम, पूजा की बहन है। पूजा, आरव की माँ है। नीलम का आरव से क्या संबंध है? / Neelam is Pooja's sister. Pooja is Aarav's mother. How is Neelam related to Aarav?  
+A. मौसी / Maternal aunt  B. दादी / Grandmother  C. बहन / Sister  D. बेटी / Daughter
+
+**Q7.** रमेश, सुरेश का पिता है। सुरेश, महेश का पिता है। रमेश का महेश से क्या संबंध है? / Ramesh is Suresh's father. Suresh is Mahesh's father. How is Ramesh related to Mahesh?  
+A. पिता / Father  B. भाई / Brother  C. दादा / Grandfather  D. मामा / Maternal uncle
+
+**Q8.** एक पुरुष कहता है, “यह लड़की मेरी माँ की बेटी है।” लड़की का उस पुरुष से क्या संबंध है? / A man says, “This girl is my mother's daughter.” How is the girl related to him?  
+A. माँ / Mother  B. बहन / Sister  C. पत्नी / Wife  D. बेटी / Daughter
+
+**Q9.** A, B का पुत्र है। B, C की पुत्री है। A का C से क्या संबंध है? / A is B's son. B is C's daughter. How is A related to C?  
+A. नाती / Grandson (daughter's son)  B. पुत्र / Son  C. भाई / Brother  D. पिता / Father
+
+**Q10.** कविता, नरेश की पत्नी है। नरेश, रीना का भाई है। कविता का रीना से क्या संबंध है? / Kavita is Naresh's wife. Naresh is Reena's brother. How is Kavita related to Reena?  
+A. भाभी / Sister-in-law  B. माँ / Mother  C. बेटी / Daughter  D. मौसी / Maternal aunt
+
+**Q11.** दीप, अंश का भाई है। अंश, रानी की बेटी है। दीप का रानी से क्या संबंध है? / Deep is Ansh's brother. Ansh is Rani's daughter. How is Deep related to Rani?  
+A. पुत्र / Son  B. पिता / Father  C. भाई / Brother  D. दादा / Grandfather
+
+**Q12.** शालिनी, मनोज की माँ है। मनोज, किरण का पति है। शालिनी का किरण से क्या संबंध है? / Shalini is Manoj's mother. Manoj is Kiran's husband. How is Shalini related to Kiran?  
+A. ननद / Sister-in-law  B. सास / Mother-in-law  C. बेटी / Daughter  D. बहन / Sister
+
+**Q13.** पायल, सुमन की बेटी है। सुमन, राजेश की बेटी है। पायल का राजेश से क्या संबंध है? / Payal is Suman's daughter. Suman is Rajesh's daughter. How is Payal related to Rajesh?  
+A. पोती / Granddaughter  B. बहन / Sister  C. माँ / Mother  D. बुआ / Aunt
+
+**Q14.** अमर, भारत का भाई है। भारत, चंदा का पिता है। अमर का चंदा से क्या संबंध है? / Amar is Bharat's brother. Bharat is Chanda's father. How is Amar related to Chanda?  
+A. मामा / Maternal uncle  B. चाचा / Paternal uncle  C. पिता / Father  D. पुत्र / Son
+
+**Q15.** एक महिला कहती है, “वह पुरुष मेरे पिता का पुत्र है और मेरा भाई नहीं है।” वह पुरुष महिला से कैसे संबंधित है? / A woman says, “That man is my father's son and is not my brother.” How is he related to her?  
+A. पिता / Father  B. पति / Husband  C. स्वयं महिला / The woman herself  D. पुत्र / Son
+
+**Q16.** लव, कुश का पिता है। कुश, तारा का पिता है। लव का तारा से क्या संबंध है? / Lav is Kush's father. Kush is Tara's father. How is Lav related to Tara?  
+A. दादा / Grandfather  B. पिता / Father  C. भाई / Brother  D. मामा / Maternal uncle
+
+**Q17.** गीता, सीमा की माँ है। सीमा, निखिल की माँ है। गीता का निखिल से क्या संबंध है? / Geeta is Seema's mother. Seema is Nikhil's mother. How is Geeta related to Nikhil?  
+A. दादी / Paternal grandmother  B. नानी / Maternal grandmother  C. बहन / Sister  D. बेटी / Daughter
+
+**Q18.** राकेश, दिनेश की बहन का पुत्र है। राकेश का दिनेश से क्या संबंध है? / Rakesh is the son of Dinesh's sister. How is Rakesh related to Dinesh?  
+A. भतीजा / Nephew (brother's son)  B. भांजा / Nephew (sister's son)  C. भाई / Brother  D. पुत्र / Son
+
+**Q19.** यदि P, Q की पत्नी है और Q, R का पिता है, तो P का R से क्या संबंध है? / If P is Q's wife and Q is R's father, how is P related to R?  
+A. माँ / Mother  B. बहन / Sister  C. बेटी / Daughter  D. बुआ / Aunt
+
+**Q20.** नंदिनी, अर्पित की बेटी है। अर्पित, विवेक का बेटा है। नंदिनी का विवेक से क्या संबंध है? / Nandini is Arpit's daughter. Arpit is Vivek's son. How is Nandini related to Vivek?  
+A. पोती / Granddaughter  B. बहन / Sister  C. माँ / Mother  D. भतीजी / Niece
+
+## 6.4 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | B | रीता की माँ का भाई मोहन, सोनू का मामा है। | The brother of Sonu's mother is his maternal uncle. |
+| 2 | A | राज, कमल का बेटा है; राज की बेटी कमल की पोती है। | Seema is the granddaughter of Kamal. |
+| 3 | B | विजय और पूजा भाई-बहन हैं; उनका पिता अजय है। | Ajay is also Pooja's father. |
+| 4 | B | पत्नी की माँ सास होती है। | A wife's mother is the mother-in-law. |
+| 5 | B | पिता की बहन बुआ होती है। | The father's sister is a paternal aunt. |
+| 6 | A | माँ की बहन मौसी होती है। | The mother's sister is a maternal aunt. |
+| 7 | C | पिता के पिता दादा होते हैं। | The father's father is the grandfather. |
+| 8 | B | माँ की बेटी, दिए गए पुरुष की बहन है। | The mother's daughter is his sister. |
+| 9 | A | C, B का माता/पिता है; A, C की बेटी का बेटा यानी नाती है। | A is the son of C's daughter, hence a grandson through a daughter. |
+| 10 | A | भाई की पत्नी भाभी होती है। | A brother's wife is a sister-in-law. |
+| 11 | A | अंश और दीप भाई-बहन हैं; रानी अंश की माँ है, इसलिए दीप भी उसका पुत्र है। | Deep is also Rani's son. |
+| 12 | B | पति की माँ सास होती है। | The husband's mother is the mother-in-law. |
+| 13 | A | सुमन, राजेश की बेटी है; सुमन की बेटी राजेश की पोती है। | Payal is Rajesh's granddaughter. |
+| 14 | B | पिता का भाई चाचा/ताऊ होता है। | The father's brother is a paternal uncle. |
+| 15 | C | पिता का पुत्र जो उसका भाई नहीं है, वह महिला स्वयं है। | Her father's son who is not her brother is the woman herself. |
+| 16 | A | पिता के पिता दादा होते हैं। | Lav is Tara's grandfather. |
+| 17 | B | माँ की माँ नानी होती है। | Geeta is Nikhil's maternal grandmother. |
+| 18 | B | बहन का पुत्र भांजा होता है। | A sister's son is a nephew through a sister. |
+| 19 | A | Q, R का पिता है और P उसकी पत्नी है; प्रश्न के सामान्य पारिवारिक अर्थ में P, R की माँ है। | P is Q's wife and Q is R's father; P is R's mother. |
+| 20 | A | विवेक, अर्पित के पिता हैं; अर्पित की बेटी विवेक की पोती है। | Nandini is Vivek's granddaughter. |
+
+## 6.5 परीक्षा रणनीति / Exam strategy
+
+- परिवार का छोटा वंश-वृक्ष बनाइए। / Draw a small family tree.
+- हर व्यक्ति का लिंग तभी तय करें जब प्रश्न में संकेत हो। / Assign gender only when the question provides a clue.
+- “माँ का भाई” और “पिता का भाई” अलग रिश्ते हैं। / A mother's brother and a father's brother are different relations.
+- “भांजा/भांजी” बहन की संतान के लिए और “भतीजा/भतीजी” भाई की संतान के लिए प्रयोग होता है। / A sister's child is a nephew/niece through a sister; a brother's child is through a brother.
+- उल्टी दिशा में रिश्ता पूछे जाने पर वाक्य को फिर से क्रमवार पढ़ें। / If the relation is asked in reverse, trace the statements again in order.
+
+**अध्याय स्थिति / Chapter status:** रक्त संबंध का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। स्वतंत्र विषय-विशेषज्ञ समीक्षा अभी बाकी है।
