@@ -68,9 +68,9 @@ shutil.copy2(avatar, assets / "coach_mia_avatar.jpg")
 exam_source = root / "curriculum" / "exam"
 exam_target = assets / "exam"
 exam_target.mkdir(parents=True, exist_ok=True)
-exam_files = sorted(exam_source.glob("english_language_*.json"))
+exam_files = sorted(exam_source.glob("*.json"))
 if not exam_files:
-    sys.exit("No English Language exam question-bank JSON files found.")
+    sys.exit("No exam question-bank JSON files found.")
 for source in exam_files:
     shutil.copy2(source, exam_target / source.name)
     if (exam_target / source.name).read_bytes() != source.read_bytes():
@@ -80,4 +80,4 @@ copied_avatar = assets / "coach_mia_avatar.jpg"
 if copied_avatar.stat().st_size != avatar.stat().st_size:
     sys.exit("Coach Mia portrait asset copy verification failed.")
 
-print(f"AI Coach integration completed; permissions, activities, portrait and {len(exam_files)} English exam bank asset(s) verified.")
+print(f"AI Coach integration completed; permissions, activities, portrait and {len(exam_files)} exam bank asset(s) verified.")
