@@ -3,21 +3,39 @@
 ## Editorial standard
 The four books must be genuine self-study books, not page-count padding. Target 150–200 readable A4 pages per subject after PDF rendering. Page count is a consequence of complete lessons, worked examples, diagrams/tables where useful, exercises, answer keys and explanations. Do not repeat filler text to hit a page target.
 
+## Mandatory bilingual (Hindi + English) standard
+Every book must be genuinely bilingual throughout, not Hindi-only with occasional English terms. It must serve both Hindi-medium and English-medium learners.
+
+- Every concept, rule, definition, formula explanation, worked example, instruction, question, option, hint, answer and solution must be available in BOTH Hindi and English.
+- For every practice question and mock-test question, show the complete question and all options in both languages. Keep numbering and option labels identical across both versions.
+- Provide the correct answer in both languages, followed by a step-by-step explanation in Hindi AND a matching step-by-step explanation in English. The reasoning and final result must be equivalent in both languages.
+- Technical terms should show the English term with a clear Hindi meaning on first use; retain standard English terminology where useful for exam familiarity.
+- Vocabulary chapters may teach English words, but instructions, definitions, example context and answer explanations must still be bilingual.
+- Reading-comprehension passages may be in English where the exam requires it, but include Hindi support/meaning and bilingual questions, options, answers and explanations.
+- Use a Unicode Devanagari font embedded in every PDF. Test Hindi matras, conjuncts, punctuation, mixed Hindi-English lines, searchable text and copy/paste in common Android and desktop PDF readers.
+- Never use machine-translated or shortened explanations in one language that change the teaching detail. Bilingual content must be proofread for accuracy and natural language.
+
 ## Common book structure (each subject)
-1. Cover, edition/date, intended exam level and contents.
-2. How to use the book; syllabus map; diagnostic test.
+1. Cover, edition/date, intended exam level and bilingual contents.
+2. How to use the book; bilingual syllabus map; diagnostic test in both languages.
 3. 20–30 focused chapters, each with:
-   - learning objectives and prerequisite recap;
-   - clear Hindi explanation with standard English/technical terms;
-   - rules/formulae/concepts and exceptions;
-   - at least 8–12 fully worked examples with steps;
-   - common traps and exam-time shortcuts (only when mathematically/logically valid);
-   - 20–30 practice questions graded easy/medium/hard;
-   - answer key with explanations, not answer letters alone;
-   - quick revision sheet.
-4. Chapter tests, mixed practice, 3–5 full-length subject mock tests, detailed solutions.
-5. Glossary/formula sheet and revision calendar.
-6. Source list and content review date; current-affairs facts must be date-stamped.
+   - learning objectives and prerequisite recap in Hindi and English;
+   - clear Hindi and English explanation with standard technical terms;
+   - rules/formulae/concepts, exceptions and bilingual examples;
+   - at least 8–12 fully worked examples with steps explained in both languages;
+   - common traps and valid exam-time shortcuts in both languages;
+   - 20–30 practice questions graded easy/medium/hard, with bilingual questions/options;
+   - correct answers and full explanations in both Hindi and English;
+   - bilingual quick-revision sheet.
+4. Chapter tests, mixed practice, 3–5 full-length subject mock tests, bilingual questions, answer keys and detailed solutions.
+5. Bilingual glossary/formula sheet and revision calendar.
+6. Source list and content review date; current-affairs facts must be date-stamped and explained in both languages.
+
+## Page-count policy
+- Target 150–200 A4 pages per subject as a minimum design target, with bilingual content included. Bilingual explanations, questions and solutions may increase the final page count; this is acceptable and preferable to shrinking fonts or omitting teaching detail.
+- Do not force a hard 200-page ceiling if the extra pages are needed for complete Hindi and English instruction. The priority is complete, readable, accurate learning material.
+- Page count must come from substantive material: chapter explanations, worked examples, bilingual exercises, detailed solutions, diagrams/tables, revision sheets and mock tests. Never pad by repeating text or adding blank pages.
+- Use readable body text and adequate line spacing. If a complete bilingual explanation needs more space, continue it on the next page rather than compressing it.
 
 ## Book 1 — English Language (target 160–180 pages)
 - Grammar foundations: parts of speech, phrase/clause, sentence structure.
