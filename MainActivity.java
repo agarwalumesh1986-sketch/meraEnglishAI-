@@ -1030,10 +1030,10 @@ public class MainActivity extends Activity {
         englishParams.bottomMargin = dp(14);
         body.addView(englishBank, englishParams);
 
-        addStudyBookCard("ENGLISH LANGUAGE · STUDY BOOK", "अंग्रेज़ी भाषा: Grammar, Vocabulary और अभ्यास", "English Language", PURPLE);
-        addStudyBookCard("REASONING · STUDY BOOK", "तर्कशक्ति, श्रृंखला, कोडिंग और पहेलियाँ", "Reasoning", Color.rgb(20, 130, 120));
-        addStudyBookCard("MATHS · STUDY BOOK", "गणितीय सूत्र, उदाहरण और अभ्यास", "Maths", Color.rgb(190, 112, 20));
-        addStudyBookCard("GENERAL AWARENESS · STUDY BOOK", "भारत, विश्व, विज्ञान, संविधान और पर्यावरण", "General Awareness", Color.rgb(48, 105, 175));
+        addStudyBookCard("ENGLISH LANGUAGE · QUICK NOTES", "अंग्रेज़ी भाषा: Grammar, Vocabulary और अभ्यास के संक्षिप्त नोट्स", "English Language", PURPLE);
+        addStudyBookCard("REASONING · QUICK NOTES", "तर्कशक्ति, श्रृंखला, कोडिंग और पहेलियों के संक्षिप्त नोट्स", "Reasoning", Color.rgb(20, 130, 120));
+        addStudyBookCard("MATHS · QUICK NOTES", "गणितीय सूत्र और अभ्यास के संक्षिप्त नोट्स", "Maths", Color.rgb(190, 112, 20));
+        addStudyBookCard("GENERAL AWARENESS · QUICK NOTES", "भारत, विश्व, विज्ञान, संविधान और पर्यावरण के संक्षिप्त नोट्स", "General Awareness", Color.rgb(48, 105, 175));
     }
 
     private void addStudyBookCard(String eyebrow, String heading, String subject, int accent) {
@@ -1053,7 +1053,7 @@ public class MainActivity extends Activity {
     }
 
     private void showStudyBook(String subject) {
-        makeScreen(subject + " Study Book", "ऑफलाइन अध्ययन सामग्री · हिंदी सहायता", 2);
+        makeScreen(subject + " Quick Notes", "संक्षिप्त ऑफलाइन नोट्स · हिंदी सहायता", 2);
         String[][] chapters;
         if ("English Language".equals(subject)) {
             chapters = new String[][] {
@@ -1105,7 +1105,7 @@ public class MainActivity extends Activity {
             lp.bottomMargin = dp(10);
             body.addView(card, lp);
         }
-        TextView downloadPdf = actionButton("📄  PDF डाउनलोड करें", PURPLE, Color.WHITE);
+        TextView downloadPdf = actionButton("📄  Quick Notes PDF डाउनलोड करें", PURPLE, Color.WHITE);
         LinearLayout.LayoutParams pdfParams = params(-1, -2);
         pdfParams.topMargin = dp(4);
         pdfParams.bottomMargin = dp(12);
