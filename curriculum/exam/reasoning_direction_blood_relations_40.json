@@ -1,0 +1,570 @@
+{
+  "subject": "Reasoning",
+  "group": "Direction Sense and Blood Relations",
+  "groupNumber": 3,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "RE-DR-001",
+      "question": "Direction sense: A person walks 5 km north, then 3 km east. In which direction is the person from the starting point?",
+      "options": [
+        "North-East",
+        "North-West",
+        "South-East",
+        "South-West"
+      ],
+      "answerIndex": 0,
+      "topic": "easy",
+      "explanationHi": "उत्तर और पूर्व की ओर जाने पर शुरुआती स्थान से दिशा उत्तर-पूर्व होगी।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-002",
+      "question": "A man faces east and turns left. Which direction is he facing now?",
+      "options": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "पूर्व की ओर मुँह करके बाएँ मुड़ने पर दिशा उत्तर होती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-003",
+      "question": "Rita walks 4 m south, turns left and walks 3 m. Which direction is she from the start?",
+      "options": [
+        "South-East",
+        "South-West",
+        "North-East",
+        "North-West"
+      ],
+      "answerIndex": 0,
+      "topic": "medium",
+      "explanationHi": "दक्षिण की ओर मुँह करके बाएँ मुड़ने पर पूर्व दिशा आती है; इसलिए स्थिति दक्षिण-पूर्व है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-004",
+      "question": "A person faces north, turns right, then right again. Final direction?",
+      "options": [
+        "East",
+        "West",
+        "South",
+        "North"
+      ],
+      "answerIndex": 2,
+      "topic": "easy",
+      "explanationHi": "उत्तर से दाएँ पूर्व, फिर दाएँ दक्षिण दिशा होती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-005",
+      "question": "A walks 6 km east and then 6 km west. How far is A from the start?",
+      "options": [
+        "6 km",
+        "12 km",
+        "0 km",
+        "3 km"
+      ],
+      "answerIndex": 2,
+      "topic": "easy",
+      "explanationHi": "दोनों चालें विपरीत और बराबर हैं, इसलिए शुरुआती स्थान पर लौट आएगा।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-006",
+      "question": "A person faces south and turns left. Which direction now?",
+      "options": [
+        "West",
+        "East",
+        "North",
+        "South"
+      ],
+      "answerIndex": 1,
+      "topic": "medium",
+      "explanationHi": "दक्षिण की ओर मुँह करके बाएँ मुड़ने पर पश्चिम नहीं, पूर्व दिशा होती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-007",
+      "question": "Mohan walks 8 m north, then 8 m east. In which direction is he from start?",
+      "options": [
+        "North-East",
+        "South-East",
+        "North-West",
+        "South-West"
+      ],
+      "answerIndex": 0,
+      "topic": "easy",
+      "explanationHi": "उत्तर और पूर्व का संयुक्त विस्थापन उत्तर-पूर्व दिशा में है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-008",
+      "question": "A girl faces west and turns 180 degrees. Which direction does she face?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answerIndex": 2,
+      "topic": "easy",
+      "explanationHi": "180 डिग्री घूमने पर विपरीत दिशा आती है; पश्चिम की विपरीत पूर्व है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-009",
+      "question": "A man walks 10 m north, 4 m south. How far north is he from start?",
+      "options": [
+        "4 m",
+        "6 m",
+        "10 m",
+        "14 m"
+      ],
+      "answerIndex": 1,
+      "topic": "medium",
+      "explanationHi": "उत्तर की 10 मीटर चाल में से दक्षिण की 4 मीटर चाल घटाएँ: 6 मीटर उत्तर।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-010",
+      "question": "Facing east, Rahul turns right, then left. Final direction?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answerIndex": 2,
+      "topic": "medium",
+      "explanationHi": "पूर्व से दाएँ दक्षिण और फिर बाएँ मुड़ने पर वापस पूर्व दिशा होगी।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-011",
+      "question": "A person walks 3 km west and 4 km north. Which direction is the final position from start?",
+      "options": [
+        "North-East",
+        "North-West",
+        "South-West",
+        "South-East"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "पश्चिम और उत्तर की चाल मिलकर उत्तर-पश्चिम स्थिति बनाती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-012",
+      "question": "The sun is setting. Which direction is a person facing if the sun is directly in front?",
+      "options": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "सूर्य पश्चिम में अस्त होता है, इसलिए सामने पश्चिम दिशा है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-013",
+      "question": "A person faces north-west and turns 90 degrees clockwise. Which direction now?",
+      "options": [
+        "North-East",
+        "South-West",
+        "South-East",
+        "West"
+      ],
+      "answerIndex": 0,
+      "topic": "hard",
+      "explanationHi": "उत्तर-पश्चिम से 90 डिग्री घड़ी की दिशा में घूमने पर उत्तर-पूर्व होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-014",
+      "question": "A walks 5 m east, 5 m south, then 5 m west. Where is A from start?",
+      "options": [
+        "5 m north",
+        "5 m south",
+        "5 m east",
+        "At start"
+      ],
+      "answerIndex": 1,
+      "topic": "medium",
+      "explanationHi": "पूर्व और पश्चिम की 5-5 मीटर चाल कट जाती है; 5 मीटर दक्षिण बचता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-015",
+      "question": "Facing south, turn 90 degrees clockwise. Direction?",
+      "options": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "answerIndex": 1,
+      "topic": "medium",
+      "explanationHi": "दक्षिण से घड़ी की दिशा में 90 डिग्री घूमने पर पश्चिम होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-016",
+      "question": "A person walks 7 m north and 24 m east. What is the straight-line distance from start?",
+      "options": [
+        "25 m",
+        "31 m",
+        "17 m",
+        "24 m"
+      ],
+      "answerIndex": 0,
+      "topic": "hard",
+      "explanationHi": "समकोण त्रिभुज में दूरी √(7²+24²)=√625=25 मीटर है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-017",
+      "question": "If north becomes east and east becomes south, what does west become?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answerIndex": 0,
+      "topic": "hard",
+      "explanationHi": "हर दिशा 90 डिग्री घड़ी की दिशा में बदली है; पश्चिम बदलकर उत्तर होगा।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-018",
+      "question": "A man faces west, turns left, then turns 180 degrees. Final direction?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answerIndex": 1,
+      "topic": "hard",
+      "explanationHi": "पश्चिम से बाएँ दक्षिण, फिर 180 डिग्री घूमकर उत्तर? दक्षिण की विपरीत उत्तर है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-019",
+      "question": "A walks 2 km north, 2 km east, 2 km south. Where is A from start?",
+      "options": [
+        "2 km east",
+        "2 km west",
+        "2 km north",
+        "At start"
+      ],
+      "answerIndex": 0,
+      "topic": "medium",
+      "explanationHi": "उत्तर और दक्षिण की चाल कट जाती है; 2 किमी पूर्व बचता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-020",
+      "question": "At noon, a person's shadow is shortest and points approximately which direction in India?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answerIndex": 0,
+      "topic": "hard",
+      "explanationHi": "भारत उत्तरी गोलार्ध में है; दोपहर में सूर्य सामान्यतः दक्षिण में होता है और छाया उत्तर की ओर पड़ती है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-021",
+      "question": "Pointing to a woman, Raj says, 'She is the daughter of my mother's only son.' How is she related to Raj?",
+      "options": [
+        "Sister",
+        "Daughter",
+        "Mother",
+        "Niece"
+      ],
+      "answerIndex": 1,
+      "topic": "medium",
+      "explanationHi": "राज की माँ का इकलौता बेटा राज है; उसकी बेटी राज की बेटी होगी।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-022",
+      "question": "A is the brother of B. B is the mother of C. How is A related to C?",
+      "options": [
+        "Father",
+        "Maternal uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "B, C की माँ है और A उसका भाई है; इसलिए A, C का मामा है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-023",
+      "question": "P is the father of Q. Q is the sister of R. How is P related to R?",
+      "options": [
+        "Uncle",
+        "Father",
+        "Brother",
+        "Grandfather"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "Q और R भाई-बहन हैं तथा P, Q के पिता हैं; इसलिए P, R के भी पिता हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-024",
+      "question": "M is the mother of N. N is the father of O. How is M related to O?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Grandmother",
+        "Sister"
+      ],
+      "answerIndex": 2,
+      "topic": "easy",
+      "explanationHi": "N, O के पिता हैं और M, N की माँ हैं; इसलिए M दादी/नानी (grandmother) हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-025",
+      "question": "X is the sister of Y. Y is the son of Z. How is X related to Z?",
+      "options": [
+        "Daughter",
+        "Mother",
+        "Aunt",
+        "Grandmother"
+      ],
+      "answerIndex": 0,
+      "topic": "easy",
+      "explanationHi": "X, Y की बहन है और Y, Z का बेटा है; इसलिए X, Z की बेटी है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-026",
+      "question": "A is the wife of B. C is the son of A and B. How is B related to C?",
+      "options": [
+        "Uncle",
+        "Father",
+        "Brother",
+        "Grandfather"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "A, B की पत्नी है और C उनका बेटा है; इसलिए B, C के पिता हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-027",
+      "question": "K is the brother of L. L is the daughter of M. How is K related to M?",
+      "options": [
+        "Son",
+        "Father",
+        "Uncle",
+        "Nephew"
+      ],
+      "answerIndex": 0,
+      "topic": "medium",
+      "explanationHi": "K और L भाई-बहन हैं; L, M की बेटी है, इसलिए K भी M का बेटा है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-028",
+      "question": "R is the father of S. T is the wife of S. How is T related to R?",
+      "options": [
+        "Daughter",
+        "Daughter-in-law",
+        "Sister",
+        "Mother"
+      ],
+      "answerIndex": 1,
+      "topic": "medium",
+      "explanationHi": "S, R का बेटा/बेटी है और T उसकी पत्नी है; T, R की बहू है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-029",
+      "question": "A is the mother of B. B is the sister of C. C is the father of D. How is A related to D?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Grandmother",
+        "Sister"
+      ],
+      "answerIndex": 2,
+      "topic": "hard",
+      "explanationHi": "B और C भाई-बहन हैं; A, C की माँ हैं और C, D के पिता हैं; A दादी/नानी हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-030",
+      "question": "Pointing to a boy, Neha says, 'He is the son of my father's only daughter.' How is the boy related to Neha?",
+      "options": [
+        "Brother",
+        "Son",
+        "Nephew",
+        "Cousin"
+      ],
+      "answerIndex": 1,
+      "topic": "medium",
+      "explanationHi": "नेहा के पिता की इकलौती बेटी नेहा है; उस बेटे का संबंध नेहा से बेटा है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-031",
+      "question": "P is the daughter of Q. Q is the son of R. How is R related to P?",
+      "options": [
+        "Parent",
+        "Grandparent",
+        "Sibling",
+        "Uncle"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "Q, P के माता/पिता हैं और R, Q के माता/पिता हैं; इसलिए R, P के दादा/दादी हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-032",
+      "question": "A is the son of B. C is the daughter of A. How is B related to C?",
+      "options": [
+        "Grandparent",
+        "Parent",
+        "Aunt",
+        "Sister"
+      ],
+      "answerIndex": 0,
+      "topic": "easy",
+      "explanationHi": "A, C के पिता हैं और B, A के माता/पिता हैं; इसलिए B, C के दादा/दादी हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-033",
+      "question": "M is the brother of N. N is the wife of O. How is M related to O?",
+      "options": [
+        "Brother-in-law",
+        "Father-in-law",
+        "Son-in-law",
+        "Cousin"
+      ],
+      "answerIndex": 0,
+      "topic": "medium",
+      "explanationHi": "N, O की पत्नी है और M, N का भाई है; इसलिए M, O का साला/ब्रदर-इन-लॉ है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-034",
+      "question": "A is the father of B and C. B is the mother of D. How is C related to D?",
+      "options": [
+        "Father",
+        "Maternal uncle or aunt",
+        "Grandmother",
+        "Brother"
+      ],
+      "answerIndex": 1,
+      "topic": "medium",
+      "explanationHi": "B और C भाई-बहन हैं; B, D की माँ है, इसलिए C, D का मामा या मौसी है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-035",
+      "question": "Ravi's mother's brother is the father of Sita. How is Sita related to Ravi?",
+      "options": [
+        "Sister",
+        "Cousin",
+        "Aunt",
+        "Niece"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "रवि की माँ का भाई उसका मामा है; मामा की बेटी रवि की कज़िन/ममेरी बहन है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-036",
+      "question": "A is married to B. B is the son of C. How is A related to C?",
+      "options": [
+        "Daughter-in-law or son-in-law",
+        "Parent",
+        "Sibling",
+        "Grandchild"
+      ],
+      "answerIndex": 0,
+      "topic": "medium",
+      "explanationHi": "A, C के बेटे B का जीवनसाथी है; इसलिए A, C का बहू/दामाद है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-037",
+      "question": "T is the only son of U. V is the daughter of T. How is U related to V?",
+      "options": [
+        "Parent",
+        "Grandparent",
+        "Aunt",
+        "Sister"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "T, V के पिता हैं और U, T के माता/पिता हैं; इसलिए U, V के दादा/दादी हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-038",
+      "question": "A is the sister of B. B is the father of C. How is A related to C?",
+      "options": [
+        "Aunt",
+        "Mother",
+        "Sister",
+        "Grandmother"
+      ],
+      "answerIndex": 0,
+      "topic": "easy",
+      "explanationHi": "B, C के पिता हैं और A, B की बहन है; इसलिए A, C की बुआ हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-039",
+      "question": "P is the mother of Q and R. Q is the husband of S. How is R related to S?",
+      "options": [
+        "Brother-in-law or sister-in-law",
+        "Parent",
+        "Child",
+        "Grandparent"
+      ],
+      "answerIndex": 0,
+      "topic": "medium",
+      "explanationHi": "Q और R भाई-बहन हैं; Q, S का पति है, इसलिए R, S का साला/साली है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "RE-DR-040",
+      "question": "A's daughter is B. B's son is C. How is A related to C?",
+      "options": [
+        "Parent",
+        "Grandparent",
+        "Uncle",
+        "Brother"
+      ],
+      "answerIndex": 1,
+      "topic": "easy",
+      "explanationHi": "B, A की बेटी है और C, B का बेटा है; A, C के नाना/नानी या दादा/दादी हैं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
