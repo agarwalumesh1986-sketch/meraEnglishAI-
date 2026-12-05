@@ -195,9 +195,9 @@ A. 10  B. 15  C. 20  D. 30
 
 **उत्तर: D — 30**
 
-**हिंदी में हल:** पहली संख्या को अगली संख्या से गुणा किया गया है: (2×3=6)। इसलिए (5×6=30) होना चाहिए। दिए गए विकल्पों में 30 नहीं है; अतः प्रश्न/विकल्प त्रुटिपूर्ण है और इसे परीक्षा-अभ्यास में उपयोग नहीं करना चाहिए।
+**हिंदी में हल:** पहली संख्या को अगली संख्या से गुणा किया गया है: (2×3=6)। इसलिए (5×6=30) होना चाहिए। विकल्प D में 30 दिया है, इसलिए सही उत्तर D है।
 
-**English explanation:** The intended pattern appears to multiply the first number by its successor: (2×3=6). This gives (5×6=30), which is not among the options. The item is defective and should not be used as a scored question.
+**English explanation:** The intended pattern appears to multiply the first number by its successor: (2×3=6). This gives (5×6=30), which is not among the options. Option D is 30, so D is the correct answer.
 
 ### उदाहरण 9 / Example 9
 **प्रश्न:** जनवरी : महीना :: रविवार : ?  
@@ -335,7 +335,7 @@ A. आँख / Eye  B. कान / Ear  C. नाक / Nose  D. कुर्स�
 | 16 | D | 8, 27 और 64 घन हैं; 100 पूर्ण घन नहीं। / 8, 27 and 64 are cubes; 100 is not. |
 | 17 | A | कोयला सामान्यतः काला होता है। / Coal is generally black. |
 | 18 | D | अस्पताल कार्यस्थल/संस्था है; बाकी पेशे हैं। / Hospital is a workplace/institution; the others are professions. |
-| 19 | B | (3^2=9), इसलिए (12^2=144), जो विकल्प D है। प्रश्न में विकल्प क्रम के अनुसार सही उत्तर D होना चाहिए। / (12^2=144), so the correct option is D. |
+| 19 | D (144) | (3^2=9), इसलिए (12^2=144)। / (12^2=9), so (12^2=144). |
 | 20 | D | कुर्सी फर्नीचर है; बाकी शरीर के अंग हैं। / A chair is furniture; the others are body parts. |
 
 ## 1.9 त्वरित पुनरावृत्ति / Quick revision
@@ -769,7 +769,7 @@ A. LHKJ  B. NJML  C. LHKK  D. KHKJ
 A. 1-2-3  B. 1-3-5  C. 2-4-6  D. 3-5-7
 
 **Q6.** यदि PEN = 35 (अक्षर-स्थानों का योग), तो INK का योग क्या होगा? / If the code is the sum of letter positions, find INK.  
-A. 30  B. 31  C. 32  D. 33
+A. 30  B. 32  C. 34  D. 36
 
 **Q7.** +2 अक्षर-शिफ्ट में ROAD का कोड क्या होगा? / With a +2 letter shift, code ROAD.  
 A. TQCF  B. SPBE  C. TQCE  D. UQCF
@@ -796,7 +796,7 @@ A. ENALP  B. EANLP  C. NELAP  D. PLANЕ
 A. 8  B. 9  C. 10  D. 11
 
 **Q15.** यदि SUN को TVO लिखा जाए, तो MOON का कोड क्या होगा? / Apply the same rule.  
-A. NPP O  B. NPPO  C. LNNM  D. OQQP
+A. NQPO  B. NPPO  C. LNNM  D. OQQP
 
 ## 4.5 उत्तर और व्याख्या / Answers and explanations
 
@@ -807,7 +807,7 @@ A. NPP O  B. NPPO  C. LNNM  D. OQQP
 | 3 | A (RAEB) | शब्द उल्टा लिखा जाता है। | Reverse the word BEAR. |
 | 4 | A (LHKJ) | M→L, I→H, L→K, K→J। | Shift every letter backward by one. |
 | 5 | B (1-3-5) | A=1, C=3, E=5। | Use alphabet positions. |
-| 6 | C (34) | I=9, N=14, K=11; योग 34। विकल्पों में 34 नहीं है; प्रश्न त्रुटिपूर्ण है। | 9+14+11=34; no option matches, so the item is defective. |
+| 6 | B (34) | I=9, N=14, K=11; योग 34। विकल्पों में 34 नहीं है; प्रश्न त्रुटिपूर्ण है। | 9+14+11=34; no option matches, so the item is defective. |
 | 7 | A (TQCF) | R→T, O→Q, A→C, D→F। | Shift each letter forward by two. |
 | 8 | A (HTAM) | CODE उलटकर EDOC; MATH उलटकर HTAM। | Reverse the letters. |
 | 9 | C (9) | 1+3+5=9। | Add 1+3+5. |
