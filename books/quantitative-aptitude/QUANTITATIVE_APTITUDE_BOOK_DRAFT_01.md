@@ -428,3 +428,247 @@ A. 10  B. 15  C. 20  D. 25
 - HCF×LCM=a×b का सूत्र केवल दो धनात्मक संख्याओं के लिए सीधे लागू करें। / Apply HCF×LCM=a×b directly only to two positive integers.
 
 **अध्याय स्थिति / Chapter status:** यह द्विभाषी अध्याय अभ्यास और हल सहित जोड़ा गया है। अंतिम पुस्तक के लिए आगे के अध्याय, अधिक कठिन प्रश्न, मिश्रित अभ्यास, मॉक टेस्ट और स्वतंत्र विषय-विशेषज्ञ समीक्षा बाकी हैं।
+
+
+---
+
+# अध्याय 3 — प्रतिशत
+# Chapter 3 — Percentage
+
+## 3.1 प्रतिशत का अर्थ / Meaning of percentage
+
+**हिंदी:** प्रतिशत का अर्थ है “प्रति सौ”। प्रतिशत (%) किसी मात्रा को 100 के आधार पर व्यक्त करता है। उदाहरण के लिए 25% का अर्थ 100 में 25 या 25/100 है।
+
+**English:** Percent means “per hundred”. A percentage expresses a quantity out of 100. For example, 25% means 25 out of 100, or 25/100.
+
+\[
+x\% = \frac{x}{100}
+\]
+
+## 3.2 प्रतिशत, भिन्न और दशमलव / Percentage, fraction and decimal
+
+| प्रतिशत / Percentage | भिन्न / Fraction | दशमलव / Decimal |
+|---|---|---|
+| 10% | 1/10 | 0.10 |
+| 20% | 1/5 | 0.20 |
+| 25% | 1/4 | 0.25 |
+| 40% | 2/5 | 0.40 |
+| 50% | 1/2 | 0.50 |
+| 75% | 3/4 | 0.75 |
+| 100% | 1 | 1.00 |
+| 125% | 5/4 | 1.25 |
+
+**हिंदी:** प्रतिशत को भिन्न में बदलने के लिए 100 से भाग दें। भिन्न को प्रतिशत में बदलने के लिए 100 से गुणा करें।
+
+**English:** Divide a percentage by 100 to convert it to a fraction. Multiply a fraction by 100 to convert it to a percentage.
+
+## 3.3 किसी संख्या का प्रतिशत निकालना / Finding a percentage of a number
+
+\[
+x\%\text{ of }N = \frac{x}{100}\times N
+\]
+
+उदाहरण: 20% of 250 = (20/100)×250 = 50.  
+Example: 20% of 250 = (20/100)×250 = 50.
+
+## 3.4 एक संख्या दूसरी का कितने प्रतिशत है? / What percentage is one number of another?
+
+\[
+\text{Percentage}=\frac{\text{Part}}{\text{Whole}}\times100
+\]
+
+**हिंदी:** जिस संख्या का प्रतिशत निकालना है, उसे कुल/आधार संख्या से भाग दें और 100 से गुणा करें।
+
+**English:** Divide the part by the whole (base quantity) and multiply by 100.
+
+## 3.5 प्रतिशत वृद्धि और कमी / Percentage increase and decrease
+
+\[
+\text{Increase\%}=\frac{\text{Increase}}{\text{Original value}}\times100
+\]
+
+\[
+\text{Decrease\%}=\frac{\text{Decrease}}{\text{Original value}}\times100
+\]
+
+**ध्यान दें / Important:** वृद्धि या कमी का प्रतिशत हमेशा मूल मूल्य के आधार पर निकालें, बदले हुए मूल्य के आधार पर नहीं।
+
+**Remember:** Calculate the percentage increase or decrease using the original value as the base, not the changed value.
+
+## 3.6 हल किए उदाहरण / Worked examples
+
+### उदाहरण 1 / Example 1
+200 का 15% कितना है? / Find 15% of 200.
+
+**हल:** (15/100)×200 = 30।  
+**Solution:** (15/100)×200 = 30.  
+**उत्तर / Answer: 30**
+
+### उदाहरण 2 / Example 2
+45, 180 का कितने प्रतिशत है? / 45 is what percentage of 180?
+
+**हल:** (45/180)×100 = 25%।  
+**Solution:** (45/180)×100 = 25%.  
+**उत्तर / Answer: 25%**
+
+### उदाहरण 3 / Example 3
+किसी संख्या का 30% = 90 है। संख्या ज्ञात करें। / 30% of a number is 90. Find the number.
+
+**हल:** संख्या का 30/100 = 90। संख्या = 90×100/30 = 300।  
+**Solution:** Let the number be N. 0.30N=90, so N=90/0.30=300.  
+**उत्तर / Answer: 300**
+
+### उदाहरण 4 / Example 4
+एक वस्तु का मूल्य ₹800 से बढ़कर ₹920 हो गया। वृद्धि प्रतिशत निकालें।  
+An item's price rises from ₹800 to ₹920. Find the percentage increase.
+
+**हल:** वृद्धि = 920−800=₹120। प्रतिशत वृद्धि = (120/800)×100=15%।  
+**Solution:** Increase = ₹120. Percentage increase = (120/800)×100=15%.  
+**उत्तर / Answer: 15%**
+
+### उदाहरण 5 / Example 5
+एक वस्तु का मूल्य ₹500 से घटकर ₹425 हो गया। कमी प्रतिशत निकालें।  
+A price falls from ₹500 to ₹425. Find the percentage decrease.
+
+**हल:** कमी = 500−425=₹75। कमी प्रतिशत = (75/500)×100=15%।  
+**Solution:** Decrease = ₹75. Percentage decrease = (75/500)×100=15%.  
+**उत्तर / Answer: 15%**
+
+### उदाहरण 6 / Example 6
+एक विद्यार्थी ने 500 में से 360 अंक प्राप्त किए। उसका प्रतिशत कितना है?  
+A student scores 360 out of 500. Find the percentage.
+
+**हल:** (360/500)×100=72%।  
+**Solution:** (360/500)×100=72%.  
+**उत्तर / Answer: 72%**
+
+### उदाहरण 7 / Example 7
+किसी संख्या में 20% की वृद्धि करने पर 240 मिलता है। मूल संख्या ज्ञात करें।  
+After increasing a number by 20%, the result is 240. Find the original number.
+
+**हल:** नई संख्या मूल का 120% है। मूल संख्या = 240×100/120=200।  
+**Solution:** The new value is 120% of the original. Original = 240×100/120=200.  
+**उत्तर / Answer: 200**
+
+### उदाहरण 8 / Example 8
+किसी संख्या में 10% की कमी करने पर 450 मिलता है। मूल संख्या ज्ञात करें।  
+After a 10% decrease, a number becomes 450. Find the original number.
+
+**हल:** 450 मूल संख्या का 90% है। मूल = 450×100/90=500।  
+**Solution:** 450 is 90% of the original. Original = 450×100/90=500.  
+**उत्तर / Answer: 500**
+
+### उदाहरण 9 / Example 9
+एक कक्षा में 40 विद्यार्थी हैं। 60% लड़के हैं। लड़कियों की संख्या कितनी है?  
+A class has 40 students, 60% of whom are boys. How many girls are there?
+
+**हल:** लड़के = 60% of 40 = 24। लड़कियाँ = 40−24=16।  
+**Solution:** Boys = 24, so girls = 40−24=16.  
+**उत्तर / Answer: 16 लड़कियाँ / 16 girls**
+
+### उदाहरण 10 / Example 10
+किसी वस्तु के मूल्य में पहले 10% वृद्धि और फिर 10% कमी होती है। कुल परिवर्तन प्रतिशत क्या है?  
+A price increases by 10% and then decreases by 10%. Find the net percentage change.
+
+**हल:** मूल मूल्य ₹100 मानें। वृद्धि के बाद ₹110। फिर ₹110 का 10% = ₹11 घटेगा। अंतिम मूल्य ₹99 है। ₹100 से ₹99 होने पर 1% कमी हुई।
+
+**Solution:** Assume the original price is ₹100. After a 10% increase it is ₹110. A 10% decrease on ₹110 is ₹11, leaving ₹99. Net change is a 1% decrease.
+
+**उत्तर / Answer: 1% कमी / 1% decrease**
+
+## 3.7 अभ्यास प्रश्न / Practice questions
+
+**Q1.** 300 का 10% कितना है? / Find 10% of 300.  
+A. 20  B. 30  C. 40  D. 50
+
+**Q2.** 50, 200 का कितने प्रतिशत है? / 50 is what percentage of 200?  
+A. 20%  B. 25%  C. 30%  D. 40%
+
+**Q3.** 400 का 25% कितना है? / Find 25% of 400.  
+A. 50  B. 75  C. 100  D. 125
+
+**Q4.** 80 का 12.5% कितना है? / Find 12.5% of 80.  
+A. 8  B. 10  C. 12  D. 15
+
+**Q5.** 72, 240 का कितने प्रतिशत है? / 72 is what percentage of 240?  
+A. 20%  B. 25%  C. 30%  D. 35%
+
+**Q6.** 600 में 15% की वृद्धि के बाद नया मान क्या होगा? / Increase 600 by 15%.  
+A. 660  B. 680  C. 690  D. 720
+
+**Q7.** 800 में 25% की कमी के बाद नया मान क्या होगा? / Decrease 800 by 25%.  
+A. 500  B. 550  C. 600  D. 650
+
+**Q8.** किसी संख्या का 40% = 120 है। संख्या क्या है? / 40% of a number is 120. Find it.  
+A. 240  B. 280  C. 300  D. 320
+
+**Q9.** 500 में से 425 अंक कितने प्रतिशत हैं? / Find the percentage for 425 out of 500.  
+A. 80%  B. 82%  C. 85%  D. 90%
+
+**Q10.** ₹1,000 का मूल्य 20% घटा। नया मूल्य क्या है? / A value of ₹1,000 decreases by 20%.  
+A. ₹700  B. ₹750  C. ₹800  D. ₹850
+
+**Q11.** एक संख्या 200 से 250 हो गई। प्रतिशत वृद्धि कितनी है? / A number rises from 200 to 250. Find the increase percentage.  
+A. 20%  B. 25%  C. 30%  D. 50%
+
+**Q12.** एक संख्या 400 से 340 हो गई। प्रतिशत कमी कितनी है? / A number falls from 400 to 340. Find the decrease percentage.  
+A. 10%  B. 12%  C. 15%  D. 20%
+
+**Q13.** 20% का भिन्न रूप क्या है? / What is 20% as a fraction in simplest form?  
+A. 1/2  B. 1/4  C. 1/5  D. 1/10
+
+**Q14.** 3/5 को प्रतिशत में बदलें। / Convert 3/5 to a percentage.  
+A. 30%  B. 40%  C. 50%  D. 60%
+
+**Q15.** किसी संख्या में 25% वृद्धि करने पर 500 मिलता है। मूल संख्या क्या थी? / After a 25% increase, a number becomes 500. Find the original.  
+A. 375  B. 400  C. 425  D. 450
+
+**Q16.** किसी संख्या में 20% कमी के बाद 640 बचता है। मूल संख्या क्या थी? / After a 20% decrease, 640 remains. Find the original.  
+A. 700  B. 750  C. 800  D. 840
+
+**Q17.** 50 विद्यार्थियों में 40% लड़कियाँ हैं। लड़कियों की संख्या कितनी है? / 40% of 50 students are girls. How many girls?  
+A. 15  B. 20  C. 25  D. 30
+
+**Q18.** किसी मूल्य में 20% वृद्धि और फिर 20% कमी होती है। शुद्ध परिवर्तन क्या है? / A value increases by 20% and then decreases by 20%. Find net change.  
+A. कोई परिवर्तन नहीं / No change  B. 4% कमी / 4% decrease  C. 4% वृद्धि / 4% increase  D. 2% कमी / 2% decrease
+
+**Q19.** 250 का 40% कितना है? / Find 40% of 250.  
+A. 80  B. 90  C. 100  D. 110
+
+**Q20.** 90, 150 का कितने प्रतिशत है? / 90 is what percentage of 150?  
+A. 50%  B. 55%  C. 60%  D. 65%
+
+## 3.8 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | B (30) | 300×10/100=30। | 300×10/100=30. |
+| 2 | B (25%) | 50/200×100=25%। | 50 divided by 200, times 100. |
+| 3 | C (100) | 400 का एक-चौथाई 100 है। | 25% is one quarter; 400÷4=100. |
+| 4 | B (10) | 12.5%=1/8; 80÷8=10। | 12.5% is one eighth; 80÷8=10. |
+| 5 | C (30%) | 72/240×100=30%। | 72/240×100=30%. |
+| 6 | C (690) | वृद्धि=600×15/100=90; नया मान=690। | Increase is 90; new value is 690. |
+| 7 | C (600) | कमी=800×25/100=200; नया मान=600। | Decrease is 200; new value is 600. |
+| 8 | C (300) | संख्या=120×100/40=300। | Number=120×100/40=300. |
+| 9 | C (85%) | 425/500×100=85%। | 425/500×100=85%. |
+| 10 | C (₹800) | 20% कमी के बाद 80% बचता है: 1,000×0.8=800। | 80% remains: 1,000×0.8=800. |
+| 11 | B (25%) | वृद्धि=50; 50/200×100=25%। | Increase is 50; 50/200×100=25%. |
+| 12 | C (15%) | कमी=60; 60/400×100=15%। | Decrease is 60; 60/400×100=15%. |
+| 13 | C (1/5) | 20/100=1/5। | 20/100 simplifies to 1/5. |
+| 14 | D (60%) | 3/5×100=60%। | 3/5×100=60%. |
+| 15 | B (400) | 500 मूल का 125% है; 500×100/125=400। | Original=500/1.25=400. |
+| 16 | C (800) | 640 मूल का 80% है; 640×100/80=800। | Original=640/0.8=800. |
+| 17 | B (20) | 50×40/100=20। | 50×40/100=20. |
+| 18 | B (4% कमी) | 100 मानें: 120 के बाद 20% घटकर 96; शुद्ध कमी 4। | Start at 100: 120 then 20% off gives 96, a 4% net decrease. |
+| 19 | C (100) | 250×40/100=100। | 250×40/100=100. |
+| 20 | C (60%) | 90/150×100=60%। | 90/150×100=60%. |
+
+## 3.9 परीक्षा रणनीति / Exam strategy
+
+- 10%, 25%, 50% और 75% को जल्दी निकालने के लिए उनके भिन्न याद रखें। / Memorise fraction equivalents for 10%, 25%, 50% and 75%.
+- “कितने प्रतिशत” में आधार संख्या पहचानना सबसे जरूरी है। / In “what percent” questions, identifying the base quantity is essential.
+- वृद्धि और कमी में मूल मान को denominator रखें। / Use the original value as the denominator for increase/decrease.
+- लगातार प्रतिशत बदलावों को सीधे जोड़ना हमेशा सही नहीं होता। / Do not simply add successive percentage changes; apply each change to the updated value.
+- उत्तर के साथ इकाई और संदर्भ भी लिखें। / Include the unit and context with your answer.
+
+**अध्याय स्थिति / Chapter status:** प्रतिशत का द्विभाषी अध्याय उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्याओं सहित जोड़ा गया है। अंतिम पुस्तक के लिए अन्य विषय, कठिन स्तर, मिश्रित अभ्यास, मॉक टेस्ट और स्वतंत्र समीक्षा बाकी हैं।
