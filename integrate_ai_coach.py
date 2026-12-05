@@ -63,8 +63,21 @@ assets.mkdir(parents=True, exist_ok=True)
 shutil.copy2(html, assets / "live_coach.html")
 shutil.copy2(avatar, assets / "coach_mia_avatar.jpg")
 
+# Copy reviewed exam question-bank JSON files into Android assets so the app
+# can load them locally without a network connection.
+exam_source = root / "curriculum" / "exam"
+exam_target = assets / "exam"
+exam_target.mkdir(parents=True, exist_ok=True)
+exam_files = sorted(exam_source.glob("english_language_*.json"))
+if not exam_files:
+    sys.exit("No English Language exam question-bank JSON files found.")
+for source in exam_files:
+    shutil.copy2(source, exam_target / source.name)
+    if (exam_target / source.name).read_bytes() != source.read_bytes():
+        sys.exit(f"Exam asset copy verification failed: {source.name}")
+
 copied_avatar = assets / "coach_mia_avatar.jpg"
 if copied_avatar.stat().st_size != avatar.stat().st_size:
     sys.exit("Coach Mia portrait asset copy verification failed.")
 
-print("AI Coach integration completed; permissions, activities and portrait asset verified.")
+print(f"AI Coach integration completed; permissions, activities, portrait and {len(exam_files)} English exam bank asset(s) verified.")
