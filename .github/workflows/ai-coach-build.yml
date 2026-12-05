@@ -69,11 +69,21 @@ jobs:
           EOF
           echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
 
-      - name: Build debug APK
-        uses: gradle/gradle-build-action@v3
-        with:
-          gradle-version: "8.9"
-          arguments: assembleDebug
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build debug APK with retry for temporary Maven rate limits
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            if gradle --no-daemon assembleDebug; then exit 0; fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Gradle dependency request failed; retrying in 25 seconds (attempt $attempt/3)."
+              sleep 25
+            fi
+          done
+          exit 1
 
       - name: Upload test APK
         uses: actions/upload-artifact@v4
