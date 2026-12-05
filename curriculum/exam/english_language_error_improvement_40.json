@@ -1,0 +1,610 @@
+{
+  "subject": "English Language",
+  "group": "Error Detection and Sentence Improvement",
+  "groupNumber": 5,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "EN-SI-001",
+      "question": "Choose the correct form: He ___ not understand the question.",
+      "options": [
+        "do",
+        "does",
+        "did",
+        "doing"
+      ],
+      "answerIndex": 1,
+      "topic": "Subject-verb agreement",
+      "difficulty": "easy",
+      "explanationHi": "He singular है, इसलिए does not सही है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-002",
+      "question": "Choose the correct form: Each of the players ___ a uniform.",
+      "options": [
+        "have",
+        "has",
+        "are having",
+        "were"
+      ],
+      "answerIndex": 1,
+      "topic": "Subject-verb agreement",
+      "difficulty": "easy",
+      "explanationHi": "Each singular होता है; इसलिए has प्रयोग होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-003",
+      "question": "Choose the correct preposition: She is senior ___ me.",
+      "options": [
+        "than",
+        "from",
+        "to",
+        "with"
+      ],
+      "answerIndex": 2,
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "explanationHi": "Senior के साथ to आता है, than नहीं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-004",
+      "question": "Choose the correct phrase: I have been waiting ___ two hours.",
+      "options": [
+        "since",
+        "for",
+        "from",
+        "by"
+      ],
+      "answerIndex": 1,
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "explanationHi": "समय की अवधि के साथ for और निश्चित शुरुआती समय के साथ since आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-005",
+      "question": "Choose the correct verb: The news ___ encouraging.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answerIndex": 2,
+      "topic": "Subject-verb agreement",
+      "difficulty": "easy",
+      "explanationHi": "News का रूप plural जैसा है, लेकिन यह singular noun है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-006",
+      "question": "Choose the correct noun: One of my ___ lives in Agra.",
+      "options": [
+        "friend",
+        "friends",
+        "friend's",
+        "friendly"
+      ],
+      "answerIndex": 1,
+      "topic": "Nouns",
+      "difficulty": "easy",
+      "explanationHi": "One of के बाद plural noun friends आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-007",
+      "question": "Choose the correct verb: Neither Ram nor his brothers ___ ready.",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "has"
+      ],
+      "answerIndex": 2,
+      "topic": "Subject-verb agreement",
+      "difficulty": "medium",
+      "explanationHi": "Neither…nor में verb निकट वाले subject brothers के अनुसार plural होगा।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-008",
+      "question": "Choose the correct preposition: She prefers tea ___ coffee.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "with"
+      ],
+      "answerIndex": 1,
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "explanationHi": "Prefer A to B सही संरचना है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-009",
+      "question": "Choose the correct noun: The ___ of Kashmir is beautiful.",
+      "options": [
+        "sceneries",
+        "scenery",
+        "scene",
+        "scenes"
+      ],
+      "answerIndex": 1,
+      "topic": "Nouns",
+      "difficulty": "medium",
+      "explanationHi": "Scenery सामान्यतः uncountable noun है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-010",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He returned back yesterday.",
+        "He returned yesterday.",
+        "He back returned yesterday.",
+        "He has return yesterday."
+      ],
+      "answerIndex": 1,
+      "topic": "Redundancy",
+      "difficulty": "easy",
+      "explanationHi": "Returned में वापस आने का अर्थ है; back अनावश्यक है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-011",
+      "question": "Choose the correct form: I look forward to ___ you.",
+      "options": [
+        "meet",
+        "met",
+        "meeting",
+        "meets"
+      ],
+      "answerIndex": 2,
+      "topic": "Gerunds",
+      "difficulty": "medium",
+      "explanationHi": "Look forward to में to preposition है; इसके बाद gerund आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-012",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The teacher discussed about the problem.",
+        "The teacher discussed the problem.",
+        "The teacher discussed on the problem.",
+        "The teacher discussed for problem."
+      ],
+      "answerIndex": 1,
+      "topic": "Verb usage",
+      "difficulty": "medium",
+      "explanationHi": "Discuss के बाद सीधे object आता है; about नहीं।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-013",
+      "question": "Choose the correct verb: There ___ many reasons to learn English.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "has"
+      ],
+      "answerIndex": 1,
+      "topic": "Subject-verb agreement",
+      "difficulty": "easy",
+      "explanationHi": "Many reasons plural है, इसलिए are सही है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-014",
+      "question": "Choose the correct noun: He is one of the best ___ in the class.",
+      "options": [
+        "student",
+        "students",
+        "student's",
+        "studying"
+      ],
+      "answerIndex": 1,
+      "topic": "Nouns",
+      "difficulty": "easy",
+      "explanationHi": "One of the के बाद plural noun आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-015",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Unless you work hard, you may fail.",
+        "Unless you do not work hard, you may fail.",
+        "Unless you will work hard, you may fail.",
+        "Unless you worked hard, you may failing."
+      ],
+      "answerIndex": 0,
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "explanationHi": "Unless का अर्थ if not है; इसके साथ अतिरिक्त not नहीं लगाते।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-016",
+      "question": "Choose the correct phrase: My father gave me ___.",
+      "options": [
+        "an advice",
+        "a advice",
+        "a piece of advice",
+        "many advice"
+      ],
+      "answerIndex": 2,
+      "topic": "Countable and uncountable nouns",
+      "difficulty": "easy",
+      "explanationHi": "Advice uncountable noun है; a piece of advice सही है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-017",
+      "question": "Choose the correct verb: The furniture in these rooms ___ new.",
+      "options": [
+        "are",
+        "is",
+        "have",
+        "were"
+      ],
+      "answerIndex": 1,
+      "topic": "Subject-verb agreement",
+      "difficulty": "easy",
+      "explanationHi": "Furniture uncountable singular noun है; is सही है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-018",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "She has completed her work yesterday.",
+        "She completed her work yesterday.",
+        "She have completed yesterday.",
+        "She completing her work yesterday."
+      ],
+      "answerIndex": 1,
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "explanationHi": "Yesterday के साथ simple past completed प्रयोग होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-019",
+      "question": "Choose the correct phrase: He is capable ___ this puzzle.",
+      "options": [
+        "to solve",
+        "for solve",
+        "of solving",
+        "in solve"
+      ],
+      "answerIndex": 2,
+      "topic": "Prepositions and gerunds",
+      "difficulty": "medium",
+      "explanationHi": "Capable के बाद of + gerund आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-020",
+      "question": "Choose the correct verb: The police ___ arrested the thief.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "topic": "Subject-verb agreement",
+      "difficulty": "medium",
+      "explanationHi": "Police plural अर्थ में प्रयुक्त होता है; have सही है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-021",
+      "question": "Choose the correct improvement: She did not went to school.",
+      "options": [
+        "She did not go to school.",
+        "She did not gone to school.",
+        "She does not went to school.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Verb forms",
+      "difficulty": "easy",
+      "explanationHi": "Did के बाद verb का base form go आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-022",
+      "question": "Choose the correct improvement: He is good in mathematics.",
+      "options": [
+        "He is good on mathematics.",
+        "He is good at mathematics.",
+        "He is good for mathematics.",
+        "No improvement"
+      ],
+      "answerIndex": 1,
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "explanationHi": "किसी कौशल/विषय में अच्छा होने के लिए good at आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-023",
+      "question": "Choose the correct improvement: I prefer walking than running.",
+      "options": [
+        "I prefer walking to running.",
+        "I prefer walking over than running.",
+        "I prefer to walking than running.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Verb patterns",
+      "difficulty": "easy",
+      "explanationHi": "Prefer A to B मानक संरचना है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-024",
+      "question": "Choose the correct improvement: The meeting will be held in Monday.",
+      "options": [
+        "The meeting will be held at Monday.",
+        "The meeting will be held on Monday.",
+        "The meeting will be held by Monday.",
+        "No improvement"
+      ],
+      "answerIndex": 1,
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "explanationHi": "दिनों के नाम के साथ on प्रयोग होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-025",
+      "question": "Choose the correct improvement: He has less books than I have.",
+      "options": [
+        "He has fewer books than I have.",
+        "He has little books than I have.",
+        "He has fewest books than I have.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Adjectives",
+      "difficulty": "easy",
+      "explanationHi": "Countable plural books के साथ fewer आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-026",
+      "question": "Choose the correct improvement: Despite of the rain, we played.",
+      "options": [
+        "Despite the rain, we played.",
+        "Despite from the rain, we played.",
+        "Although of rain, we played.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "explanationHi": "Despite के बाद of नहीं लगता।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-027",
+      "question": "Choose the correct improvement: She is married with a doctor.",
+      "options": [
+        "She is married by a doctor.",
+        "She is married to a doctor.",
+        "She is married from a doctor.",
+        "No improvement"
+      ],
+      "answerIndex": 1,
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "explanationHi": "Married के साथ सही preposition to है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-028",
+      "question": "Choose the correct improvement: The patient is suffering with fever.",
+      "options": [
+        "The patient is suffering by fever.",
+        "The patient is suffering from fever.",
+        "The patient is suffering of fever.",
+        "No improvement"
+      ],
+      "answerIndex": 1,
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "explanationHi": "Suffer from बीमारी/समस्या से पीड़ित होने के लिए आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-029",
+      "question": "Choose the correct improvement: No sooner I reached than it started raining.",
+      "options": [
+        "No sooner did I reach than it started raining.",
+        "No sooner I had reach than it started raining.",
+        "No sooner had I reached when it started raining.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Inversion",
+      "difficulty": "medium",
+      "explanationHi": "No sooner के बाद auxiliary inversion और than का प्रयोग होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-030",
+      "question": "Choose the correct improvement: He asked me where was I going.",
+      "options": [
+        "He asked me where I was going.",
+        "He asked me where am I going.",
+        "He asked me where I am go.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Indirect questions",
+      "difficulty": "medium",
+      "explanationHi": "Indirect question में सामान्य statement word order होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-031",
+      "question": "Choose the correct improvement: The child is afraid from dogs.",
+      "options": [
+        "The child is afraid with dogs.",
+        "The child is afraid of dogs.",
+        "The child is afraid by dogs.",
+        "No improvement"
+      ],
+      "answerIndex": 1,
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "explanationHi": "Afraid के साथ सामान्य preposition of है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-032",
+      "question": "Choose the correct improvement: I have many works to do.",
+      "options": [
+        "I have much works to do.",
+        "I have a lot of work to do.",
+        "I have many work to do.",
+        "No improvement"
+      ],
+      "answerIndex": 1,
+      "topic": "Countable and uncountable nouns",
+      "difficulty": "easy",
+      "explanationHi": "Work काम के अर्थ में uncountable noun है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-033",
+      "question": "Choose the correct improvement: He is the tallest of the two brothers.",
+      "options": [
+        "He is taller of the two brothers.",
+        "He is tallest between two brothers.",
+        "He is more tall of two brothers.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Degrees of comparison",
+      "difficulty": "medium",
+      "explanationHi": "दो व्यक्तियों की तुलना में comparative taller आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-034",
+      "question": "Choose the correct improvement in formal exam grammar: Each student must bring their book.",
+      "options": [
+        "Each student must bring his or her book.",
+        "Each students must bring their book.",
+        "Each student must brings a book.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Pronouns",
+      "difficulty": "medium",
+      "explanationHi": "पारंपरिक परीक्षा-व्याकरण में each singular है; his or her अपेक्षित रूप है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-035",
+      "question": "Choose the correct improvement: He succeeded because he worked hardly.",
+      "options": [
+        "He succeeded because he worked hard.",
+        "He succeeded because he worked hardestly.",
+        "He succeeded because he work hardly.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Adverbs",
+      "difficulty": "easy",
+      "explanationHi": "Hard का अर्थ मेहनत से है; hardly का अर्थ लगभग नहीं होता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-036",
+      "question": "Choose the correct improvement: The train has left before we reached.",
+      "options": [
+        "The train had left before we reached.",
+        "The train left before we had reach.",
+        "The train has leave before we reached.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "explanationHi": "पहले हुई past घटना के लिए past perfect had left आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-037",
+      "question": "Choose the correct improvement: The child is too weak that he cannot walk.",
+      "options": [
+        "The child is so weak that he cannot walk.",
+        "The child is very weak to he cannot walk.",
+        "The child is too weak so he cannot walk.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Correlative structures",
+      "difficulty": "medium",
+      "explanationHi": "So…that परिणाम बताने वाली सही संरचना है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-038",
+      "question": "Choose the correct improvement: I am used to wake up early.",
+      "options": [
+        "I am used to waking up early.",
+        "I use to waking up early.",
+        "I am used for wake up early.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Gerunds",
+      "difficulty": "medium",
+      "explanationHi": "Be used to के बाद noun या gerund आता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-039",
+      "question": "Choose the correct option: Unless you hurry, you will not catch the bus.",
+      "options": [
+        "If you do not hurry, you will not catch the bus.",
+        "Unless you do not hurry, you will catch the bus.",
+        "If you hurry, you will not catch the bus.",
+        "No improvement"
+      ],
+      "answerIndex": 3,
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "explanationHi": "मूल वाक्य सही है; Unless का अर्थ if not है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "EN-SI-040",
+      "question": "Choose the correct improvement: She is more wiser than her sister.",
+      "options": [
+        "She is wiser than her sister.",
+        "She is most wiser than her sister.",
+        "She is more wise than her sister.",
+        "No improvement"
+      ],
+      "answerIndex": 0,
+      "topic": "Degrees of comparison",
+      "difficulty": "easy",
+      "explanationHi": "Wiser comparative form है; more wiser में double comparative हो जाता है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
