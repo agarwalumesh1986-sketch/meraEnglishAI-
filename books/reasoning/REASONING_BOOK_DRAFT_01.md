@@ -1331,3 +1331,216 @@ A. 20  B. 21  C. 22  D. 23
 - दौड़ वाले प्रश्नों में बीच के व्यक्ति को भी कुल में गिनें। / In race questions, include the person whose position is being described.
 
 **अध्याय स्थिति / Chapter status:** क्रम और रैंकिंग का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। प्रकाशन से पहले स्वतंत्र समीक्षा आवश्यक है।
+
+
+# अध्याय 8: न्यायवाक्य / Syllogism
+
+## 8.1 परिचय / Introduction
+
+न्यायवाक्य में कुछ कथन दिए जाते हैं और उनके आधार पर निष्कर्ष जाँचे जाते हैं। केवल वही निष्कर्ष सही मानें जो दिए गए कथनों से निश्चित रूप से निकलता हो। अपनी सामान्य जानकारी या वास्तविक दुनिया की मान्यता न जोड़ें। / In syllogism questions, statements are given and conclusions are tested against them. Accept only conclusions that necessarily follow from the statements. Do not add outside knowledge or assumptions about the real world.
+
+**उत्तर विकल्प / Answer choices**
+- A. केवल निष्कर्ष I अनुसरण करता है। / Only conclusion I follows.
+- B. केवल निष्कर्ष II अनुसरण करता है। / Only conclusion II follows.
+- C. निष्कर्ष I और II दोनों अनुसरण करते हैं। / Both conclusions I and II follow.
+- D. न निष्कर्ष I, न निष्कर्ष II अनुसरण करता है। / Neither conclusion I nor conclusion II follows.
+
+## 8.2 मूल नियम / Basic rules
+
+- सभी A, B हैं: A का प्रत्येक सदस्य B में है। / All A are B: every A is included in B.
+- कोई A, B नहीं है: A और B में कोई साझा सदस्य नहीं। / No A is B: A and B have no member in common.
+- कुछ A, B हैं: कम-से-कम एक सदस्य दोनों में है। / Some A are B: at least one member belongs to both.
+- कुछ A, B नहीं हैं: कम-से-कम एक A, B के बाहर है। / Some A are not B: at least one A lies outside B.
+
+**महत्वपूर्ण सावधानी / Important caution:** “सभी A, B हैं” से “सभी B, A हैं” निष्कर्ष नहीं निकलता। “कुछ” का अर्थ कम-से-कम एक है, सभी नहीं। / “All A are B” does not imply “All B are A.” “Some” means at least one, not all.
+
+## 8.3 हल किए गए उदाहरण / Solved examples
+
+**उदाहरण 1 / Example 1**  
+कथन / Statements: सभी गुलाब फूल हैं। सभी फूल पौधे हैं। / All roses are flowers. All flowers are plants.  
+निष्कर्ष / Conclusions: I. सभी गुलाब पौधे हैं। / All roses are plants. II. सभी पौधे गुलाब हैं। / All plants are roses.  
+हल: I निश्चित रूप से सही है। II का आधार नहीं है। उत्तर: केवल I। / Solution: I follows by inclusion; II does not follow. Answer: Only I.
+
+**उदाहरण 2 / Example 2**  
+कथन / Statements: कोई बिल्ली कुत्ता नहीं है। कुछ पालतू जानवर बिल्लियाँ हैं। / No cat is a dog. Some pets are cats.  
+निष्कर्ष / Conclusions: I. कुछ पालतू जानवर कुत्ते नहीं हैं। / Some pets are not dogs. II. कोई पालतू जानवर कुत्ता नहीं है। / No pet is a dog.  
+हल: जो पालतू जानवर बिल्ली हैं वे कुत्ते नहीं हो सकते; इसलिए I सही। सभी पालतू जानवरों के बारे में जानकारी नहीं, इसलिए II नहीं। / Solution: The pets that are cats are not dogs, so I follows. Nothing establishes that all pets are not dogs. Answer: Only I.
+
+**उदाहरण 3 / Example 3**  
+कथन / Statements: कुछ किताबें उपन्यास हैं। सभी उपन्यास रोचक हैं। / Some books are novels. All novels are interesting.  
+निष्कर्ष / Conclusions: I. कुछ किताबें रोचक हैं। / Some books are interesting. II. सभी किताबें रोचक हैं। / All books are interesting.  
+हल: जो किताबें उपन्यास हैं वे रोचक हैं, इसलिए I सही। सभी किताबों के बारे में नहीं कहा गया। उत्तर: केवल I। / Solution: The books that are novels are interesting, so I follows; II does not. Answer: Only I.
+
+**उदाहरण 4 / Example 4**  
+कथन / Statements: सभी डॉक्टर शिक्षित हैं। कोई शिक्षित व्यक्ति अनपढ़ नहीं है। / All doctors are educated. No educated person is illiterate.  
+निष्कर्ष / Conclusions: I. कोई डॉक्टर अनपढ़ नहीं है। / No doctor is illiterate. II. सभी शिक्षित व्यक्ति डॉक्टर हैं। / All educated people are doctors.  
+हल: डॉक्टर शिक्षित हैं और शिक्षित व्यक्ति अनपढ़ नहीं, इसलिए I सही। II उलटा निष्कर्ष है। उत्तर: केवल I। / Solution: I follows from the two statements. II reverses the first relationship and does not follow. Answer: Only I.
+
+**उदाहरण 5 / Example 5**  
+कथन / Statements: कुछ खिलाड़ी गायक हैं। कुछ गायक लेखक हैं। / Some players are singers. Some singers are writers.  
+निष्कर्ष / Conclusions: I. कुछ खिलाड़ी लेखक हैं। / Some players are writers. II. कुछ लेखक गायक हैं। / Some writers are singers.  
+हल: दोनों “कुछ गायक” अलग-अलग समूह हो सकते हैं; I निश्चित नहीं। दूसरे कथन का उलट संबंध “कुछ लेखक गायक हैं” सही है। उत्तर: केवल II। / Solution: The two groups of singers may be different, so I is not certain. The second statement can be reversed for “some,” so II follows. Answer: Only II.
+
+**उदाहरण 6 / Example 6**  
+कथन / Statements: सभी पेन स्टेशनरी हैं। कोई स्टेशनरी खाद्य पदार्थ नहीं है। / All pens are stationery. No stationery is food.  
+निष्कर्ष / Conclusions: I. कोई पेन खाद्य पदार्थ नहीं है। / No pen is food. II. कोई खाद्य पदार्थ पेन नहीं है। / No food is a pen.  
+हल: पेन स्टेशनरी के अंदर हैं और स्टेशनरी का खाद्य पदार्थों से मेल नहीं; दोनों निष्कर्ष सही हैं। उत्तर: दोनों। / Solution: Pens are within stationery, which is disjoint from food. Both conclusions follow.
+
+**उदाहरण 7 / Example 7**  
+कथन / Statements: कुछ कारें लाल हैं। सभी लाल वस्तुएँ महँगी हैं। / Some cars are red. All red things are expensive.  
+निष्कर्ष / Conclusions: I. कुछ कारें महँगी हैं। / Some cars are expensive. II. सभी कारें महँगी हैं। / All cars are expensive.  
+हल: लाल कारें महँगी हैं, इसलिए I सही। सभी कारों का रंग नहीं बताया गया। उत्तर: केवल I। / Solution: The red cars are expensive, so I follows; II does not. Answer: Only I.
+
+**उदाहरण 8 / Example 8**  
+कथन / Statements: कोई आम सेब नहीं है। सभी सेब फल हैं। / No mango is an apple. All apples are fruits.  
+निष्कर्ष / Conclusions: I. कोई आम फल नहीं है। / No mango is a fruit. II. कुछ फल सेब हैं। / Some fruits are apples.  
+हल: आम और फल का संबंध निश्चित नहीं, इसलिए I नहीं। “सभी सेब फल हैं” से सेबों का अस्तित्व निश्चित नहीं माना जाता; इसलिए II भी नहीं। उत्तर: न I, न II। / Solution: The relation between mangoes and fruits is not stated. Also, “all apples are fruits” does not by itself assert that apples exist. Neither conclusion follows.
+
+**उदाहरण 9 / Example 9**  
+कथन / Statements: कुछ विद्यार्थी मेहनती हैं। कोई मेहनती व्यक्ति आलसी नहीं है। / Some students are hardworking. No hardworking person is lazy.  
+निष्कर्ष / Conclusions: I. कुछ विद्यार्थी आलसी नहीं हैं। / Some students are not lazy. II. कोई विद्यार्थी आलसी नहीं है। / No student is lazy.  
+हल: मेहनती विद्यार्थी आलसी नहीं हैं, इसलिए I सही। सभी विद्यार्थियों के बारे में कथन नहीं है। उत्तर: केवल I। / Solution: The hardworking students are not lazy, so I follows. II is too broad. Answer: Only I.
+
+**उदाहरण 10 / Example 10**  
+कथन / Statements: सभी A, B हैं। कुछ B, C हैं। / All A are B. Some B are C.  
+निष्कर्ष / Conclusions: I. कुछ A, C हैं। / Some A are C. II. कुछ C, B हैं। / Some C are B.  
+हल: “कुछ B, C हैं” से II का उलटा रूप सही है। वे B, C आवश्यक नहीं कि A हों; इसलिए I नहीं। उत्तर: केवल II। / Solution: II follows by reversing the “some” relation. The B that are C need not be A, so I does not follow. Answer: Only II.
+
+## 8.4 अभ्यास प्रश्न / Practice questions
+
+प्रत्येक प्रश्न में दिए गए कथनों के आधार पर निष्कर्ष I और II जाँचें। / For each question, test conclusions I and II using only the statements.
+
+**Q1.** कथन: सभी आम फल हैं। सभी फल खाने योग्य हैं। / Statements: All mangoes are fruits. All fruits are edible.  
+I. सभी आम खाने योग्य हैं। / All mangoes are edible.  
+II. सभी खाने योग्य वस्तुएँ आम हैं। / All edible things are mangoes.  
+A. केवल I / Only I  B. केवल II / Only II  C. दोनों / Both  D. कोई नहीं / Neither
+
+**Q2.** कथन: कोई बस कार नहीं है। कुछ वाहन बस हैं। / Statements: No bus is a car. Some vehicles are buses.  
+I. कुछ वाहन कार नहीं हैं। / Some vehicles are not cars.  
+II. कोई वाहन कार नहीं है। / No vehicle is a car.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q3.** कथन: कुछ पेन नीले हैं। सभी नीली वस्तुएँ सुंदर हैं। / Statements: Some pens are blue. All blue things are beautiful.  
+I. कुछ पेन सुंदर हैं। / Some pens are beautiful.  
+II. सभी पेन सुंदर हैं। / All pens are beautiful.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q4.** कथन: सभी शिक्षक पाठक हैं। कोई पाठक अनपढ़ नहीं है। / Statements: All teachers are readers. No reader is illiterate.  
+I. कोई शिक्षक अनपढ़ नहीं है। / No teacher is illiterate.  
+II. सभी पाठक शिक्षक हैं। / All readers are teachers.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q5.** कथन: कुछ फूल लाल हैं। कुछ लाल वस्तुएँ महँगी हैं। / Statements: Some flowers are red. Some red things are expensive.  
+I. कुछ फूल महँगे हैं। / Some flowers are expensive.  
+II. कुछ महँगी वस्तुएँ लाल हैं। / Some expensive things are red.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q6.** कथन: कोई चम्मच प्लेट नहीं है। सभी प्लेट बर्तन हैं। / Statements: No spoon is a plate. All plates are utensils.  
+I. कोई प्लेट चम्मच नहीं है। / No plate is a spoon.  
+II. कोई चम्मच बर्तन नहीं है। / No spoon is a utensil.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q7.** कथन: सभी डॉक्टर स्नातक हैं। कुछ स्नातक खिलाड़ी हैं। / Statements: All doctors are graduates. Some graduates are players.  
+I. कुछ डॉक्टर खिलाड़ी हैं। / Some doctors are players.  
+II. कुछ खिलाड़ी स्नातक हैं। / Some players are graduates.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q8.** कथन: कुछ पक्षी उड़ सकते हैं। सभी उड़ सकने वाले जीव पंख वाले हैं। / Statements: Some birds can fly. All creatures that can fly have wings.  
+I. कुछ पक्षियों के पंख हैं। / Some birds have wings.  
+II. सभी पक्षियों के पंख हैं। / All birds have wings.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q9.** कथन: सभी कुर्सियाँ फर्नीचर हैं। कोई फर्नीचर तरल नहीं है। / Statements: All chairs are furniture. No furniture is liquid.  
+I. कोई कुर्सी तरल नहीं है। / No chair is liquid.  
+II. कोई तरल कुर्सी नहीं है। / No liquid is a chair.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q10.** कथन: कुछ लेखक कवि हैं। सभी कवि कल्पनाशील हैं। / Statements: Some writers are poets. All poets are imaginative.  
+I. कुछ लेखक कल्पनाशील हैं। / Some writers are imaginative.  
+II. सभी लेखक कल्पनाशील हैं। / All writers are imaginative.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q11.** कथन: कोई मछली पक्षी नहीं है। कुछ जीव मछली हैं। / Statements: No fish is a bird. Some animals are fish.  
+I. कुछ जीव पक्षी नहीं हैं। / Some animals are not birds.  
+II. कोई जीव पक्षी नहीं है। / No animal is a bird.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q12.** कथन: सभी A, B हैं। सभी B, C हैं। / Statements: All A are B. All B are C.  
+I. सभी A, C हैं। / All A are C.  
+II. सभी C, A हैं। / All C are A.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q13.** कथन: कुछ विद्यार्थी गायक हैं। कुछ गायक नर्तक हैं। / Statements: Some students are singers. Some singers are dancers.  
+I. कुछ विद्यार्थी नर्तक हैं। / Some students are dancers.  
+II. कुछ नर्तक गायक हैं। / Some dancers are singers.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q14.** कथन: सभी नदियाँ जलस्रोत हैं। कोई जलस्रोत सूखा नहीं है। / Statements: All rivers are water sources. No water source is dry.  
+I. कोई नदी सूखी नहीं है। / No river is dry.  
+II. सभी जलस्रोत नदियाँ हैं। / All water sources are rivers.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q15.** कथन: कुछ मोबाइल महँगे हैं। कोई महँगी वस्तु सस्ती नहीं है। / Statements: Some mobile phones are expensive. No expensive thing is cheap.  
+I. कुछ मोबाइल सस्ते नहीं हैं। / Some mobile phones are not cheap.  
+II. कोई मोबाइल सस्ता नहीं है। / No mobile phone is cheap.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q16.** कथन: सभी गुलाब फूल हैं। कुछ फूल सफेद हैं। / Statements: All roses are flowers. Some flowers are white.  
+I. कुछ गुलाब सफेद हैं। / Some roses are white.  
+II. कुछ सफेद वस्तुएँ फूल हैं। / Some white things are flowers.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q17.** कथन: कोई चाय कॉफी नहीं है। सभी कॉफी पेय हैं। / Statements: No tea is coffee. All coffee is a beverage.  
+I. कोई कॉफी चाय नहीं है। / No coffee is tea.  
+II. कोई चाय पेय नहीं है। / No tea is a beverage.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q18.** कथन: कुछ कर्मचारी प्रबंधक हैं। सभी प्रबंधक अनुभवी हैं। / Statements: Some employees are managers. All managers are experienced.  
+I. कुछ कर्मचारी अनुभवी हैं। / Some employees are experienced.  
+II. सभी कर्मचारी अनुभवी हैं। / All employees are experienced.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q19.** कथन: सभी किताबें उपयोगी हैं। कुछ उपयोगी वस्तुएँ महँगी हैं। / Statements: All books are useful. Some useful things are expensive.  
+I. कुछ किताबें महँगी हैं। / Some books are expensive.  
+II. कुछ महँगी वस्तुएँ उपयोगी हैं। / Some expensive things are useful.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+**Q20.** कथन: कोई वर्ग वृत्त नहीं है। सभी वर्ग आकृतियाँ हैं। / Statements: No square is a circle. All squares are shapes.  
+I. कोई वृत्त वर्ग नहीं है। / No circle is a square.  
+II. कोई आकृति वृत्त नहीं है। / No shape is a circle.  
+A. केवल I  B. केवल II  C. दोनों  D. कोई नहीं
+
+## 8.5 उत्तर और व्याख्या / Answers and explanations
+
+| Q | उत्तर / Answer | हिंदी व्याख्या / Hindi explanation | English explanation |
+|---|---|---|---|
+| 1 | A | आम फल हैं और फल खाने योग्य; उलटा निष्कर्ष नहीं निकलता। | Mangoes are edible; the reverse is not established. |
+| 2 | A | बस वाहन हैं और बस कार नहीं; कुछ वाहन कार नहीं हैं। सभी वाहन बस नहीं हैं। | Some vehicles are buses and cannot be cars; not all vehicles are buses. |
+| 3 | A | कुछ पेन नीले हैं और नीली वस्तुएँ सुंदर हैं; सभी पेन नहीं। | Some pens are beautiful; the statement does not cover all pens. |
+| 4 | A | शिक्षक पाठक हैं और कोई पाठक अनपढ़ नहीं; दूसरा कथन उलटा है। | Teachers cannot be illiterate; not all readers are teachers. |
+| 5 | B | दोनों “कुछ लाल” समूह अलग हो सकते हैं; लेकिन कुछ महँगी वस्तुएँ लाल हैं। | The red flowers and expensive red things need not overlap; the second conclusion reverses the some relation. |
+| 6 | A | “कोई A, B नहीं” संबंध दोनों दिशाओं में लागू है; चम्मच और अन्य बर्तनों का संबंध अज्ञात है। | No spoon is a plate, so no plate is a spoon; spoon-utensil relation is not fully stated. |
+| 7 | B | कुछ स्नातक खिलाड़ी हैं, इसलिए कुछ खिलाड़ी स्नातक हैं; डॉक्टरों का खिलाड़ियों से मेल निश्चित नहीं। | Some players are graduates; doctors need not be among them. |
+| 8 | A | कुछ पक्षी उड़ते हैं और उड़ने वालों के पंख हैं; सभी पक्षियों के बारे में नहीं। | Some birds have wings; the statement does not cover every bird. |
+| 9 | C | कुर्सियाँ फर्नीचर हैं और फर्नीचर तरल नहीं; दोनों निष्कर्ष समान निषेध संबंध हैं। | Chairs are not liquid; the exclusion works in either direction. |
+| 10 | A | कुछ लेखक कवि हैं और सभी कवि कल्पनाशील; सभी लेखक नहीं। | Some writers are imaginative; not necessarily all writers. |
+| 11 | A | कुछ जीव मछली हैं और कोई मछली पक्षी नहीं; इसलिए कुछ जीव पक्षी नहीं। | Some animals are fish and no fish is a bird; hence some are not birds. |
+| 12 | A | A, B में और B, C में है; इसलिए A, C में है। उलटा नहीं। | Inclusion is transitive: A is within C, but not vice versa. |
+| 13 | B | दो “कुछ गायक” समूह अलग हो सकते हैं; दूसरे कथन से कुछ नर्तक गायक हैं। | The two singer groups may differ; the second statement supports some dancers being singers. |
+| 14 | A | नदी जलस्रोत है और कोई जलस्रोत सूखा नहीं; उलटा संबंध नहीं दिया। | Rivers are not dry; not all water sources are rivers. |
+| 15 | A | कुछ मोबाइल महँगे हैं और महँगी वस्तुएँ सस्ती नहीं; सभी मोबाइल नहीं। | Some mobiles are not cheap; the statement does not cover all mobiles. |
+| 16 | B | सफेद फूलों का होना निश्चित है, पर वे गुलाब हों यह निश्चित नहीं। | Some white things are flowers; they need not be roses. |
+| 17 | A | कोई चाय कॉफी नहीं, इसलिए कोई कॉफी चाय नहीं; चाय अन्य पेय हो सकती है। | The exclusion is reversible; tea may still be another beverage. |
+| 18 | A | कुछ कर्मचारी प्रबंधक हैं और सभी प्रबंधक अनुभवी; सभी कर्मचारी नहीं। | Some employees are experienced; not necessarily all. |
+| 19 | B | कुछ उपयोगी वस्तुएँ महँगी हैं, इसलिए कुछ महँगी वस्तुएँ उपयोगी हैं; वे किताबें होना जरूरी नहीं। | Some expensive things are useful; they need not be books. |
+| 20 | A | कोई वर्ग वृत्त नहीं, इसका उलटा भी सही; अन्य आकृतियों का संबंध अज्ञात। | No circle is a square; other shapes may be circles. |
+
+## 8.6 परीक्षा रणनीति / Exam strategy
+
+- हर कथन का छोटा वेन आरेख बनाइए। / Draw a small Venn diagram for each statement.
+- “सभी” को “कुछ” या “सभी उलटे” में न बदलें। / Do not turn “all” into “some” or reverse an all-statement.
+- “कुछ A, B हैं” को “कुछ B, A हैं” लिखा जा सकता है। / “Some A are B” can be reversed as “Some B are A.”
+- दो अलग “कुछ” कथनों को अपने-आप एक ही समूह न मानें। / Do not assume two separate “some” groups are the same.
+- निष्कर्ष को केवल दिए गए कथनों से जाँचें, बाहरी जानकारी से नहीं। / Test conclusions only from the statements, not outside knowledge.
+
+**अध्याय स्थिति / Chapter status:** न्यायवाक्य का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। यह प्रारंभिक प्रतियोगी-परीक्षा स्तर का अभ्यास है; प्रकाशन से पहले स्वतंत्र विषय-विशेषज्ञ द्वारा उत्तरों की समीक्षा आवश्यक है।
