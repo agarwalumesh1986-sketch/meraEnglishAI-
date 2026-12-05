@@ -4380,3 +4380,244 @@ D. principled
 | 0–12 | Rebuild grammar and vocabulary foundations before the next test. / अगली परीक्षा से पहले मूल व्याकरण और शब्द-भंडार दोहराएँ। |
 
 **Important / महत्वपूर्ण:** This is an original foundation practice test, not an official SSC/IBPS paper and not a prediction of any examination. Questions should undergo independent subject review before commercial publication.
+
+# Chapter 22 — English Language Practice Test 2
+# अध्याय 22 — English Language अभ्यास परीक्षा 2
+
+## Test instructions / परीक्षा निर्देश
+- Time / समय: 25 minutes / 25 मिनट.
+- Questions / प्रश्न: 25. Marks / अंक: 25.
+- Choose one best answer. / एक सबसे अच्छा उत्तर चुनिए।
+- This is an original practice set, not an official examination paper. / यह मौलिक अभ्यास सेट है, आधिकारिक परीक्षा-पत्र नहीं है।
+
+## Section A — Grammar / व्याकरण
+
+**Q1.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. Each of the players have a uniform.
+B. Each of the players has a uniform.
+C. Each players has a uniform.
+D. Each of players have uniform.
+
+**Q2.** Choose the correct article: “She wants to become ___ engineer.” / सही article चुनिए।
+A. a
+B. an
+C. the
+D. no article
+
+**Q3.** Choose the correct tense: “I ___ here since 2020.” / सही tense चुनिए।
+A. live
+B. lived
+C. have lived
+D. am live
+
+**Q4.** Choose the correct preposition: “The meeting starts ___ 10 a.m.” / सही preposition चुनिए।
+A. in
+B. on
+C. at
+D. by
+
+**Q5.** Choose the correct form: “The letter ___ yesterday.” / सही passive रूप चुनिए।
+A. posted
+B. was posted
+C. has posting
+D. is post
+
+**Q6.** Choose the correct reported speech: She said, “I am busy now.” / सही indirect speech चुनिए।
+A. She said that she is busy now.
+B. She said that she was busy then.
+C. She told that I was busy then.
+D. She says she had busy now.
+
+**Q7.** Choose the correct question tag: “Let us begin, ___?” / सही question tag चुनिए।
+A. will we
+B. shall we
+C. do we
+D. don't we
+
+**Q8.** Choose the correct conditional: “If you heat ice, it ___.” / सही conditional रूप चुनिए।
+A. melted
+B. will melt
+C. melts
+D. would melt
+
+**Q9.** Choose the correct form: “He avoided ___ about the mistake.” / सही verb form चुनिए।
+A. talk
+B. to talk
+C. talking
+D. talked
+
+**Q10.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. The news are encouraging.
+B. The news is encouraging.
+C. The news have encouraging.
+D. A news is encouraging.
+
+## Section B — Vocabulary / शब्द-भंडार
+
+**Q11.** Choose the synonym of “reluctant”. / समानार्थी चुनिए।
+A. unwilling
+B. eager
+C. cheerful
+D. certain
+
+**Q12.** Choose the antonym of “expand”. / विलोम चुनिए।
+A. enlarge
+B. extend
+C. contract
+D. increase
+
+**Q13.** Choose the correct word: “Please ___ your seat belt.” / सही शब्द चुनिए।
+A. fasten
+B. foster
+C. fashion
+D. fetch
+
+**Q14.** “To break the ice” means: / मुहावरे का अर्थ चुनिए।
+A. to damage something frozen
+B. to make people feel comfortable and start a conversation
+C. to end a friendship
+D. to work in cold weather
+
+**Q15.** Choose the meaning of “put off”. / अर्थ चुनिए।
+A. wear
+B. postpone
+C. encourage
+D. discover
+
+## Section C — Reading Comprehension / गद्यांश
+
+Read the passage and answer Q16–Q20. / गद्यांश पढ़कर प्रश्नों के उत्तर दें।
+
+**Passage / गद्यांश**
+
+Many people believe that learning a new skill requires long hours every day. In reality, a short but regular practice session can be more useful than an occasional lengthy session. A learner who practises for twenty minutes daily can notice mistakes, correct them, and gradually build confidence. It is also helpful to set a clear goal for each session. For example, one day may be devoted to pronunciation and another to sentence formation. Progress may seem slow at first, but consistency makes improvement easier to measure.
+
+**हिंदी भावार्थ:** बहुत से लोग मानते हैं कि नया कौशल सीखने के लिए हर दिन कई घंटे देना आवश्यक है। वास्तव में, कभी-कभार लंबे अभ्यास की तुलना में छोटा लेकिन नियमित अभ्यास अधिक उपयोगी हो सकता है। जो विद्यार्थी प्रतिदिन बीस मिनट अभ्यास करता है, वह गलतियाँ पहचान सकता है, उन्हें सुधार सकता है और धीरे-धीरे आत्मविश्वास बढ़ा सकता है। प्रत्येक अभ्यास सत्र का स्पष्ट लक्ष्य रखना भी उपयोगी है। उदाहरण के लिए, एक दिन उच्चारण और दूसरे दिन वाक्य बनाने का अभ्यास किया जा सकता है। शुरुआत में प्रगति धीमी लग सकती है, लेकिन नियमितता से सुधार को मापना आसान होता है।
+
+**Q16.** What is the main message of the passage? / गद्यांश का मुख्य संदेश क्या है?
+A. Long sessions are always necessary.
+B. Regular focused practice supports learning.
+C. Pronunciation is the only useful skill.
+D. Beginners should avoid setting goals.
+
+**Q17.** According to the passage, what can daily practice help learners do? / नियमित अभ्यास से विद्यार्थी क्या कर सकते हैं?
+A. Avoid all mistakes permanently.
+B. Notice and correct mistakes.
+C. Stop measuring progress.
+D. Learn without effort.
+
+**Q18.** What does the passage recommend for each session? / प्रत्येक सत्र के लिए क्या सुझाव दिया गया है?
+A. A clear goal
+B. A different teacher
+C. A long examination
+D. No preparation
+
+**Q19.** The word “consistency” is closest in meaning to: / “Consistency” का निकटतम अर्थ है:
+A. regularity
+B. confusion
+C. delay
+D. difficulty
+
+**Q20.** Which statement is supported by the passage? / किस कथन का समर्थन गद्यांश करता है?
+A. Improvement is always immediate.
+B. Occasional practice is better than daily practice.
+C. Short regular sessions can be useful.
+D. Learners should practise only pronunciation.
+
+## Section D — Sentence Arrangement / वाक्य क्रम
+
+**Q21.** Arrange the sentences in a logical order. / वाक्यों को सही क्रम में रखें।
+
+A. Finally, the team presented its findings to the manager.
+B. First, the team identified the problem.
+C. It collected relevant information from different departments.
+D. The members then analysed the information and prepared a report.
+
+Options / विकल्प:
+1. B – C – D – A
+2. A – C – B – D
+3. C – D – A – B
+4. D – B – A – C
+
+## Section E — Mixed Usage / मिश्रित प्रयोग
+
+**Q22.** Choose the correct collocation. / सही शब्द-युग्म चुनिए।
+A. heavy rain
+B. strong rain
+C. big rain
+D. hard rainly
+
+**Q23.** Choose the correct phrasal verb: “The police will ___ the complaint.” / सही phrasal verb चुनिए।
+A. look into
+B. look after
+C. look up to
+D. look out
+
+**Q24.** Choose the sentence closest in meaning to: “No sooner had the train arrived than it began to rain.” / समान अर्थ वाला वाक्य चुनिए।
+A. The train arrived after the rain stopped.
+B. As soon as the train arrived, it began to rain.
+C. The train did not arrive because it rained.
+D. It rained long before the train arrived.
+
+**Q25.** Choose the correctly spelt word. / सही वर्तनी चुनिए।
+A. accomodation
+B. accommodation
+C. acommodation
+D. accomadation
+
+## Answer key / उत्तर-कुंजी
+
+| Question / प्रश्न | Answer / उत्तर | Question / प्रश्न | Answer / उत्तर |
+|---|---|---|---|
+| 1 | B | 14 | B |
+| 2 | B | 15 | B |
+| 3 | C | 16 | B |
+| 4 | C | 17 | B |
+| 5 | B | 18 | A |
+| 6 | B | 19 | A |
+| 7 | B | 20 | C |
+| 8 | C | 21 | 1 |
+| 9 | C | 22 | A |
+| 10 | B | 23 | A |
+| 11 | A | 24 | B |
+| 12 | C | 25 | B |
+| 13 | A |  |  |
+
+## Explanations / व्याख्याएँ
+
+- **Q1 — B:** “Each” is grammatically singular and takes “has”. / “Each” एकवचन माना जाता है, इसलिए “has” आएगा।
+- **Q2 — B:** “Engineer” begins with a vowel sound, so use “an”. / “Engineer” की शुरुआत vowel sound से होती है, इसलिए “an”।
+- **Q3 — C:** “Since 2020” marks a starting point continuing to the present; present perfect is appropriate. / “Since 2020” भूतकाल में शुरू होकर वर्तमान तक जारी स्थिति बताता है; present perfect उपयुक्त है।
+- **Q4 — C:** Use “at” with a precise clock time. / निश्चित घड़ी के समय के साथ “at” आता है।
+- **Q5 — B:** The passive simple past is “was/were + past participle”; “letter” is singular. / Simple past passive में was/were + V3; “letter” एकवचन है।
+- **Q6 — B:** In the usual backshifted report, “am” becomes “was” and “now” becomes “then”. / सामान्य reported speech में “am” से “was” और “now” से “then” होता है।
+- **Q7 — B:** “Let us” suggestions commonly take the tag “shall we?” / “Let us” वाले सुझाव के साथ सामान्य tag “shall we?” है।
+- **Q8 — C:** A general scientific truth uses the zero conditional: present simple in both clauses. / सामान्य सत्य के लिए zero conditional में दोनों clauses में present simple आता है।
+- **Q9 — C:** “Avoid” is followed by a gerund. / “Avoid” के बाद gerund यानी verb-ing आता है।
+- **Q10 — B:** “News” is an uncountable singular noun in standard usage. / “News” standard usage में uncountable singular noun है।
+- **Q11 — A:** “Reluctant” means unwilling or hesitant. / “Reluctant” का अर्थ अनिच्छुक या हिचकिचाने वाला है।
+- **Q12 — C:** “Contract” means become smaller; it is the opposite of “expand”. / “Contract” का अर्थ सिकुड़ना है; यह “expand” का विलोम है।
+- **Q13 — A:** “Fasten a seat belt” is the correct expression. / “Fasten a seat belt” सही प्रयोग है।
+- **Q14 — B:** The idiom means easing tension and starting friendly interaction. / इसका अर्थ झिझक कम करके बातचीत शुरू करना है।
+- **Q15 — B:** “Put off” means postpone. / “Put off” का अर्थ टालना या स्थगित करना है।
+- **Q16 — B:** The passage supports short, focused, regular practice. / गद्यांश छोटे, लक्ष्य-आधारित और नियमित अभ्यास का समर्थन करता है।
+- **Q17 — B:** It says learners can notice and correct mistakes. / इसमें गलतियाँ पहचानने और सुधारने की बात है।
+- **Q18 — A:** The passage recommends a clear goal for each session. / हर सत्र के लिए स्पष्ट लक्ष्य रखने का सुझाव है।
+- **Q19 — A:** “Consistency” means regularity or steadiness. / “Consistency” का अर्थ नियमितता या निरंतरता है।
+- **Q20 — C:** The passage explicitly says short regular practice can be useful. / गद्यांश स्पष्ट रूप से छोटे नियमित अभ्यास को उपयोगी बताता है।
+- **Q21 — 1:** The problem is identified, information is collected, it is analysed into a report, and findings are presented. / पहले समस्या पहचानी जाती है, फिर जानकारी जुटती है, उसका विश्लेषण और रिपोर्ट बनती है, अंत में निष्कर्ष प्रस्तुत होते हैं।
+- **Q22 — A:** “Heavy rain” is the standard collocation. / “Heavy rain” मानक शब्द-युग्म है।
+- **Q23 — A:** “Look into” means investigate. / “Look into” का अर्थ जाँच करना है।
+- **Q24 — B:** “No sooner…than” expresses that the second event followed immediately after the first. / “No sooner…than” बताता है कि पहली घटना के तुरंत बाद दूसरी घटना हुई।
+- **Q25 — B:** The correct spelling is “accommodation”, with double c and double m. / सही वर्तनी “accommodation” है; इसमें double c और double m हैं।
+
+## Score guide / अंक समझें
+
+| Score / अंक | Suggested next step / अगला सुझाव |
+|---|---|
+| 22–25 | Attempt a harder timed set and review any careless errors. / कठिन समयबद्ध सेट हल करें और लापरवाही वाली गलतियाँ देखें। |
+| 18–21 | Revise the explanations for missed questions. / गलत प्रश्नों की व्याख्या दोहराएँ। |
+| 13–17 | Revise the relevant grammar and vocabulary chapters. / संबंधित व्याकरण और शब्दावली अध्याय दोहराएँ। |
+| 0–12 | Rebuild the basics before attempting another timed test. / अगली समयबद्ध परीक्षा से पहले मूल बातें मजबूत करें। |
+
+**Editorial note / संपादकीय टिप्पणी:** This is an original foundation practice test. It is not an official SSC/IBPS paper. The questions and answer key still require independent subject-expert review before publication.
