@@ -32,13 +32,13 @@ button:disabled{opacity:.5}
 <body><main class="wrap">
 <div class="top"><div class="brand">MERA ENGLISH AI · PERSONAL TEACHER</div><div class="status" id="status">● READY</div></div>
 <section class="hero">
- <div class="videoStage"><img id="fallback" src="/coach-assets/coach_mia_avatar.svg" alt="Coach Mia"><video id="agentVideo" autoplay playsinline></video><div class="pill">● LIVE AI TEACHER</div></div>
+ <div class="videoStage"><img id="fallback" src="/coach-assets/coach_mia_avatar.svg" alt="Coach Mia"><video id="agentVideo" autoplay playsinline></video><div class="pill">● AI ENGLISH COACH</div></div>
  <div class="name">Coach Mia</div><div class="desc">Listen · Speak · Improve</div>
  <div class="caption" id="caption">Hello! I’m Mia. Let’s practise English together, one easy sentence at a time.</div>
 </section>
 <section class="card">
  <div class="label">YOUR ENGLISH CLASS</div>
- <p class="hint">Start the lesson, then tap the microphone and speak. Your speech is converted to text and sent to Coach Mia. You can also type a message. If the D-ID avatar stream is available, Mia’s reply appears with talking video and audio.</p>
+ <p class="hint">Start the lesson, then tap the microphone and speak. Your speech is converted to text and sent to Coach Mia. You can also type a message. In this free mode, Coach Mia’s portrait stays on screen while she replies in the conversation.</p>
  <button class="primary" id="start">▶ &nbsp; Start lesson with Mia</button>
  <div class="row"><button class="secondary" id="mic" disabled>🎙 &nbsp; Speak to Mia</button><button class="stop" id="stop" disabled>■ &nbsp; End lesson</button></div>
  <div class="chatLabel">YOUR CONVERSATION</div>
@@ -46,7 +46,7 @@ button:disabled{opacity:.5}
  <div class="inputrow"><input id="message" placeholder="Message Mia in English…" autocomplete="off"><button class="primary" id="send" style="width:auto;min-width:82px" disabled>Send ➜</button></div>
  <div class="err" id="error"></div>
 </section>
-<div class="foot">Coach Mia is an AI-generated teacher. Speaking input uses speech recognition (speech-to-text), then sends the recognized words to the AI coach; this is not continuous two-way realtime voice conversation. Talking-avatar video/audio requires internet, a configured D-ID agent and may use paid credits. Microphone permission is needed for speaking practice.</div>
+<div class="foot">Coach Mia is an AI English practice coach. Speaking input uses speech recognition (speech-to-text), then sends the recognized words to the AI coach; this is not continuous two-way realtime voice conversation. This free mode uses a still portrait and text replies. Microphone permission and an internet connection are needed for speaking practice.</div>
 </main>
 <script type="module">
 const $=id=>document.getElementById(id);
