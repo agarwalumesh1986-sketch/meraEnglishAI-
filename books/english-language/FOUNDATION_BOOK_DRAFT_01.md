@@ -2376,3 +2376,392 @@ D. He asked me if I wait there.
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language foundation manuscript now contains eleven chapters. The next chapters should cover conditionals, question tags, sentence correction and transformation, vocabulary, reading comprehension, and larger graded chapter tests and mock papers. This remains an educational draft, not a final verified book or a 150–200 page PDF.
+
+
+# Chapter 12 — Conditional Sentences
+# अध्याय 12 — Conditional Sentences (शर्त वाले वाक्य)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Understand the condition (if-clause) and result clause.
+- **हिंदी:** शर्त वाले भाग (if-clause) और परिणाम वाले भाग को समझना।
+- **English:** Use zero, first, second, and third conditionals in suitable contexts.
+- **हिंदी:** संदर्भ के अनुसार Zero, First, Second और Third Conditional का प्रयोग करना।
+
+## 12.1 What is a conditional sentence? / Conditional Sentence क्या है?
+
+**English:** A conditional sentence expresses that one situation depends on another. It commonly contains an “if-clause” (condition) and a main clause (result). The clauses can appear in either order. When the if-clause comes first, a comma is normally used between the clauses.
+
+**हिंदी:** Conditional sentence बताता है कि एक स्थिति दूसरी स्थिति पर निर्भर है। इसमें सामान्यतः “if-clause” (शर्त) और main clause (परिणाम) होता है। दोनों clauses का क्रम बदल सकता है। यदि if-clause पहले आए, तो सामान्यतः उसके बाद comma लगाया जाता है।
+
+- If it rains, we will stay indoors. / यदि बारिश हुई, तो हम घर के अंदर रहेंगे।
+- We will stay indoors if it rains. / यदि बारिश हुई, तो हम घर के अंदर रहेंगे।
+
+## 12.2 Zero conditional / Zero Conditional
+
+**English:** Use the zero conditional for general truths, scientific facts, and regular results. A common pattern is: if + present simple, present simple.
+
+**हिंदी:** Zero Conditional का प्रयोग सामान्य सत्य, वैज्ञानिक तथ्य और नियमित परिणाम बताने के लिए होता है। सामान्य रचना है: if + present simple, present simple।
+
+- If you heat ice, it melts. / यदि आप बर्फ गर्म करते हैं, तो वह पिघलती है।
+- If water reaches 100°C at standard atmospheric pressure, it boils. / सामान्य वायुमंडलीय दबाव पर पानी 100°C तक पहुँचता है, तो उबलता है।
+
+**Note / ध्यान दें:** The result is presented as generally true, not as a one-time future prediction. / परिणाम को सामान्य सत्य के रूप में बताया जाता है, केवल भविष्य की एक घटना के रूप में नहीं।
+
+## 12.3 First conditional / First Conditional
+
+**English:** Use the first conditional for a real or possible future condition and its likely result. A common pattern is: if + present simple, will + base verb. Other modal verbs or imperative forms may also appear in the result clause.
+
+**हिंदी:** First Conditional का प्रयोग भविष्य की वास्तविक या संभव शर्त और उसके संभावित परिणाम के लिए होता है। सामान्य रचना है: if + present simple, will + verb का मूल रूप। परिणाम वाले भाग में अन्य modal या imperative भी आ सकते हैं।
+
+- If you study regularly, you will improve. / यदि आप नियमित पढ़ेंगे, तो आपका सुधार होगा।
+- If she arrives early, call me. / यदि वह जल्दी पहुँचे, तो मुझे फोन करना।
+- If it rains, we may cancel the match. / यदि बारिश हुई, तो हम मैच रद्द कर सकते हैं।
+
+**Common exam rule / परीक्षा का सामान्य नियम:** In a normal future condition clause beginning with “if”, do not usually use “will” for the condition: “If he comes, I will meet him,” not “If he will come…”. There are special uses of “will” for willingness, but they are beyond this basic pattern.
+
+सामान्य भविष्य की शर्त में “if” वाले भाग में प्रायः “will” नहीं लगाते: “If he comes, I will meet him.” इच्छा/तैयारी के विशेष अर्थों में “will” आ सकता है, लेकिन वह इस मूल नियम से अलग प्रयोग है।
+
+## 12.4 Second conditional / Second Conditional
+
+**English:** Use the second conditional for an unreal, imaginary, or unlikely present/future situation. A common pattern is: if + past simple, would + base verb. The past form signals distance from reality, not necessarily past time.
+
+**हिंदी:** Second Conditional का प्रयोग वर्तमान या भविष्य की काल्पनिक, अवास्तविक या कम संभावित स्थिति के लिए होता है। सामान्य रचना है: if + past simple, would + verb का मूल रूप। यहाँ past form का अर्थ जरूरी नहीं कि भूतकाल हो; यह वास्तविकता से दूरी दिखाता है।
+
+- If I had more time, I would learn another language. / यदि मेरे पास अधिक समय होता, तो मैं एक और भाषा सीखता/सीखती।
+- If she lived nearby, we would visit her often. / यदि वह पास रहती, तो हम उससे अक्सर मिलने जाते।
+- If I were you, I would apologise. / यदि मैं आपकी जगह होता/होती, तो माफी माँगता/माँगती।
+
+**Were / Were का प्रयोग:** “If I were you” is a conventional hypothetical expression. “Was” is also heard in informal speech in some varieties, but “were” is the standard form commonly tested in formal grammar exercises.
+
+“If I were you” एक प्रचलित काल्पनिक रचना है। अनौपचारिक बोलचाल में कुछ लोग “was” भी कहते हैं, लेकिन औपचारिक grammar अभ्यासों में “were” सामान्य मानक रूप है।
+
+## 12.5 Third conditional / Third Conditional
+
+**English:** Use the third conditional for an unreal past condition and its imagined past result. A common pattern is: if + past perfect, would have + past participle (V3).
+
+**हिंदी:** Third Conditional का प्रयोग ऐसी भूतकालीन शर्त और उसके काल्पनिक परिणाम के लिए होता है जो वास्तव में नहीं हुआ। सामान्य रचना है: if + past perfect, would have + V3।
+
+- If I had left earlier, I would have caught the train. / यदि मैं पहले निकला/निकली होता/होती, तो ट्रेन पकड़ ली होती।
+- If they had checked the map, they would not have got lost. / यदि उन्होंने नक्शा जाँचा होता, तो वे रास्ता नहीं भटके होते।
+
+## 12.6 Mixed conditionals / Mixed Conditional
+
+**English:** Mixed conditionals combine a past condition with a present result, or a present condition with a past result. The exact form depends on the intended meaning.
+
+**हिंदी:** Mixed Conditional में भूतकाल की शर्त का वर्तमान परिणाम या वर्तमान स्थिति की भूतकालीन घटना पर कल्पित प्रभाव बताया जा सकता है। सही रचना अर्थ पर निर्भर करती है।
+
+- Past condition → present result: If I had taken that job, I would live in Delhi now. / यदि मैंने वह नौकरी ली होती, तो अब दिल्ली में रहता/रहती।
+- Present condition → past result: If he were more careful, he would not have made that mistake. / यदि वह अधिक सावधान होता, तो उसने वह गलती न की होती।
+
+## 12.7 Unless / Unless का प्रयोग
+
+**English:** “Unless” commonly means “if…not”. Avoid adding another negative when it would create an unintended double negative.
+
+**हिंदी:** “Unless” का सामान्य अर्थ “if…not” यानी “यदि नहीं” होता है। अनचाहा दोहरा नकार न बनाएँ।
+
+- Unless you hurry, you will miss the bus. / यदि आप जल्दी नहीं करेंगे, तो बस छूट जाएगी।
+- You cannot enter unless you have a ticket. / टिकट न होने पर आप प्रवेश नहीं कर सकते।
+
+## 12.8 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the correct form: “If you mix blue and yellow, you ___ green.” / सही रूप चुनिए।
+A. got  
+B. get  
+C. will got  
+D. would have got
+
+**Answer / उत्तर:** B. get.  
+**English explanation:** This is a general result, so the zero conditional uses present simple in both clauses.  
+**हिंदी व्याख्या:** यह सामान्य परिणाम है, इसलिए Zero Conditional में दोनों clauses में present simple आता है।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct form: “If I see Neha tomorrow, I ___ her your message.” / सही रूप चुनिए।
+A. gave  
+B. would give  
+C. will give  
+D. would have given
+
+**Answer / उत्तर:** C. will give.  
+**English explanation:** This is a possible future condition, so the first conditional pattern is appropriate.  
+**हिंदी व्याख्या:** यह भविष्य की संभव शर्त है, इसलिए First Conditional उपयुक्त है।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct form: “If he had studied harder, he ___ the examination.” / सही रूप चुनिए।
+A. passes  
+B. will pass  
+C. would pass  
+D. would have passed
+
+**Answer / उत्तर:** D. would have passed.  
+**English explanation:** The if-clause is past perfect, so the imagined past result uses “would have + V3”.  
+**हिंदी व्याख्या:** If-clause past perfect में है, इसलिए काल्पनिक भूतकालीन परिणाम में “would have + V3” आएगा।
+
+## 12.9 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct form: “If you do not water plants, they ___.” / सही रूप चुनिए।
+A. die  
+B. will died  
+C. would have died  
+D. dying
+
+**Q2.** Choose the correct form: “If the weather is clear tomorrow, we ___ the fort.” / सही रूप चुनिए।
+A. visited  
+B. will visit  
+C. would have visited  
+D. had visited
+
+**Q3.** Choose the correct form: “If I were taller, I ___ a basketball player.” / सही रूप चुनिए।
+A. become  
+B. will become  
+C. would become  
+D. would have become
+
+**Q4.** Choose the correct form: “If she had taken a taxi, she ___ on time.” / सही रूप चुनिए।
+A. arrives  
+B. will arrive  
+C. would arrive  
+D. would have arrived
+
+**Q5.** Choose the closest meaning: “Unless you practise, you will not improve.” / निकटतम अर्थ चुनिए।
+A. If you practise, you will not improve.
+B. If you do not practise, you will not improve.
+C. You will improve without practice.
+D. Practice is forbidden.
+
+**Q6.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. If he will call, I will answer.
+B. If he calls, I will answer.
+C. If he called tomorrow, I answer.
+D. If he had call, I will answer.
+
+## 12.10 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — A. die.**  
+**English:** This is a general result, so use present simple in both clauses.  
+**हिंदी:** यह सामान्य परिणाम है, इसलिए दोनों clauses में present simple आएगा।
+
+**Q2 — B. will visit.**  
+**English:** A possible future condition takes present simple in the if-clause and commonly “will + base verb” in the result clause.  
+**हिंदी:** भविष्य की संभव शर्त में if-clause present simple और परिणाम में सामान्यतः “will + मूल verb” आता है।
+
+**Q3 — C. would become.**  
+**English:** This is an imaginary present/future situation: second conditional.  
+**हिंदी:** यह वर्तमान/भविष्य की काल्पनिक स्थिति है: Second Conditional।
+
+**Q4 — D. would have arrived.**  
+**English:** Third conditional uses “if + past perfect” and “would have + V3”.  
+**हिंदी:** Third Conditional में “if + past perfect” और “would have + V3” आता है।
+
+**Q5 — B. If you do not practise, you will not improve.**  
+**English:** “Unless” means “if…not” in this sentence.  
+**हिंदी:** इस वाक्य में “Unless” का अर्थ “यदि अभ्यास नहीं करेंगे” है।
+
+**Q6 — B. If he calls, I will answer.**  
+**English:** In the ordinary first conditional, use present simple in the if-clause and “will” in the result clause.  
+**हिंदी:** सामान्य First Conditional में if-clause में present simple और परिणाम में “will” आता है।
+
+## 12.11 Quick revision / त्वरित पुनरावृत्ति
+- Zero: if + present, present (general truth). / सामान्य सत्य।
+- First: if + present, will + base verb (real future possibility). / वास्तविक भविष्य की संभावना।
+- Second: if + past, would + base verb (imaginary present/future). / काल्पनिक वर्तमान/भविष्य।
+- Third: if + past perfect, would have + V3 (imaginary past). / काल्पनिक भूतकाल।
+- Unless often means if…not. / Unless का अर्थ अक्सर if…not होता है।
+
+---
+
+# Chapter 13 — Question Tags
+# अध्याय 13 — Question Tags (प्रश्नसूचक पूँछ)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Form short questions added to statements to seek confirmation.
+- **हिंदी:** पुष्टि माँगने के लिए कथन के अंत में छोटे प्रश्न बनाना।
+- **English:** Match the auxiliary, tense, pronoun, and polarity correctly.
+- **हिंदी:** सहायक क्रिया, काल, सर्वनाम और सकारात्मक/नकारात्मक रूप का सही मिलान करना।
+
+## 13.1 What is a question tag? / Question Tag क्या है?
+
+**English:** A question tag is a short question added to the end of a statement. It commonly checks information or invites agreement. A positive statement usually takes a negative tag; a negative statement usually takes a positive tag.
+
+**हिंदी:** Question Tag किसी कथन के अंत में लगाया गया छोटा प्रश्न है। इसका प्रयोग जानकारी की पुष्टि या सहमति जानने के लिए होता है। सामान्यतः सकारात्मक कथन के साथ नकारात्मक tag और नकारात्मक कथन के साथ सकारात्मक tag आता है।
+
+- You are ready, aren't you? / आप तैयार हैं, है न?
+- She isn't busy, is she? / वह व्यस्त नहीं है, है न?
+
+## 13.2 Use the same auxiliary / वही Auxiliary प्रयोग करें
+
+**English:** If the statement already has an auxiliary or modal, repeat it in the tag and use the appropriate pronoun.
+
+**हिंदी:** यदि कथन में पहले से auxiliary या modal है, तो tag में उसी का उपयुक्त रूप दोहराएँ और सही pronoun लगाएँ।
+
+- He is working, isn't he? / वह काम कर रहा है, है न?
+- They have arrived, haven't they? / वे आ चुके हैं, है न?
+- You can swim, can't you? / आप तैर सकते हैं, है न?
+- She will come, won't she? / वह आएगी, है न?
+
+## 13.3 Statements without an auxiliary / Auxiliary के बिना कथन
+
+**English:** In the present simple and past simple, use do/does/did in the tag when the main verb is not “be” and there is no other auxiliary.
+
+**हिंदी:** Present simple और past simple में, यदि मुख्य verb “be” नहीं है और कोई auxiliary नहीं है, तो tag में do/does/did का प्रयोग करें।
+
+- You like tea, don't you? / आपको चाय पसंद है, है न?
+- Rina works here, doesn't she? / रीना यहाँ काम करती है, है न?
+- They visited Agra, didn't they? / वे आगरा गए थे, है न?
+
+## 13.4 Negative words / नकारात्मक अर्थ वाले शब्द
+
+**English:** Words such as never, nobody, no one, nothing, and hardly make the statement negative in meaning, so the tag is normally positive.
+
+**हिंदी:** Never, nobody, no one, nothing और hardly जैसे शब्द अर्थ की दृष्टि से कथन को नकारात्मक बनाते हैं, इसलिए सामान्यतः positive tag आता है।
+
+- He never lies, does he? / वह कभी झूठ नहीं बोलता, है न?
+- Nobody called, did they? / किसी ने फोन नहीं किया, है न?
+- She hardly speaks, does she? / वह बहुत कम बोलती है, है न?
+
+## 13.5 Special patterns / विशेष रचनाएँ
+
+**English:** Some common patterns need special attention:
+- “I am” → “aren't I?” in the usual tag form.
+- “Let's…” → “shall we?”
+- Imperatives often take “will you?” for requests/instructions.
+- “There is/are…” → repeat “there” in the tag.
+
+**हिंदी:** कुछ सामान्य रचनाओं में विशेष रूप याद रखें:
+- “I am” के साथ सामान्य tag “aren't I?” होता है।
+- “Let's…” के साथ “shall we?” आता है।
+- आदेश/अनुरोध के साथ अक्सर “will you?” आता है।
+- “There is/are…” में tag में “there” दोहराया जाता है।
+
+Examples / उदाहरण:
+- I am late, aren't I? / मैं देर से हूँ, है न?
+- Let's start, shall we? / चलिए शुरू करें, ठीक है?
+- Open the window, will you? / खिड़की खोल दीजिए, ठीक है?
+- There is a problem, isn't there? / एक समस्या है, है न?
+
+## 13.6 Pronouns in tags / Tag में सर्वनाम
+
+**English:** Replace the subject noun with a suitable pronoun in the tag. Singular indefinite pronouns such as everyone/everybody often take “they” in modern standard usage.
+
+**हिंदी:** Tag में subject noun के स्थान पर उपयुक्त pronoun लगाएँ। Everyone/everybody जैसे singular indefinite pronouns के साथ आधुनिक मानक प्रयोग में अक्सर “they” आता है।
+
+- Rahul is a student, isn't he? / राहुल विद्यार्थी है, है न?
+- The children are ready, aren't they? / बच्चे तैयार हैं, हैं न?
+- Everyone enjoyed the show, didn't they? / सभी ने कार्यक्रम का आनंद लिया, है न?
+
+## 13.7 Intonation and meaning / बोलने का उतार-चढ़ाव और अर्थ
+
+**English:** A falling intonation often shows that the speaker expects agreement. A rising intonation more strongly signals a genuine question or uncertainty. In writing, punctuation alone does not show the full spoken intonation.
+
+**हिंदी:** बोलते समय आवाज नीचे गिरती है तो अक्सर वक्ता सहमति की अपेक्षा करता है। आवाज ऊपर उठती है तो वास्तविक प्रश्न या अनिश्चितता अधिक स्पष्ट होती है। लिखित वाक्य में केवल punctuation से पूरा उतार-चढ़ाव नहीं दिखता।
+
+## 13.8 Worked examples / हल किए गए उदाहरण
+
+**Example 1 / उदाहरण 1**  
+Choose the correct tag: “She can drive, ___?” / सही tag चुनिए।
+A. can she  
+B. can't she  
+C. doesn't she  
+D. isn't she
+
+**Answer / उत्तर:** B. can't she.  
+**English explanation:** The statement is positive and contains the modal “can”, so use the negative tag “can't she”.  
+**हिंदी व्याख्या:** कथन सकारात्मक है और उसमें modal “can” है, इसलिए negative tag “can't she” आएगा।
+
+**Example 2 / उदाहरण 2**  
+Choose the correct tag: “They didn't arrive late, ___?” / सही tag चुनिए।
+A. didn't they  
+B. do they  
+C. did they  
+D. were they
+
+**Answer / उत्तर:** C. did they.  
+**English explanation:** The statement is negative and uses “didn't”, so the tag is positive “did they”.  
+**हिंदी व्याख्या:** कथन नकारात्मक है और “didn't” का प्रयोग है, इसलिए tag सकारात्मक “did they” होगा।
+
+**Example 3 / उदाहरण 3**  
+Choose the correct tag: “Let's take a break, ___?” / सही tag चुनिए।
+A. will you  
+B. shall we  
+C. do we  
+D. aren't we
+
+**Answer / उत्तर:** B. shall we.  
+**English explanation:** “Let's” commonly takes the tag “shall we?”.  
+**हिंदी व्याख्या:** “Let's” के साथ सामान्यतः “shall we?” आता है।
+
+## 13.9 Practice questions / अभ्यास प्रश्न
+
+**Q1.** Choose the correct tag: “Mohan is honest, ___?” / सही tag चुनिए।
+A. is he  
+B. isn't he  
+C. doesn't he  
+D. wasn't he
+
+**Q2.** Choose the correct tag: “You don't know the answer, ___?” / सही tag चुनिए।
+A. don't you  
+B. do you  
+C. are you  
+D. did you
+
+**Q3.** Choose the correct tag: “She finished the task, ___?” / सही tag चुनिए।
+A. doesn't she  
+B. hasn't she  
+C. didn't she  
+D. isn't she
+
+**Q4.** Choose the correct tag: “Nobody objected, ___?” / सही tag चुनिए।
+A. didn't they  
+B. did they  
+C. do they  
+D. were they
+
+**Q5.** Choose the correct tag: “I am responsible, ___?” / सही tag चुनिए।
+A. am I  
+B. amn't I  
+C. aren't I  
+D. don't I
+
+**Q6.** Choose the correct tag: “There were many people, ___?” / सही tag चुनिए।
+A. weren't there  
+B. were they  
+C. didn't there  
+D. wasn't there
+
+## 13.10 Answers and explanations / उत्तर और व्याख्या
+
+**Q1 — B. isn't he.**  
+**English:** The statement is positive and uses “is”; the tag is negative and repeats “is”.  
+**हिंदी:** कथन सकारात्मक है और “is” है; tag नकारात्मक होगा और “is” ही दोहराएगा।
+
+**Q2 — B. do you.**  
+**English:** The statement is negative (“don't”), so use a positive tag.  
+**हिंदी:** कथन “don't” से नकारात्मक है, इसलिए positive tag आएगा।
+
+**Q3 — C. didn't she.**  
+**English:** “Finished” is past simple; use “did” in the tag. The statement is positive, so the tag is negative.  
+**हिंदी:** “Finished” past simple है; tag में “did” आएगा। कथन सकारात्मक है, इसलिए tag नकारात्मक होगा।
+
+**Q4 — B. did they.**  
+**English:** “Nobody” is negative in meaning, so the tag is positive. “They” is a natural pronoun for an unknown person in this pattern.  
+**हिंदी:** “Nobody” अर्थ में नकारात्मक है, इसलिए tag सकारात्मक होगा। अज्ञात व्यक्ति के लिए यहाँ “they” स्वाभाविक pronoun है।
+
+**Q5 — C. aren't I.**  
+**English:** The conventional tag for “I am” is “aren't I?”.  
+**हिंदी:** “I am” का प्रचलित tag “aren't I?” है।
+
+**Q6 — A. weren't there.**  
+**English:** Repeat the auxiliary “were” and the subject placeholder “there”; the positive statement takes a negative tag.  
+**हिंदी:** “Were” और “there” दोहराएँ; सकारात्मक कथन के साथ नकारात्मक tag आएगा।
+
+## 13.11 Quick revision / त्वरित पुनरावृत्ति
+- Positive statement → negative tag; negative statement → positive tag. / सकारात्मक कथन → नकारात्मक tag; नकारात्मक कथन → सकारात्मक tag।
+- Repeat the auxiliary/modal. / Auxiliary या modal दोहराएँ।
+- Without auxiliary in simple present/past, use do/does/did. / Auxiliary न हो तो do/does/did।
+- Never/nobody/nothing generally take a positive tag. / Negative meaning वाले शब्दों के साथ positive tag।
+- Let's → shall we; I am → aren't I. / विशेष रचनाएँ याद रखें।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language foundation manuscript now contains thirteen chapters. Remaining planned work includes sentence correction and transformation, vocabulary, idioms and phrasal verbs, reading comprehension, cloze tests, para jumbles, and substantial graded mock papers. The manuscript still requires subject-expert review, syllabus mapping, proofreading, and professional bilingual PDF typesetting.
