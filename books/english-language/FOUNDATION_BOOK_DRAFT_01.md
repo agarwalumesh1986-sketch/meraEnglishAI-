@@ -5086,3 +5086,227 @@ D. He not know the answer.
 - Use time expressions to identify tense. / काल पहचानने के लिए समय बताने वाले शब्द देखें।
 
 **Editorial note / संपादकीय टिप्पणी:** This bank expands practice for Chapters 1–5 only. It does not replace the need for further chapter-wise questions, expert review, and syllabus mapping. / यह प्रश्न-संग्रह केवल अध्याय 1–5 का अभ्यास बढ़ाता है। अन्य अध्यायों के प्रश्न, विशेषज्ञ समीक्षा और पाठ्यक्रम से मिलान अभी बाकी हैं।
+
+# Chapter 25 — Chapter-wise Foundation Practice Bank 2
+# अध्याय 25 — अध्यायवार आधारभूत अभ्यास प्रश्न-संग्रह 2
+
+**Coverage / विषय:** Chapters 6–10: Subject–Verb Agreement, Articles and Prepositions, Modal Auxiliary Verbs, Non-finite Verbs, Active and Passive Voice.  
+**कवरेज:** अध्याय 6–10: कर्ता-क्रिया सामंजस्य, Articles और Prepositions, Modal सहायक क्रियाएँ, Non-finite Verbs, Active और Passive Voice।
+
+**Instructions / निर्देश:** Attempt all questions before checking the answers. One mark per question. / उत्तर देखने से पहले सभी प्रश्न हल करें। प्रत्येक प्रश्न एक अंक का है।
+
+## Set A — Subject–Verb Agreement / कर्ता-क्रिया सामंजस्य
+
+**Q1.** Choose the correct verb: “The quality of these apples ___ excellent.” / सही verb चुनिए।
+A. are
+B. is
+C. have
+D. were
+
+**Q2.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. Neither of the answers are correct.
+B. Neither of the answers is correct.
+C. Neither answers is correct.
+D. Neither of answers are correct.
+
+**Q3.** Choose the correct verb: “A number of students ___ absent today.” / सही verb चुनिए।
+A. is
+B. was
+C. are
+D. has
+
+**Q4.** Choose the correct verb: “The number of applicants ___ increasing.” / सही verb चुनिए।
+A. are
+B. is
+C. have
+D. were
+
+**Q5.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. Bread and butter are my usual breakfast.
+B. Bread and butter is my usual breakfast.
+C. Bread and butter have my usual breakfast.
+D. Bread and butter were my usual breakfast every day.
+
+## Set B — Articles and Prepositions / Articles और Prepositions
+
+**Q6.** Choose the correct article: “She studies at ___ university in Delhi.” / सही article चुनिए।
+A. a
+B. an
+C. the
+D. no article
+
+**Q7.** Choose the correct article: “He waited for ___ hour.” / सही article चुनिए।
+A. a
+B. an
+C. the
+D. no article
+
+**Q8.** Choose the correct preposition: “The train arrived ___ the platform on time.” / सही preposition चुनिए।
+A. at
+B. in
+C. on
+D. by
+
+**Q9.** Choose the correct preposition: “She has been working here ___ five years.” / सही preposition चुनिए।
+A. since
+B. for
+C. from
+D. during
+
+**Q10.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. He is married with a doctor.
+B. He is married to a doctor.
+C. He is married by a doctor.
+D. He is married from a doctor.
+
+## Set C — Modal Auxiliary Verbs / Modal सहायक क्रियाएँ
+
+**Q11.** Choose the correct modal: “You ___ submit the form before Friday; it is compulsory.” / सही modal चुनिए।
+A. may
+B. must
+C. might
+D. would
+
+**Q12.** Choose the correct modal: “___ I borrow your pen, please?” / विनम्र अनुमति के लिए सही modal चुनिए।
+A. May
+B. Must
+C. Should
+D. Would
+
+**Q13.** Choose the correct modal: “When she was five, she ___ already read simple stories.” / क्षमता बताने वाला सही modal चुनिए।
+A. can
+B. could
+C. must
+D. shall
+
+**Q14.** Choose the correct modal: “You ___ see a doctor if the pain continues.” / सलाह के लिए सही modal चुनिए।
+A. should
+B. might
+C. can
+D. would
+
+**Q15.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. She can speaks English.
+B. She can to speak English.
+C. She can speak English.
+D. She cans speak English.
+
+## Set D — Non-finite Verbs / Non-finite क्रियाएँ
+
+**Q16.** Identify the gerund: “Reading improves vocabulary.” / Gerund पहचानिए।
+A. improves
+B. vocabulary
+C. Reading
+D. none
+
+**Q17.** Choose the correct form: “They decided ___ early.” / सही verb form चुनिए।
+A. leave
+B. leaving
+C. to leave
+D. left
+
+**Q18.** Identify the participle phrase: “The man standing near the gate is my uncle.” / Participle पहचानिए।
+A. The man
+B. standing near the gate
+C. is
+D. my uncle
+
+**Q19.** Choose the correct form: “I look forward to ___ you.” / सही form चुनिए।
+A. meet
+B. meeting
+C. met
+D. have meet
+
+**Q20.** Choose the correct sentence. / सही वाक्य चुनिए।
+A. Having finished the work, she went home.
+B. Have finished the work, she went home.
+C. Having finish the work, she went home.
+D. Finished having the work, she went home.
+
+## Set E — Active and Passive Voice / Active और Passive Voice
+
+**Q21.** Choose the correct passive form: “The chef is preparing dinner.” / सही passive रूप चुनिए।
+A. Dinner is prepared by the chef.
+B. Dinner is being prepared by the chef.
+C. Dinner was preparing by the chef.
+D. Dinner has been prepare by the chef.
+
+**Q22.** Choose the correct passive form: “Someone has stolen my bicycle.” / सही passive रूप चुनिए।
+A. My bicycle has been stolen.
+B. My bicycle had stolen.
+C. My bicycle is being stolen yesterday.
+D. My bicycle has stole.
+
+**Q23.** Choose the correct active form of “The match was won by our team.” / सही active रूप चुनिए।
+A. Our team wins the match.
+B. Our team won the match.
+C. Our team has win the match.
+D. Our team was winning by the match.
+
+**Q24.** Choose the correct passive form: “They will announce the results tomorrow.” / सही passive रूप चुनिए।
+A. The results are announced tomorrow by them.
+B. The results will be announced tomorrow.
+C. The results will announce tomorrow.
+D. The results have been announced tomorrow.
+
+**Q25.** Which sentence normally cannot be changed into a personal passive without changing its structure or adding a different construction? / किस वाक्य में सामान्य personal passive नहीं बनाया जाता?
+A. The letter surprised me.
+B. They built the bridge.
+C. The baby slept peacefully.
+D. The teacher praised the student.
+
+## Answer key / उत्तर-कुंजी
+
+| Question / प्रश्न | Answer / उत्तर | Question / प्रश्न | Answer / उत्तर |
+|---|---|---|---|
+| 1 | B | 14 | A |
+| 2 | B | 15 | C |
+| 3 | C | 16 | C |
+| 4 | B | 17 | C |
+| 5 | B | 18 | B |
+| 6 | A | 19 | B |
+| 7 | B | 20 | A |
+| 8 | A | 21 | B |
+| 9 | B | 22 | A |
+| 10 | B | 23 | B |
+| 11 | B | 24 | B |
+| 12 | A | 25 | C |
+| 13 | B |  |  |
+
+## Explanations / व्याख्याएँ
+
+- **Q1 — B:** The subject head is “quality”, which is singular; the phrase “of these apples” does not control the verb. / मुख्य subject “quality” एकवचन है; “of these apples” वाला phrase verb तय नहीं करता।
+- **Q2 — B:** “Neither” is treated as singular in this formal construction. / इस औपचारिक रचना में “Neither” एकवचन माना जाता है।
+- **Q3 — C:** “A number of” means several and takes a plural verb. / “A number of” का अर्थ कई है और इसके साथ plural verb आता है।
+- **Q4 — B:** “The number” is the singular subject. / यहाँ subject “The number” एकवचन है।
+- **Q5 — B:** “Bread and butter” is treated as one combined dish or meal in this meaning. / यहाँ “Bread and butter” एक संयुक्त भोजन/व्यंजन के अर्थ में है, इसलिए singular verb।
+- **Q6 — A:** “University” begins with the consonant sound /y/, so “a” is used. / “University” की शुरुआत /य/ consonant sound से होती है, इसलिए “a”।
+- **Q7 — B:** The “h” in “hour” is silent; the word begins with a vowel sound. / “Hour” में h silent है, इसलिए vowel sound के कारण “an”।
+- **Q8 — A:** “Arrive at” is used for a specific point or place such as a platform. / निश्चित स्थान/बिंदु के लिए “arrive at” प्रयोग होता है।
+- **Q9 — B:** “For” is used with a duration; “five years” is a period. / अवधि बताने के लिए “for” आता है; “five years” अवधि है।
+- **Q10 — B:** The standard expression is “married to”. / मानक प्रयोग “married to” है।
+- **Q11 — B:** “Must” expresses obligation or a compulsory requirement. / “Must” अनिवार्यता बताता है।
+- **Q12 — A:** “May I…?” is a polite way to ask permission. / अनुमति विनम्रता से माँगने के लिए “May I…?” प्रयोग होता है।
+- **Q13 — B:** “Could” expresses past ability. / “Could” भूतकाल की क्षमता बताता है।
+- **Q14 — A:** “Should” is commonly used to give advice. / सलाह देने के लिए “Should” प्रयोग होता है।
+- **Q15 — C:** A modal is followed by the base form of the verb, without “to”. / Modal के बाद verb का मूल रूप आता है, “to” नहीं।
+- **Q16 — C:** “Reading” is an -ing form functioning as the subject; it is a gerund. / “Reading” यहाँ subject का काम कर रहा -ing रूप है, इसलिए gerund है।
+- **Q17 — C:** “Decide” is followed by a to-infinitive. / “Decide” के बाद to-infinitive आता है।
+- **Q18 — B:** “Standing near the gate” is a present participle phrase describing “the man”. / “Standing near the gate” participle phrase है जो “the man” का वर्णन करता है।
+- **Q19 — B:** In “look forward to”, “to” is a preposition and is followed by a noun or gerund. / “Look forward to” में “to” preposition है; इसके बाद noun या gerund आता है।
+- **Q20 — A:** The perfect participle “having finished” shows the earlier completed action. / “Having finished” पहले पूरा हुआ काम दिखाने वाला perfect participle है।
+- **Q21 — B:** Present continuous passive = is/am/are being + V3. / Present continuous passive का रूप is/am/are being + V3 है।
+- **Q22 — A:** Present perfect passive = has/have been + V3. / Present perfect passive में has/have been + V3 आता है।
+- **Q23 — B:** The passive sentence is in the simple past, so the active verb is “won”. / Passive वाक्य simple past में है, इसलिए active verb “won” होगा।
+- **Q24 — B:** Future passive = will be + V3. / Future passive का रूप will be + V3 है।
+- **Q25 — C:** “Sleep” is intransitive here and has no direct object to become the subject of a normal passive sentence. / यहाँ “Sleep” अकर्मक क्रिया है और इसका direct object नहीं है जिसे सामान्य passive में subject बनाया जा सके।
+
+## Review checklist / पुनरावृत्ति सूची
+
+- Find the true subject before choosing the verb. / Verb चुनने से पहले वास्तविक subject पहचानें।
+- Learn article choice by sound, not only spelling. / Article का चुनाव spelling ही नहीं, ध्वनि से करें।
+- Remember that a modal is followed by the base verb. / Modal के बाद base verb आता है।
+- Distinguish gerunds, infinitives, and participles by their function. / Gerund, infinitive और participle को उनके काम से पहचानें।
+- Check tense and object before changing active to passive. / Active से passive बनाते समय tense और object जाँचें।
+
+**Editorial note / संपादकीय टिप्पणी:** This bank covers Chapters 6–10 only. It is an educational draft and requires independent subject review before commercial publication. / यह प्रश्न-संग्रह केवल अध्याय 6–10 को कवर करता है। व्यावसायिक प्रकाशन से पहले स्वतंत्र विषय-विशेषज्ञ समीक्षा आवश्यक है।
