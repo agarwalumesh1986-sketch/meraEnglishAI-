@@ -1280,6 +1280,12 @@ public class MainActivity extends Activity {
                             Toast.LENGTH_LONG).show();
                 }
             });
+            TextView openLesson = actionButton("पूरा पाठ खोलें  →", PURPLE, Color.WHITE);
+            LinearLayout.LayoutParams openParams = params(-1, -2);
+            openParams.topMargin = dp(9);
+            card.addView(openLesson, openParams);
+            final int lessonNumber = i;
+            openLesson.setOnClickListener(v -> showKidsLesson(lessonNumber));
             addCard(card);
         }
 
@@ -1300,6 +1306,91 @@ public class MainActivity extends Activity {
         fun.addView(songs);
         songs.setOnClickListener(v -> showKidsSongs());
         addCard(fun);
+    }
+
+    private void showKidsLesson(int lessonIndex) {
+        final String[] titles = {"अपना परिचय", "फल और पसंद", "रंग और खिलौने", "स्कूल",
+                "दोस्ती", "मौसम", "गिनती", "धन्यवाद"};
+        final String[][] englishLines = {
+                {"My name is Riya.", "I am a student.", "I am eight years old.", "I live in Agra.", "I am happy today."},
+                {"I like apples.", "I like bananas.", "Mangoes are sweet.", "I eat fresh fruit.", "Fruits are healthy."},
+                {"My ball is red.", "The sky is blue.", "I have a yellow toy.", "Grass is green.", "My bag is pink."},
+                {"I go to school.", "I read a book.", "I write with a pencil.", "My teacher is kind.", "I learn new things."},
+                {"This is my friend.", "We play together.", "We share our toys.", "We help each other.", "Friends are special."},
+                {"The sun is bright.", "It is a sunny day.", "The sky is cloudy.", "I like the rain.", "A rainbow has many colours."},
+                {"One, two, three.", "Four, five, six.", "Seven, eight, nine.", "Ten fingers on my hands.", "I can count to ten."},
+                {"Thank you, teacher.", "Thank you for helping me.", "You are very kind.", "I am grateful.", "Have a nice day."}
+        };
+        final String[][] hindiLines = {
+                {"मेरा नाम रिया है।", "मैं विद्यार्थी हूँ।", "मेरी उम्र आठ साल है।", "मैं आगरा में रहती हूँ।", "मैं आज खुश हूँ।"},
+                {"मुझे सेब पसंद हैं।", "मुझे केले पसंद हैं।", "आम मीठे होते हैं।", "मैं ताजे फल खाता/खाती हूँ।", "फल सेहतमंद होते हैं।"},
+                {"मेरी गेंद लाल है।", "आसमान नीला है।", "मेरे पास पीला खिलौना है।", "घास हरी है।", "मेरा बैग गुलाबी है।"},
+                {"मैं स्कूल जाता/जाती हूँ।", "मैं किताब पढ़ता/पढ़ती हूँ।", "मैं पेंसिल से लिखता/लिखती हूँ।", "मेरे शिक्षक दयालु हैं।", "मैं नई चीजें सीखता/सीखती हूँ।"},
+                {"यह मेरा दोस्त है।", "हम साथ खेलते हैं।", "हम अपने खिलौने बाँटते हैं।", "हम एक-दूसरे की मदद करते हैं।", "दोस्त खास होते हैं।"},
+                {"सूरज चमक रहा है।", "आज धूप वाला दिन है।", "आसमान में बादल हैं।", "मुझे बारिश पसंद है।", "इंद्रधनुष में कई रंग होते हैं।"},
+                {"एक, दो, तीन।", "चार, पाँच, छह।", "सात, आठ, नौ।", "मेरे हाथों में दस उँगलियाँ हैं।", "मैं दस तक गिन सकता/सकती हूँ।"},
+                {"धन्यवाद, शिक्षक।", "मेरी मदद करने के लिए धन्यवाद।", "आप बहुत दयालु हैं।", "मैं आपका आभारी हूँ।", "आपका दिन शुभ हो।"}
+        };
+        makeScreen("Kids Lesson " + (lessonIndex + 1), titles[lessonIndex] + " · सुनें, समझें और अभ्यास करें।", 2);
+        LinearLayout intro = vertical();
+        intro.addView(label("आज के पाठ में 5 आसान वाक्य सीखें", 18, DARK, true));
+        space(intro, 5);
+        intro.addView(label("हर वाक्य के सामने सुनने का बटन है। पहले सुनें, फिर हिंदी अर्थ पढ़कर खुद बोलें।",
+                14, MUTED, false));
+        addCard(intro);
+        for (int i = 0; i < englishLines[lessonIndex].length; i++) {
+            final String line = englishLines[lessonIndex][i];
+            LinearLayout row = vertical();
+            row.addView(label("वाक्य " + (i + 1), 11, PURPLE, true));
+            space(row, 4);
+            row.addView(label(line, 18, DARK, true));
+            space(row, 4);
+            row.addView(label(hindiLines[lessonIndex][i], 14, MUTED, false));
+            space(row, 8);
+            TextView listen = actionButton("🔊 वाक्य सुनें", PALE, PURPLE);
+            row.addView(listen);
+            listen.setOnClickListener(v -> ttsSpeakKids(line));
+            addCard(row);
+        }
+        LinearLayout practice = vertical();
+        practice.addView(label("✏️ छोटा अभ्यास", 17, DARK, true));
+        space(practice, 6);
+        final String[] prompts = {"“My name is Riya” का सही अर्थ क्या है?",
+                "कौन-सा फल है?", "“Red” का अर्थ क्या है?", "किताब को English में क्या कहते हैं?",
+                "Friend का अर्थ क्या है?", "“Sunny” का अर्थ क्या है?", "“Seven” कौन-सी संख्या है?",
+                "“Thank you” कब कहते हैं?"};
+        final String[][] choices = {
+                {"मेरा नाम रिया है", "मैं खुश हूँ", "मैं स्कूल जाता हूँ"},
+                {"सेब", "कुर्सी", "पेंसिल"}, {"लाल", "नीला", "हरा"},
+                {"Book", "Ball", "Bag"}, {"दोस्त", "शिक्षक", "खिलौना"},
+                {"धूप वाला", "बरसाती", "ठंडा"}, {"सात", "पाँच", "दस"},
+                {"धन्यवाद देने के लिए", "सोने के लिए", "खेलने के लिए"}
+        };
+        final int[] correct = {0,0,0,0,0,0,0,0};
+        final int[] selected = {-1};
+        TextView question = label(prompts[lessonIndex], 16, DARK, true);
+        practice.addView(question);
+        final TextView result = label("एक सही जवाब चुनें।", 14, MUTED, false);
+        space(practice, 8);
+        practice.addView(result);
+        for (int i = 0; i < 3; i++) {
+            final int choiceIndex = i;
+            space(practice, 7);
+            TextView option = actionButton(choices[lessonIndex][i], PALE, PURPLE);
+            practice.addView(option);
+            option.setOnClickListener(v -> {
+                selected[0] = choiceIndex;
+                boolean ok = choiceIndex == correct[lessonIndex];
+                result.setText(ok ? "⭐ बहुत अच्छा! आपका जवाब सही है।" :
+                        "फिर कोशिश करें। सही जवाब: " + choices[lessonIndex][correct[lessonIndex]]);
+                result.setTextColor(ok ? GREEN : RED);
+                if (ok) ttsSpeakKids("Very good! " + choices[lessonIndex][correct[lessonIndex]]);
+            });
+        }
+        addCard(practice);
+        TextView back = actionButton("← सभी Kids Lessons पर वापस जाएँ", PURPLE, Color.WHITE);
+        back.setOnClickListener(v -> showKidsZone());
+        addCard(back);
     }
 
     private void showKidsGames() {
