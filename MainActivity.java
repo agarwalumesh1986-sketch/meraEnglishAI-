@@ -830,7 +830,7 @@ public class MainActivity extends Activity {
         makeScreen("Learning paths", "अपनी level के अनुसार सीखें।", 2);
         body.addView(label("Choose your level", 18, DARK, true));
         space(body, 5);
-        body.addView(label("हर स्तर में सुनने, बोलने और अभ्यास के लिए 20 prompts हैं।",
+        body.addView(label("हर स्तर में सुनने, बोलने और अभ्यास के लिए 20–24 prompts हैं।",
                 13, MUTED, false));
         space(body, 12);
 
@@ -857,7 +857,7 @@ public class MainActivity extends Activity {
 
         String[][] lessons = {
                 {"A1 · BEGINNER", "Greetings & introductions", "बुनियादी अभिवादन और परिचय",
-                        "20 guided speaking prompts", "👋", "0"},
+                        "24 guided speaking prompts", "👋", "0"},
                 {"A2 · ELEMENTARY", "Daily conversations", "रोज़मर्रा की बातचीत",
                         "20 practical speaking prompts", "💬", "24"},
                 {"B1 · INTERMEDIATE", "Speak at work", "काम और ऑफिस में अंग्रेज़ी",
