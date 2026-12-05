@@ -50,7 +50,7 @@ public class LiveCoachActivity extends Activity {
         root.addView(title);
 
         TextView note = new TextView(this);
-        note.setText("AI English speaking practice. Your speech is recognized and sent to Coach Mia; live talking-avatar video/audio depends on D-ID connection.");
+        note.setText("AI English practice. Your speech is recognized and sent to Coach Mia. Free mode shows a portrait with chat replies; live talking-avatar video is not enabled.");
         note.setTextColor(Color.rgb(105,110,135));
         note.setTextSize(12);
         note.setPadding(0, 4, 0, 8);
