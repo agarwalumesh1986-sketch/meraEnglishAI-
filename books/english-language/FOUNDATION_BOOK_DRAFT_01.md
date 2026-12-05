@@ -3651,3 +3651,489 @@ D. They off called it.
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
 The English Language foundation manuscript now contains seventeen chapters. Remaining major work includes reading comprehension, cloze tests, para jumbles, additional vocabulary revision, and substantial timed mock papers. This manuscript is a developing draft and still requires expert review, syllabus mapping, proofreading, and professional bilingual PDF production.
+
+
+# Chapter 18 — Reading Comprehension
+# अध्याय 18 — Reading Comprehension (गद्यांश की समझ)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Read a passage to identify its main idea, supporting details, tone, purpose, and implied meaning.
+- **हिंदी:** गद्यांश पढ़कर मुख्य विचार, सहायक विवरण, लेखक का भाव, उद्देश्य और निहित अर्थ पहचानना।
+- **English:** Answer only from the passage when the question asks for passage-based information.
+- **हिंदी:** जब प्रश्न गद्यांश पर आधारित हो, तो उत्तर उसी में दी गई जानकारी से देना।
+
+## 18.1 A step-by-step method / चरणबद्ध तरीका
+
+**English:** First read the title, if provided. Read the passage once to understand its overall subject. Read the questions and return to the relevant lines for evidence. Identify keywords, but remember that the question may paraphrase the passage. For inference questions, choose the conclusion best supported by the text, not an outside assumption.
+
+**हिंदी:** पहले शीर्षक देखें, यदि दिया गया हो। गद्यांश को एक बार पूरा पढ़कर उसका मुख्य विषय समझें। फिर प्रश्न पढ़ें और उत्तर के प्रमाण के लिए संबंधित पंक्तियों पर लौटें। मुख्य शब्द पहचानें, लेकिन ध्यान रखें कि प्रश्न में वही बात अलग शब्दों में पूछी जा सकती है। Inference वाले प्रश्न में वही निष्कर्ष चुनें जिसका समर्थन गद्यांश करता हो, अपनी बाहरी धारणा नहीं।
+
+## 18.2 Main idea and supporting details / मुख्य विचार और सहायक विवरण
+
+**English:** The main idea is the central point of the passage. Supporting details explain, illustrate, or provide evidence for it. A title question usually asks for the broad central theme, not a minor example.
+
+**हिंदी:** Main idea गद्यांश का केंद्रीय विचार है। Supporting details उस विचार को समझाते या प्रमाणित करते हैं। शीर्षक वाला प्रश्न सामान्यतः पूरे गद्यांश के मुख्य विषय पर होता है, किसी छोटे उदाहरण पर नहीं।
+
+## 18.3 Fact, inference, and opinion / तथ्य, निष्कर्ष और राय
+
+- **Fact / तथ्य:** A statement directly supported by the passage.
+- **Inference / निष्कर्ष:** A reasonable conclusion drawn from details in the passage.
+- **Opinion / राय:** A judgement or belief; it may belong to the writer or a person quoted.
+
+**हिंदी:** तथ्य वही है जिसका स्पष्ट आधार गद्यांश में हो। Inference वह उचित निष्कर्ष है जो दिए गए विवरणों से निकले। Opinion किसी व्यक्ति का विचार या मूल्यांकन है।
+
+## 18.4 Tone and purpose / भाव और उद्देश्य
+
+**English:** Tone describes the writer's attitude, such as optimistic, critical, concerned, neutral, or humorous. Purpose describes why the passage was written: to explain, inform, persuade, compare, warn, or entertain.
+
+**हिंदी:** Tone लेखक का रवैया बताता है, जैसे आशावादी, आलोचनात्मक, चिंतित, तटस्थ या हास्यपूर्ण। Purpose बताता है कि गद्यांश क्यों लिखा गया—समझाने, जानकारी देने, मनाने, तुलना करने, चेतावनी देने या मनोरंजन के लिए।
+
+## 18.5 Passage 1: A public library / गद्यांश 1: सार्वजनिक पुस्तकालय
+
+**English passage**
+
+A public library is more than a room full of books. It provides a quiet place where people can read, study, and use information resources. Many libraries now offer newspapers, digital catalogues, internet access, and learning activities for children. These services are useful, but a library's success does not depend only on the number of computers it owns. It also depends on whether its books are relevant, its staff are helpful, and its opening hours suit the community. A well-managed library can support students, job seekers, and lifelong learners. It can also bring people together through reading clubs and educational events.
+
+**हिंदी भावार्थ**
+
+सार्वजनिक पुस्तकालय केवल किताबों से भरा कमरा नहीं होता। यह लोगों को पढ़ने, अध्ययन करने और जानकारी प्राप्त करने के लिए शांत स्थान देता है। आज कई पुस्तकालय समाचार-पत्र, डिजिटल कैटलॉग, इंटरनेट और बच्चों के लिए सीखने की गतिविधियाँ भी उपलब्ध कराते हैं। ये सेवाएँ उपयोगी हैं, लेकिन पुस्तकालय की सफलता केवल उसके कंप्यूटरों की संख्या पर निर्भर नहीं करती। यह भी महत्वपूर्ण है कि किताबें उपयोगी हों, कर्मचारी सहयोगी हों और खुलने का समय समुदाय के अनुकूल हो। अच्छी तरह संचालित पुस्तकालय विद्यार्थियों, नौकरी खोजने वालों और जीवनभर सीखने वालों की सहायता कर सकता है। पढ़ने के समूहों और शैक्षिक कार्यक्रमों से यह लोगों को जोड़ भी सकता है।
+
+**Questions / प्रश्न**
+
+**Q1.** What is the central idea of the passage? / गद्यांश का मुख्य विचार क्या है?
+A. Libraries should replace schools.
+B. A useful library provides resources and community support.
+C. Computers are the only important library resource.
+D. Libraries are meant only for children.
+
+**Q2.** Which service is mentioned in the passage? / कौन-सी सेवा गद्यांश में बताई गई है?
+A. Free air travel
+B. Digital catalogues
+C. Medical surgery
+D. Sports coaching for professionals
+
+**Q3.** According to the passage, library success depends on: / गद्यांश के अनुसार पुस्तकालय की सफलता किस पर निर्भर करती है?
+A. Only the number of computers
+B. Only the size of the building
+C. Relevant books, helpful staff, and suitable opening hours
+D. The price of the books
+
+**Q4.** The word “relevant” is closest in meaning to: / “Relevant” का निकटतम अर्थ है:
+A. suitable
+B. expensive
+C. ancient
+D. difficult
+
+**Q5.** Which group is specifically mentioned as benefiting from a library? / किस समूह का स्पष्ट उल्लेख है?
+A. Only professional athletes
+B. Students and job seekers
+C. Only tourists
+D. Only shop owners
+
+**Answers / उत्तर:** Q1—B; Q2—B; Q3—C; Q4—A; Q5—B.
+
+**Explanations / व्याख्या**
+- **Q1:** The passage describes a library's resources and its role in supporting people. / पूरा गद्यांश पुस्तकालय की सेवाओं और लोगों की सहायता की भूमिका पर है।
+- **Q2:** Digital catalogues are explicitly mentioned. / Digital catalogues का स्पष्ट उल्लेख है।
+- **Q3:** The passage directly lists relevant books, helpful staff, and suitable opening hours. / गद्यांश में ये तीनों बातें स्पष्ट हैं।
+- **Q4:** “Relevant” means connected with the need or topic; “suitable” is closest here. / “Relevant” का अर्थ प्रसंग/जरूरत के अनुकूल है।
+- **Q5:** Students and job seekers are directly named. / विद्यार्थियों और नौकरी खोजने वालों का सीधा उल्लेख है।
+
+## 18.6 Passage 2: Saving water / गद्यांश 2: पानी बचाना
+
+**English passage**
+
+Water is essential for homes, farms, industries, and natural ecosystems. Although the planet contains a great deal of water, only a small proportion is readily available as fresh water for human use. In cities, leaking taps and pipes can waste large quantities over time. Households can reduce waste by repairing leaks, using buckets instead of running hoses for some cleaning tasks, and avoiding unnecessary water use. Farmers can also improve efficiency through suitable irrigation methods. Saving water is not the responsibility of one group alone. Public authorities, businesses, farmers, and households all have a role to play.
+
+**हिंदी भावार्थ**
+
+पानी घरों, खेतों, उद्योगों और प्राकृतिक पर्यावरण के लिए आवश्यक है। पृथ्वी पर पानी बहुत है, लेकिन मनुष्यों के उपयोग के लिए आसानी से उपलब्ध मीठे पानी का अनुपात कम है। शहरों में टपकते नल और पाइप समय के साथ बहुत पानी बर्बाद कर सकते हैं। घरों में रिसाव ठीक करके, कुछ सफाई के कामों में लगातार बहती पाइप के बजाय बाल्टी का उपयोग करके और अनावश्यक पानी खर्च न करके बर्बादी कम की जा सकती है। किसान भी उपयुक्त सिंचाई विधियों से पानी का बेहतर उपयोग कर सकते हैं। पानी बचाना केवल एक समूह की जिम्मेदारी नहीं है। प्रशासन, व्यवसाय, किसान और घर-परिवार सभी की भूमिका है।
+
+**Questions / प्रश्न**
+
+**Q1.** What is the passage mainly about? / गद्यांश मुख्य रूप से किस बारे में है?
+A. The history of farming
+B. Shared responsibility for saving water
+C. The invention of pipes
+D. Ocean travel
+
+**Q2.** Which problem is mentioned in cities? / शहरों की कौन-सी समस्या बताई गई है?
+A. Leaking taps and pipes
+B. Too many forests
+C. Lack of roads
+D. Excessive snowfall
+
+**Q3.** Which action can households take? / घरों में कौन-सा कदम उठाया जा सकता है?
+A. Ignore leaking taps
+B. Repair leaks
+C. Keep hoses running
+D. Use more water than needed
+
+**Q4.** The phrase “role to play” means: / “Role to play” का अर्थ है:
+A. a part or responsibility
+B. an acting performance only
+C. a game
+D. a holiday
+
+**Q5.** Which statement is supported by the passage? / किस कथन का समर्थन गद्यांश करता है?
+A. Only farmers must save water.
+B. Fresh water is unlimited and easily available.
+C. Different groups can contribute to water conservation.
+D. Household actions have no effect.
+
+**Answers / उत्तर:** Q1—B; Q2—A; Q3—B; Q4—A; Q5—C.
+
+**Explanations / व्याख्या**
+- **Q1:** The final sentence and the examples show that all groups share responsibility. / अंतिम वाक्य और उदाहरण साझा जिम्मेदारी बताते हैं।
+- **Q2:** Leaking taps and pipes are specifically mentioned. / टपकते नल और पाइप स्पष्ट रूप से बताए गए हैं।
+- **Q3:** Repairing leaks is one of the listed actions. / रिसाव ठीक करना सुझाया गया है।
+- **Q4:** Here “role” means a responsibility or contribution. / यहाँ “role” का अर्थ जिम्मेदारी या योगदान है।
+- **Q5:** The passage names authorities, businesses, farmers, and households. / गद्यांश कई समूहों की भूमिका बताता है।
+
+## 18.7 Passage 3: Learning a skill / गद्यांश 3: कोई कौशल सीखना
+
+**English passage**
+
+Learning a new skill rarely happens in a single day. Beginners often make mistakes because they are still building basic knowledge and confidence. Regular practice helps, but practice is most useful when learners receive feedback and understand what they need to improve. A person learning to speak a language, for example, should listen carefully, try speaking, notice repeated errors, and practise correcting them. Progress may seem slow at first. However, small improvements become meaningful when they are repeated over weeks and months. The goal should not be perfection in every attempt, but steady improvement.
+
+**हिंदी भावार्थ**
+
+नया कौशल सीखना शायद ही कभी एक दिन में पूरा होता है। शुरुआती लोग अक्सर गलतियाँ करते हैं क्योंकि वे अभी बुनियादी ज्ञान और आत्मविश्वास बना रहे होते हैं। नियमित अभ्यास मदद करता है, लेकिन अभ्यास तब सबसे उपयोगी होता है जब सीखने वाले को प्रतिक्रिया मिले और वह समझे कि उसे क्या सुधारना है। उदाहरण के लिए, भाषा सीखने वाले व्यक्ति को ध्यान से सुनना चाहिए, बोलने का प्रयास करना चाहिए, बार-बार होने वाली गलतियों को पहचानना चाहिए और उन्हें सुधारने का अभ्यास करना चाहिए। शुरुआत में प्रगति धीमी लग सकती है। लेकिन कई सप्ताह और महीनों तक छोटे सुधार दोहराने से अच्छा परिणाम मिलता है। हर प्रयास में पूर्णता लक्ष्य नहीं, बल्कि लगातार सुधार लक्ष्य होना चाहिए।
+
+**Questions / प्रश्न**
+
+**Q1.** What is the main message? / मुख्य संदेश क्या है?
+A. Mistakes should always be avoided.
+B. Steady practice with feedback supports improvement.
+C. Skills can only be learned in one day.
+D. Feedback is unnecessary.
+
+**Q2.** Why do beginners often make mistakes? / शुरुआती लोग गलतियाँ क्यों करते हैं?
+A. They already know everything.
+B. They are still developing basic knowledge and confidence.
+C. They never practise.
+D. They do not need feedback.
+
+**Q3.** Which activity is recommended for language learners? / भाषा सीखने वालों के लिए क्या सुझाया गया है?
+A. Avoid speaking.
+B. Ignore repeated errors.
+C. Listen, speak, notice errors, and practise correcting them.
+D. Memorise without understanding.
+
+**Q4.** The word “steady” is closest in meaning to: / “Steady” का निकटतम अर्थ है:
+A. consistent
+B. sudden
+C. careless
+D. temporary
+
+**Q5.** What does the writer suggest about perfection? / लेखक पूर्णता के बारे में क्या कहता है?
+A. It must be achieved in every attempt.
+B. It is more important than learning.
+C. Continuous improvement matters more than perfect performance every time.
+D. Beginners should stop after mistakes.
+
+**Answers / उत्तर:** Q1—B; Q2—B; Q3—C; Q4—A; Q5—C.
+
+**Explanations / व्याख्या**
+- **Q1:** The passage links practice, feedback, and gradual progress. / गद्यांश अभ्यास, प्रतिक्रिया और धीरे-धीरे सुधार को जोड़ता है।
+- **Q2:** The reason is stated in the second sentence. / कारण दूसरे वाक्य में दिया गया है।
+- **Q3:** All four activities are directly listed. / चारों गतिविधियाँ स्पष्ट रूप से बताई गई हैं।
+- **Q4:** “Steady” means regular or consistent in this context. / यहाँ “Steady” का अर्थ नियमित/लगातार है।
+- **Q5:** The final sentence contrasts perfection with steady improvement. / अंतिम वाक्य पूर्णता के बजाय निरंतर सुधार पर जोर देता है।
+
+## 18.8 Reading comprehension exam checklist / परीक्षा चेकलिस्ट
+- Read the full passage before answering detail questions. / विवरण वाले प्रश्नों से पहले पूरा गद्यांश पढ़ें।
+- Find evidence for each answer. / हर उत्तर का प्रमाण खोजें।
+- Separate what is stated from what is inferred. / स्पष्ट तथ्य और अनुमान अलग रखें।
+- Do not use outside knowledge unless the question asks for it. / बाहरी जानकारी न जोड़ें।
+- Check whether the question asks for NOT/EXCEPT. / NOT/EXCEPT जैसे शब्द ध्यान से देखें।
+
+---
+
+# Chapter 19 — Cloze Test
+# अध्याय 19 — Cloze Test (रिक्त स्थान वाला गद्यांश)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Select words that fit grammar, meaning, and the overall flow of a passage.
+- **हिंदी:** व्याकरण, अर्थ और पूरे गद्यांश के प्रवाह के अनुसार सही शब्द चुनना।
+- **English:** Use context clues, collocations, tense, connectors, and pronoun reference.
+- **हिंदी:** Context clues, collocations, tense, connectors और pronoun reference का प्रयोग करना।
+
+## 19.1 What is a cloze test? / Cloze Test क्या है?
+
+**English:** A cloze test is a passage with selected words removed. Each blank must be completed using the surrounding sentence and the passage as a whole. The correct option must fit both grammar and meaning.
+
+**हिंदी:** Cloze Test ऐसा गद्यांश होता है जिसमें कुछ शब्द हटाकर रिक्त स्थान दिए जाते हैं। हर रिक्त स्थान को आसपास के वाक्य और पूरे गद्यांश के आधार पर भरना होता है। सही विकल्प व्याकरण और अर्थ—दोनों के अनुसार होना चाहिए।
+
+## 19.2 A five-step method / पाँच चरणों की विधि
+
+1. Read the complete passage once. / पूरा गद्यांश एक बार पढ़ें।
+2. Identify the overall topic and tone. / विषय और भाव पहचानें।
+3. Check grammar around the blank: noun, verb, tense, article, preposition. / रिक्त स्थान के आसपास व्याकरण देखें।
+4. Check meaning and collocation. / अर्थ और सामान्य शब्द-युग्म जाँचें।
+5. Read the completed passage again to confirm its flow. / सभी उत्तर भरकर पूरा गद्यांश दोबारा पढ़ें।
+
+## 19.3 Common clues / सामान्य संकेत
+
+- **Grammar clue:** “an ___” usually needs a vowel sound at the start of the following word. / “An” के बाद सामान्यतः vowel sound चाहिए।
+- **Tense clue:** Keep the time reference consistent. / समय के अनुसार tense रखें।
+- **Connector clue:** “However” signals contrast; “therefore” signals result. / However विरोध और therefore परिणाम बताता है।
+- **Collocation clue:** “make a decision”, not “do a decision”. / “Make a decision” सही collocation है।
+- **Pronoun clue:** A pronoun must refer to a noun already identified or clearly implied. / Pronoun का संदर्भ स्पष्ट होना चाहिए।
+
+## 19.4 Practice passage 1: Daily reading / अभ्यास गद्यांश 1: रोज पढ़ना
+
+**English passage with blanks**
+
+Reading for a short time every day can (1) ___ a useful habit. It exposes learners (2) ___ new words and ideas. At first, a difficult passage may seem (3) ___, but regular practice improves understanding. Readers should not stop at every unfamiliar word. They can first use the (4) ___ of the sentence to guess its meaning. A dictionary can then be used to (5) ___ the guess. Over time, reading becomes easier and more (6) ___.
+
+**हिंदी भावार्थ**
+
+हर दिन थोड़ी देर पढ़ना एक उपयोगी आदत बन सकता है। इससे सीखने वालों को नए शब्दों और विचारों का परिचय मिलता है। शुरुआत में कठिन गद्यांश चुनौतीपूर्ण लग सकता है, लेकिन नियमित अभ्यास से समझ बेहतर होती है। पाठकों को हर अनजान शब्द पर रुकना नहीं चाहिए। वे पहले वाक्य के संदर्भ से उसका अर्थ समझने का प्रयास कर सकते हैं। बाद में शब्दकोश से अनुमान की पुष्टि की जा सकती है। समय के साथ पढ़ना आसान और अधिक आनंददायक बनता है।
+
+**Options / विकल्प**
+
+| Blank | A | B | C | D |
+|---|---|---|---|---|
+| 1 | become | became | becoming | becomes |
+| 2 | to | with | at | by |
+| 3 | challenge | challenged | challenging | challenges |
+| 4 | context | contest | contact | contented |
+| 5 | verify | vary | avoid | borrow |
+| 6 | enjoy | enjoyable | enjoyment | enjoyably |
+
+**Answers / उत्तर:** 1—A; 2—B; 3—C; 4—A; 5—A; 6—B.
+
+**Explanations / व्याख्या**
+- **1 become:** “Can” is followed by the base verb. / “Can” के बाद मूल verb आती है।
+- **2 with:** The phrase is “expose someone to” or “expose someone to new ideas”; in this sentence the grammatically correct version should be “It exposes learners to new words and ideas.” Therefore the correct option is A (to), not B. / सही phrase “expose someone to” है, इसलिए उत्तर A “to” है।
+- **3 challenging:** An adjective is needed after “seem”. / “Seem” के बाद adjective चाहिए।
+- **4 context:** Context helps infer the meaning of a word. / संदर्भ से शब्द का अर्थ समझने में मदद मिलती है।
+- **5 verify:** A dictionary can confirm a guess. / शब्दकोश अनुमान की पुष्टि कर सकता है।
+- **6 enjoyable:** After “more”, an adjective completes “more enjoyable”. / “More” के बाद adjective “enjoyable” सही है।
+
+## 19.5 Practice passage 2: Teamwork / अभ्यास गद्यांश 2: टीमवर्क
+
+**English passage with blanks**
+
+A successful team does not depend on one person alone. Each member should understand the goal and be willing to (1) ___ responsibility. Good communication helps members share information and solve problems (2) ___. When disagreement occurs, team members should listen (3) ___ before responding. A respectful discussion can prevent a small issue from (4) ___ into a larger conflict. Teams also need to review their progress (5) ___ so that they can make improvements. In this way, cooperation becomes a source of (6) ___.
+
+**हिंदी भावार्थ**
+
+एक सफल टीम केवल एक व्यक्ति पर निर्भर नहीं करती। हर सदस्य को लक्ष्य समझना और जिम्मेदारी लेने के लिए तैयार रहना चाहिए। अच्छा संवाद सदस्यों को जानकारी साझा करने और समस्याएँ मिलकर हल करने में मदद करता है। असहमति होने पर जवाब देने से पहले ध्यान से सुनना चाहिए। सम्मानपूर्ण चर्चा छोटी समस्या को बड़े विवाद में बदलने से रोक सकती है। टीम को नियमित रूप से अपनी प्रगति की समीक्षा भी करनी चाहिए ताकि सुधार किए जा सकें। इस प्रकार सहयोग सफलता का स्रोत बनता है।
+
+**Options / विकल्प**
+
+| Blank | A | B | C | D |
+|---|---|---|---|---|
+| 1 | take | takes | took | taking |
+| 2 | effective | effectively | effect | effectiveness |
+| 3 | careful | carefully | care | caring |
+| 4 | grow | grew | grown | growing |
+| 5 | regular | regularly | regularity | regulate |
+| 6 | success | successful | succeed | successfully |
+
+**Answers / उत्तर:** 1—A; 2—B; 3—B; 4—A; 5—B; 6—A.
+
+**Explanations / व्याख्या**
+- **1 take:** “Be willing to” is followed by the base verb. / “Be willing to” के बाद मूल verb।
+- **2 effectively:** The word describes how problems are solved, so an adverb is needed. / समस्याएँ कैसे हल होती हैं, इसलिए adverb चाहिए।
+- **3 carefully:** “Listen” is modified by an adverb. / “Listen” के लिए adverb “carefully” चाहिए।
+- **4 grow:** “Prevent … from” is followed by an -ing form in standard usage; the sentence should read “prevent a small issue from growing into a larger conflict.” The correct option is therefore D, not A. / “Prevent … from” के बाद -ing रूप आता है; सही उत्तर D “growing” है।
+- **5 regularly:** The verb “review” is modified by an adverb. / “Review” को adverb “regularly” संशोधित करता है।
+- **6 success:** “A source of” is followed by a noun. / “A source of” के बाद noun “success” आता है।
+
+## 19.6 Practice passage 3: Health of a city / अभ्यास गद्यांश 3: शहर का स्वास्थ्य
+
+**English passage with blanks**
+
+Parks make cities more pleasant places to live. They provide space for exercise, rest, and contact with nature. Trees can offer shade and help (1) ___ local temperatures. Parks also give children a safe place to play, provided that the area is properly (2) ___. However, creating a park is not enough; it must be maintained (3) ___. Waste should be collected, paths should be kept safe, and damaged equipment should be (4) ___. Residents can support these efforts by using public spaces (5) ___ and reporting problems. A clean and accessible park can improve the quality of life for the whole (6) ___.
+
+**हिंदी भावार्थ**
+
+पार्क शहरों को रहने के लिए अधिक अच्छा बनाते हैं। वे व्यायाम, आराम और प्रकृति के संपर्क के लिए जगह देते हैं। पेड़ छाया प्रदान कर सकते हैं और स्थानीय तापमान कम करने में मदद कर सकते हैं। यदि क्षेत्र का उचित रखरखाव हो, तो पार्क बच्चों को खेलने की सुरक्षित जगह भी देते हैं। लेकिन केवल पार्क बना देना पर्याप्त नहीं; उसका नियमित रखरखाव होना चाहिए। कचरा उठाया जाए, रास्ते सुरक्षित रखे जाएँ और खराब उपकरणों की मरम्मत की जाए। निवासी सार्वजनिक स्थानों का जिम्मेदारी से उपयोग करके और समस्याओं की सूचना देकर सहयोग कर सकते हैं। साफ और सबके लिए सुलभ पार्क पूरे समुदाय के जीवन की गुणवत्ता सुधार सकता है।
+
+**Options / विकल्प**
+
+| Blank | A | B | C | D |
+|---|---|---|---|---|
+| 1 | reduce | reduction | reduced | reducing |
+| 2 | maintain | maintains | maintained | maintaining |
+| 3 | regular | regularly | regularity | regulate |
+| 4 | repair | repaired | repairing | repairs |
+| 5 | responsible | responsibly | responsibility | respond |
+| 6 | community | communicate | communal | common |
+
+**Answers / उत्तर:** 1—A; 2—C; 3—B; 4—B; 5—B; 6—A.
+
+**Explanations / व्याख्या**
+- **1 reduce:** “Help” can be followed by the base verb. / “Help” के बाद मूल verb आ सकती है।
+- **2 maintained:** “Is properly maintained” is a passive construction. / “Is + V3” passive रचना है।
+- **3 regularly:** The verb “maintained” is modified by an adverb. / “Maintained” के साथ adverb “regularly”।
+- **4 repaired:** “Should be repaired” is passive. / “Should be + V3” passive है।
+- **5 responsibly:** The adverb describes how residents use public spaces. / निवासी किस प्रकार उपयोग करते हैं, यह adverb बताता है।
+- **6 community:** “Whole” is followed by the noun “community”. / “Whole” के बाद noun “community” आता है।
+
+## 19.7 Quick revision / त्वरित पुनरावृत्ति
+- Read the entire passage before filling blanks. / रिक्त स्थान भरने से पहले पूरा गद्यांश पढ़ें।
+- Check grammar and meaning together. / व्याकरण और अर्थ दोनों जाँचें।
+- Use connectors and collocations as clues. / Connectors और collocations संकेत देते हैं।
+- Re-read the completed passage. / पूरा भरने के बाद दोबारा पढ़ें।
+
+---
+
+# Chapter 20 — Para Jumbles and Sentence Ordering
+# अध्याय 20 — Para Jumbles और Sentence Ordering (वाक्य क्रम)
+
+## Learning objectives / सीखने के उद्देश्य
+- **English:** Arrange mixed sentences into a coherent paragraph.
+- **हिंदी:** बिखरे हुए वाक्यों को सही क्रम में रखकर अर्थपूर्ण अनुच्छेद बनाना।
+- **English:** Use opening sentences, pronoun references, connectors, chronology, and cause-effect links.
+- **हिंदी:** शुरुआती वाक्य, pronoun reference, connectors, समय-क्रम और कारण-परिणाम के संबंध पहचानना।
+
+## 20.1 What is a para jumble? / Para Jumble क्या है?
+
+**English:** In a para jumble, sentences are presented in a mixed order. The task is to arrange them so that the paragraph has a clear beginning, logical development, and conclusion.
+
+**हिंदी:** Para Jumble में वाक्य उलटे-सीधे क्रम में दिए जाते हैं। उन्हें इस प्रकार व्यवस्थित करना होता है कि अनुच्छेद की स्पष्ट शुरुआत, तार्किक विस्तार और निष्कर्ष बने।
+
+## 20.2 Find the opening sentence / पहला वाक्य पहचानें
+
+**English:** The opening sentence usually introduces the topic and can be understood without a previous sentence. It generally does not begin with a pronoun such as “this”, “these”, or “they” unless the reference is already clear.
+
+**हिंदी:** पहला वाक्य सामान्यतः विषय का परिचय देता है और उससे पहले किसी वाक्य की आवश्यकता नहीं होती। वह प्रायः “this”, “these” या “they” जैसे pronoun से शुरू नहीं होता, जब तक उनका संदर्भ पहले से स्पष्ट न हो।
+
+## 20.3 Pronoun and reference links / Pronoun और संदर्भ
+
+**English:** A sentence beginning with “they”, “it”, “this method”, or “such a change” often refers to something mentioned earlier. Find the noun or idea that the expression points to.
+
+**हिंदी:** “They”, “it”, “this method” या “such a change” से शुरू वाक्य अक्सर पहले बताई गई चीज या विचार का संदर्भ देते हैं। पहले उस noun या idea को खोजें जिसकी ओर यह संकेत है।
+
+## 20.4 Connectors and logical order / Connectors और तार्किक क्रम
+
+- First, next, finally: sequence / क्रम।
+- However, although, but: contrast / विरोध।
+- Therefore, thus, as a result: result / परिणाम।
+- For example, for instance: example / उदाहरण।
+- Because, since: reason / कारण।
+
+**हिंदी:** इन शब्दों से वाक्यों का आपसी संबंध समझें। उदाहरण वाला वाक्य सामान्यतः उस विचार के बाद आता है जिसे वह स्पष्ट करता है।
+
+## 20.5 Chronology and cause-effect / समय और कारण-परिणाम
+
+**English:** Events should normally follow their time order. A result sentence should not appear before the cause unless the paragraph deliberately begins with the result and explains it later.
+
+**हिंदी:** घटनाओं को सामान्यतः समय-क्रम में रखें। कारण से पहले परिणाम तभी आएगा जब अनुच्छेद जानबूझकर परिणाम से शुरू होकर बाद में कारण समझाता हो।
+
+## 20.6 A practical solving strategy / हल करने की व्यावहारिक विधि
+
+1. Read all sentences once. / सभी वाक्य एक बार पढ़ें।
+2. Identify the broad topic. / मुख्य विषय पहचानें।
+3. Find a likely opening sentence. / संभावित पहला वाक्य खोजें।
+4. Link pronouns and repeated keywords. / Pronoun और दोहराए गए शब्द जोड़ें।
+5. Place examples after the ideas they explain. / उदाहरण को संबंधित विचार के बाद रखें।
+6. Check connectors and time sequence. / Connectors और समय-क्रम जाँचें।
+7. Read the complete paragraph to test coherence. / पूरा अनुच्छेद पढ़कर प्रवाह जाँचें।
+
+## 20.7 Worked example / हल किया गया उदाहरण
+
+Arrange the sentences / वाक्यों को सही क्रम में रखें:
+
+A. Finally, she reviewed the completed report before submitting it.
+B. First, Meera collected information from reliable sources.
+C. She then organised the information under suitable headings.
+D. After that, she wrote a draft using the organised notes.
+
+**Correct order / सही क्रम:** B – C – D – A.
+
+**English explanation:** B introduces Meera's task. C refers to the collected information. D uses the organised notes. A is marked by “Finally” and completes the sequence.
+
+**हिंदी व्याख्या:** B में मीरा के काम की शुरुआत होती है। C में उसी जानकारी को व्यवस्थित किया जाता है। D में नोट्स से draft लिखा जाता है। A में “Finally” अंतिम चरण बताता है।
+
+## 20.8 Practice set 1 / अभ्यास सेट 1
+
+Arrange the sentences / सही क्रम चुनिए:
+
+A. As a result, the road became safer for pedestrians.
+B. The local authority noticed that the crossing was difficult to use.
+C. It installed clearer signs and improved the street lighting.
+D. Residents had complained about poor visibility at night.
+
+Options / विकल्प:
+1. D – B – C – A
+2. B – A – D – C
+3. C – D – A – B
+4. A – C – B – D
+
+**Answer / उत्तर:** 1. D – B – C – A.
+
+**Explanation / व्याख्या:** The complaint comes first, the authority notices the issue, it makes improvements, and the road becomes safer. / पहले शिकायत, फिर समस्या की पहचान, फिर सुधार और अंत में परिणाम।
+
+## 20.9 Practice set 2 / अभ्यास सेट 2
+
+Arrange the sentences / सही क्रम चुनिए:
+
+A. This routine helped him identify his weak areas.
+B. Arjun wanted to improve his English speaking.
+C. He recorded short answers and listened to them later.
+D. He began practising for fifteen minutes every evening.
+
+Options / विकल्प:
+1. A – B – D – C
+2. B – D – C – A
+3. C – A – B – D
+4. D – C – A – B
+
+**Answer / उत्तर:** 2. B – D – C – A.
+
+**Explanation / व्याख्या:** B introduces the goal. D describes the routine. C explains one practice activity. A's “This routine” refers to the practice described earlier. / B लक्ष्य बताता है, D अभ्यास शुरू करता है, C गतिविधि बताता है और A “This routine” से उसी अभ्यास का परिणाम बताता है।
+
+## 20.10 Practice set 3 / अभ्यास सेट 3
+
+Arrange the sentences / सही क्रम चुनिए:
+
+A. Therefore, the team changed the schedule.
+B. The first plan required everyone to attend at the same time.
+C. Several members could not attend because of their work shifts.
+D. The revised schedule offered two different time slots.
+
+Options / विकल्प:
+1. C – B – D – A
+2. B – C – A – D
+3. A – D – B – C
+4. D – A – C – B
+
+**Answer / उत्तर:** 2. B – C – A – D.
+
+**Explanation / व्याख्या:** B states the original plan, C gives the problem, A gives the response, and D describes the revised arrangement. / B पुरानी योजना, C समस्या, A निर्णय और D नई व्यवस्था बताता है।
+
+## 20.11 Practice set 4 / अभ्यास सेट 4
+
+Arrange the sentences / सही क्रम चुनिए:
+
+A. For example, a reusable bottle can reduce the need for disposable plastic bottles.
+B. Small daily choices can help reduce waste.
+C. People can also carry cloth bags when shopping.
+D. These actions may seem minor, but they become useful when many people adopt them.
+
+Options / विकल्प:
+1. A – B – D – C
+2. B – A – C – D
+3. D – C – B – A
+4. C – D – A – B
+
+**Answer / उत्तर:** 2. B – A – C – D.
+
+**Explanation / व्याख्या:** B introduces the central idea, A and C give examples, and D concludes by explaining their combined effect. / B मुख्य विचार, A और C उदाहरण तथा D निष्कर्ष देता है।
+
+## 20.12 Quick revision / त्वरित पुनरावृत्ति
+- Find the sentence that introduces the topic. / विषय बताने वाला पहला वाक्य खोजें।
+- Match pronouns to earlier nouns or ideas. / Pronoun का संदर्भ पहले खोजें।
+- Follow connectors and time sequence. / Connectors और समय-क्रम देखें।
+- Put examples after the ideas they support. / उदाहरण संबंधित विचार के बाद रखें।
+- Read the final order for a logical flow. / अंतिम क्रम पूरा पढ़ें।
+
+---
+
+## Updated draft status / मसौदे की अद्यतन स्थिति
+The English Language foundation manuscript now contains twenty chapters. Core skill chapters for reading comprehension, cloze tests, and para jumbles have been added with bilingual passages, questions, answers, and explanations. Remaining work includes additional graded practice banks, a full-length timed mock-test series, editorial review, official exam-syllabus mapping, and professional bilingual PDF production. This manuscript must not yet be described as a final or fully verified 150–200 page book.
