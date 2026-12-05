@@ -578,17 +578,17 @@
     },
     {
       "id": "EN-SI-039",
-      "question": "Choose the correct option: Unless you hurry, you will not catch the bus.",
+      "question": "Choose the correct improvement: Unless you do not hurry, you will catch the bus.",
       "options": [
         "If you do not hurry, you will not catch the bus.",
-        "Unless you do not hurry, you will catch the bus.",
         "If you hurry, you will not catch the bus.",
+        "Unless you hurry, you will catch the bus.",
         "No improvement"
       ],
-      "answerIndex": 3,
+      "answerIndex": 0,
       "topic": "Conjunctions",
       "difficulty": "medium",
-      "explanationHi": "मूल वाक्य सही है; Unless का अर्थ if not है।",
+      "explanationHi": "Unless का अर्थ if not है। मूल वाक्य में do not के साथ unless लगाने से अर्थ उलझता है। सही वाक्य है: If you do not hurry, you will not catch the bus।",
       "reviewFlag": "reviewed-2026-12-05"
     },
     {
@@ -597,7 +597,7 @@
       "options": [
         "She is wiser than her sister.",
         "She is most wiser than her sister.",
-        "She is more wise than her sister.",
+        "She is wisest than her sister.",
         "No improvement"
       ],
       "answerIndex": 0,
