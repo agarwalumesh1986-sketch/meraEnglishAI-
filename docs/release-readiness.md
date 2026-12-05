@@ -30,7 +30,12 @@
 - Complete Play Console internal testing and pre-launch report before production rollout.
 
 ### 4. Subscription / billing
-- Google Play Billing is not implemented yet. Do not advertise or sell subscriptions until products, purchase/acknowledge/restore/pending/cancel/error flows and server-side purchase-token verification are implemented and tested.
+- Google Play Billing is not implemented yet; the Android Gradle project currently has no Play Billing dependency or purchase flow.
+- Before coding the production purchase flow, create subscription products/base plans in Play Console and decide the exact product IDs, prices, trial/renewal terms and entitlement rules.
+- Add the Play Billing Library purchase flow with product query, launch billing flow, purchase acknowledgement, pending/cancel/error handling, restore/query purchases and clear entitlement UI.
+- Add server-side purchase-token verification using a private Google Play Developer API service account. Keep service-account credentials only in the backend host's secret environment; never embed them in the APK or commit them.
+- Verify package name, product ID, purchase state, acknowledgement state and token with Google before granting premium access. Add idempotency and renewal/expiry/revocation handling.
+- Use Play internal testing with licensed tester accounts and test purchase/cancel/pending/restore cases. Do not advertise or sell subscriptions until this is implemented and tested.
 
 ### 5. Signing
 - Keep the upload keystore and passwords private and backed up. Never commit them to GitHub or share them in chat.
