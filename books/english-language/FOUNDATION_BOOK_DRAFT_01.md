@@ -4136,7 +4136,7 @@ Options / विकल्प:
 ---
 
 ## Updated draft status / मसौदे की अद्यतन स्थिति
-The English Language foundation manuscript now contains twenty chapters. Core skill chapters for reading comprehension, cloze tests, and para jumbles have been added with bilingual passages, questions, answers, and explanations. Remaining work includes additional graded practice banks, a full-length timed mock-test series, editorial review, official exam-syllabus mapping, and professional bilingual PDF production. This manuscript must not yet be described as a final or fully verified 150–200 page book.
+The English Language foundation manuscript now contains twenty-three chapters. Core skill chapters for reading comprehension, cloze tests, and para jumbles have been added with bilingual passages, questions, answers, and explanations. Three original 25-question practice tests are included. Remaining work includes larger graded chapter-wise practice banks, further mock tests, editorial review, official exam-syllabus mapping, and professional bilingual PDF production. This manuscript must not yet be described as a final or fully verified 150–200 page book.
 
 
 # Chapter 21 — English Language Practice Test 1
