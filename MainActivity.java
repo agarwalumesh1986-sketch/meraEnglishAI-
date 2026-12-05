@@ -914,7 +914,7 @@ public class MainActivity extends Activity {
         englishBank.setPadding(dp(16), dp(16), dp(16), dp(16));
         englishBank.addView(label("ENGLISH LANGUAGE · QUESTION BANK", 10, PURPLE, true));
         space(englishBank, 7);
-        englishBank.addView(label("अंग्रेज़ी भाषा के 80 अभ्यास प्रश्न", 18, DARK, true));
+        englishBank.addView(label("अंग्रेज़ी भाषा के 200 अभ्यास प्रश्न", 18, DARK, true));
         space(englishBank, 5);
         englishBank.addView(label("Grammar और Vocabulary के दो समूह · चार विकल्प · हिंदी में उत्तर की व्याख्या · ऑफलाइन अभ्यास", 13, MUTED, false));
         space(englishBank, 12);
@@ -925,11 +925,81 @@ public class MainActivity extends Activity {
         englishParams.bottomMargin = dp(14);
         body.addView(englishBank, englishParams);
 
-        LinearLayout coming = vertical();
-        coming.addView(label("आगे आने वाली पुस्तकें", 17, DARK, true));
-        space(coming, 8);
-        coming.addView(label("• English Grammar और Vocabulary\n• Reasoning Practice\n• Quantitative Aptitude\n• General Awareness", 14, MUTED, false));
-        addCard(coming);
+        addStudyBookCard("ENGLISH LANGUAGE · STUDY BOOK", "अंग्रेज़ी भाषा: Grammar, Vocabulary और अभ्यास", "English Language", PURPLE);
+        addStudyBookCard("REASONING · STUDY BOOK", "तर्कशक्ति, श्रृंखला, कोडिंग और पहेलियाँ", "Reasoning", Color.rgb(20, 130, 120));
+        addStudyBookCard("MATHS · STUDY BOOK", "गणितीय सूत्र, उदाहरण और अभ्यास", "Maths", Color.rgb(190, 112, 20));
+        addStudyBookCard("GENERAL AWARENESS · STUDY BOOK", "भारत, विश्व, विज्ञान, संविधान और पर्यावरण", "General Awareness", Color.rgb(48, 105, 175));
+    }
+
+    private void addStudyBookCard(String eyebrow, String heading, String subject, int accent) {
+        LinearLayout card = vertical();
+        card.setBackground(rounded(Color.WHITE, 18));
+        card.setPadding(dp(16), dp(15), dp(16), dp(15));
+        card.addView(label(eyebrow, 10, accent, true));
+        space(card, 6);
+        card.addView(label(heading, 17, DARK, true));
+        space(card, 10);
+        TextView open = actionButton("किताब पढ़ें  →", accent, Color.WHITE);
+        card.addView(open);
+        open.setOnClickListener(v -> showStudyBook(subject));
+        LinearLayout.LayoutParams lp = params(-1, -2);
+        lp.bottomMargin = dp(12);
+        body.addView(card, lp);
+    }
+
+    private void showStudyBook(String subject) {
+        makeScreen(subject + " Study Book", "ऑफलाइन अध्ययन सामग्री · हिंदी सहायता", 2);
+        String[][] chapters;
+        if ("English Language".equals(subject)) {
+            chapters = new String[][] {
+                {"1. Parts of Speech", "Noun नाम बताता है; Pronoun संज्ञा के स्थान पर आता है; Verb काम या अवस्था बताता है; Adjective विशेषता; Adverb क्रिया की विशेषता; Preposition संबंध; Conjunction जोड़ता है; Interjection भावना बताता है। उदाहरण: The clever student speaks clearly."},
+                {"2. Tenses", "Present Simple: Subject + V1(s/es), जैसे He works. Present Continuous: is/am/are + V-ing. Present Perfect: has/have + V3. Past Simple: V2. Past Continuous: was/were + V-ing. Future Simple: will + V1."},
+                {"3. Articles और Prepositions", "A consonant sound से पहले (a book, a university); an vowel sound से पहले (an apple, an hour); the विशेष वस्तु के लिए। At समय-बिंदु, on दिन/सतह, in महीने/वर्ष/बड़े स्थान के लिए।"},
+                {"4. Subject–Verb Agreement", "He works, They work. Each, every और everyone सामान्यतः singular verb लेते हैं। Either…or और neither…nor में verb निकटतम subject के अनुसार आता है।"},
+                {"5. Voice और Narration", "Active: The clerk writes a letter. Passive: A letter is written by the clerk. Passive ढाँचा: Object + be का उचित रूप + V3. Reported speech में pronoun, tense और time words संदर्भानुसार बदलते हैं।"},
+                {"6. Vocabulary और Sentence Correction", "Synonym समान अर्थ वाला शब्द; antonym विपरीत अर्थ वाला शब्द। गलत: He do not know. सही: He does not know. गलत: I have seen him yesterday. सही: I saw him yesterday."},
+                {"7. Reading और Cloze Test", "Passage का मुख्य विचार समझें और उत्तर passage से प्रमाणित करें। Cloze में grammar, tense, collocation और वाक्य के अर्थ को साथ देखकर विकल्प चुनें।"}
+            };
+        } else if ("Reasoning".equals(subject)) {
+            chapters = new String[][] {
+                {"1. Analogy और Classification", "संबंध पहचानें: डॉक्टर : अस्पताल :: शिक्षक : विद्यालय। वर्गीकरण में अलग विकल्प खोजें; संख्या में सम-विषम, अभाज्य, वर्ग और अंकों का योग जाँचें।"},
+                {"2. Number और Alphabet Series", "3, 6, 11, 18, 27 में अंतर 3, 5, 7, 9 है; अगला अंतर 11, उत्तर 38। Alphabet में A=1 से Z=26 मानकर आगे/पीछे की स्थिति देखें।"},
+                {"3. Coding–Decoding", "यदि हर अक्षर एक स्थान आगे हो तो CAT → DBU। अक्षर बदलने का नियम, उल्टा वर्णक्रम, स्थान संख्या या अदला-बदली खोजें।"},
+                {"4. Direction और Blood Relations", "दिशा प्रश्न में उत्तर ऊपर, दक्षिण नीचे, पूर्व दाएँ और पश्चिम बाएँ मानकर चित्र बनाएँ। रिश्तों के प्रश्न में वंश-वृक्ष बनाकर पीढ़ी और लिंग लिखें।"},
+                {"5. Syllogism", "All A are B में A पूरा B के अंदर है; Some A are B में साझा सदस्य है; No A is B में समूह अलग हैं। निष्कर्ष तभी मानें जब हर संभव diagram में सत्य हो।"},
+                {"6. Ranking, Calendar और Puzzle", "एक व्यक्ति के बाएँ-दाएँ स्थान दिए हों तो कुल = बाएँ स्थान + दाएँ स्थान − 1। सामान्य वर्ष 365 और लीप वर्ष 366 दिन का होता है। पहेली में शर्तों की तालिका बनाएँ।"}
+            };
+        } else if ("Maths".equals(subject)) {
+            chapters = new String[][] {
+                {"1. Number System", "2 से भाज्यता: अंतिम अंक सम; 3 से: अंकों का योग 3 से विभाज्य; 5 से: अंतिम अंक 0 या 5; 9 से: अंकों का योग 9 से विभाज्य। दो संख्याओं के लिए HCF × LCM = गुणनफल।"},
+                {"2. Fractions और Percentage", "प्रतिशत = भाग/कुल × 100। 25%=1/4, 20%=1/5, 12.5%=1/8। भिन्न जोड़ने से पहले हर समान करें।"},
+                {"3. Ratio, Average और Profit-Loss", "अनुपात 2:3 और कुल 50 हो तो मान 20 और 30। औसत = कुल योग/संख्या। लाभ = विक्रय मूल्य − क्रय मूल्य; लाभ% = लाभ/क्रय मूल्य × 100।"},
+                {"4. Interest", "साधारण ब्याज SI = P × R × T / 100। राशि = P + SI। चक्रवृद्धि राशि = P(1 + R/100)^T; CI = राशि − मूलधन।"},
+                {"5. Time and Work", "यदि A काम x दिन में करे तो एक दिन का काम 1/x है। A 10 दिन और B 15 दिन में करें तो संयुक्त दर 1/10 + 1/15 = 1/6; समय 6 दिन।"},
+                {"6. Speed और Mensuration", "दूरी = गति × समय। km/h को m/s में बदलने के लिए 5/18 से गुणा करें। आयत क्षेत्रफल = l×b; त्रिभुज = 1/2×आधार×ऊँचाई; वृत्त = πr²; बेलन = πr²h।"}
+            };
+        } else {
+            chapters = new String[][] {
+                {"1. भारतीय भूगोल", "भारत के भौतिक भाग: हिमालय, उत्तरी मैदान, प्रायद्वीपीय पठार, थार, तटीय मैदान और द्वीप। गोदावरी प्रायद्वीपीय भारत की सबसे लंबी नदी है।"},
+                {"2. इतिहास और स्वतंत्रता आंदोलन", "हड़प्पा सभ्यता के स्थल: हड़प्पा, मोहनजोदड़ो, धोलावीरा और लोथल। 1857 का विद्रोह मेरठ से; कांग्रेस 1885; जलियांवाला बाग 1919; दांडी मार्च 1930; भारत छोड़ो 1942।"},
+                {"3. संविधान और शासन", "संविधान 26 नवंबर 1949 को अंगीकृत और 26 जनवरी 1950 को लागू हुआ। मौलिक अधिकार भाग III, नीति निदेशक तत्व भाग IV और मौलिक कर्तव्य भाग IVA में हैं। अनुच्छेद 280 वित्त आयोग, 324 निर्वाचन आयोग और 368 संशोधन प्रक्रिया।"},
+                {"4. अर्थव्यवस्था", "RBI ने 1935 में कार्य शुरू किया और 1949 में राष्ट्रीयकृत हुआ। GST 1 जुलाई 2017 को लागू हुआ। आयकर प्रत्यक्ष कर और GST अप्रत्यक्ष कर है। नीति आयोग ने योजना आयोग का स्थान लिया।"},
+                {"5. विश्व और विज्ञान", "संयुक्त राष्ट्र की स्थापना 1945 में हुई। WHO स्वास्थ्य, UNESCO शिक्षा-विज्ञान-संस्कृति और UNICEF बच्चों के कल्याण से जुड़ा है। बल की इकाई न्यूटन, ऊर्जा जूल और शक्ति वाट है।"},
+                {"6. पर्यावरण, कला और पुरस्कार", "विश्व पर्यावरण दिवस 5 जून और पृथ्वी दिवस 22 अप्रैल। रामसर संधि आर्द्रभूमि संरक्षण से जुड़ी है। भारत रत्न सर्वोच्च नागरिक सम्मान; दादासाहेब फाल्के सिनेमा और ज्ञानपीठ साहित्य से संबंधित है।"},
+                {"7. Current Affairs तैयारी", "करेंट अफेयर्स बदलते हैं। परीक्षा से पहले पिछले 6–12 महीनों के राष्ट्रीय, अंतरराष्ट्रीय, अर्थव्यवस्था, विज्ञान, खेल और पुरस्कार समाचार अपडेट करें। हर तथ्य के साथ तारीख और आधिकारिक स्रोत नोट करें।"}
+            };
+        }
+        for (String[] chapter : chapters) {
+            LinearLayout card = vertical();
+            card.setBackground(rounded(Color.WHITE, 16));
+            card.setPadding(dp(15), dp(14), dp(15), dp(14));
+            card.addView(label(chapter[0], 16, DARK, true));
+            space(card, 7);
+            card.addView(label(chapter[1], 14, MUTED, false));
+            LinearLayout.LayoutParams lp = params(-1, -2);
+            lp.bottomMargin = dp(10);
+            body.addView(card, lp);
+        }
     }
 
     private void showComputerAwarenessBook() {
