@@ -1232,12 +1232,24 @@ public class MainActivity extends Activity {
             };
         }
 
-        if (questions.length != 20 || options.length != 20 || answers.length != 20
-                || explanations.length != 20) {
+        // Keep the question bank extensible: each subject can grow from the
+        // starter set to the required 200-question curriculum without a UI rewrite.
+        if (questions.length == 0 || options.length != questions.length
+                || answers.length != questions.length || explanations.length != questions.length) {
             Toast.makeText(this, "इस विषय की प्रश्न-सूची में त्रुटि है।", Toast.LENGTH_LONG).show();
             return;
         }
-        addCard(label("इस अभ्यास में 20 प्रश्न हैं। हर प्रश्न का उत्तर चुनें।", 14, MUTED, false));
+        for (int i = 0; i < questions.length; i++) {
+            if (options[i] == null || options[i].length < 2
+                    || answers[i] < 0 || answers[i] >= options[i].length
+                    || explanations[i] == null || explanations[i].trim().isEmpty()) {
+                Toast.makeText(this, "प्रश्न " + (i + 1) + " में उत्तर या विकल्प की त्रुटि है।",
+                        Toast.LENGTH_LONG).show();
+                return;
+            }
+        }
+        addCard(label("इस अभ्यास में " + questions.length
+                + " प्रश्न हैं। हर प्रश्न का उत्तर चुनें।", 14, MUTED, false));
         for (int q = 0; q < questions.length; q++) {
             final int questionIndex = q;
             LinearLayout questionCard = vertical();
