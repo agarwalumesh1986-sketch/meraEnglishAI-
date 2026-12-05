@@ -31,7 +31,7 @@ jobs:
           cp build.gradle app/build.gradle
           cat > build.gradle <<'EOF'
           plugins {
-              id 'com.android.application' version '8.7.3' apply false
+              id 'com.android.application' version '8.9.1' apply false
           }
           EOF
           cat > app/src/main/res/values/styles.xml <<'EOF'
@@ -106,7 +106,7 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         uses: gradle/gradle-build-action@v3
         with:
-          gradle-version: "8.9"
+          gradle-version: "8.11.1"
           arguments: assembleRelease bundleRelease
 
       - name: Remove signing key from runner
