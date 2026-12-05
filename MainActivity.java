@@ -897,7 +897,7 @@ public class MainActivity extends Activity {
         space(book, 8);
         book.addView(label("कंप्यूटर की बुनियादी जानकारी", 20, Color.WHITE, true));
         space(book, 6);
-        book.addView(label("5 छोटे अध्याय · 20 अभ्यास प्रश्न · उत्तर और व्याख्या", 13, Color.rgb(238, 238, 255), false));
+        book.addView(label("5 छोटे अध्याय · आसान हिंदी नोट्स · ऑफलाइन पढ़ें", 13, Color.rgb(238, 238, 255), false));
         space(book, 14);
         TextView read = actionButton("Read this book  →", Color.WHITE, PURPLE);
         book.addView(read);
