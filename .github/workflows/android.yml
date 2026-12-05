@@ -66,6 +66,7 @@ jobs:
           PY
           node --input-type=module --check < /tmp/live-coach-check.js
           python3 -m py_compile integrate_ai_coach.py
+          python3 scripts/validate_mobile_readiness.py
           python3 - <<'PY'
           import json
           from pathlib import Path
