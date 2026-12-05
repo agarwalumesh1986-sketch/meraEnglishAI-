@@ -235,13 +235,13 @@ B. tired
 C. yet  
 D. working
 
-**Q5.** In “They elected her captain,” which word is the pronoun?  
-“They elected her captain.” में सर्वनाम कौन-सा है?
+**Q5.** In “They helped Rina,” identify the pronoun.  
+“They helped Rina.” में सर्वनाम पहचानिए।
 
-A. elected  
-B. her  
-C. captain  
-D. they elected
+A. helped — मदद की  
+B. Rina — रीना  
+C. They — वे  
+D. none — कोई नहीं
 
 ## 1.8 Answer key and bilingual explanations / उत्तरमाला और द्विभाषी व्याख्या
 
@@ -261,11 +261,9 @@ D. they elected
 **English:** “Yet” joins two contrasting clauses and functions as a conjunction.  
 **हिंदी:** “Yet” विरोध दर्शाने वाले दो उपवाक्यों को जोड़ता है, इसलिए यह conjunction है।
 
-**Q5 — B. her**  
-**English:** “Her” is a pronoun functioning as the object of “elected”. “They” is also a pronoun, but the question asks for the word among the options that identifies the selected person; both “They” and “her” are pronouns. The item is ambiguous as written and must not be scored.  
-**हिंदी:** “Her”, “elected” का object बनने वाला सर्वनाम है। “They” भी सर्वनाम है, इसलिए दिए गए विकल्पों में दो सर्वनाम मौजूद हैं। प्रश्न अस्पष्ट है; इसे अंक देने के लिए प्रयोग नहीं करना चाहिए।
-
-**Editorial correction required:** Replace Q5 before publication. Suggested unambiguous version: “In ‘Rina helped her brother,’ which word is the pronoun referring to Rina? / ‘Rina helped her brother’ में Rina के स्थान पर प्रयुक्त सर्वनाम कौन-सा है?” Answer: none; the sentence contains no pronoun referring to Rina. Better replace with: “In ‘They helped Rina,’ identify the pronoun. / ‘They helped Rina’ में सर्वनाम पहचानिए।” Answer: They.
+**Q5 — C. They**  
+**English:** “They” is a pronoun used in place of the names of two or more people or things. “Rina” is a proper noun, and “helped” is a verb.  
+**हिंदी:** “They” दो या अधिक व्यक्तियों/वस्तुओं के नाम के स्थान पर आने वाला सर्वनाम है। “Rina” व्यक्तिवाचक संज्ञा है और “helped” क्रिया है।
 
 ## 1.9 Quick revision / त्वरित पुनरावृत्ति
 
