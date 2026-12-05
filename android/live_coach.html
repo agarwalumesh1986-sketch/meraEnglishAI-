@@ -129,7 +129,7 @@ async function sendMessage(text){
    await manager.chat(message);
    status("MIA IS SPEAKING");
   }else{
-   const local=getAppConfig();const base=(local.backendUrl||"").replace(/\\/+$/, "");
+   const local=getAppConfig();let base=local.backendUrl||"";while(base.endsWith("/"))base=base.slice(0,-1);
    const response=await fetch(base+"/api/coach/chat",{
     method:"POST",headers:{"Content-Type":"application/json","x-app-code":local.appCode},
     body:JSON.stringify({message,history:conversationHistory.slice(-12)})
