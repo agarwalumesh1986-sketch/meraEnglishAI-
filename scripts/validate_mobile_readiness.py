@@ -23,7 +23,7 @@ for name in (".MainActivity", ".ChatCoachActivity", ".GrammarCheckerActivity",
 
 main = (ROOT / "MainActivity.java").read_text(encoding="utf-8")
 def java_array_count(name):
-    match = re.search(r"private final String\\[\\] " + name + r"\\s*=\\s*\\{([\\s\\S]*?)\\n\\s*\\};", main)
+    match = re.search(r"private final String\[\] " + name + r"\s*=\s*\{([\s\S]*?)\n\s*\};", main)
     require(match is not None, f"{name} lesson array missing")
     return len(re.findall(r'"(?:[^"\\\\]|\\\\.)*"', match.group(1)))
 
