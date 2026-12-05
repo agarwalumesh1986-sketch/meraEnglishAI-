@@ -1030,18 +1030,42 @@ public class MainActivity extends Activity {
 
     private void showKidsZone() {
         makeScreen("Kids English Zone", "खेल-खेल में आसान अंग्रेज़ी सीखें।", 2);
+
         LinearLayout intro = vertical();
         intro.addView(label("Hello, young learner! 👋", 20, DARK, true));
         space(intro, 7);
-        intro.addView(label("हर वाक्य पहले सुनें, फिर बोलकर अभ्यास करें। यहाँ छोटे और आसान वाक्य दिए गए हैं।",
+        intro.addView(label("हर वाक्य पहले सुनें, फिर बोलकर अभ्यास करें। सभी पाठ इसी स्क्रीन में उपलब्ध हैं।",
                 14, MUTED, false));
         addCard(intro);
 
-        String[] topics = {"अपना परिचय", "फल और पसंद", "रंग और खिलौने", "स्कूल", "दोस्ती",
-                "मौसम", "गिनती", "धन्यवाद"};
+        // Keep Kids lessons self-contained: they must not depend on indexes in
+        // the general speaking-course arrays, which may change independently.
+        String[] topics = {"अपना परिचय", "फल और पसंद", "रंग और खिलौने", "स्कूल",
+                "दोस्ती", "मौसम", "गिनती", "धन्यवाद"};
         String[] icons = {"👋", "🍎", "🔴", "🎒", "🧒", "☀️", "🔢", "⭐"};
+        String[] kidEnglish = {
+                "My name is Riya. I am a student. I am happy.",
+                "I like apples. I like bananas. Fruits are healthy.",
+                "My ball is red. The sky is blue. I have a yellow toy.",
+                "I go to school. I read a book. I write with a pencil.",
+                "This is my friend. We play together. We help each other.",
+                "The sun is bright. It is a sunny day. I like the rain.",
+                "One, two, three, four, five. I can count to ten.",
+                "Thank you, teacher. Thank you for helping me. You are kind."
+        };
+        String[] kidHindi = {
+                "मेरा नाम रिया है। मैं विद्यार्थी हूँ। मैं खुश हूँ।",
+                "मुझे सेब पसंद हैं। मुझे केले पसंद हैं। फल सेहतमंद होते हैं।",
+                "मेरी गेंद लाल है। आसमान नीला है। मेरे पास पीला खिलौना है।",
+                "मैं स्कूल जाता हूँ। मैं किताब पढ़ता हूँ। मैं पेंसिल से लिखता हूँ।",
+                "यह मेरा दोस्त है। हम साथ खेलते हैं। हम एक-दूसरे की मदद करते हैं।",
+                "सूरज चमक रहा है। आज धूप वाला दिन है। मुझे बारिश पसंद है।",
+                "एक, दो, तीन, चार, पाँच। मैं दस तक गिन सकता हूँ।",
+                "धन्यवाद, शिक्षक। मेरी मदद करने के लिए धन्यवाद। आप दयालु हैं।"
+        };
+
         for (int i = 0; i < topics.length; i++) {
-            final int index = 16 + i;
+            final String lessonText = kidEnglish[i];
             LinearLayout card = vertical();
             LinearLayout top = horizontal();
             TextView icon = label(icons[i], 24, PURPLE, true);
@@ -1056,18 +1080,21 @@ public class MainActivity extends Activity {
             top.addView(details, new LinearLayout.LayoutParams(0, -2, 1));
             card.addView(top);
             space(card, 10);
-            card.addView(label(english[index], 17, DARK, true));
+            card.addView(label(lessonText, 17, DARK, true));
             space(card, 5);
-            card.addView(label(hindi[index], 13, MUTED, false));
-            TextView start = actionButton("Listen and practise  →", PURPLE, Color.WHITE);
-            LinearLayout.LayoutParams p = params(-1, -2);
-            p.topMargin = dp(12);
-            card.addView(start, p);
-            start.setOnClickListener(v -> {
-                sentenceIndex = index;
-                heard = "";
-                lastScore = -1;
-                showPractice();
+            card.addView(label(kidHindi[i], 13, MUTED, false));
+
+            TextView listen = actionButton("▶  Listen to lesson", PALE, PURPLE);
+            LinearLayout.LayoutParams listenParams = params(-1, -2);
+            listenParams.topMargin = dp(12);
+            card.addView(listen, listenParams);
+            listen.setOnClickListener(v -> {
+                if (ttsReady && tts != null) {
+                    tts.speak(lessonText, TextToSpeech.QUEUE_FLUSH, null, "kids_lesson");
+                } else {
+                    Toast.makeText(this, "फोन में Text-to-Speech आवाज़ उपलब्ध नहीं है।",
+                            Toast.LENGTH_LONG).show();
+                }
             });
             addCard(card);
         }
