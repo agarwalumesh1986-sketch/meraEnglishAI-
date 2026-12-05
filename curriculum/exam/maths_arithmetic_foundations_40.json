@@ -1,0 +1,610 @@
+{
+  "subject": "Quantitative Aptitude",
+  "group": "Arithmetic Foundations",
+  "groupNumber": 1,
+  "requiredQuestions": 200,
+  "groupTarget": 40,
+  "questionCount": 40,
+  "questions": [
+    {
+      "id": "MA-AF-001",
+      "question": "480 का 25% कितना है?",
+      "options": [
+        "120",
+        "100",
+        "125",
+        "140"
+      ],
+      "answerIndex": 0,
+      "topic": "Percentage",
+      "difficulty": "hard",
+      "explanationHi": "25% = 1/4; 480 ÷ 4 = 120।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-002",
+      "question": "किसी संख्या का 15% = 45 है। संख्या क्या है?",
+      "options": [
+        "300",
+        "250",
+        "350",
+        "400"
+      ],
+      "answerIndex": 0,
+      "topic": "Percentage",
+      "difficulty": "easy",
+      "explanationHi": "संख्या = 45 × 100 ÷ 15 = 300।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-003",
+      "question": "₹800 की वस्तु पर 10% छूट है। विक्रय मूल्य कितना होगा?",
+      "options": [
+        "₹720",
+        "₹700",
+        "₹740",
+        "₹780"
+      ],
+      "answerIndex": 0,
+      "topic": "Discount",
+      "difficulty": "easy",
+      "explanationHi": "छूट ₹80; विक्रय मूल्य ₹800 − ₹80 = ₹720।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-004",
+      "question": "किसी वस्तु का क्रय मूल्य ₹500 और विक्रय मूल्य ₹575 है। लाभ प्रतिशत?",
+      "options": [
+        "15%",
+        "10%",
+        "12%",
+        "20%"
+      ],
+      "answerIndex": 0,
+      "topic": "Profit and Loss",
+      "difficulty": "medium",
+      "explanationHi": "लाभ ₹75; लाभ% = 75/500 × 100 = 15%।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-005",
+      "question": "₹900 में खरीदी वस्तु ₹810 में बेची गई। हानि प्रतिशत?",
+      "options": [
+        "10%",
+        "9%",
+        "12%",
+        "15%"
+      ],
+      "answerIndex": 0,
+      "topic": "Profit and Loss",
+      "difficulty": "easy",
+      "explanationHi": "हानि ₹90; 90/900 × 100 = 10%।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-006",
+      "question": "₹2,000 पर 5% वार्षिक दर से 3 वर्ष का साधारण ब्याज?",
+      "options": [
+        "₹300",
+        "₹250",
+        "₹350",
+        "₹400"
+      ],
+      "answerIndex": 0,
+      "topic": "Simple Interest",
+      "difficulty": "easy",
+      "explanationHi": "SI = P×R×T/100 = 2000×5×3/100 = ₹300।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-007",
+      "question": "₹1,500 पर 8% वार्षिक दर से 2 वर्ष बाद साधारण ब्याज सहित राशि?",
+      "options": [
+        "₹1,740",
+        "₹1,680",
+        "₹1,720",
+        "₹1,800"
+      ],
+      "answerIndex": 0,
+      "topic": "Simple Interest",
+      "difficulty": "medium",
+      "explanationHi": "ब्याज = ₹240; कुल राशि = 1500 + 240 = ₹1,740।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-008",
+      "question": "3:5 के अनुपात में कुल 64 बाँटें। छोटा भाग कितना होगा?",
+      "options": [
+        "24",
+        "20",
+        "30",
+        "40"
+      ],
+      "answerIndex": 0,
+      "topic": "Ratio",
+      "difficulty": "easy",
+      "explanationHi": "कुल भाग 8; एक भाग 64/8=8; छोटा भाग 3×8=24।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-009",
+      "question": "यदि A:B = 2:3 और B:C = 4:5, तो A:B:C?",
+      "options": [
+        "8:12:15",
+        "2:4:5",
+        "6:12:15",
+        "8:3:5"
+      ],
+      "answerIndex": 0,
+      "topic": "Ratio",
+      "difficulty": "hard",
+      "explanationHi": "B को 12 करें: A:B=8:12 और B:C=12:15।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-010",
+      "question": "12, 18 और 30 का औसत कितना है?",
+      "options": [
+        "20",
+        "18",
+        "22",
+        "24"
+      ],
+      "answerIndex": 0,
+      "topic": "Average",
+      "difficulty": "medium",
+      "explanationHi": "योग 60; औसत 60 ÷ 3 = 20।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-011",
+      "question": "पहली पाँच प्राकृतिक संख्याओं का औसत क्या है?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answerIndex": 0,
+      "topic": "Average",
+      "difficulty": "easy",
+      "explanationHi": "(1+2+3+4+5) ÷ 5 = 15 ÷ 5 = 3।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-012",
+      "question": "एक वाहन 4 घंटे में 240 km चलता है। औसत गति?",
+      "options": [
+        "60 km/h",
+        "50 km/h",
+        "70 km/h",
+        "80 km/h"
+      ],
+      "answerIndex": 0,
+      "topic": "Speed Time Distance",
+      "difficulty": "easy",
+      "explanationHi": "गति = दूरी ÷ समय = 240 ÷ 4 = 60 km/h।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-013",
+      "question": "72 km/h को m/s में बदलें।",
+      "options": [
+        "20 m/s",
+        "18 m/s",
+        "22 m/s",
+        "25 m/s"
+      ],
+      "answerIndex": 0,
+      "topic": "Speed Time Distance",
+      "difficulty": "medium",
+      "explanationHi": "72 × 5/18 = 20 m/s।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-014",
+      "question": "एक व्यक्ति 5 km/h की गति से 3 घंटे चलता है। दूरी?",
+      "options": [
+        "15 km",
+        "8 km",
+        "10 km",
+        "20 km"
+      ],
+      "answerIndex": 0,
+      "topic": "Speed Time Distance",
+      "difficulty": "easy",
+      "explanationHi": "दूरी = गति × समय = 5 × 3 = 15 km।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-015",
+      "question": "A अकेले काम 12 दिन में करता है। एक दिन का काम कितना है?",
+      "options": [
+        "1/12",
+        "1/10",
+        "1/6",
+        "1/24"
+      ],
+      "answerIndex": 0,
+      "topic": "Time and Work",
+      "difficulty": "easy",
+      "explanationHi": "कुल काम 1 मानें; एक दिन का काम 1/12 है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-016",
+      "question": "6 मजदूर काम 10 दिन में करते हैं। 12 मजदूर वही काम कितने दिन में करेंगे?",
+      "options": [
+        "5 दिन",
+        "6 दिन",
+        "8 दिन",
+        "20 दिन"
+      ],
+      "answerIndex": 0,
+      "topic": "Time and Work",
+      "difficulty": "medium",
+      "explanationHi": "मजदूर दोगुने; समय आधा = 5 दिन।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-017",
+      "question": "यदि x + 17 = 42, तो x का मान?",
+      "options": [
+        "25",
+        "24",
+        "26",
+        "27"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "hard",
+      "explanationHi": "x = 42 − 17 = 25।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-018",
+      "question": "यदि 3x = 54, तो x कितना है?",
+      "options": [
+        "18",
+        "16",
+        "20",
+        "21"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "x = 54 ÷ 3 = 18।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-019",
+      "question": "(18 + 6) ÷ 4 का मान?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "4"
+      ],
+      "answerIndex": 0,
+      "topic": "Simplification",
+      "difficulty": "medium",
+      "explanationHi": "पहले कोष्ठक: 24; फिर 24 ÷ 4 = 6।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-020",
+      "question": "25 × 16 का मान?",
+      "options": [
+        "400",
+        "350",
+        "420",
+        "450"
+      ],
+      "answerIndex": 0,
+      "topic": "Simplification",
+      "difficulty": "easy",
+      "explanationHi": "25 × 16 = 25 × 4 × 4 = 100 × 4 = 400।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-021",
+      "question": "24 और 36 का HCF क्या है?",
+      "options": [
+        "12",
+        "6",
+        "18",
+        "24"
+      ],
+      "answerIndex": 0,
+      "topic": "Number System",
+      "difficulty": "easy",
+      "explanationHi": "24 और 36 दोनों को विभाजित करने वाली सबसे बड़ी संख्या 12 है।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-022",
+      "question": "12 और 18 का LCM क्या है?",
+      "options": [
+        "36",
+        "24",
+        "48",
+        "72"
+      ],
+      "answerIndex": 0,
+      "topic": "Number System",
+      "difficulty": "medium",
+      "explanationHi": "12 के गुणज 12,24,36; 18 के गुणज 18,36; LCM 36।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-023",
+      "question": "3/5 का प्रतिशत रूप क्या है?",
+      "options": [
+        "60%",
+        "30%",
+        "50%",
+        "75%"
+      ],
+      "answerIndex": 0,
+      "topic": "Fractions and Decimals",
+      "difficulty": "easy",
+      "explanationHi": "3/5 × 100 = 60%।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-024",
+      "question": "0.375 को भिन्न में लिखें।",
+      "options": [
+        "3/8",
+        "3/4",
+        "5/8",
+        "1/8"
+      ],
+      "answerIndex": 0,
+      "topic": "Fractions and Decimals",
+      "difficulty": "easy",
+      "explanationHi": "0.375 = 375/1000 = 3/8।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-025",
+      "question": "2.5 + 0.75 का योग?",
+      "options": [
+        "3.25",
+        "3.15",
+        "2.75",
+        "3.5"
+      ],
+      "answerIndex": 0,
+      "topic": "Fractions and Decimals",
+      "difficulty": "hard",
+      "explanationHi": "2.50 + 0.75 = 3.25।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-026",
+      "question": "एक वर्ग की भुजा 9 cm है। परिमाप?",
+      "options": [
+        "36 cm",
+        "18 cm",
+        "81 cm",
+        "27 cm"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "explanationHi": "परिमाप = 4 × भुजा = 4 × 9 = 36 cm।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-027",
+      "question": "आयत की लंबाई 12 cm और चौड़ाई 5 cm है। क्षेत्रफल?",
+      "options": [
+        "60 cm²",
+        "34 cm²",
+        "17 cm²",
+        "120 cm²"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "explanationHi": "क्षेत्रफल = लंबाई × चौड़ाई = 12 × 5 = 60 cm²।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-028",
+      "question": "त्रिभुज का आधार 10 cm और ऊँचाई 8 cm है। क्षेत्रफल?",
+      "options": [
+        "40 cm²",
+        "80 cm²",
+        "18 cm²",
+        "20 cm²"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "explanationHi": "क्षेत्रफल = 1/2 × 10 × 8 = 40 cm²।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-029",
+      "question": "वृत्त की त्रिज्या 7 cm है। परिधि (π=22/7) कितनी?",
+      "options": [
+        "44 cm",
+        "22 cm",
+        "49 cm",
+        "154 cm"
+      ],
+      "answerIndex": 0,
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "explanationHi": "परिधि = 2πr = 2×22/7×7 = 44 cm।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-030",
+      "question": "एक पासा फेंकने पर सम संख्या आने की प्रायिकता?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "answerIndex": 0,
+      "topic": "Probability",
+      "difficulty": "easy",
+      "explanationHi": "सम संख्याएँ 2,4,6: 3 अनुकूल परिणाम/6 = 1/2।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-031",
+      "question": "एक सिक्का उछालने पर Head आने की प्रायिकता?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1"
+      ],
+      "answerIndex": 0,
+      "topic": "Probability",
+      "difficulty": "medium",
+      "explanationHi": "दो समान संभावित परिणामों में एक Head है; 1/2।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-032",
+      "question": "श्रृंखला 5, 10, 15, 20, ... का अगला पद?",
+      "options": [
+        "25",
+        "22",
+        "24",
+        "30"
+      ],
+      "answerIndex": 0,
+      "topic": "Number Series",
+      "difficulty": "easy",
+      "explanationHi": "हर बार 5 जोड़ा गया है; अगला पद 25।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-033",
+      "question": "यदि किसी संख्या में 20% वृद्धि के बाद 120 मिलता है, मूल संख्या?",
+      "options": [
+        "100",
+        "96",
+        "90",
+        "110"
+      ],
+      "answerIndex": 0,
+      "topic": "Percentage",
+      "difficulty": "hard",
+      "explanationHi": "मूल संख्या × 1.2 = 120; मूल संख्या = 100।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-034",
+      "question": "₹600 का 2/3 कितना है?",
+      "options": [
+        "₹400",
+        "₹300",
+        "₹450",
+        "₹500"
+      ],
+      "answerIndex": 0,
+      "topic": "Fractions and Decimals",
+      "difficulty": "medium",
+      "explanationHi": "600 × 2/3 = 400।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-035",
+      "question": "एक कक्षा में 40 विद्यार्थी हैं, 60% लड़के हैं। लड़कियाँ कितनी?",
+      "options": [
+        "16",
+        "20",
+        "24",
+        "18"
+      ],
+      "answerIndex": 0,
+      "topic": "Percentage",
+      "difficulty": "easy",
+      "explanationHi": "लड़के 24; लड़कियाँ = 40 − 24 = 16।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-036",
+      "question": "दो संख्याओं का योग 70 और अंतर 10 है। बड़ी संख्या?",
+      "options": [
+        "40",
+        "30",
+        "35",
+        "45"
+      ],
+      "answerIndex": 0,
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "explanationHi": "बड़ी संख्या = (70+10)/2 = 40।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-037",
+      "question": "एक ट्रेन 90 km/h की गति से 2.5 घंटे चलती है। दूरी?",
+      "options": [
+        "225 km",
+        "200 km",
+        "220 km",
+        "250 km"
+      ],
+      "answerIndex": 0,
+      "topic": "Speed Time Distance",
+      "difficulty": "medium",
+      "explanationHi": "दूरी = 90 × 2.5 = 225 km।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-038",
+      "question": "8, 3, 10, 6, 5 की माध्यिका क्या है?",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "10"
+      ],
+      "answerIndex": 0,
+      "topic": "Statistics",
+      "difficulty": "easy",
+      "explanationHi": "क्रम: 3,5,6,8,10; बीच की संख्या 6।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-039",
+      "question": "यदि 4 पेन ₹60 के हैं, तो 7 पेन की कीमत?",
+      "options": [
+        "₹105",
+        "₹90",
+        "₹100",
+        "₹110"
+      ],
+      "answerIndex": 0,
+      "topic": "Unitary Method",
+      "difficulty": "easy",
+      "explanationHi": "एक पेन ₹15; 7 पेन = 7×15 = ₹105।",
+      "reviewFlag": "reviewed-2026-12-05"
+    },
+    {
+      "id": "MA-AF-040",
+      "question": "एक नल टंकी 6 घंटे में भरता है। 2 घंटे में टंकी का कितना भाग भरेगा?",
+      "options": [
+        "1/3",
+        "1/2",
+        "1/4",
+        "2/3"
+      ],
+      "answerIndex": 0,
+      "topic": "Time and Work",
+      "difficulty": "medium",
+      "explanationHi": "2/6 = 1/3 भाग।",
+      "reviewFlag": "reviewed-2026-12-05"
+    }
+  ]
+}
