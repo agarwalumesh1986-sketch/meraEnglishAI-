@@ -1261,7 +1261,8 @@ public class MainActivity extends Activity {
                 java.util.ArrayList<String> loadedExplanations = new java.util.ArrayList<>();
                 String[] bankFiles = {
                     "exam/english_language_grammar_40.json",
-                    "exam/english_language_vocabulary_40.json"
+                    "exam/english_language_vocabulary_40.json",
+                    "exam/english_language_sentence_usage_40.json"
                 };
                 for (String bankFile : bankFiles) {
                     try (InputStream input = getAssets().open(bankFile)) {
