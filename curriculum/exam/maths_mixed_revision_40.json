@@ -19,7 +19,14 @@
       "topic": "Number Series",
       "difficulty": "medium",
       "explanationHi": "हर पद पिछले पद का दोगुना है; 16×2=32।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 2, 4, 8, 16, ... श्रृंखला का अगला पद क्या है?",
+      "optionsHi": [
+        "24",
+        "32",
+        "30",
+        "28"
+      ]
     },
     {
       "id": "MA-MX-002",
@@ -34,7 +41,14 @@
       "topic": "Number System",
       "difficulty": "easy",
       "explanationHi": "1 से 50 तक 15 अभाज्य संख्याएँ हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "1 से 50 तक कितनी अभाज्य संख्याएँ हैं?",
+      "optionsHi": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
     },
     {
       "id": "MA-MX-003",
@@ -49,7 +63,14 @@
       "topic": "Divisibility",
       "difficulty": "hard",
       "explanationHi": "शेष 0 होने का अर्थ संख्या 9 से पूरी तरह विभाज्य है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि किसी संख्या को 9 से भाग देने पर शेष 0 है, तो वह संख्या किससे विभाज्य है?",
+      "optionsHi": [
+        "8",
+        "9",
+        "11",
+        "13"
+      ]
     },
     {
       "id": "MA-MX-004",
@@ -64,7 +85,14 @@
       "topic": "HCF and LCM",
       "difficulty": "medium",
       "explanationHi": "दो संख्याओं का गुणनफल = HCF×LCM = 6×72=432।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दो संख्याओं का महत्तम समापवर्तक (HCF) 6 और लघुत्तम समापवर्त्य (LCM) 72 है। उनका गुणनफल क्या है?",
+      "optionsHi": [
+        "432",
+        "78",
+        "216",
+        "144"
+      ]
     },
     {
       "id": "MA-MX-005",
@@ -79,7 +107,14 @@
       "topic": "Percentage",
       "difficulty": "easy",
       "explanationHi": "संख्या=90×100÷30=300।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक संख्या का 30% 90 है। संख्या क्या है?",
+      "optionsHi": [
+        "270",
+        "300",
+        "330",
+        "360"
+      ]
     },
     {
       "id": "MA-MX-006",
@@ -94,7 +129,14 @@
       "topic": "Percentage",
       "difficulty": "hard",
       "explanationHi": "वृद्धि=₹120; नई कीमत=800+120=₹920।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹800 में 15% वृद्धि के बाद नई कीमत?",
+      "optionsHi": [
+        "₹900",
+        "₹920",
+        "₹940",
+        "₹960"
+      ]
     },
     {
       "id": "MA-MX-007",
@@ -109,7 +151,14 @@
       "topic": "Discount",
       "difficulty": "medium",
       "explanationHi": "छूट=₹300; कीमत=1200−300=₹900।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹1,200 पर 25% छूट के बाद कीमत?",
+      "optionsHi": [
+        "₹850",
+        "₹900",
+        "₹950",
+        "₹1,000"
+      ]
     },
     {
       "id": "MA-MX-008",
@@ -124,7 +173,14 @@
       "topic": "Profit and Loss",
       "difficulty": "easy",
       "explanationHi": "हानि=60; हानि%=60÷600×100=10%।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "क्रय मूल्य ₹600 और विक्रय मूल्य ₹540 है। हानि प्रतिशत?",
+      "optionsHi": [
+        "5%",
+        "10%",
+        "12%",
+        "15%"
+      ]
     },
     {
       "id": "MA-MX-009",
@@ -139,7 +195,14 @@
       "topic": "Ratio",
       "difficulty": "hard",
       "explanationHi": "B को 4 समान रखें: A:B=3:4 और B:C=4:10; अनुपात 3:4:10।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A:B=3:4 और B:C=2:5 है। A:B:C?",
+      "optionsHi": [
+        "3:4:10",
+        "6:8:20",
+        "3:2:5",
+        "6:4:10"
+      ]
     },
     {
       "id": "MA-MX-010",
@@ -154,7 +217,14 @@
       "topic": "Ratio",
       "difficulty": "medium",
       "explanationHi": "कुल भाग=12; एक भाग=70; बड़ा हिस्सा=7×70=₹490।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹840 को 2:3:7 में बाँटने पर सबसे बड़ा हिस्सा?",
+      "optionsHi": [
+        "₹140",
+        "₹210",
+        "₹490",
+        "₹420"
+      ]
     },
     {
       "id": "MA-MX-011",
@@ -169,7 +239,14 @@
       "topic": "Average",
       "difficulty": "easy",
       "explanationHi": "योग=औसत×संख्या=18×5=90।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "5 संख्याओं का औसत 18 है। योग कितना?",
+      "optionsHi": [
+        "80",
+        "90",
+        "100",
+        "110"
+      ]
     },
     {
       "id": "MA-MX-012",
@@ -184,7 +261,14 @@
       "topic": "Average",
       "difficulty": "hard",
       "explanationHi": "पुराना योग=100; नया योग=140; 5 संख्याओं का औसत=28।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "4 संख्याओं का औसत 25 है। 40 जोड़ने पर नया औसत?",
+      "optionsHi": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ]
     },
     {
       "id": "MA-MX-013",
@@ -199,7 +283,14 @@
       "topic": "Time and Work",
       "difficulty": "medium",
       "explanationHi": "एक दिन का काम=1/12+1/6=1/4; पूरा काम 4 दिन।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A अकेले काम 12 दिन में और B 6 दिन में करता है। साथ में समय?",
+      "optionsHi": [
+        "3 दिन",
+        "4 दिन",
+        "5 दिन",
+        "6 दिन"
+      ]
     },
     {
       "id": "MA-MX-014",
@@ -214,7 +305,14 @@
       "topic": "Time and Work",
       "difficulty": "easy",
       "explanationHi": "कुल मजदूर-दिन=8×15=120; 120÷12=10 दिन।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "8 मजदूर काम 15 दिन में करते हैं। 12 मजदूर कितने दिन लेंगे?",
+      "optionsHi": [
+        "8 दिन",
+        "10 दिन",
+        "12 दिन",
+        "18 दिन"
+      ]
     },
     {
       "id": "MA-MX-015",
@@ -229,7 +327,14 @@
       "topic": "Pipes and Cisterns",
       "difficulty": "hard",
       "explanationHi": "प्रति घंटा शुद्ध काम=1/4−1/12=1/6; समय 6 घंटे।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक नल 4 घंटे में टंकी भरता है, दूसरा 12 घंटे में खाली करता है। दोनों साथ खुले हों तो भरने का समय?",
+      "optionsHi": [
+        "5 घंटे",
+        "6 घंटे",
+        "8 घंटे",
+        "10 घंटे"
+      ]
     },
     {
       "id": "MA-MX-016",
@@ -244,7 +349,14 @@
       "topic": "Trains",
       "difficulty": "medium",
       "explanationHi": "72 km/h=20 m/s; कुल दूरी=500 m; ट्रेन=500−250=250 m।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक ट्रेन 72 km/h की गति से 250 m लंबा प्लेटफॉर्म 25 सेकंड में पार करती है। ट्रेन की लंबाई?",
+      "optionsHi": [
+        "200 m",
+        "250 m",
+        "300 m",
+        "350 m"
+      ]
     },
     {
       "id": "MA-MX-017",
@@ -259,7 +371,14 @@
       "topic": "Boats and Streams",
       "difficulty": "easy",
       "explanationHi": "अनुकूल धारा गति=10+2=12 km/h।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "नाव की स्थिर जल में गति 10 km/h और धारा 2 km/h है। अनुकूल धारा गति?",
+      "optionsHi": [
+        "8 km/h",
+        "10 km/h",
+        "12 km/h",
+        "14 km/h"
+      ]
     },
     {
       "id": "MA-MX-018",
@@ -274,7 +393,14 @@
       "topic": "Ages",
       "difficulty": "hard",
       "explanationHi": "पुत्र=x, पिता=3x; 4x=48, x=12।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पिता की आयु पुत्र की आयु से 3 गुना है। दोनों की आयु का योग 48 है। पुत्र की आयु?",
+      "optionsHi": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ]
     },
     {
       "id": "MA-MX-019",
@@ -289,7 +415,14 @@
       "topic": "Ages",
       "difficulty": "medium",
       "explanationHi": "5 वर्ष पहले पुत्र 10 था; पिता 40; वर्तमान पिता=45।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "5 वर्ष पहले पिता 4 गुना आयु के थे; अब पुत्र 15 वर्ष का है। पिता की वर्तमान आयु?",
+      "optionsHi": [
+        "45",
+        "50",
+        "55",
+        "60"
+      ]
     },
     {
       "id": "MA-MX-020",
@@ -304,7 +437,14 @@
       "topic": "Mixtures",
       "difficulty": "easy",
       "explanationHi": "कुल 4 भाग; एक भाग=20÷4=5 L पानी।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "20 लीटर मिश्रण में दूध और पानी का अनुपात 3:1 है। पानी कितना?",
+      "optionsHi": [
+        "4 L",
+        "5 L",
+        "6 L",
+        "15 L"
+      ]
     },
     {
       "id": "MA-MX-021",
@@ -319,7 +459,14 @@
       "topic": "Mixtures",
       "difficulty": "hard",
       "explanationHi": "अनुपात 40:10=4:1।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "40 L दूध में 10 L पानी मिलाया। दूध:पानी अनुपात?",
+      "optionsHi": [
+        "4:1",
+        "3:1",
+        "5:2",
+        "2:1"
+      ]
     },
     {
       "id": "MA-MX-022",
@@ -334,7 +481,14 @@
       "topic": "Partnership",
       "difficulty": "medium",
       "explanationHi": "पूँजी×समय: 5000×12 : 8000×6 = 60000:48000=5:4।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A ने ₹5,000 को 12 महीने और B ने ₹8,000 को 6 महीने लगाया। लाभ अनुपात?",
+      "optionsHi": [
+        "5:4",
+        "4:5",
+        "3:4",
+        "5:8"
+      ]
     },
     {
       "id": "MA-MX-023",
@@ -349,7 +503,14 @@
       "topic": "Partnership",
       "difficulty": "easy",
       "explanationHi": "कुल 5 भाग; एक भाग ₹5,000; B=3×5,000=₹15,000।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A और B ने 2:3 में निवेश किया। कुल लाभ ₹25,000 है। B का हिस्सा?",
+      "optionsHi": [
+        "₹10,000",
+        "₹12,000",
+        "₹15,000",
+        "₹18,000"
+      ]
     },
     {
       "id": "MA-MX-024",
@@ -364,7 +525,14 @@
       "topic": "Profit and Loss",
       "difficulty": "hard",
       "explanationHi": "विक्रय मूल्य=120%; CP=720×100÷120=₹600।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक वस्तु ₹720 में 20% लाभ पर बेची। क्रय मूल्य?",
+      "optionsHi": [
+        "₹560",
+        "₹600",
+        "₹620",
+        "₹640"
+      ]
     },
     {
       "id": "MA-MX-025",
@@ -379,7 +547,14 @@
       "topic": "Simple Interest",
       "difficulty": "medium",
       "explanationHi": "SI=2500×8×3÷100=₹600।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "साधारण ब्याज पर ₹2,500, 8% वार्षिक दर से 3 वर्ष का ब्याज?",
+      "optionsHi": [
+        "₹500",
+        "₹550",
+        "₹600",
+        "₹650"
+      ]
     },
     {
       "id": "MA-MX-026",
@@ -394,7 +569,14 @@
       "topic": "Compound Interest",
       "difficulty": "easy",
       "explanationHi": "राशि=4000×1.05²=₹4,410।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹4,000 पर 5% वार्षिक चक्रवृद्धि ब्याज से 2 वर्ष बाद राशि?",
+      "optionsHi": [
+        "₹4,400",
+        "₹4,410",
+        "₹4,420",
+        "₹4,500"
+      ]
     },
     {
       "id": "MA-MX-027",
@@ -409,7 +591,14 @@
       "topic": "Discount and Tax",
       "difficulty": "hard",
       "explanationHi": "छूट के बाद ₹900; GST ₹90; कुल ₹990।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक वस्तु का अंकित मूल्य ₹1,000 है। 10% छूट देने के बाद 10% वस्तु एवं सेवा कर (GST) लगाया जाए, तो कुल बिल कितना होगा?",
+      "optionsHi": [
+        "₹990",
+        "₹1,000",
+        "₹1,010",
+        "₹1,100"
+      ]
     },
     {
       "id": "MA-MX-028",
@@ -424,7 +613,14 @@
       "topic": "Profit and Loss",
       "difficulty": "medium",
       "explanationHi": "CP=₹120; SP=₹150; लाभ=₹30।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक दुकानदार 12 वस्तुएँ ₹10 प्रति वस्तु में खरीदता है और 10 वस्तुएँ ₹15 प्रति वस्तु में बेचता है। कुल लाभ?",
+      "optionsHi": [
+        "₹20",
+        "₹30",
+        "₹40",
+        "₹50"
+      ]
     },
     {
       "id": "MA-MX-029",
@@ -439,7 +635,14 @@
       "topic": "Algebra",
       "difficulty": "easy",
       "explanationHi": "3x=24; x=8।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 3x+7=31, तो x?",
+      "optionsHi": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
     },
     {
       "id": "MA-MX-030",
@@ -454,7 +657,14 @@
       "topic": "Algebra",
       "difficulty": "hard",
       "explanationHi": "छोटी संख्या=(90−18)÷2=36।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दो संख्याओं का योग 90 और अंतर 18 है। छोटी संख्या?",
+      "optionsHi": [
+        "32",
+        "36",
+        "40",
+        "54"
+      ]
     },
     {
       "id": "MA-MX-031",
@@ -469,7 +679,14 @@
       "topic": "Mensuration",
       "difficulty": "medium",
       "explanationHi": "चौड़ाई=क्षेत्रफल÷लंबाई=96÷12=8 cm।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक आयत का क्षेत्रफल 96 cm² और लंबाई 12 cm है। चौड़ाई?",
+      "optionsHi": [
+        "6 cm",
+        "8 cm",
+        "10 cm",
+        "12 cm"
+      ]
     },
     {
       "id": "MA-MX-032",
@@ -484,7 +701,14 @@
       "topic": "Mensuration",
       "difficulty": "easy",
       "explanationHi": "TSA=6a²=6×25=150 cm²।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक घन की भुजा 5 cm है। कुल पृष्ठीय क्षेत्रफल?",
+      "optionsHi": [
+        "100 cm²",
+        "125 cm²",
+        "150 cm²",
+        "175 cm²"
+      ]
     },
     {
       "id": "MA-MX-033",
@@ -499,7 +723,14 @@
       "topic": "Probability",
       "difficulty": "hard",
       "explanationHi": "अनुकूल परिणाम 5,6 यानी 2; प्रायिकता=2/6=1/3।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक पासा फेंकने पर 4 से बड़ी संख्या आने की प्रायिकता?",
+      "optionsHi": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ]
     },
     {
       "id": "MA-MX-034",
@@ -514,7 +745,14 @@
       "topic": "Probability",
       "difficulty": "medium",
       "explanationHi": "कुल 5 गेंदें; लाल 3; प्रायिकता 3/5।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक थैले में 3 लाल और 2 नीली गेंदें हैं। लाल गेंद की प्रायिकता?",
+      "optionsHi": [
+        "2/5",
+        "3/5",
+        "1/2",
+        "3/2"
+      ]
     },
     {
       "id": "MA-MX-035",
@@ -529,7 +767,14 @@
       "topic": "Data Interpretation",
       "difficulty": "easy",
       "explanationHi": "लड़कियाँ=24; लड़के=60−24=36।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "किसी कक्षा में 60 विद्यार्थी हैं, 40% लड़कियाँ हैं। लड़के कितने?",
+      "optionsHi": [
+        "24",
+        "30",
+        "36",
+        "40"
+      ]
     },
     {
       "id": "MA-MX-036",
@@ -544,7 +789,14 @@
       "topic": "Data Interpretation",
       "difficulty": "hard",
       "explanationHi": "वृद्धि=500; 500÷2000×100=25%।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "बिक्री ₹2,000 से ₹2,500 हुई। प्रतिशत वृद्धि?",
+      "optionsHi": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ]
     },
     {
       "id": "MA-MX-037",
@@ -559,7 +811,14 @@
       "topic": "Distance",
       "difficulty": "medium",
       "explanationHi": "समकोण त्रिभुज: √(4²+3²)=5 km।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक व्यक्ति 4 km पूर्व और फिर 3 km उत्तर चलता है। प्रारंभिक बिंदु से दूरी?",
+      "optionsHi": [
+        "5 km",
+        "6 km",
+        "7 km",
+        "8 km"
+      ]
     },
     {
       "id": "MA-MX-038",
@@ -574,7 +833,14 @@
       "topic": "Calendar",
       "difficulty": "easy",
       "explanationHi": "45÷7 में शेष 3; सोमवार से 3 दिन बाद गुरुवार।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि आज सोमवार है, तो 45 दिन बाद कौन-सा दिन होगा?",
+      "optionsHi": [
+        "मंगलवार",
+        "बुधवार",
+        "गुरुवार",
+        "शुक्रवार"
+      ]
     },
     {
       "id": "MA-MX-039",
@@ -589,7 +855,14 @@
       "topic": "Number Series",
       "difficulty": "hard",
       "explanationHi": "अंतर 4,6,8,10; अगला अंतर 12; 30+12=42।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "श्रृंखला 2, 6, 12, 20, 30, ... अगला पद?",
+      "optionsHi": [
+        "36",
+        "40",
+        "42",
+        "44"
+      ]
     },
     {
       "id": "MA-MX-040",
@@ -604,7 +877,14 @@
       "topic": "Fractions",
       "difficulty": "medium",
       "explanationHi": "संख्या=48×3÷2=72।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक संख्या का 2/3 भाग 48 है। संख्या?",
+      "optionsHi": [
+        "64",
+        "72",
+        "80",
+        "96"
+      ]
     }
   ]
 }
