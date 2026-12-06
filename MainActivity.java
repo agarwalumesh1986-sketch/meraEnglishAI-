@@ -1889,11 +1889,15 @@ public class MainActivity extends Activity {
                         JSONArray items = bank.getJSONArray("questions");
                         for (int index = 0; index < items.length(); index++) {
                             JSONObject item = items.getJSONObject(index);
-                            bankQuestions.add(item.getString("question"));
+                            String questionEn = item.getString("question");
+                            String questionHi = item.optString("questionHi", "");
+                            bankQuestions.add(questionHi.isEmpty() || questionHi.equals(questionEn) ? questionEn : questionEn + "\nहिंदी: " + questionHi);
                             JSONArray choices = item.getJSONArray("options");
                             String[] choiceArray = new String[choices.length()];
                             for (int option = 0; option < choices.length(); option++) {
-                                choiceArray[option] = choices.getString(option);
+                                String optionEn = choices.getString(option);
+                                String optionHi = item.optJSONArray("optionsHi") == null ? "" : item.optJSONArray("optionsHi").optString(option, "");
+                                choiceArray[option] = optionHi.isEmpty() || optionHi.equals(optionEn) ? optionEn : optionEn + " — " + optionHi;
                             }
                             bankOptions.add(choiceArray);
                             bankAnswers.add(item.getInt("answerIndex"));
@@ -2001,7 +2005,9 @@ public class MainActivity extends Activity {
                             JSONObject item = items.getJSONObject(index);
                             bankQuestions.add(item.getString("question"));
                             JSONArray choices = item.getJSONArray("options"); String[] choiceArray = new String[choices.length()];
-                            for (int option = 0; option < choices.length(); option++) choiceArray[option] = choices.getString(option);
+                            for (int option = 0; option < choices.length(); option++) String optionEn = choices.getString(option);
+                            String optionHi = item.optJSONArray("optionsHi") == null ? "" : item.optJSONArray("optionsHi").optString(option, "");
+                            choiceArray[option] = optionHi.isEmpty() || optionHi.equals(optionEn) ? optionEn : optionEn + " — " + optionHi;
                             bankOptions.add(choiceArray); bankAnswers.add(item.getInt("answerIndex")); bankExplanations.add(item.getString("explanationHi"));
                         }
                     }
@@ -2046,11 +2052,15 @@ public class MainActivity extends Activity {
                         JSONArray items = bank.getJSONArray("questions");
                         for (int index = 0; index < items.length(); index++) {
                             JSONObject item = items.getJSONObject(index);
-                            loadedQuestions.add(item.getString("question"));
+                            String questionEn = item.getString("question");
+                            String questionHi = item.optString("questionHi", "");
+                            loadedQuestions.add(questionHi.isEmpty() || questionHi.equals(questionEn) ? questionEn : questionEn + "\nहिंदी: " + questionHi);
                             JSONArray choices = item.getJSONArray("options");
                             String[] choiceArray = new String[choices.length()];
                             for (int option = 0; option < choices.length(); option++) {
-                                choiceArray[option] = choices.getString(option);
+                                String optionEn = choices.getString(option);
+                                String optionHi = item.optJSONArray("optionsHi") == null ? "" : item.optJSONArray("optionsHi").optString(option, "");
+                                choiceArray[option] = optionHi.isEmpty() || optionHi.equals(optionEn) ? optionEn : optionEn + " — " + optionHi;
                             }
                             loadedOptions.add(choiceArray);
                             loadedAnswers.add(item.getInt("answerIndex"));
