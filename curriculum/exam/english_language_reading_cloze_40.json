@@ -19,7 +19,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "पेड़ लगाने का सीधा परिणाम क्षेत्र का ठंडा होना और पक्षियों का लौटना बताया गया है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'रीना ने अपने स्कूल के पास पेड़ लगाए। एक वर्ष के भीतर क्षेत्र ठंडा हो गया और पक्षी लौट आए।' पेड़ लगाने का मुख्य परिणाम क्या हुआ?",
+      "optionsHi": [
+        "स्कूल बंद हो गया",
+        "क्षेत्र ठंडा हो गया और पक्षी लौट आए",
+        "सड़क चौड़ी हो गई",
+        "पक्षी गायब हो गए"
+      ]
     },
     {
       "id": "EN-RC-002",
@@ -34,7 +41,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "वाक्य में देरी का कारण भारी बारिश से पटरी को नुकसान होना बताया गया है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'भारी बारिश से पटरी क्षतिग्रस्त होने के कारण ट्रेन देर से आई।' ट्रेन देर से क्यों आई?",
+      "optionsHi": [
+        "कर्मचारियों की बैठक",
+        "भारी बारिश से पटरी क्षतिग्रस्त हुई",
+        "त्योहार",
+        "सिग्नल की जाँच"
+      ]
     },
     {
       "id": "EN-RC-003",
@@ -49,7 +63,14 @@
       "topic": "Reading comprehension",
       "difficulty": "medium",
       "explanationHi": "Although विरोध या contrast दिखाता है: दुकान छोटी थी, फिर भी किताबें बहुत थीं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'हालाँकि दुकान छोटी थी, फिर भी वहाँ कई तरह की किताबें थीं।' Although क्या दर्शाता है?",
+      "optionsHi": [
+        "जोड़",
+        "विरोध/विपरीतता",
+        "कारण",
+        "समय"
+      ]
     },
     {
       "id": "EN-RC-004",
@@ -64,7 +85,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "So that उद्देश्य बताता है; मीरा लैपटॉप खरीदने के लिए बचत करती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'मीरा हर महीने थोड़ा पैसा बचाती है ताकि वह लैपटॉप खरीद सके।' मीरा पैसे क्यों बचाती है?",
+      "optionsHi": [
+        "लैपटॉप खरीदने के लिए",
+        "जुर्माना भरने के लिए",
+        "ट्रेन से यात्रा करने के लिए",
+        "दुकान खोलने के लिए"
+      ]
     },
     {
       "id": "EN-RC-005",
@@ -79,7 +107,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "सूचना के अनुसार संग्रहालय मंगलवार से रविवार तक खुला रहता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'संग्रहालय सोमवार को बंद रहता है; आगंतुक मंगलवार से रविवार तक आ सकते हैं।' आगंतुक कब आ सकते हैं?",
+      "optionsHi": [
+        "केवल सोमवार",
+        "मंगलवार से रविवार",
+        "हर दिन",
+        "केवल रविवार"
+      ]
     },
     {
       "id": "EN-RC-006",
@@ -94,7 +129,14 @@
       "topic": "Reading comprehension",
       "difficulty": "medium",
       "explanationHi": "Despite repeated warnings के बाद भी फोन चलाना बताता है कि उसने चेतावनी अनदेखी की।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'बार-बार चेतावनी के बावजूद, चालक फोन का उपयोग करता रहा।' इससे क्या निष्कर्ष निकलता है?",
+      "optionsHi": [
+        "उसने चेतावनियों का पालन किया",
+        "उसने चेतावनियों को अनदेखा किया",
+        "उसने गाड़ी चलाना बंद किया",
+        "उसका फोन खो गया"
+      ]
     },
     {
       "id": "EN-RC-007",
@@ -109,7 +151,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "वाक्य में volunteers को pond साफ करने वाला बताया गया है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'गाँव के तालाब को स्वयंसेवकों ने साफ़ किया और मछलियाँ लौटने लगीं।' तालाब किसने साफ़ किया?",
+      "optionsHi": [
+        "स्थानीय स्वयंसेवकों ने",
+        "पर्यटकों ने",
+        "केवल स्कूली बच्चों ने",
+        "पुलिस ने"
+      ]
     },
     {
       "id": "EN-RC-008",
@@ -124,7 +173,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "दिए गए वाक्य में soft drinks का उल्लेख नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'संतुलित आहार में फल, सब्जियाँ, अनाज और प्रोटीन शामिल हैं।' इनमें से किसका उल्लेख नहीं है?",
+      "optionsHi": [
+        "फल",
+        "सब्जियाँ",
+        "प्रोटीन",
+        "शीतल पेय"
+      ]
     },
     {
       "id": "EN-RC-009",
@@ -139,7 +195,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "Because कारण बताता है: अरुण को रास्ता पता नहीं था।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'अरुण ने निकलने से पहले नक्शा देखा क्योंकि उसे रास्ता मालूम नहीं था।' अरुण ने नक्शा क्यों देखा?",
+      "optionsHi": [
+        "उसे रास्ता अच्छी तरह पता था",
+        "उसे रास्ता नहीं पता था",
+        "वह नक्शा खरीदना चाहता था",
+        "नक्शा नया था"
+      ]
     },
     {
       "id": "EN-RC-010",
@@ -154,7 +217,14 @@
       "topic": "Reading comprehension",
       "difficulty": "medium",
       "explanationHi": "Accessible का अर्थ यहाँ ऐसी सुविधा है जहाँ व्हीलचेयर उपयोग करने वाले भी पहुँच सकें।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'नई लाइब्रेरी व्हीलचेयर का उपयोग करने वाले लोगों के लिए सुलभ है।' यहाँ accessible का क्या अर्थ है?",
+      "optionsHi": [
+        "प्रवेश करना कठिन",
+        "आसानी से पहुँचा या उपयोग किया जा सकने वाला",
+        "बहुत महँगा",
+        "केवल रात में खुला"
+      ]
     },
     {
       "id": "EN-RC-011",
@@ -169,7 +239,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "Postponed का अर्थ किसी काम को बाद के समय के लिए टालना है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'दस्तावेज़ तैयार होने तक समिति ने बैठक स्थगित कर दी।' बैठक के साथ क्या हुआ?",
+      "optionsHi": [
+        "हमेशा के लिए रद्द हुई",
+        "स्थगित/देर से हुई",
+        "जल्दी शुरू हुई",
+        "ऑनलाइन हुई"
+      ]
     },
     {
       "id": "EN-RC-012",
@@ -184,7 +261,14 @@
       "topic": "Reading comprehension",
       "difficulty": "medium",
       "explanationHi": "Passage में cycling के दो कारण स्वास्थ्य और धुएँ का न होना बताए गए हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'निशा गाड़ी चलाने के बजाय साइकिल चलाना पसंद करती है क्योंकि यह स्वास्थ्यकर है और धुआँ नहीं छोड़ती।' वह साइकिल क्यों पसंद करती है?",
+      "optionsHi": [
+        "यह स्वास्थ्यकर और स्वच्छ है",
+        "यह हमेशा तेज़ है",
+        "इसमें अधिक खर्च है",
+        "इसे ईंधन चाहिए"
+      ]
     },
     {
       "id": "EN-RC-013",
@@ -199,7 +283,14 @@
       "topic": "Reading comprehension",
       "difficulty": "medium",
       "explanationHi": "Concise का अर्थ कम शब्दों में स्पष्ट और जरूरी बात कहना है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'रिपोर्ट संक्षिप्त थी, लेकिन उसमें सभी महत्वपूर्ण बिंदु थे।' Concise का अर्थ क्या है?",
+      "optionsHi": [
+        "बहुत उलझाने वाला",
+        "संक्षिप्त और स्पष्ट",
+        "बहुत लंबा",
+        "असंबंधित"
+      ]
     },
     {
       "id": "EN-RC-014",
@@ -214,7 +305,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "वाक्य में drip irrigation का उद्देश्य पानी की बर्बादी कम करना बताया गया है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'किसानों ने पानी की बर्बादी घटाने के लिए ड्रिप सिंचाई का उपयोग किया।' ड्रिप सिंचाई का उद्देश्य क्या था?",
+      "optionsHi": [
+        "अधिक पानी बर्बाद करना",
+        "पानी की बर्बादी कम करना",
+        "खेती रोकना",
+        "वर्षा बढ़ाना"
+      ]
     },
     {
       "id": "EN-RC-015",
@@ -229,7 +327,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "उदाहरण कठिन विचार को समझने में मदद करने के लिए दिए गए।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'वक्ता ने कठिन विचार को समझने में आसान बनाने के लिए उदाहरण दिए।' उदाहरण क्यों दिए गए?",
+      "optionsHi": [
+        "श्रोताओं को भ्रमित करने के लिए",
+        "विचार को अधिक स्पष्ट समझाने के लिए",
+        "भाषण समाप्त करने के लिए",
+        "विषय बदलने के लिए"
+      ]
     },
     {
       "id": "EN-RC-016",
@@ -244,7 +349,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "निर्देश में ठंडी और सूखी जगह तथा सीधी धूप से दूर रखने को कहा गया है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'दवा को सीधी धूप से दूर ठंडी और सूखी जगह पर रखना चाहिए।' कौन-सी स्थिति सुझाई गई है?",
+      "optionsHi": [
+        "सीधी धूप में",
+        "ठंडी और सूखी जगह पर",
+        "हीटर के पास",
+        "गीली जगह पर"
+      ]
     },
     {
       "id": "EN-RC-017",
@@ -259,7 +371,14 @@
       "topic": "Reading comprehension",
       "difficulty": "medium",
       "explanationHi": "Optimistic का अर्थ आशावादी होता है; टीम ने उम्मीद बनाए रखी।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'पहला मैच हारने के बाद भी टीम आशावादी रही।' टीम कैसा महसूस कर रही थी?",
+      "optionsHi": [
+        "आशावान/उम्मीद से भरी",
+        "क्रोधित और निष्क्रिय",
+        "छोड़ने के लिए निश्चित",
+        "रुचिहीन"
+      ]
     },
     {
       "id": "EN-RC-018",
@@ -274,7 +393,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "वाक्य स्पष्ट करता है कि office hours में बस सेवा अधिक बार उपलब्ध है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'कार्यालय समय में बस सेवा बार-बार मिलती है, लेकिन देर रात सीमित रहती है।' सेवा अधिक बार कब मिलती है?",
+      "optionsHi": [
+        "देर रात",
+        "कार्यालय समय में",
+        "केवल आधी रात",
+        "केवल छुट्टियों में"
+      ]
     },
     {
       "id": "EN-RC-019",
@@ -289,7 +415,14 @@
       "topic": "Reading comprehension",
       "difficulty": "medium",
       "explanationHi": "Because के बाद दिया गया कारण unclear instructions है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'निर्देश स्पष्ट न होने के कारण कई आवेदकों ने गलतियाँ कीं।' गलतियों का कारण क्या था?",
+      "optionsHi": [
+        "अस्पष्ट निर्देश",
+        "बिजली कटना",
+        "कम समय-सीमा",
+        "कंप्यूटर वायरस"
+      ]
     },
     {
       "id": "EN-RC-020",
@@ -304,7 +437,14 @@
       "topic": "Reading comprehension",
       "difficulty": "easy",
       "explanationHi": "Objects के माध्यम से क्षेत्र के इतिहास की कहानी दिखाई जाती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पढ़ें: 'प्रदर्शनी में ऐसी वस्तुएँ दिखाई गई हैं जो क्षेत्र के इतिहास की कहानी बताती हैं।' प्रदर्शनी मुख्यतः किस बारे में है?",
+      "optionsHi": [
+        "क्षेत्रीय इतिहास",
+        "आधुनिक खेल",
+        "खाना पकाने के तरीके",
+        "अंतरिक्ष यात्रा"
+      ]
     },
     {
       "id": "EN-RC-021",
@@ -319,7 +459,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Read क्रिया को modify करने के लिए adverb carefully चाहिए।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: उत्तर देने से पहले passage को ___ पढ़िए।",
+      "optionsHi": [
+        "सावधान",
+        "सावधानी से",
+        "सावधानी",
+        "सावधानता"
+      ]
     },
     {
       "id": "EN-RC-022",
@@ -334,7 +481,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Because कारण बताता है; रातभर बारिश होने से सड़कें भर गईं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: सड़कें जलमग्न थीं ___ पूरी रात बारिश हुई थी।",
+      "optionsHi": [
+        "क्योंकि",
+        "हालाँकि",
+        "जब तक नहीं",
+        "जबकि"
+      ]
     },
     {
       "id": "EN-RC-023",
@@ -349,7 +503,14 @@
       "topic": "Cloze test",
       "difficulty": "medium",
       "explanationHi": "Neither…nor में verb सामान्यतः निकट वाले subject students के अनुसार plural are होगा।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: न शिक्षक और न ही विद्यार्थी आज अनुपस्थित ___।",
+      "optionsHi": [
+        "है",
+        "हैं",
+        "था",
+        "होना"
+      ]
     },
     {
       "id": "EN-RC-024",
@@ -364,7 +525,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "First conditional में If + present simple के साथ मुख्य clause में will + base verb आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: यदि आप मेहनत करेंगे, तो आप अपने कौशल में ___।",
+      "optionsHi": [
+        "सुधारेंगे",
+        "सुधार सकते हैं",
+        "सुधार चुके होंगे",
+        "हैं"
+      ]
     },
     {
       "id": "EN-RC-025",
@@ -379,7 +547,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Since किसी निश्चित शुरुआती वर्ष/समय के साथ आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: वह 2018 ___ आगरा में रह रही है।",
+      "optionsHi": [
+        "के लिए",
+        "से (समय-बिंदु)",
+        "से",
+        "तक/द्वारा"
+      ]
     },
     {
       "id": "EN-RC-026",
@@ -394,7 +569,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Ask + object + to-infinitive: asked us to fill।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: मैनेजर ने हमें फॉर्म ध्यान से ___ कहा।",
+      "optionsHi": [
+        "भरना",
+        "भरा",
+        "भरने के लिए",
+        "भरते हुए"
+      ]
     },
     {
       "id": "EN-RC-027",
@@ -409,7 +591,14 @@
       "topic": "Cloze test",
       "difficulty": "medium",
       "explanationHi": "No sooner के साथ standard construction 'than' प्रयोग होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: घंटी बजते ही विद्यार्थी चले गए। No sooner had the bell rung ___ the students left.",
+      "optionsHi": [
+        "जब",
+        "तब/से पहले",
+        "तब",
+        "जबकि"
+      ]
     },
     {
       "id": "EN-RC-028",
@@ -424,7 +613,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Information uncountable singular noun है, इसलिए is सही है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: सभी उम्मीदवारों के लिए जानकारी उपयोगी ___।",
+      "optionsHi": [
+        "हैं",
+        "थे",
+        "है",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-RC-029",
@@ -439,7 +635,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Good at किसी कौशल में अच्छा होने के लिए प्रयोग होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: वह पहेलियाँ हल करने में अच्छा ___।",
+      "optionsHi": [
+        "पर",
+        "में",
+        "पर",
+        "के लिए"
+      ]
     },
     {
       "id": "EN-RC-030",
@@ -454,7 +657,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Due to का अर्थ 'के कारण' है और इसके बाद noun phrase heavy rain आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: भारी बारिश ___ मैच रद्द कर दिया गया।",
+      "optionsHi": [
+        "के कारण",
+        "के बावजूद",
+        "जब तक नहीं",
+        "इसके बजाय"
+      ]
     },
     {
       "id": "EN-RC-031",
@@ -469,7 +679,14 @@
       "topic": "Cloze test",
       "difficulty": "medium",
       "explanationHi": "Past में दूसरे काम से पहले फिल्म शुरू हो चुकी थी, इसलिए past perfect had started।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: हमारे पहुँचने तक फिल्म ___।",
+      "optionsHi": [
+        "शुरू होती है",
+        "शुरू हो चुकी है",
+        "शुरू हो चुकी थी",
+        "शुरू होगी"
+      ]
     },
     {
       "id": "EN-RC-032",
@@ -484,7 +701,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Switch off का अर्थ बिजली/उपकरण बंद करना है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: जाने से पहले कृपया लाइटें ___ कर दीजिए।",
+      "optionsHi": [
+        "का",
+        "बंद",
+        "बाहर",
+        "दूर"
+      ]
     },
     {
       "id": "EN-RC-033",
@@ -499,7 +723,14 @@
       "topic": "Cloze test",
       "difficulty": "medium",
       "explanationHi": "पारंपरिक औपचारिक परीक्षा व्याकरण में each applicant singular है; his or her identity card उपयुक्त है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: प्रत्येक आवेदक को ___ पहचान-पत्र लाना होगा।",
+      "optionsHi": [
+        "उनका",
+        "उसका/उसकी",
+        "उन्हें",
+        "वे"
+      ]
     },
     {
       "id": "EN-RC-034",
@@ -514,7 +745,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "If शर्त बताता है: सभी सहयोग करेंगे तो परियोजना सफल होगी।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: परियोजना सफल होगी ___ सभी सहयोग करेंगे।",
+      "optionsHi": [
+        "यदि",
+        "जब तक नहीं",
+        "हालाँकि",
+        "चूँकि"
+      ]
     },
     {
       "id": "EN-RC-035",
@@ -529,7 +767,14 @@
       "topic": "Cloze test",
       "difficulty": "medium",
       "explanationHi": "Look forward to में to preposition है, इसलिए इसके बाद gerund hearing आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: मैं आपके उत्तर की ___ कर रहा हूँ।",
+      "optionsHi": [
+        "सुनना",
+        "सुना",
+        "सुनने",
+        "सुन चुका"
+      ]
     },
     {
       "id": "EN-RC-036",
@@ -544,7 +789,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "Milk uncountable noun है; थोड़ी मात्रा के लिए a little प्रयोग होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: बोतल में ___ दूध बचा है, जो एक कप के लिए पर्याप्त है।",
+      "optionsHi": [
+        "कुछ (गणनीय)",
+        "कुछ (गणनीय)",
+        "थोड़ा (अगणनीय)",
+        "बहुत (गणनीय)"
+      ]
     },
     {
       "id": "EN-RC-037",
@@ -559,7 +811,14 @@
       "topic": "Cloze test",
       "difficulty": "medium",
       "explanationHi": "Along with मुख्य subject officer को नहीं बदलता; singular subject के साथ was आएगा।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: अधिकारी, दो सहायकों के साथ, उपस्थित ___।",
+      "optionsHi": [
+        "थे",
+        "हैं",
+        "था",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-RC-038",
@@ -574,7 +833,14 @@
       "topic": "Cloze test",
       "difficulty": "easy",
       "explanationHi": "By Friday का अर्थ शुक्रवार तक/उससे पहले जमा करना है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: आपको आवेदन शुक्रवार ___ जमा करना होगा।",
+      "optionsHi": [
+        "तक/से पहले",
+        "से",
+        "के दौरान",
+        "से"
+      ]
     },
     {
       "id": "EN-RC-039",
@@ -589,7 +855,14 @@
       "topic": "Cloze test",
       "difficulty": "medium",
       "explanationHi": "However विरोध दिखाता है: थका होने के बावजूद उसने काम पूरा किया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: बच्चा थका हुआ था; ___ उसने गृहकार्य पूरा किया।",
+      "optionsHi": [
+        "इसलिए",
+        "हालाँकि/फिर भी",
+        "क्योंकि",
+        "ताकि"
+      ]
     },
     {
       "id": "EN-RC-040",
@@ -604,7 +877,14 @@
       "topic": "Cloze test",
       "difficulty": "medium",
       "explanationHi": "Hardly के साथ सामान्य संरचना 'when' होती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: मैं स्टेशन पहुँचा ही था कि ट्रेन आ गई। Hardly had I reached the station ___ the train arrived.",
+      "optionsHi": [
+        "से पहले",
+        "जब",
+        "तब",
+        "जबकि"
+      ]
     }
   ]
 }
