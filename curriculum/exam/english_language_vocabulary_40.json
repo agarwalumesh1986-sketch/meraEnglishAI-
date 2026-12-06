@@ -19,7 +19,14 @@
       "explanationHi": "Abundant का अर्थ बहुत अधिक या plentiful होता है।",
       "topic": "Synonyms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Abundant' का समानार्थी शब्द चुनिए।",
+      "optionsHi": [
+        "कम/दुर्लभ",
+        "प्रचुर मात्रा में",
+        "खाली",
+        "सीमित"
+      ]
     },
     {
       "id": "EN-V-002",
@@ -34,7 +41,14 @@
       "explanationHi": "Expand का opposite contract है, जिसका अर्थ सिकुड़ना है।",
       "topic": "Antonyms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Expand' का विलोम शब्द चुनिए।",
+      "optionsHi": [
+        "बढ़ाना",
+        "फैलाना",
+        "सिकोड़ना/कम करना",
+        "बड़ा करना"
+      ]
     },
     {
       "id": "EN-V-003",
@@ -49,7 +63,14 @@
       "explanationHi": "कविता लिखने वाले को poet कहते हैं।",
       "topic": "One-word substitution",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कविताएँ लिखने वाले व्यक्ति को क्या कहते हैं?",
+      "optionsHi": [
+        "उपन्यासकार",
+        "कवि",
+        "संपादक",
+        "आलोचक"
+      ]
     },
     {
       "id": "EN-V-004",
@@ -64,7 +85,14 @@
       "explanationHi": "Brief का अर्थ संक्षिप्त यानी short है।",
       "topic": "Synonyms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Brief' का समानार्थी शब्द चुनिए।",
+      "optionsHi": [
+        "छोटा/संक्षिप्त",
+        "लंबा",
+        "जटिल",
+        "दूर"
+      ]
     },
     {
       "id": "EN-V-005",
@@ -79,7 +107,14 @@
       "explanationHi": "Optimistic का opposite pessimistic है।",
       "topic": "Antonyms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Optimistic' का विलोम शब्द चुनिए।",
+      "optionsHi": [
+        "आशावान",
+        "सकारात्मक",
+        "निराशावादी",
+        "आत्मविश्वासी"
+      ]
     },
     {
       "id": "EN-V-006",
@@ -94,7 +129,14 @@
       "explanationHi": "पढ़ने-लिखने में असमर्थ व्यक्ति illiterate कहलाता है।",
       "topic": "One-word substitution",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "जो व्यक्ति पढ़-लिख नहीं सकता, उसे क्या कहते हैं?",
+      "optionsHi": [
+        "निरक्षर",
+        "अपठनीय",
+        "अपात्र",
+        "अपरिपक्व"
+      ]
     },
     {
       "id": "EN-V-007",
@@ -109,7 +151,14 @@
       "explanationHi": "Reluctant का अर्थ अनिच्छुक या unwilling है।",
       "topic": "Vocabulary",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Reluctant' का अर्थ चुनिए।",
+      "optionsHi": [
+        "उत्सुक",
+        "अनिच्छुक",
+        "लापरवाह",
+        "प्रसन्न"
+      ]
     },
     {
       "id": "EN-V-008",
@@ -124,7 +173,14 @@
       "explanationHi": "Accurate का अर्थ सही और precise होता है।",
       "topic": "Synonyms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Accurate' का समानार्थी शब्द चुनिए।",
+      "optionsHi": [
+        "गलत",
+        "सटीक",
+        "अस्पष्ट",
+        "खुरदरा"
+      ]
     },
     {
       "id": "EN-V-009",
@@ -139,7 +195,14 @@
       "explanationHi": "Opaque का अर्थ अपारदर्शी है; यह transparent का opposite है।",
       "topic": "Antonyms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Transparent' का विलोम शब्द चुनिए।",
+      "optionsHi": [
+        "साफ़",
+        "स्पष्ट",
+        "अपारदर्शी",
+        "दिखाई देने वाला"
+      ]
     },
     {
       "id": "EN-V-010",
@@ -154,7 +217,14 @@
       "explanationHi": "बिना तैयारी दिया गया भाषण extempore कहलाता है।",
       "topic": "One-word substitution",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "बिना तैयारी के दिया गया भाषण क्या कहलाता है?",
+      "optionsHi": [
+        "लिखित",
+        "बिना तैयारी के दिया गया",
+        "औपचारिक",
+        "मौन"
+      ]
     },
     {
       "id": "EN-V-011",
@@ -169,7 +239,14 @@
       "explanationHi": "इस idiom का अर्थ बहुत कम या कभी-कभार है।",
       "topic": "Idioms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मुहावरे 'once in a blue moon' का सही अर्थ चुनिए।",
+      "optionsHi": [
+        "बहुत अक्सर",
+        "बहुत कम/कभी-कभार",
+        "हर रात",
+        "दोपहर में"
+      ]
     },
     {
       "id": "EN-V-012",
@@ -184,7 +261,14 @@
       "explanationHi": "Spill the beans का अर्थ राज़ खोल देना है।",
       "topic": "Idioms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मुहावरे 'spill the beans' का अर्थ चुनिए।",
+      "optionsHi": [
+        "खाना पकाना",
+        "राज़ खोल देना",
+        "पैसा बर्बाद करना",
+        "गंदगी फैलाना"
+      ]
     },
     {
       "id": "EN-V-013",
@@ -199,7 +283,14 @@
       "explanationHi": "Break the ice का अर्थ शुरुआती झिझक दूर करके बातचीत शुरू करना है।",
       "topic": "Idioms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मुहावरे 'break the ice' का अर्थ चुनिए।",
+      "optionsHi": [
+        "नुकसान करना",
+        "दोस्तीपूर्ण बातचीत शुरू करना",
+        "काम करना बंद करना",
+        "ठंड लगना"
+      ]
     },
     {
       "id": "EN-V-014",
@@ -214,7 +305,14 @@
       "explanationHi": "इसका अर्थ बिल्कुल सही बात कहना है।",
       "topic": "Idioms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मुहावरे 'hit the nail on the head' का अर्थ चुनिए।",
+      "optionsHi": [
+        "किसी को चोट पहुँचाना",
+        "बिल्कुल सही बात कहना",
+        "बढ़ई का काम करना",
+        "गलती करना"
+      ]
     },
     {
       "id": "EN-V-015",
@@ -229,7 +327,14 @@
       "explanationHi": "Under the weather का अर्थ अस्वस्थ महसूस करना है।",
       "topic": "Idioms",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मुहावरे 'under the weather' का अर्थ चुनिए।",
+      "optionsHi": [
+        "बाहर होना",
+        "अस्वस्थ महसूस करना",
+        "बहुत खुश",
+        "अच्छी तैयारी में"
+      ]
     },
     {
       "id": "EN-V-016",
@@ -244,7 +349,14 @@
       "explanationHi": "Turn off का अर्थ बंद करना है।",
       "topic": "Phrasal verbs",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही phrasal verb चुनिए: जाने से पहले कृपया लाइटें ___।",
+      "optionsHi": [
+        "बंद करना",
+        "में बदलना",
+        "तेज़ करना/आवाज़ बढ़ाना",
+        "पलटना"
+      ]
     },
     {
       "id": "EN-V-017",
@@ -259,7 +371,14 @@
       "explanationHi": "Call off का अर्थ रद्द करना है।",
       "topic": "Phrasal verbs",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मैनेजर के बीमार होने के कारण मीटिंग ___ गई।",
+      "optionsHi": [
+        "रद्द कर दी गई",
+        "किसी से मिलने जाना",
+        "फोन करना",
+        "अंदर बुलाना"
+      ]
     },
     {
       "id": "EN-V-018",
@@ -274,7 +393,14 @@
       "explanationHi": "Come across का अर्थ अचानक मिल जाना है।",
       "topic": "Phrasal verbs",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कल बाज़ार में मेरी मुलाकात अचानक एक पुराने दोस्त से ___।",
+      "optionsHi": [
+        "अचानक मिल जाना",
+        "पीछे आना",
+        "ऊपर आना",
+        "बाहर निकलना"
+      ]
     },
     {
       "id": "EN-V-019",
@@ -289,7 +415,14 @@
       "explanationHi": "Fill in का अर्थ फॉर्म में जानकारी भरना है।",
       "topic": "Phrasal verbs",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कृपया फॉर्म ध्यान से ___।",
+      "optionsHi": [
+        "भरना",
+        "बाहर भरना (अशुद्ध प्रयोग)",
+        "ऊपर भरना",
+        "पर भरना"
+      ]
     },
     {
       "id": "EN-V-020",
@@ -304,7 +437,14 @@
       "explanationHi": "Take off का अर्थ विमान का उड़ान भरना है।",
       "topic": "Phrasal verbs",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "विमान शाम 6 बजे ___ होगा।",
+      "optionsHi": [
+        "पीछा करना",
+        "उड़ान भरना/उड़ना",
+        "अंदर लेना",
+        "कब्ज़ा करना"
+      ]
     },
     {
       "id": "EN-V-021",
@@ -319,7 +459,14 @@
       "explanationHi": "सही spelling privilege है।",
       "topic": "Spelling",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "गलत वर्तनी",
+        "सही वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी"
+      ]
     },
     {
       "id": "EN-V-022",
@@ -334,7 +481,14 @@
       "explanationHi": "Separate की सही spelling में बीच में a आता है।",
       "topic": "Spelling",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "सही वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी"
+      ]
     },
     {
       "id": "EN-V-023",
@@ -349,7 +503,14 @@
       "explanationHi": "सही spelling definitely है।",
       "topic": "Spelling",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "गलत वर्तनी",
+        "सही वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी"
+      ]
     },
     {
       "id": "EN-V-024",
@@ -364,7 +525,14 @@
       "explanationHi": "Occasion में double c और single s होता है।",
       "topic": "Spelling",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "गलत वर्तनी",
+        "सही वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी"
+      ]
     },
     {
       "id": "EN-V-025",
@@ -379,7 +547,14 @@
       "explanationHi": "सही spelling maintenance है।",
       "topic": "Spelling",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "गलत वर्तनी",
+        "सही वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी"
+      ]
     },
     {
       "id": "EN-V-026",
@@ -394,7 +569,14 @@
       "explanationHi": "Committee में double m और double t आते हैं।",
       "topic": "Spelling",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "सही वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी"
+      ]
     },
     {
       "id": "EN-V-027",
@@ -409,7 +591,14 @@
       "explanationHi": "Embarrass में double r और double s होते हैं।",
       "topic": "Spelling",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "सही वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी"
+      ]
     },
     {
       "id": "EN-V-028",
@@ -424,7 +613,14 @@
       "explanationHi": "सही spelling environment है।",
       "topic": "Spelling",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "सही वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी",
+        "गलत वर्तनी"
+      ]
     },
     {
       "id": "EN-V-029",
@@ -439,7 +635,14 @@
       "explanationHi": "यहाँ noun चाहिए, इसलिए effect सही है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: दवा का उस पर कोई ___ नहीं हुआ।",
+      "optionsHi": [
+        "प्रभावित करना (क्रिया)",
+        "प्रभाव/असर (संज्ञा)",
+        "प्रभाव",
+        "स्नेह"
+      ]
     },
     {
       "id": "EN-V-030",
@@ -454,7 +657,14 @@
       "explanationHi": "Accept का अर्थ स्वीकार करना है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: कृपया मेरी माफ़ी ___ करें।",
+      "optionsHi": [
+        "के अलावा",
+        "स्वीकार करना",
+        "उम्मीद करना",
+        "पहलू"
+      ]
     },
     {
       "id": "EN-V-031",
@@ -469,7 +679,14 @@
       "explanationHi": "Precede का अर्थ किसी से पहले होना है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: स्कूल के प्रधानाचार्य समारोह की ___ करेंगे।",
+      "optionsHi": [
+        "पहले होना/आरंभ करना",
+        "आगे बढ़ना",
+        "प्रक्रिया",
+        "पूर्व उदाहरण"
+      ]
     },
     {
       "id": "EN-V-032",
@@ -484,7 +701,14 @@
       "explanationHi": "Countable plural noun students के साथ fewer आता है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: आज ___ विद्यार्थी आए हैं।",
+      "optionsHi": [
+        "कम (अगणनीय के लिए)",
+        "कम संख्या में (गणनीय के लिए)",
+        "थोड़ा",
+        "सबसे कम"
+      ]
     },
     {
       "id": "EN-V-033",
@@ -499,7 +723,14 @@
       "explanationHi": "Books countable हैं; तुलना में fewer सही है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: मेरे पास आपसे ___ किताबें हैं।",
+      "optionsHi": [
+        "कम (अगणनीय)",
+        "कम संख्या में",
+        "थोड़ा",
+        "बहुत"
+      ]
     },
     {
       "id": "EN-V-034",
@@ -514,7 +745,14 @@
       "explanationHi": "यहाँ verb चाहिए; affect का अर्थ प्रभाव डालना है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: नया नियम सभी को ___ करेगा।",
+      "optionsHi": [
+        "प्रभाव (संज्ञा)",
+        "प्रभाव डालना (क्रिया)",
+        "प्रभाव",
+        "स्नेह"
+      ]
     },
     {
       "id": "EN-V-035",
@@ -529,7 +767,14 @@
       "explanationHi": "Stationary का अर्थ स्थिर है; stationery का अर्थ लेखन-सामग्री है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: ट्रेन एक घंटे तक ___ खड़ी रही।",
+      "optionsHi": [
+        "स्थिर",
+        "लेखन-सामग्री",
+        "स्टेशन",
+        "तैनात"
+      ]
     },
     {
       "id": "EN-V-036",
@@ -544,7 +789,14 @@
       "explanationHi": "Writing stationery का अर्थ लिखने की सामग्री है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: मुझे लिखने का ___ चाहिए।",
+      "optionsHi": [
+        "स्थिर",
+        "लेखन-सामग्री",
+        "स्टेशन",
+        "तैनात"
+      ]
     },
     {
       "id": "EN-V-037",
@@ -559,7 +811,14 @@
       "explanationHi": "Adopt का अर्थ अपनाना है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: कंपनी एक नई नीति ___ करेगी।",
+      "optionsHi": [
+        "अपनाना",
+        "अनुकूल बनाना",
+        "निपुण",
+        "लत लगाना"
+      ]
     },
     {
       "id": "EN-V-038",
@@ -574,7 +833,14 @@
       "explanationHi": "Adapt का अर्थ परिस्थिति के अनुसार ढलना है।",
       "topic": "Confusing words",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: जानवर अपने वातावरण के अनुसार स्वयं को ___ लेते हैं।",
+      "optionsHi": [
+        "अपनाना",
+        "अनुकूल बनाना",
+        "निपुण",
+        "लत लगाना"
+      ]
     },
     {
       "id": "EN-V-039",
@@ -589,7 +855,14 @@
       "explanationHi": "Meticulous का अर्थ बहुत सावधानीपूर्वक और बारीकियों पर ध्यान देने वाला है।",
       "topic": "Vocabulary",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Meticulous' का अर्थ चुनिए।",
+      "optionsHi": [
+        "लापरवाह",
+        "बहुत सावधान/सूक्ष्मता से काम करने वाला",
+        "क्रोधित",
+        "साधारण"
+      ]
     },
     {
       "id": "EN-V-040",
@@ -604,7 +877,14 @@
       "explanationHi": "Temporary का opposite permanent है।",
       "topic": "Antonyms",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'Temporary' का विलोम शब्द चुनिए।",
+      "optionsHi": [
+        "अस्थायी",
+        "संक्षिप्त",
+        "अल्पकालिक",
+        "स्थायी"
+      ]
     }
   ]
 }
