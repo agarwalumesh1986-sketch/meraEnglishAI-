@@ -27,6 +27,16 @@ jobs:
         run: |
           set -e
           python3 integrate_ai_coach.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          manifest = Path("AndroidManifest.xml")
+          ET.parse(manifest)
+          xml = manifest.read_text(encoding="utf-8")
+          if 'xmlns:android="http://schemas.android.com/apk/res/android"' not in xml:
+              raise SystemExit("Android namespace prefix missing from generated manifest")
+          print("Android manifest XML and android namespace validation passed.")
+          PY
           mkdir -p app/src/main/java/com/meraenglishai/app
           mkdir -p app/src/main/res/values
           cp MainActivity.java app/src/main/java/com/meraenglishai/app/MainActivity.java
