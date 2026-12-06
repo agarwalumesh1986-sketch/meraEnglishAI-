@@ -1041,13 +1041,13 @@ public class MainActivity extends Activity {
         LinearLayout card = vertical();
         card.setBackground(rounded(Color.rgb(239, 248, 245), 18));
         card.setPadding(dp(16), dp(16), dp(16), dp(16));
-        card.addView(label("COMPLETE ENGLISH SPEAKING COURSE · 115 PAGES", 10, Color.rgb(20, 130, 100), true));
+        card.addView(label("COMPLETE ENGLISH SPEAKING COURSE · 119 PAGES", 10, Color.rgb(20, 130, 100), true));
         space(card, 7);
         card.addView(label("शुरुआत से आत्मविश्वास के साथ English Speaking सीखें", 18, DARK, true));
         space(card, 6);
         card.addView(label("21 lessons · रोज़ बोलने का अभ्यास · संवाद · pronunciation · office और interview English · 30-day study plan", 13, MUTED, false));
         space(card, 12);
-        TextView download = actionButton("पूरी 115-पेज Speaking Course PDF डाउनलोड करें", Color.rgb(20, 130, 100), Color.WHITE);
+        TextView download = actionButton("पूरी 119-पेज Speaking Course PDF डाउनलोड करें", Color.rgb(20, 130, 100), Color.WHITE);
         card.addView(download);
         download.setOnClickListener(v -> downloadBundledStudyBook("Speaking Course"));
         LinearLayout.LayoutParams lp = params(-1, -2);
