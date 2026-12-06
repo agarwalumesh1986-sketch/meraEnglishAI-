@@ -6,7 +6,7 @@ The Android app now contains a Firebase Phone Authentication login gate. A user 
 
 1. Open Firebase Console and create a Firebase project.
 2. Add an Android app with package name `com.meraenglishai.app`.
-3. Download `google-services.json` and place it at the repository root as `google-services.json`. The GitHub Actions workflow copies it into the generated Android app module.
+3. The repository already contains `app/google-services.json` for package `com.meraenglishai.app`; the latest build reached Firebase's Google Services processing step. Do not create a second config unless you change Firebase projects. If you replace the Firebase Android app, download its matching `google-services.json` and replace `app/google-services.json`.
 4. In Firebase project settings, add the SHA-1 and SHA-256 signing fingerprints for the debug and release signing certificates used by the app.
 5. In Firebase Authentication, enable the Phone provider.
 6. In Authentication settings, allow SMS regions you intend to serve (for launch in India, allow India).
@@ -18,6 +18,6 @@ The Android app now contains a Firebase Phone Authentication login gate. A user 
 - No OTP is hard-coded or generated locally. Firebase sends and validates the SMS code.
 - The app blocks access if Firebase configuration is missing; there is no skip-login path.
 - Firebase persists the authenticated session. The app opens the home screen only after Firebase reports a signed-in user.
-- The GitHub build can still compile before the owner adds the config file, but that build deliberately shows a setup-required screen instead of allowing app access.
+- The GitHub build deliberately shows a setup-required screen if Firebase configuration is absent. A config file alone does not prove that the Phone provider or India SMS region is enabled in Firebase Console.
 - Before Play Store release, add the Play App Signing SHA-1/SHA-256 fingerprints in Firebase as well; debug and upload-key fingerprints alone are not enough if Play App Signing uses a separate certificate.
 - Phone-only authentication has account-recovery and SIM-transfer risks. Add a privacy policy and clear consent for SMS verification before launch.
