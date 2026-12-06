@@ -19,7 +19,14 @@
       "explanationHi": "Does not के बाद verb का base form like आता है।",
       "topic": "Subject-verb agreement",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "वह कॉफ़ी पसंद नहीं करती है।",
+        "वह कॉफ़ी पसंद नहीं करते।",
+        "वह कॉफ़ी पसंद नहीं करती है।",
+        "वह कॉफ़ी पसंद नहीं"
+      ]
     },
     {
       "id": "EN-SU-002",
@@ -34,7 +41,14 @@
       "explanationHi": "Each singular होता है, इसलिए has प्रयोग होता है।",
       "topic": "Subject-verb agreement",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "लड़कों में से प्रत्येक के पास किताब है।",
+        "लड़कों में से प्रत्येक के पास किताब है।",
+        "प्रत्येक लड़के के पास किताब है।",
+        "लड़कों में से प्रत्येक के पास किताबें हैं।"
+      ]
     },
     {
       "id": "EN-SU-003",
@@ -49,7 +63,14 @@
       "explanationHi": "काल्पनिक स्थिति में If I were का प्रयोग standard subjunctive form है।",
       "topic": "Conditionals",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: यदि मैं अमीर ___, तो दुनिया घूमता।",
+      "optionsHi": [
+        "हूँ",
+        "था",
+        "होता/होती",
+        "होना"
+      ]
     },
     {
       "id": "EN-SU-004",
@@ -64,7 +85,14 @@
       "explanationHi": "Yesterday बीते निश्चित समय को बताता है, इसलिए Simple Past saw आएगा।",
       "topic": "Tenses",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "मैंने उसे कल देखा है।",
+        "मैंने उसे कल देखा।",
+        "मैंने उसे कल देखा था (गलत क्रिया रूप)।",
+        "मैं उसे कल देखा।"
+      ]
     },
     {
       "id": "EN-SU-005",
@@ -79,7 +107,14 @@
       "explanationHi": "Yet का अर्थ फिर भी है; यह विरोधाभास दिखाता है।",
       "topic": "Conjunctions",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही conjunction चुनिए: वह थका हुआ था, ___ उसने काम जारी रखा।",
+      "optionsHi": [
+        "क्योंकि",
+        "फिर भी/लेकिन",
+        "जब तक नहीं",
+        "ताकि"
+      ]
     },
     {
       "id": "EN-SU-006",
@@ -94,7 +129,14 @@
       "explanationHi": "News uncountable singular noun है, इसलिए is आएगा।",
       "topic": "Nouns",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "समाचार अच्छे हैं।",
+        "समाचार अच्छा है।",
+        "समाचार अच्छी जानकारियाँ थीं।",
+        "एक समाचार अच्छा है।"
+      ]
     },
     {
       "id": "EN-SU-007",
@@ -109,7 +151,14 @@
       "explanationHi": "किसी विषय या कौशल में अच्छा होने के लिए good at कहते हैं।",
       "topic": "Prepositions",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही preposition चुनिए: वह गणित में अच्छी ___।",
+      "optionsHi": [
+        "में",
+        "पर",
+        "में (सही: good at)",
+        "के लिए"
+      ]
     },
     {
       "id": "EN-SU-008",
@@ -124,7 +173,14 @@
       "explanationHi": "Senior के साथ सामान्यतः to आता है, than नहीं।",
       "topic": "Prepositions",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "वह मुझसे वरिष्ठ है।",
+        "वह मुझसे वरिष्ठ है।",
+        "वह मुझसे अधिक वरिष्ठ है।",
+        "वह मेरे वरिष्ठ।"
+      ]
     },
     {
       "id": "EN-SU-009",
@@ -139,7 +195,14 @@
       "explanationHi": "Present Continuous passive: is/am/are being + V3।",
       "topic": "Voice",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही passive voice चुनिए: वे सड़क की मरम्मत कर रहे हैं।",
+      "optionsHi": [
+        "सड़क की मरम्मत उनके द्वारा की गई।",
+        "सड़क की मरम्मत उनके द्वारा की जाती है।",
+        "सड़क की मरम्मत उनके द्वारा की जा रही है।",
+        "सड़क की मरम्मत की जा चुकी है।"
+      ]
     },
     {
       "id": "EN-SU-010",
@@ -154,7 +217,14 @@
       "explanationHi": "Past reporting verb के साथ am सामान्यतः was बनता है और I, he में बदलता है।",
       "topic": "Narration",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही indirect speech चुनिए: उसने कहा, “मैं व्यस्त हूँ।”",
+      "optionsHi": [
+        "उसने कहा कि मैं व्यस्त हूँ।",
+        "उसने कहा कि वह व्यस्त था।",
+        "वह कहता है कि वह व्यस्त था।",
+        "उसने बताया कि व्यस्त है।"
+      ]
     },
     {
       "id": "EN-SU-011",
@@ -169,7 +239,14 @@
       "explanationHi": "Let's वाले सुझाव के साथ shall we question tag आता है।",
       "topic": "Question tags",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही question tag चुनिए: चलें, ___?",
+      "optionsHi": [
+        "क्या हम चलेंगे?",
+        "क्या हम चलें?",
+        "क्या हम करते हैं?",
+        "क्या हम नहीं हैं?"
+      ]
     },
     {
       "id": "EN-SU-012",
@@ -184,7 +261,14 @@
       "explanationHi": "वाद्य यंत्र बजाने के अर्थ में सामान्यतः the piano कहते हैं।",
       "topic": "Articles",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही article चुनिए: वह ___ पियानो बजाती है।",
+      "optionsHi": [
+        "एक",
+        "एक (स्वर ध्वनि से पहले)",
+        "विशिष्ट/वह",
+        "कोई article नहीं"
+      ]
     },
     {
       "id": "EN-SU-013",
@@ -199,7 +283,14 @@
       "explanationHi": "Water uncountable है; मात्रा के लिए less प्रयोग होता है।",
       "topic": "Determiners",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "टंकी में पानी कम (गणनीय) है।",
+        "टंकी में पानी कम (अगणनीय) है।",
+        "टंकी में पानी कम हैं।",
+        "टंकी में थोड़ा पानी है।"
+      ]
     },
     {
       "id": "EN-SU-014",
@@ -214,7 +305,14 @@
       "explanationHi": "Adverse का अर्थ हानिकारक या प्रतिकूल होता है।",
       "topic": "Word usage",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: दवा का कोई ___ प्रभाव नहीं था।",
+      "optionsHi": [
+        "हानिकारक/प्रतिकूल",
+        "विरोधी/अनिच्छुक",
+        "गलत रूप",
+        "प्रतिकूल रूप से"
+      ]
     },
     {
       "id": "EN-SU-015",
@@ -229,7 +327,14 @@
       "explanationHi": "Despite के बाद of नहीं लगता; In spite के बाद of लगता है।",
       "topic": "Sentence correction",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "बारिश के बावजूद, हम खेले।",
+        "बारिश के बावजूद, हम खेले।",
+        "हालाँकि बारिश, हम खेले।",
+        "बारिश के बावजूद हम खेले।"
+      ]
     },
     {
       "id": "EN-SU-016",
@@ -244,7 +349,14 @@
       "explanationHi": "Neither...nor में verb निकट subject students के अनुसार plural are होगा।",
       "topic": "Subject-verb agreement",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: न शिक्षक और न ही विद्यार्थी तैयार ___।",
+      "optionsHi": [
+        "है",
+        "था",
+        "हैं",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-SU-017",
@@ -259,7 +371,14 @@
       "explanationHi": "Prefer के साथ पारंपरिक संरचना prefer X to Y है।",
       "topic": "Prepositions",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "मैं चाय को कॉफ़ी से अधिक पसंद करता हूँ।",
+        "मैं चाय को कॉफ़ी की तुलना में पसंद करता हूँ।",
+        "मैं चाय पसंद हूँ।",
+        "मैंने चाय को कॉफ़ी से पसंद किया।"
+      ]
     },
     {
       "id": "EN-SU-018",
@@ -274,7 +393,14 @@
       "explanationHi": "भविष्य के किसी समय तक अवधि पूरी होने पर Future Perfect प्रयोग होता है।",
       "topic": "Tenses",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही verb चुनिए: अगले जून तक, वह यहाँ दस साल से ___।",
+      "optionsHi": [
+        "काम करती है",
+        "काम करेगी",
+        "काम कर चुकी होगी",
+        "काम कर चुकी है"
+      ]
     },
     {
       "id": "EN-SU-019",
@@ -289,7 +415,14 @@
       "explanationHi": "No sooner के साथ inversion और than का प्रयोग होता है।",
       "topic": "Sentence structure",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "जैसे ही वह पहुँचा, बारिश हुई।",
+        "उसके पहुँचते ही बारिश हुई।",
+        "जैसे ही वह पहुँचा बारिश हुई।",
+        "वह पहुँचा और बारिश हुई।"
+      ]
     },
     {
       "id": "EN-SU-020",
@@ -304,7 +437,14 @@
       "explanationHi": "Furniture uncountable singular noun है; is आएगा।",
       "topic": "Nouns",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: फर्नीचर आज डिलीवर ___।",
+      "optionsHi": [
+        "हैं",
+        "थे",
+        "है",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-SU-021",
@@ -319,7 +459,14 @@
       "explanationHi": "Accept का अर्थ स्वीकार करना है; apology स्वीकार की जाती है।",
       "topic": "Word usage",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: कृपया मेरी माफ़ी ___ करें।",
+      "optionsHi": [
+        "स्वीकार करें",
+        "के अलावा",
+        "उम्मीद करें",
+        "पहुँच"
+      ]
     },
     {
       "id": "EN-SU-022",
@@ -334,7 +481,14 @@
       "explanationHi": "Along with मुख्य subject को plural नहीं बनाता; principal singular है।",
       "topic": "Subject-verb agreement",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "प्रधानाचार्य, शिक्षकों के साथ, उपस्थित हैं।",
+        "प्रधानाचार्य, शिक्षकों के साथ, उपस्थित हैं।",
+        "प्रधानाचार्य, शिक्षकों के साथ, उपस्थित थे।",
+        "प्रधानाचार्य और शिक्षकों के साथ उपस्थित है।"
+      ]
     },
     {
       "id": "EN-SU-023",
@@ -349,7 +503,14 @@
       "explanationHi": "Unless का अर्थ if not है; मेहनत किए बिना सफलता नहीं मिलेगी।",
       "topic": "Conjunctions",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही conjunction चुनिए: आप सफल नहीं होंगे ___ आप मेहनत करेंगे।",
+      "optionsHi": [
+        "यदि",
+        "जब तक नहीं",
+        "क्योंकि",
+        "हालाँकि"
+      ]
     },
     {
       "id": "EN-SU-024",
@@ -364,7 +525,14 @@
       "explanationHi": "Indirect question में subject पहले और verb बाद में आता है।",
       "topic": "Narration",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "उसने मुझसे पूछा कि मैं कहाँ जा रहा था।",
+        "उसने मुझसे पूछा कि मैं कहाँ जा रहा था।",
+        "उसने पूछा कि मैं कहाँ जा रहा हूँ।",
+        "उसने पूछा कि मैं कहाँ जाता हूँ।"
+      ]
     },
     {
       "id": "EN-SU-025",
@@ -379,7 +547,14 @@
       "explanationHi": "Unique का अर्थ ही one of a kind है; सामान्यतः इसे comparative नहीं बनाते।",
       "topic": "Degrees",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही comparative रूप चुनिए।",
+      "optionsHi": [
+        "यह सबसे अनोखा डिज़ाइन है।",
+        "यह डिज़ाइन उससे अधिक अनोखा है।",
+        "यह डिज़ाइन अनोखा है।",
+        "यह अधिक अनोखा डिज़ाइन है।"
+      ]
     },
     {
       "id": "EN-SU-026",
@@ -394,7 +569,14 @@
       "explanationHi": "Cattle plural अर्थ में प्रयुक्त होता है, इसलिए are आएगा।",
       "topic": "Nouns",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "मवेशी चर रहा है।",
+        "मवेशी चर रहे हैं।",
+        "एक मवेशी चर रहे हैं।",
+        "मवेशियों चर रहे हैं।"
+      ]
     },
     {
       "id": "EN-SU-027",
@@ -409,7 +591,14 @@
       "explanationHi": "Insist के साथ on + gerund का प्रयोग होता है।",
       "topic": "Prepositions",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही preposition चुनिए: उसने बिल चुकाने पर ज़ोर ___।",
+      "optionsHi": [
+        "को",
+        "के लिए",
+        "पर",
+        "को"
+      ]
     },
     {
       "id": "EN-SU-028",
@@ -424,7 +613,14 @@
       "explanationHi": "Look forward to में to preposition है, इसलिए इसके बाद meeting आएगा।",
       "topic": "Gerunds",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "आपसे मिलना",
+        "आपसे मिलना (gerund)",
+        "आपसे मिला",
+        "आपसे मिलना"
+      ]
     },
     {
       "id": "EN-SU-029",
@@ -439,7 +635,14 @@
       "explanationHi": "Hardly...when एक मानक paired construction है।",
       "topic": "Conjunctions",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: ट्रेन के जाते ही ___ तूफ़ान शुरू हो गया।",
+      "optionsHi": [
+        "से पहले",
+        "जब",
+        "तब",
+        "कि"
+      ]
     },
     {
       "id": "EN-SU-030",
@@ -454,7 +657,14 @@
       "explanationHi": "One of के बाद plural noun और singular verb lives आता है।",
       "topic": "Subject-verb agreement",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "मेरा एक दोस्त यहाँ रहता है।",
+        "मेरे दोस्तों में से एक यहाँ रहते हैं।",
+        "मेरे दोस्तों में से एक यहाँ रहता है।",
+        "मेरे दोस्तों में से एक यहाँ रहते हैं।"
+      ]
     },
     {
       "id": "EN-SU-031",
@@ -469,7 +679,14 @@
       "explanationHi": "Affect सामान्यतः verb है जिसका अर्थ प्रभाव डालना है।",
       "topic": "Word usage",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: नई नीति सभी को ___ करेगी।",
+      "optionsHi": [
+        "प्रभावित करना",
+        "प्रभाव",
+        "संक्रमित करना",
+        "प्रयास"
+      ]
     },
     {
       "id": "EN-SU-032",
@@ -484,7 +701,14 @@
       "explanationHi": "Be accustomed to में to preposition है; waking gerund आएगा।",
       "topic": "Gerunds",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "जल्दी जागने की अभ्यस्त है।",
+        "जल्दी जागने की अभ्यस्त है।",
+        "जल्दी जागने की अभ्यस्त।",
+        "जल्दी जागने के लिए अभ्यस्त है।"
+      ]
     },
     {
       "id": "EN-SU-033",
@@ -499,7 +723,14 @@
       "explanationHi": "सुरक्षा के नियम या अनिवार्यता के लिए must उपयुक्त है।",
       "topic": "Modals",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही modal चुनिए: मोटरसाइकिल चलाते समय आपको हेलमेट ___ पहनना चाहिए।",
+      "optionsHi": [
+        "शायद",
+        "अवश्य",
+        "कर सकता था",
+        "कर सकता है"
+      ]
     },
     {
       "id": "EN-SU-034",
@@ -514,7 +745,14 @@
       "explanationHi": "एक इकाई के रूप में committee singular verb has लेती है।",
       "topic": "Collective nouns",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "समिति ने अपना निर्णय कर लिया है।",
+        "समिति ने अपना निर्णय कर लिया है।",
+        "समिति अपना निर्णय कर रही है।",
+        "समिति अपना निर्णय करती।"
+      ]
     },
     {
       "id": "EN-SU-035",
@@ -529,7 +767,14 @@
       "explanationHi": "वर्तमान की अवास्तविक इच्छा के लिए wish के बाद could उपयुक्त है।",
       "topic": "Conditionals",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: काश, मैं धाराप्रवाह फ़्रेंच बोल ___।",
+      "optionsHi": [
+        "सकता हूँ",
+        "सकता/सकती",
+        "करूँगा",
+        "करूँगा/करूँगी"
+      ]
     },
     {
       "id": "EN-SU-036",
@@ -544,7 +789,14 @@
       "explanationHi": "Unless में पहले से not का अर्थ शामिल है; अतिरिक्त not नहीं लगाते।",
       "topic": "Conditionals",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "जब तक आप जल्दी नहीं करेंगे, बस छूट जाएगी।",
+        "जब तक आप जल्दी करेंगे, बस छूट जाएगी।",
+        "जब तक आप जल्दी करेंगे, आप बस चूकेंगे।",
+        "जल्दी करो, बस छूट गई।"
+      ]
     },
     {
       "id": "EN-SU-037",
@@ -559,7 +811,14 @@
       "explanationHi": "Comprehensive का अर्थ व्यापक और पूरा explanation है।",
       "topic": "Word forms",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही शब्द चुनिए: वक्ता ने एक ___ व्याख्या दी।",
+      "optionsHi": [
+        "व्यापक/समग्र",
+        "समझने योग्य (गलत रूप)",
+        "समझना",
+        "समझ"
+      ]
     },
     {
       "id": "EN-SU-038",
@@ -574,7 +833,14 @@
       "explanationHi": "पहला participle phrase Ravi से संबंधित होना चाहिए; इससे dangling modifier नहीं बनता।",
       "topic": "Modifiers",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "काम पूरा करके, लाइटें रवि द्वारा बंद की गईं।",
+        "काम पूरा करके, रवि ने लाइटें बंद कीं।",
+        "काम पूरा करके रवि ने लाइटें।",
+        "काम पूरा, लाइटें रवि बंद।"
+      ]
     },
     {
       "id": "EN-SU-039",
@@ -589,7 +855,14 @@
       "explanationHi": "स्थान बताने वाले relative clause में where आता है।",
       "topic": "Relative clauses",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: यह वह स्थान है ___ मेरा जन्म हुआ था।",
+      "optionsHi": [
+        "जिसे",
+        "कौन",
+        "जहाँ",
+        "जिसका"
+      ]
     },
     {
       "id": "EN-SU-040",
@@ -604,7 +877,14 @@
       "explanationHi": "Scarcely...when मानक paired construction है; had के बाद V3 sat आता है।",
       "topic": "Sentence structure",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "मैं मुश्किल से बैठा ही था कि फोन बजा।",
+        "मैं मुश्किल से बैठा ही था कि फोन बजा।",
+        "मैं बैठा ही था जब फोन बजा।",
+        "जैसे ही मैं बैठा फोन बजा।"
+      ]
     }
   ]
 }
