@@ -1367,10 +1367,38 @@ public class MainActivity extends Activity {
         makeScreen("Kids English Zone", "खेल-खेल में आसान अंग्रेज़ी सीखें।", 2);
 
         LinearLayout intro = vertical();
-        intro.addView(label("Hello, young learner! 👋", 20, DARK, true));
-        space(intro, 7);
-        intro.addView(label("हर वाक्य पहले सुनें, फिर बोलकर अभ्यास करें। सभी पाठ इसी स्क्रीन में उपलब्ध हैं।",
-                14, MUTED, false));
+        intro.setBackground(rounded(Color.WHITE, 20));
+        intro.setPadding(dp(16), dp(16), dp(16), dp(16));
+        LinearLayout johnHeader = horizontal();
+        TextView johnAvatar = label("👦🏻", 42, DARK, true);
+        johnAvatar.setGravity(Gravity.CENTER);
+        johnAvatar.setBackground(rounded(Color.rgb(231, 240, 255), 18));
+        johnHeader.addView(johnAvatar, params(dp(68), dp(68)));
+        LinearLayout johnInfo = vertical();
+        johnInfo.setPadding(dp(12), dp(2), 0, 0);
+        johnInfo.addView(label("YOUR KIDS' ENGLISH BUDDY", 10, PURPLE, true));
+        space(johnInfo, 4);
+        johnInfo.addView(label("Meet Kids John! 👋", 20, DARK, true));
+        space(johnInfo, 3);
+        johnInfo.addView(label("चलो, खेल-खेल में English सीखें।", 13, MUTED, false));
+        johnHeader.addView(johnInfo, new LinearLayout.LayoutParams(0, -2, 1));
+        intro.addView(johnHeader);
+        space(intro, 12);
+        intro.addView(label("Hi! I am John. I will practise easy English with you. पहले हर वाक्य सुनें, फिर खुद बोलें।",
+                14, DARK, false));
+        TextView johnSpeak = actionButton("🔊  John से Hello सुनें", PALE, PURPLE);
+        LinearLayout.LayoutParams johnSpeakParams = params(-1, -2);
+        johnSpeakParams.topMargin = dp(10);
+        intro.addView(johnSpeak, johnSpeakParams);
+        johnSpeak.setOnClickListener(v -> {
+            if (ttsReady && tts != null) {
+                tts.speak("Hello! I am John. Let us learn English together. Are you ready?",
+                        TextToSpeech.QUEUE_FLUSH, null, "kids_john_intro");
+            } else {
+                Toast.makeText(this, "फोन में Text-to-Speech आवाज़ उपलब्ध नहीं है।",
+                        Toast.LENGTH_LONG).show();
+            }
+        });
         addCard(intro);
 
         // Keep Kids lessons self-contained: they must not depend on indexes in
