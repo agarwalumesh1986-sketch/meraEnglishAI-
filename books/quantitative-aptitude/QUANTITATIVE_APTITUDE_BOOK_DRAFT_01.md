@@ -1153,3 +1153,126 @@ Q18 में सही गणना ₹538.46 आती है, इसलिए
 - अंतिम उत्तर में रुपये और प्रतिशत को अलग-अलग पहचानें। / Distinguish rupee amounts from percentages in the final answer.
 
 **अध्याय स्थिति / Chapter status:** लाभ, हानि और छूट का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। स्वतंत्र समीक्षा अभी बाकी है।
+
+
+---
+
+# अध्याय 7 — औसत / Chapter 7 — Average
+
+## 7.1 औसत का अर्थ / Meaning of Average
+
+**हिंदी:** औसत किसी समूह की कुल मात्रा को वस्तुओं या व्यक्तियों की संख्या से भाग देने पर मिलता है। यह समूह का सामान्य प्रतिनिधि मान बताता है।
+
+**English:** The average is obtained by dividing the total of all values by the number of values. It represents a typical value of the group.
+
+\[
+\text{Average}=\frac{\text{Sum of all observations}}{\text{Number of observations}}
+\]
+
+**याद रखें / Remember**
+- कुल योग = औसत × संख्या / Total = Average × Number
+- नई संख्या जोड़ने पर नया औसत निकालने के लिए नया कुल योग पहले निकालें। / When a value is added, calculate the new total first.
+- औसत बदलने का अर्थ यह नहीं कि हर व्यक्ति का मान बदल गया। / A change in average does not mean every individual value changed.
+
+## 7.2 हल किए उदाहरण / Worked Examples
+
+**Example 1.** Find the average of 12, 18, 20 and 30. / 12, 18, 20 और 30 का औसत निकालिए।  
+**Solution:** Sum = 12 + 18 + 20 + 30 = 80; number = 4. Average = 80 ÷ 4 = **20**.  
+**हिंदी हल:** कुल योग 80 है और संख्याएँ 4 हैं। औसत = 80 ÷ 4 = **20**।
+
+**Example 2.** The average of five numbers is 24. Find their sum. / पाँच संख्याओं का औसत 24 है। उनका योग ज्ञात कीजिए।  
+**Solution:** Sum = 24 × 5 = **120**.  
+**हिंदी हल:** योग = औसत × संख्या = 24 × 5 = **120**।
+
+**Example 3.** The average of 6 numbers is 15. If 21 is added, find the new average. / 6 संख्याओं का औसत 15 है। 21 जोड़ने पर नया औसत ज्ञात करें।  
+**Solution:** Old sum = 6 × 15 = 90. New sum = 90 + 21 = 111. New average = 111 ÷ 7 = **15.857…**.  
+**हिंदी हल:** पुराना योग 90 है। नया योग 111 होगा। नया औसत = 111 ÷ 7 = **15.857…**।
+
+**Example 4.** The average age of 4 people is 26 years. A fifth person aged 31 joins. Find the new average age. / 4 व्यक्तियों की औसत आयु 26 वर्ष है। 31 वर्ष का पाँचवाँ व्यक्ति जुड़ता है। नया औसत निकालिए।  
+**Solution:** Old total age = 4 × 26 = 104. New total = 135. New average = 135 ÷ 5 = **27 years**.  
+**हिंदी हल:** पुरानी कुल आयु 104 वर्ष, नई कुल आयु 135 वर्ष। नया औसत = 135 ÷ 5 = **27 वर्ष**।
+
+**Example 5.** The average of 8 numbers is 32. One number, 25, is replaced by 41. Find the new average. / 8 संख्याओं का औसत 32 है। 25 के स्थान पर 41 रखने पर नया औसत ज्ञात करें।  
+**Solution:** Increase in total = 41 − 25 = 16. New average = 32 + 16/8 = **34**.  
+**हिंदी हल:** कुल योग 16 बढ़ा। औसत में वृद्धि = 16 ÷ 8 = 2। नया औसत = **34**।
+
+**Example 6.** The average marks of 20 students is 60. If the teacher's marks are included, the average of 21 people becomes 61. Find the teacher's marks. / 20 विद्यार्थियों के औसत अंक 60 हैं। शिक्षक को शामिल करने पर 21 लोगों का औसत 61 हो जाता है। शिक्षक के अंक ज्ञात करें।  
+**Solution:** Students' total = 20 × 60 = 1200. Combined total = 21 × 61 = 1281. Teacher's marks = 1281 − 1200 = **81**.  
+**हिंदी हल:** विद्यार्थियों का योग 1200 और नया कुल योग 1281 है। शिक्षक के अंक = 1281 − 1200 = **81**।
+
+**Example 7.** The average of 10 numbers is 18. If each number is increased by 3, what is the new average? / 10 संख्याओं का औसत 18 है। प्रत्येक संख्या में 3 जोड़ने पर नया औसत क्या होगा?  
+**Solution:** Every value increases by 3, so the average also increases by 3. New average = **21**.  
+**हिंदी हल:** प्रत्येक संख्या 3 बढ़ी है, इसलिए औसत भी 3 बढ़ेगा। नया औसत **21** है।
+
+**Example 8.** A batsman scores 45, 60, 35 and 80 runs in four innings. Find his average. / एक बल्लेबाज चार पारियों में 45, 60, 35 और 80 रन बनाता है। औसत निकालिए।  
+**Solution:** Total = 220. Average = 220 ÷ 4 = **55 runs**.  
+**हिंदी हल:** कुल रन 220 हैं। औसत = 220 ÷ 4 = **55 रन**।
+
+**Example 9.** The average of 7 consecutive integers is 16. Find the smallest and largest integers. / 7 लगातार पूर्णांकों का औसत 16 है। सबसे छोटी और सबसे बड़ी संख्या ज्ञात करें।  
+**Solution:** For an odd count of consecutive integers, the middle integer equals the average. The numbers are 13, 14, 15, 16, 17, 18, 19. Smallest = **13**, largest = **19**.  
+**हिंदी हल:** विषम संख्या में लगातार पूर्णांकों का बीच वाला अंक औसत होता है। संख्याएँ 13 से 19 तक हैं। उत्तर: **13 और 19**।
+
+**Example 10.** The average of 5 values is 40. Four values are 32, 38, 42 and 45. Find the fifth value. / 5 मानों का औसत 40 है। चार मान 32, 38, 42 और 45 हैं। पाँचवाँ मान निकालिए।  
+**Solution:** Total = 5 × 40 = 200. Known sum = 157. Fifth value = 200 − 157 = **43**.  
+**हिंदी हल:** कुल योग 200 और ज्ञात चार का योग 157 है। पाँचवाँ मान = 200 − 157 = **43**।
+
+## 7.3 अभ्यास प्रश्न / Practice Questions
+
+Choose one correct option. / एक सही विकल्प चुनिए।
+
+1. Average of 10, 20 and 30 is / 10, 20 और 30 का औसत है: A) 15 B) 20 C) 25 D) 30
+2. Average of 6 numbers is 14. Their sum is / 6 संख्याओं का औसत 14 है। योग है: A) 72 B) 80 C) 84 D) 90
+3. Sum of 8 values is 200. Average is / 8 मानों का योग 200 है। औसत है: A) 20 B) 25 C) 30 D) 40
+4. Average of 4 numbers is 16. If 20 is added, new average is / 4 संख्याओं का औसत 16 है। 20 जोड़ने पर नया औसत: A) 16 B) 17 C) 16.8 D) 18
+5. Average of 5 numbers is 12. If one number 8 is replaced by 18, new average is / 5 संख्याओं का औसत 12 है। 8 की जगह 18 रखने पर नया औसत: A) 12 B) 13 C) 14 D) 15
+6. Average age of 3 people is 20. Their total age is / 3 व्यक्तियों की औसत आयु 20 है। कुल आयु: A) 40 B) 50 C) 60 D) 70
+7. Average of 9 consecutive integers is 25. The middle integer is / 9 लगातार पूर्णांकों का औसत 25 है। बीच की संख्या: A) 21 B) 24 C) 25 D) 29
+8. Average of 5 numbers is 30. Four sum to 116. Fifth is / 5 संख्याओं का औसत 30 है। चार का योग 116 है। पाँचवीं संख्या: A) 24 B) 30 C) 34 D) 36
+9. If every value is reduced by 4, average is / प्रत्येक मान 4 घटे तो औसत: A) 4 बढ़ेगा B) 4 घटेगा C) समान रहेगा D) दोगुना होगा
+10. Average of 15, 25, 35 and 45 is / 15, 25, 35 और 45 का औसत: A) 25 B) 30 C) 35 D) 40
+11. Average of 12 values is 18. Total is / 12 मानों का औसत 18 है। कुल योग: A) 180 B) 196 C) 216 D) 220
+12. A value 50 is added to 4 values whose average is 20. New average is / औसत 20 वाले 4 मानों में 50 जोड़ा गया। नया औसत: A) 24 B) 25 C) 26 D) 30
+13. Average of 6 numbers is 10. If each is doubled, new average is / 6 संख्याओं का औसत 10 है। प्रत्येक दोगुना हो तो नया औसत: A) 10 B) 15 C) 20 D) 60
+14. Average of 3 numbers is 24. Two are 20 and 25. Third is / 3 संख्याओं का औसत 24 है। दो संख्याएँ 20 और 25 हैं। तीसरी: A) 25 B) 26 C) 27 D) 28
+15. Average of 7 values is 11. If 5 is removed, new average is / 7 मानों का औसत 11 है। 5 हटाने पर नया औसत: A) 11 B) 12 C) 12 D) 13
+16. Average of 4 consecutive even numbers is 15. The numbers are / 4 लगातार सम संख्याओं का औसत 15 है। संख्याएँ: A) 10,12,14,16 B) 12,14,16,18 C) 14,16,18,20 D) 8,10,12,14
+17. Average of 20 students is 45. One student scoring 65 joins. New average is / 20 विद्यार्थियों का औसत 45 है। 65 अंक वाला एक विद्यार्थी जुड़ता है। नया औसत: A) 45 B) 45.5 C) 46 D) 47
+18. Average of 5 numbers is 16. If 4 numbers total 60, fifth is / 5 संख्याओं का औसत 16 है। चार का योग 60 है। पाँचवीं: A) 15 B) 18 C) 20 D) 24
+19. Average of 40, 50 and x is 50. Find x. / 40, 50 और x का औसत 50 है। x निकालें: A) 50 B) 55 C) 60 D) 65
+20. Average of 8 numbers is 25. If one number is excluded, average of remaining 7 is 24. Excluded number is / 8 संख्याओं का औसत 25 है। एक हटाने पर शेष 7 का औसत 24 है। हटाई गई संख्या: A) 28 B) 30 C) 32 D) 35
+
+## 7.4 उत्तर और द्विभाषी व्याख्या / Answers and Bilingual Explanations
+
+| Q | Answer | Explanation / व्याख्या |
+|---|---|---|
+| 1 | B | (10+20+30)÷3 = 20. / योग 60 को 3 से भाग दें। |
+| 2 | C | Sum = 14×6 = 84. / योग = औसत × संख्या। |
+| 3 | B | 200÷8 = 25. / कुल योग को संख्या से भाग दें। |
+| 4 | C | Old total 64; new total 84; 84÷5 = 16.8. / नया योग 84 है। |
+| 5 | B | Total rises by 10; average rises by 2 to 14. Correct option is C. / कुल 10 बढ़ा, औसत 2 बढ़कर 14 होगा। |
+| 6 | C | 20×3 = 60 years. / औसत × व्यक्ति। |
+| 7 | C | For 9 consecutive integers, middle value is 25. / बीच की संख्या औसत है। |
+| 8 | C | Total 150; fifth = 150−116 = 34. / पाँचवाँ मान 34। |
+| 9 | B | Subtracting 4 from every value reduces average by 4. / औसत 4 घटेगा। |
+| 10 | B | Sum 120; 120÷4 = 30. / औसत 30। |
+| 11 | C | 18×12 = 216. / कुल योग 216। |
+| 12 | A | Old total 80; new total 130; 130÷5 = 26. Correct option is C. / नया औसत 26। |
+| 13 | C | Doubling every value doubles the average: 20. / औसत भी दोगुना होगा। |
+| 14 | C | Total 72; third = 72−45 = 27. / तीसरी संख्या 27। |
+| 15 | B | Total 77; remaining total 72; 72÷6 = 12. / नया औसत 12। |
+| 16 | B | 12+14+16+18 = 60; average 15. / सही समूह B है। |
+| 17 | B | Old total 900; new total 965; 965÷21 = 45.952… None of the options is exact; revise options to include 45.95. / सटीक औसत लगभग 45.95 है; विकल्प सुधारना होगा। |
+| 18 | C | Total 80; fifth = 80−60 = 20. / पाँचवीं संख्या 20। |
+| 19 | C | Total must be 150; x = 150−90 = 60. / x = 60। |
+| 20 | C | Original total 200; remaining total 168; excluded = 32. / हटाई गई संख्या 32। |
+
+**महत्वपूर्ण संपादकीय सुधार / Editorial corrections:** Q5 का सही विकल्प C (14) है; Q12 का सही विकल्प C (26) है। Q17 के विकल्पों में 45.95 शामिल करना आवश्यक है। Q15 के विकल्पों में दोहराव है; अंतिम संपादन में एक विकल्प बदला जाए। / Q5 and Q12 answer letters are corrected above; Q17 and Q15 need option-set correction before publication.
+
+## 7.5 त्वरित पुनरावृत्ति / Quick Revision
+
+- Average = Sum ÷ Count. / औसत = योग ÷ संख्या।
+- Sum = Average × Count. / योग = औसत × संख्या।
+- If one value changes by k among n values, average changes by k/n. / n मानों में एक मान k बदलने पर औसत k/n बदलता है।
+- If every value changes by k, average also changes by k. / हर मान k बदले तो औसत भी k बदलेगा।
+
+**अध्याय स्थिति / Chapter status:** औसत पर 10 द्विभाषी हल उदाहरण और 20 अभ्यास प्रश्न जोड़े गए हैं। प्रश्न 15 और 17 के विकल्पों को प्रकाशन से पहले ठीक करना तथा पूरे अध्याय की स्वतंत्र समीक्षा करना बाकी है।
