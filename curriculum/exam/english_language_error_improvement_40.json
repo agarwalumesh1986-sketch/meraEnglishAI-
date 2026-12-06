@@ -19,7 +19,14 @@
       "topic": "Subject-verb agreement",
       "difficulty": "easy",
       "explanationHi": "He singular है, इसलिए does not सही है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: वह प्रश्न नहीं ___।",
+      "optionsHi": [
+        "करना",
+        "करता है",
+        "किया",
+        "कर रहा"
+      ]
     },
     {
       "id": "EN-SI-002",
@@ -34,7 +41,14 @@
       "topic": "Subject-verb agreement",
       "difficulty": "easy",
       "explanationHi": "Each singular होता है; इसलिए has प्रयोग होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: खिलाड़ियों में से प्रत्येक के पास वर्दी ___।",
+      "optionsHi": [
+        "रखते हैं",
+        "रखता है",
+        "रख रहे हैं",
+        "थे"
+      ]
     },
     {
       "id": "EN-SI-003",
@@ -49,7 +63,14 @@
       "topic": "Prepositions",
       "difficulty": "medium",
       "explanationHi": "Senior के साथ to आता है, than नहीं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही preposition चुनिए: वह मुझसे वरिष्ठ ___।",
+      "optionsHi": [
+        "से",
+        "से",
+        "को",
+        "के साथ"
+      ]
     },
     {
       "id": "EN-SI-004",
@@ -64,7 +85,14 @@
       "topic": "Prepositions",
       "difficulty": "easy",
       "explanationHi": "समय की अवधि के साथ for और निश्चित शुरुआती समय के साथ since आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही phrase चुनिए: मैं ___ दो घंटे से इंतज़ार कर रहा हूँ।",
+      "optionsHi": [
+        "से (समय-बिंदु)",
+        "से (अवधि)",
+        "से",
+        "तक"
+      ]
     },
     {
       "id": "EN-SI-005",
@@ -79,7 +107,14 @@
       "topic": "Subject-verb agreement",
       "difficulty": "easy",
       "explanationHi": "News का रूप plural जैसा है, लेकिन यह singular noun है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही verb चुनिए: समाचार उत्साहजनक ___।",
+      "optionsHi": [
+        "हैं",
+        "थे",
+        "है",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-SI-006",
@@ -94,7 +129,14 @@
       "topic": "Nouns",
       "difficulty": "easy",
       "explanationHi": "One of के बाद plural noun friends आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही noun चुनिए: मेरे ___ में से एक आगरा में रहता है।",
+      "optionsHi": [
+        "दोस्त",
+        "दोस्तों",
+        "दोस्त का",
+        "मित्रवत"
+      ]
     },
     {
       "id": "EN-SI-007",
@@ -109,7 +151,14 @@
       "topic": "Subject-verb agreement",
       "difficulty": "medium",
       "explanationHi": "Neither…nor में verb निकट वाले subject brothers के अनुसार plural होगा।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही verb चुनिए: न राम और न ही उसके भाई तैयार ___।",
+      "optionsHi": [
+        "है",
+        "था",
+        "हैं",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-SI-008",
@@ -124,7 +173,14 @@
       "topic": "Prepositions",
       "difficulty": "easy",
       "explanationHi": "Prefer A to B सही संरचना है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही preposition चुनिए: वह चाय को कॉफ़ी ___ पसंद करती है।",
+      "optionsHi": [
+        "से",
+        "को",
+        "से",
+        "के साथ"
+      ]
     },
     {
       "id": "EN-SI-009",
@@ -139,7 +195,14 @@
       "topic": "Nouns",
       "difficulty": "medium",
       "explanationHi": "Scenery सामान्यतः uncountable noun है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही noun चुनिए: कश्मीर का ___ सुंदर है।",
+      "optionsHi": [
+        "दृश्य/प्राकृतिक सौंदर्य",
+        "दृश्य (बहुवचन)",
+        "दृश्य",
+        "दृश्य"
+      ]
     },
     {
       "id": "EN-SI-010",
@@ -154,7 +217,14 @@
       "topic": "Redundancy",
       "difficulty": "easy",
       "explanationHi": "Returned में वापस आने का अर्थ है; back अनावश्यक है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "वह कल वापस लौट आया।",
+        "वह कल लौटा।",
+        "वह वापस लौटा कल।",
+        "वह कल लौट चुका है।"
+      ]
     },
     {
       "id": "EN-SI-011",
@@ -169,7 +239,14 @@
       "topic": "Gerunds",
       "difficulty": "medium",
       "explanationHi": "Look forward to में to preposition है; इसके बाद gerund आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही रूप चुनिए: मैं आपसे ___ के लिए उत्सुक हूँ।",
+      "optionsHi": [
+        "मिलना",
+        "मिला",
+        "मिलने",
+        "मिलता है"
+      ]
     },
     {
       "id": "EN-SI-012",
@@ -184,7 +261,14 @@
       "topic": "Verb usage",
       "difficulty": "medium",
       "explanationHi": "Discuss के बाद सीधे object आता है; about नहीं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "शिक्षक ने समस्या के बारे में चर्चा की।",
+        "शिक्षक ने समस्या पर चर्चा की।",
+        "शिक्षक ने समस्या पर चर्चा की।",
+        "शिक्षक ने समस्या के लिए चर्चा की।"
+      ]
     },
     {
       "id": "EN-SI-013",
@@ -199,7 +283,14 @@
       "topic": "Subject-verb agreement",
       "difficulty": "easy",
       "explanationHi": "Many reasons plural है, इसलिए are सही है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही verb चुनिए: अंग्रेज़ी सीखने के कई कारण ___।",
+      "optionsHi": [
+        "है",
+        "हैं",
+        "था",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-SI-014",
@@ -214,7 +305,14 @@
       "topic": "Nouns",
       "difficulty": "easy",
       "explanationHi": "One of the के बाद plural noun आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही noun चुनिए: वह कक्षा के सर्वश्रेष्ठ ___ में से एक है।",
+      "optionsHi": [
+        "विद्यार्थी",
+        "विद्यार्थियों",
+        "विद्यार्थी का",
+        "पढ़ाई"
+      ]
     },
     {
       "id": "EN-SI-015",
@@ -229,7 +327,14 @@
       "topic": "Conjunctions",
       "difficulty": "medium",
       "explanationHi": "Unless का अर्थ if not है; इसके साथ अतिरिक्त not नहीं लगाते।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "जब तक आप मेहनत नहीं करेंगे, आप असफल हो सकते हैं।",
+        "जब तक आप मेहनत नहीं करेंगे, आप असफल हो सकते हैं।",
+        "जब तक आप मेहनत करेंगे, आप असफल होंगे।",
+        "यदि आप मेहनत करते, आप असफल हो रहे।"
+      ]
     },
     {
       "id": "EN-SI-016",
@@ -244,7 +349,14 @@
       "topic": "Countable and uncountable nouns",
       "difficulty": "easy",
       "explanationHi": "Advice uncountable noun है; a piece of advice सही है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही phrase चुनिए: मेरे पिता ने मुझे ___।",
+      "optionsHi": [
+        "एक सलाह",
+        "एक सलाह",
+        "एक सलाह/सलाह का एक सुझाव",
+        "बहुत-सी सलाहें"
+      ]
     },
     {
       "id": "EN-SI-017",
@@ -259,7 +371,14 @@
       "topic": "Subject-verb agreement",
       "difficulty": "easy",
       "explanationHi": "Furniture uncountable singular noun है; is सही है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही verb चुनिए: इन कमरों का फर्नीचर नया ___।",
+      "optionsHi": [
+        "हैं",
+        "है",
+        "रखा है",
+        "थे"
+      ]
     },
     {
       "id": "EN-SI-018",
@@ -274,7 +393,14 @@
       "topic": "Tenses",
       "difficulty": "medium",
       "explanationHi": "Yesterday के साथ simple past completed प्रयोग होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए।",
+      "optionsHi": [
+        "उसने कल अपना काम पूरा कर लिया है।",
+        "उसने कल अपना काम पूरा किया।",
+        "उसने कल पूरा कर लिया है।",
+        "वह अपना काम पूरा कर रही।"
+      ]
     },
     {
       "id": "EN-SI-019",
@@ -289,7 +415,14 @@
       "topic": "Prepositions and gerunds",
       "difficulty": "medium",
       "explanationHi": "Capable के बाद of + gerund आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही phrase चुनिए: वह इस पहेली को हल करने में सक्षम ___।",
+      "optionsHi": [
+        "हल करना",
+        "हल करने के लिए",
+        "हल करने में",
+        "हल करने पर"
+      ]
     },
     {
       "id": "EN-SI-020",
@@ -304,7 +437,14 @@
       "topic": "Subject-verb agreement",
       "difficulty": "medium",
       "explanationHi": "Police plural अर्थ में प्रयुक्त होता है; have सही है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही verb चुनिए: पुलिस ने चोर को गिरफ्तार ___।",
+      "optionsHi": [
+        "है",
+        "हैं",
+        "है",
+        "था"
+      ]
     },
     {
       "id": "EN-SI-021",
@@ -319,7 +459,14 @@
       "topic": "Verb forms",
       "difficulty": "easy",
       "explanationHi": "Did के बाद verb का base form go आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: She did not went to school. (वह स्कूल नहीं गई।)",
+      "optionsHi": [
+        "वह स्कूल नहीं गई।",
+        "वह स्कूल नहीं गई थी।",
+        "वह स्कूल नहीं जाती।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-022",
@@ -334,7 +481,14 @@
       "topic": "Prepositions",
       "difficulty": "easy",
       "explanationHi": "किसी कौशल/विषय में अच्छा होने के लिए good at आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: He is good in mathematics. (वह गणित में अच्छा है।)",
+      "optionsHi": [
+        "वह गणित में अच्छा है।",
+        "वह गणित में अच्छा है।",
+        "वह गणित के लिए अच्छा है।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-023",
@@ -349,7 +503,14 @@
       "topic": "Verb patterns",
       "difficulty": "easy",
       "explanationHi": "Prefer A to B मानक संरचना है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: I prefer walking than running. (मैं दौड़ने से अधिक पैदल चलना पसंद करता हूँ।)",
+      "optionsHi": [
+        "मैं पैदल चलना दौड़ने से पसंद करता हूँ।",
+        "मैं पैदल चलना दौड़ने की तुलना में पसंद करता हूँ।",
+        "मैं पैदल चलना पसंद दौड़ने से।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-024",
@@ -364,7 +525,14 @@
       "topic": "Prepositions",
       "difficulty": "easy",
       "explanationHi": "दिनों के नाम के साथ on प्रयोग होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: The meeting will be held in Monday. (बैठक सोमवार को होगी।)",
+      "optionsHi": [
+        "बैठक सोमवार को होगी।",
+        "बैठक सोमवार को होगी।",
+        "बैठक सोमवार तक होगी।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-025",
@@ -379,7 +547,14 @@
       "topic": "Adjectives",
       "difficulty": "easy",
       "explanationHi": "Countable plural books के साथ fewer आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: He has less books than I have. (उसके पास मुझसे कम किताबें हैं।)",
+      "optionsHi": [
+        "उसके पास मुझसे कम किताबें हैं।",
+        "उसके पास थोड़ी किताबें हैं।",
+        "उसके पास सबसे कम किताबें हैं।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-026",
@@ -394,7 +569,14 @@
       "topic": "Conjunctions",
       "difficulty": "medium",
       "explanationHi": "Despite के बाद of नहीं लगता।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: Despite of the rain, we played. (बारिश के बावजूद हम खेले।)",
+      "optionsHi": [
+        "बारिश के बावजूद हम खेले।",
+        "बारिश से बावजूद हम खेले।",
+        "हालाँकि बारिश के हम खेले।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-027",
@@ -409,7 +591,14 @@
       "topic": "Prepositions",
       "difficulty": "easy",
       "explanationHi": "Married के साथ सही preposition to है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: She is married with a doctor. (उसकी शादी एक डॉक्टर से हुई है।)",
+      "optionsHi": [
+        "उसकी शादी एक डॉक्टर से हुई है।",
+        "उसकी शादी डॉक्टर द्वारा हुई है।",
+        "उसकी शादी डॉक्टर से हुई है।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-028",
@@ -424,7 +613,14 @@
       "topic": "Prepositions",
       "difficulty": "easy",
       "explanationHi": "Suffer from बीमारी/समस्या से पीड़ित होने के लिए आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: The patient is suffering with fever. (मरीज़ बुखार से पीड़ित है।)",
+      "optionsHi": [
+        "मरीज़ बुखार से पीड़ित है।",
+        "मरीज़ बुखार द्वारा पीड़ित है।",
+        "मरीज़ बुखार से पीड़ित है।",
+        "मरीज़ बुखार का पीड़ित है।"
+      ]
     },
     {
       "id": "EN-SI-029",
@@ -439,7 +635,14 @@
       "topic": "Inversion",
       "difficulty": "medium",
       "explanationHi": "No sooner के बाद auxiliary inversion और than का प्रयोग होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: No sooner I reached than it started raining. (मेरे पहुँचते ही बारिश शुरू हो गई।)",
+      "optionsHi": [
+        "मेरे पहुँचते ही बारिश शुरू हुई।",
+        "मैं पहुँचा ही था कि बारिश शुरू हुई।",
+        "मेरे पहुँचने से पहले बारिश शुरू हुई।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-030",
@@ -454,7 +657,14 @@
       "topic": "Indirect questions",
       "difficulty": "medium",
       "explanationHi": "Indirect question में सामान्य statement word order होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: He asked me where was I going. (उसने मुझसे पूछा कि मैं कहाँ जा रहा था।)",
+      "optionsHi": [
+        "उसने मुझसे पूछा कि मैं कहाँ जा रहा था।",
+        "उसने मुझसे पूछा कि मैं कहाँ जा रहा हूँ।",
+        "उसने मुझसे पूछा कि मैं कहाँ जाता हूँ।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-031",
@@ -469,7 +679,14 @@
       "topic": "Prepositions",
       "difficulty": "easy",
       "explanationHi": "Afraid के साथ सामान्य preposition of है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: The child is afraid from dogs. (बच्चा कुत्तों से डरता है।)",
+      "optionsHi": [
+        "बच्चा कुत्तों से डरता है।",
+        "बच्चा कुत्तों से डरता है।",
+        "बच्चा कुत्तों द्वारा डरता है।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-032",
@@ -484,7 +701,14 @@
       "topic": "Countable and uncountable nouns",
       "difficulty": "easy",
       "explanationHi": "Work काम के अर्थ में uncountable noun है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: I have many works to do. (मुझे बहुत-से काम करने हैं।)",
+      "optionsHi": [
+        "मुझे बहुत काम करने हैं।",
+        "मुझे बहुत काम करना है।",
+        "मुझे बहुत काम करने हैं।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-033",
@@ -499,7 +723,14 @@
       "topic": "Degrees of comparison",
       "difficulty": "medium",
       "explanationHi": "दो व्यक्तियों की तुलना में comparative taller आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: He is the tallest of the two brothers. (दो भाइयों में वह सबसे लंबा है।)",
+      "optionsHi": [
+        "दो भाइयों में वह अधिक लंबा है।",
+        "दो भाइयों में वह सबसे लंबा है।",
+        "दो भाइयों के बीच वह अधिक लंबा है।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-034",
@@ -514,7 +745,14 @@
       "topic": "Pronouns",
       "difficulty": "medium",
       "explanationHi": "पारंपरिक परीक्षा-व्याकरण में each singular है; his or her अपेक्षित रूप है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "औपचारिक परीक्षा-व्याकरण के अनुसार सही सुधार चुनिए: Each student must bring their book.",
+      "optionsHi": [
+        "प्रत्येक विद्यार्थी को अपनी किताब लानी चाहिए।",
+        "प्रत्येक विद्यार्थियों को किताब लानी चाहिए।",
+        "प्रत्येक विद्यार्थी किताब लाता है।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-035",
@@ -529,7 +767,14 @@
       "topic": "Adverbs",
       "difficulty": "easy",
       "explanationHi": "Hard का अर्थ मेहनत से है; hardly का अर्थ लगभग नहीं होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: He succeeded because he worked hardly. (वह सफल हुआ क्योंकि उसने कड़ी मेहनत की।)",
+      "optionsHi": [
+        "उसने सफलता पाई क्योंकि उसने कड़ी मेहनत की।",
+        "उसने सबसे कठिन मेहनत की।",
+        "वह कठिनाई से काम करता है।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-036",
@@ -544,7 +789,14 @@
       "topic": "Tenses",
       "difficulty": "medium",
       "explanationHi": "पहले हुई past घटना के लिए past perfect had left आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: The train has left before we reached. (हमारे पहुँचने से पहले ट्रेन जा चुकी थी।)",
+      "optionsHi": [
+        "हमारे पहुँचने से पहले ट्रेन जा चुकी थी।",
+        "ट्रेन जाने से पहले हम पहुँच गए थे।",
+        "ट्रेन जा चुकी है पहले हम पहुँचे।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-037",
@@ -559,7 +811,14 @@
       "topic": "Correlative structures",
       "difficulty": "medium",
       "explanationHi": "So…that परिणाम बताने वाली सही संरचना है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: The child is too weak that he cannot walk. (बच्चा इतना कमज़ोर है कि चल नहीं सकता।)",
+      "optionsHi": [
+        "बच्चा इतना कमज़ोर है कि वह चल नहीं सकता।",
+        "बच्चा बहुत कमज़ोर है कि वह चल नहीं सकता।",
+        "बच्चा इतना कमज़ोर इसलिए वह नहीं चल सकता।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-038",
@@ -574,7 +833,14 @@
       "topic": "Gerunds",
       "difficulty": "medium",
       "explanationHi": "Be used to के बाद noun या gerund आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: I am used to wake up early. (मुझे जल्दी उठने की आदत है।)",
+      "optionsHi": [
+        "मुझे जल्दी उठने की आदत है।",
+        "मैं जल्दी उठता था।",
+        "मुझे जल्दी उठने के लिए आदत है।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-039",
@@ -589,7 +855,14 @@
       "topic": "Conjunctions",
       "difficulty": "medium",
       "explanationHi": "Unless का अर्थ if not है। मूल वाक्य में do not के साथ unless लगाने से अर्थ उलझता है। सही वाक्य है: If you do not hurry, you will not catch the bus।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: Unless you do not hurry, you will catch the bus. (यदि आप जल्दी नहीं करेंगे, तो बस पकड़ लेंगे।)",
+      "optionsHi": [
+        "यदि आप जल्दी नहीं करेंगे, तो बस नहीं पकड़ पाएँगे।",
+        "यदि आप जल्दी करेंगे, तो बस नहीं पकड़ेंगे।",
+        "जब तक आप जल्दी करेंगे, बस पकड़ेंगे।",
+        "कोई सुधार नहीं"
+      ]
     },
     {
       "id": "EN-SI-040",
@@ -604,7 +877,14 @@
       "topic": "Degrees of comparison",
       "difficulty": "easy",
       "explanationHi": "Wiser comparative form है; more wiser में double comparative हो जाता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही सुधार चुनिए: She is more wiser than her sister. (वह अपनी बहन से अधिक समझदार है।)",
+      "optionsHi": [
+        "वह अपनी बहन से अधिक समझदार है।",
+        "वह अपनी बहन से सबसे अधिक समझदार है।",
+        "वह अपनी बहन से सबसे समझदार है।",
+        "कोई सुधार नहीं"
+      ]
     }
   ]
 }
