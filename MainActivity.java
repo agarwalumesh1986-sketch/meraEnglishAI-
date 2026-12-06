@@ -1030,10 +1030,10 @@ public class MainActivity extends Activity {
         englishParams.bottomMargin = dp(14);
         body.addView(englishBank, englishParams);
 
-        addStudyBookCard("ENGLISH LANGUAGE · QUICK NOTES", "अंग्रेज़ी भाषा: Grammar, Vocabulary और अभ्यास के संक्षिप्त नोट्स", "English Language", PURPLE);
-        addStudyBookCard("REASONING · QUICK NOTES", "तर्कशक्ति, श्रृंखला, कोडिंग और पहेलियों के संक्षिप्त नोट्स", "Reasoning", Color.rgb(20, 130, 120));
-        addStudyBookCard("MATHS · QUICK NOTES", "गणितीय सूत्र और अभ्यास के संक्षिप्त नोट्स", "Maths", Color.rgb(190, 112, 20));
-        addStudyBookCard("GENERAL AWARENESS · QUICK NOTES", "भारत, विश्व, विज्ञान, संविधान और पर्यावरण के संक्षिप्त नोट्स", "General Awareness", Color.rgb(48, 105, 175));
+        addStudyBookCard("ENGLISH LANGUAGE · FINAL STUDY BOOK", "अंग्रेज़ी भाषा: Grammar, Vocabulary और अभ्यास के संक्षिप्त नोट्स", "English Language", PURPLE);
+        addStudyBookCard("REASONING · FINAL STUDY BOOK", "तर्कशक्ति, श्रृंखला, कोडिंग और पहेलियों के संक्षिप्त नोट्स", "Reasoning", Color.rgb(20, 130, 120));
+        addStudyBookCard("MATHEMATICS · FINAL STUDY BOOK", "गणितीय सूत्र और अभ्यास के संक्षिप्त नोट्स", "Maths", Color.rgb(190, 112, 20));
+        addStudyBookCard("GENERAL AWARENESS · FINAL STUDY BOOK", "भारत, विश्व, विज्ञान, संविधान और पर्यावरण के संक्षिप्त नोट्स", "General Awareness", Color.rgb(48, 105, 175));
     }
 
     private void addStudyBookCard(String eyebrow, String heading, String subject, int accent) {
@@ -1063,7 +1063,10 @@ public class MainActivity extends Activity {
                 {"4. Subject–Verb Agreement", "He works, They work. Each, every और everyone सामान्यतः singular verb लेते हैं। Either…or और neither…nor में verb निकटतम subject के अनुसार आता है।"},
                 {"5. Voice और Narration", "Active: The clerk writes a letter. Passive: A letter is written by the clerk. Passive ढाँचा: Object + be का उचित रूप + V3. Reported speech में pronoun, tense और time words संदर्भानुसार बदलते हैं।"},
                 {"6. Vocabulary और Sentence Correction", "Synonym समान अर्थ वाला शब्द; antonym विपरीत अर्थ वाला शब्द। गलत: He do not know. सही: He does not know. गलत: I have seen him yesterday. सही: I saw him yesterday."},
-                {"7. Reading और Cloze Test", "Passage का मुख्य विचार समझें और उत्तर passage से प्रमाणित करें। Cloze में grammar, tense, collocation और वाक्य के अर्थ को साथ देखकर विकल्प चुनें।"}
+                {"7. Reading और Cloze Test", "Passage का मुख्य विचार समझें और उत्तर passage से प्रमाणित करें। Cloze में grammar, tense, collocation और वाक्य के अर्थ को साथ देखकर विकल्प चुनें।"},
+                {"8. Articles: A, An और The", "A consonant sound से पहले और An vowel sound से पहले आता है: a university, an honest person. The किसी निश्चित व्यक्ति या वस्तु के लिए आता है। निर्णय spelling नहीं, pronunciation से करें।"},
+                {"9. Subject–Verb Agreement", "Each, every, either और neither सामान्यतः singular verb लेते हैं। दो अलग subjects and से जुड़ें तो plural verb: Ravi and Mohan are ready. Along with मुख्य subject का number नहीं बदलता।"},
+                {"10. Reading: Main Idea और Inference", "Main idea passage का केंद्रीय संदेश है। Inference वही निष्कर्ष है जो passage से तार्किक रूप से निकलता है। उत्तर में बाहरी जानकारी या अपनी कल्पना न जोड़ें।"}
             };
         } else if ("Reasoning".equals(subject)) {
             chapters = new String[][] {
@@ -1072,7 +1075,10 @@ public class MainActivity extends Activity {
                 {"3. Coding–Decoding", "यदि हर अक्षर एक स्थान आगे हो तो CAT → DBU। अक्षर बदलने का नियम, उल्टा वर्णक्रम, स्थान संख्या या अदला-बदली खोजें।"},
                 {"4. Direction और Blood Relations", "दिशा प्रश्न में उत्तर ऊपर, दक्षिण नीचे, पूर्व दाएँ और पश्चिम बाएँ मानकर चित्र बनाएँ। रिश्तों के प्रश्न में वंश-वृक्ष बनाकर पीढ़ी और लिंग लिखें।"},
                 {"5. Syllogism", "All A are B में A पूरा B के अंदर है; Some A are B में साझा सदस्य है; No A is B में समूह अलग हैं। निष्कर्ष तभी मानें जब हर संभव diagram में सत्य हो।"},
-                {"6. Ranking, Calendar और Puzzle", "एक व्यक्ति के बाएँ-दाएँ स्थान दिए हों तो कुल = बाएँ स्थान + दाएँ स्थान − 1। सामान्य वर्ष 365 और लीप वर्ष 366 दिन का होता है। पहेली में शर्तों की तालिका बनाएँ।"}
+                {"6. Ranking, Calendar और Puzzle", "एक व्यक्ति के बाएँ-दाएँ स्थान दिए हों तो कुल = बाएँ स्थान + दाएँ स्थान − 1। सामान्य वर्ष 365 और लीप वर्ष 366 दिन का होता है। पहेली में शर्तों की तालिका बनाएँ।"},
+                {"7. Blood Relations", "रिश्तों के प्रश्न में family tree बनाएँ। हर व्यक्ति का gender और generation लिखें। माँ का भाई maternal uncle और पिता की बहन paternal aunt होती है। कथन किसके दृष्टिकोण से है, यह स्पष्ट रखें।"},
+                {"8. Number Series", "पहले लगातार पदों का अंतर निकालें। समान अंतर, बढ़ते अंतर, गुणा/भाग, alternate series, squares और cubes जैसे नियम जाँचें। चुना हुआ नियम सभी पदों पर सही होना चाहिए।"},
+                {"9. Syllogism और Conclusions", "All A are B का अर्थ A पूरा B के अंदर है; इससे All B are A नहीं निकलता। Some का अर्थ कम-से-कम एक है। Venn diagram बनाकर हर संभव स्थिति में निष्कर्ष जाँचें।"}
             };
         } else if ("Maths".equals(subject)) {
             chapters = new String[][] {
@@ -1081,7 +1087,10 @@ public class MainActivity extends Activity {
                 {"3. Ratio, Average और Profit-Loss", "अनुपात 2:3 और कुल 50 हो तो मान 20 और 30। औसत = कुल योग/संख्या। लाभ = विक्रय मूल्य − क्रय मूल्य; लाभ% = लाभ/क्रय मूल्य × 100।"},
                 {"4. Interest", "साधारण ब्याज SI = P × R × T / 100। राशि = P + SI। चक्रवृद्धि राशि = P(1 + R/100)^T; CI = राशि − मूलधन।"},
                 {"5. Time and Work", "यदि A काम x दिन में करे तो एक दिन का काम 1/x है। A 10 दिन और B 15 दिन में करें तो संयुक्त दर 1/10 + 1/15 = 1/6; समय 6 दिन।"},
-                {"6. Speed और Mensuration", "दूरी = गति × समय। km/h को m/s में बदलने के लिए 5/18 से गुणा करें। आयत क्षेत्रफल = l×b; त्रिभुज = 1/2×आधार×ऊँचाई; वृत्त = πr²; बेलन = πr²h।"}
+                {"6. Speed और Mensuration", "दूरी = गति × समय। km/h को m/s में बदलने के लिए 5/18 से गुणा करें। आयत क्षेत्रफल = l×b; त्रिभुज = 1/2×आधार×ऊँचाई; वृत्त = πr²; बेलन = πr²h।"},
+                {"7. Successive Percentage Change", "दो successive discounts a% और b% का कुल discount = a+b−ab/100। 20% और 10% का कुल discount 28% है, 30% नहीं। प्रतिशत हमेशा मूल कीमत के आधार पर समझें।"},
+                {"8. Relative Speed और Average Speed", "विपरीत दिशा में relative speed जोड़ते हैं; समान दिशा में अंतर लेते हैं। बराबर दूरियों के लिए average speed = 2uv/(u+v), केवल (u+v)/2 नहीं। इकाइयाँ समान रखें।"},
+                {"9. Algebra और Identities", "Linear equation में variable वाले पद एक तरफ और constants दूसरी तरफ रखें। Identities: (a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; a²−b²=(a−b)(a+b)।"}
             };
         } else {
             chapters = new String[][] {
@@ -1091,7 +1100,10 @@ public class MainActivity extends Activity {
                 {"4. अर्थव्यवस्था", "RBI ने 1935 में कार्य शुरू किया और 1949 में राष्ट्रीयकृत हुआ। GST 1 जुलाई 2017 को लागू हुआ। आयकर प्रत्यक्ष कर और GST अप्रत्यक्ष कर है। नीति आयोग ने योजना आयोग का स्थान लिया।"},
                 {"5. विश्व और विज्ञान", "संयुक्त राष्ट्र की स्थापना 1945 में हुई। WHO स्वास्थ्य, UNESCO शिक्षा-विज्ञान-संस्कृति और UNICEF बच्चों के कल्याण से जुड़ा है। बल की इकाई न्यूटन, ऊर्जा जूल और शक्ति वाट है।"},
                 {"6. पर्यावरण, कला और पुरस्कार", "विश्व पर्यावरण दिवस 5 जून और पृथ्वी दिवस 22 अप्रैल। रामसर संधि आर्द्रभूमि संरक्षण से जुड़ी है। भारत रत्न सर्वोच्च नागरिक सम्मान; दादासाहेब फाल्के सिनेमा और ज्ञानपीठ साहित्य से संबंधित है।"},
-                {"7. Current Affairs तैयारी", "करेंट अफेयर्स बदलते हैं। परीक्षा से पहले पिछले 6–12 महीनों के राष्ट्रीय, अंतरराष्ट्रीय, अर्थव्यवस्था, विज्ञान, खेल और पुरस्कार समाचार अपडेट करें। हर तथ्य के साथ तारीख और आधिकारिक स्रोत नोट करें।"}
+                {"7. Current Affairs तैयारी", "करेंट अफेयर्स बदलते हैं। परीक्षा से पहले पिछले 6–12 महीनों के राष्ट्रीय, अंतरराष्ट्रीय, अर्थव्यवस्था, विज्ञान, खेल और पुरस्कार समाचार अपडेट करें। हर तथ्य के साथ तारीख और आधिकारिक स्रोत नोट करें।"},
+                {"8. Fundamental Duties और DPSP", "मौलिक अधिकार Part III में, नीति-निदेशक तत्व Part IV में और मौलिक कर्तव्य Part IVA, Article 51A में हैं। DPSP शासन के मार्गदर्शक सिद्धांत हैं; मौलिक कर्तव्य नागरिक जिम्मेदारियाँ बताते हैं।"},
+                {"9. Human Body और Nutrition", "छोटी आंत पोषक तत्वों के अवशोषण का प्रमुख स्थान है। RBC का haemoglobin oxygen ले जाता है, WBC रोग-प्रतिरोध में और platelets clotting में मदद करते हैं। Vitamin C की कमी से scurvy हो सकता है।"},
+                {"10. Climate, Soil और Water", "दक्षिण-पश्चिम मानसून भारत की अधिकांश वर्षा लाता है। काली मिट्टी कपास के लिए उपयुक्त है और जलोढ़ मिट्टी उत्तरी मैदानों में व्यापक है। Rainwater harvesting जल संरक्षण और groundwater recharge में मदद करता है।"}
             };
         }
         for (String[] chapter : chapters) {
