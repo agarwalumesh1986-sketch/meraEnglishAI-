@@ -1034,6 +1034,25 @@ public class MainActivity extends Activity {
         addStudyBookCard("REASONING · FINAL STUDY BOOK", "तर्कशक्ति, श्रृंखला, कोडिंग और पहेलियों के संक्षिप्त नोट्स", "Reasoning", Color.rgb(20, 130, 120));
         addStudyBookCard("MATHEMATICS · FINAL STUDY BOOK", "गणितीय सूत्र और अभ्यास के संक्षिप्त नोट्स", "Maths", Color.rgb(190, 112, 20));
         addStudyBookCard("GENERAL AWARENESS · FINAL STUDY BOOK", "भारत, विश्व, विज्ञान, संविधान और पर्यावरण के संक्षिप्त नोट्स", "General Awareness", Color.rgb(48, 105, 175));
+        addSpeakingCourseCard();
+    }
+
+    private void addSpeakingCourseCard() {
+        LinearLayout card = vertical();
+        card.setBackground(rounded(Color.rgb(239, 248, 245), 18));
+        card.setPadding(dp(16), dp(16), dp(16), dp(16));
+        card.addView(label("COMPLETE ENGLISH SPEAKING COURSE · 115 PAGES", 10, Color.rgb(20, 130, 100), true));
+        space(card, 7);
+        card.addView(label("शुरुआत से आत्मविश्वास के साथ English Speaking सीखें", 18, DARK, true));
+        space(card, 6);
+        card.addView(label("21 lessons · रोज़ बोलने का अभ्यास · संवाद · pronunciation · office और interview English · 30-day study plan", 13, MUTED, false));
+        space(card, 12);
+        TextView download = actionButton("पूरी 115-पेज Speaking Course PDF डाउनलोड करें", Color.rgb(20, 130, 100), Color.WHITE);
+        card.addView(download);
+        download.setOnClickListener(v -> downloadBundledStudyBook("Speaking Course"));
+        LinearLayout.LayoutParams lp = params(-1, -2);
+        lp.bottomMargin = dp(14);
+        body.addView(card, lp);
     }
 
     private void addStudyBookCard(String eyebrow, String heading, String subject, int accent) {
@@ -1164,7 +1183,8 @@ public class MainActivity extends Activity {
     // Opens the final compact course PDF bundled under assets/study_books.
     private void downloadBundledStudyBook(String subject) {
         String fileName;
-        if ("English Language".equals(subject)) fileName = "English_Language.pdf";
+        if ("Speaking Course".equals(subject)) fileName = "Complete_English_Speaking_Course.pdf";
+        else if ("English Language".equals(subject)) fileName = "English_Language.pdf";
         else if ("Reasoning".equals(subject)) fileName = "Reasoning.pdf";
         else if ("Maths".equals(subject)) fileName = "Mathematics.pdf";
         else fileName = "General_Awareness.pdf";
