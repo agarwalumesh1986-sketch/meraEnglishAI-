@@ -472,3 +472,124 @@ A. निर्दिष्ट खतरनाक रोजगार में �
 Before publication, re-check Article numbers, current text and amendments against the official Constitution of India and the Government of India's Legislative Department. This is introductory study material, not legal advice. Independent constitutional expert review remains pending.
 
 **अध्याय स्थिति / Chapter status:** प्रस्तावना, मौलिक अधिकार और मौलिक कर्तव्य पर द्विभाषी अध्याय उदाहरणों, 15 अभ्यास प्रश्नों और व्याख्याओं सहित जोड़ा गया है। शेष GK विषय, दिनांकित समसामयिकी, मिश्रित अभ्यास, मॉक टेस्ट और स्वतंत्र तथ्य-जाँच बाकी हैं।
+
+
+---
+
+# अध्याय 3 — हड़प्पा सभ्यता / Chapter 3 — Harappan Civilization
+
+## 3.1 परिचय और काल / Introduction and chronology
+
+**हिंदी:** हड़प्पा सभ्यता भारतीय उपमहाद्वीप की प्राचीन नगरीय सभ्यताओं में से एक थी। इसके प्रमुख पुरातात्विक स्थल हड़प्पा, मोहनजोदड़ो और धोलावीरा हैं। इसकी पहचान नियोजित बस्तियों, पकी ईंटों के निर्माण, जल-निकासी और शिल्प-कौशल से होती है। अलग-अलग स्थलों और चरणों की तिथियों में अंतर हो सकता है; इसलिए किसी एक वर्ष को पूरी सभ्यता की निश्चित शुरुआत या अंत न मानें।
+
+**English:** The Harappan Civilization was one of the ancient urban civilizations of the Indian subcontinent. Major archaeological sites include Harappa, Mohenjo-daro and Dholavira. It is known for planned settlements, baked-brick construction, drainage and craft production. Dates vary by site and phase; do not treat a single year as the exact beginning or end of the entire civilization.
+
+## 3.2 प्रमुख विशेषताएँ / Major features
+
+- **नगर नियोजन / Town planning:** कई नगरों में सड़कें, आवासीय क्षेत्र और सार्वजनिक संरचनाएँ योजनाबद्ध ढंग से बनी थीं। / Many settlements had planned streets, residential areas and public structures.
+- **जल प्रबंधन / Water management:** धोलावीरा में जल-संग्रह और जल-प्रबंधन की उल्लेखनीय व्यवस्थाएँ मिली हैं। / Dholavira is notable for water storage and management structures.
+- **जल निकासी / Drainage:** कुछ नगरों में घरों और सड़कों से जुड़ी नालियों के प्रमाण मिलते हैं। / Some cities show evidence of drains connected with houses and streets.
+- **शिल्प और व्यापार / Crafts and trade:** मनके, मुहरें, धातु और मिट्टी की वस्तुएँ शिल्प-कौशल का प्रमाण देती हैं। / Beads, seals, metal objects and pottery indicate craft specialisation.
+- **लिपि / Script:** मुहरों आदि पर छोटे लेख मिले हैं, लेकिन हड़प्पाई लिपि अभी तक निश्चित रूप से पढ़ी नहीं जा सकी है। / Short inscriptions occur on seals and other objects, but the Harappan script has not been conclusively deciphered.
+- **स्रोत / Evidence:** इतिहासकार पुरातात्विक अवशेषों, भवनों, वस्तुओं और मुहरों के आधार पर जानकारी बनाते हैं। / Historians reconstruct the past using archaeological remains, structures, objects and seals.
+
+## 3.3 प्रमुख स्थल / Important sites
+
+| स्थल / Site | वर्तमान स्थान / Present location | परीक्षा हेतु संकेत / Exam clue |
+|---|---|---|
+| हड़प्पा / Harappa | पंजाब, पाकिस्तान / Punjab, Pakistan | सभ्यता का नाम इसी स्थल से जुड़ा / Civilization named after this site |
+| मोहनजोदड़ो / Mohenjo-daro | सिंध, पाकिस्तान / Sindh, Pakistan | विशाल स्नानागार के लिए प्रसिद्ध / Known for the Great Bath |
+| धोलावीरा / Dholavira | गुजरात, भारत / Gujarat, India | जल-संग्रह और नगर नियोजन / Water management and town planning |
+| लोथल / Lothal | गुजरात, भारत / Gujarat, India | गोदी/बंदरगाह जैसी संरचना के लिए चर्चित; व्याख्या पर विद्वानों में चर्चा / Noted for a dock-like structure; interpretation is discussed |
+| कालीबंगा / Kalibangan | राजस्थान, भारत / Rajasthan, India | अग्निकुंड-जैसी संरचनाएँ और जुते खेत के प्रमाण / Fire-altar-like structures and evidence of a ploughed field |
+
+**सावधानी / Caution:** पुरातात्विक खोजों की व्याख्या बदल सकती है। “गोदी”, “अग्निवेदिका” जैसे शब्दों को स्थल के प्रमाण और विद्वानों की व्याख्या के संदर्भ में समझें। / Archaeological interpretations can change. Understand terms such as “dock” and “fire altar” in the context of evidence and scholarly interpretation.
+
+## 3.4 हल किए उदाहरण / Worked Examples
+
+**Example 1.** Which civilization is associated with planned urban settlements at Harappa and Mohenjo-daro? / हड़प्पा और मोहनजोदड़ो के नियोजित नगर किस सभ्यता से जुड़े हैं?  
+**Answer:** Harappan Civilization. / **उत्तर:** हड़प्पा सभ्यता।
+
+**Example 2.** Dholavira is located in which present-day Indian state? / धोलावीरा आज के किस भारतीय राज्य में है?  
+**Answer:** Gujarat. / **उत्तर:** गुजरात।
+
+**Example 3.** Which famous structure is associated with Mohenjo-daro? / मोहनजोदड़ो किस प्रसिद्ध संरचना से जुड़ा है?  
+**Answer:** The Great Bath. / **उत्तर:** विशाल स्नानागार।
+
+**Example 4.** Has the Harappan script been conclusively deciphered? / क्या हड़प्पाई लिपि को निश्चित रूप से पढ़ लिया गया है?  
+**Answer:** No. / **उत्तर:** नहीं।
+
+**Example 5.** What kind of evidence helps historians study the Harappan period? / हड़प्पा काल के अध्ययन में इतिहासकार किस प्रकार के प्रमाण देखते हैं?  
+**Answer:** Archaeological remains such as buildings, seals, pottery and tools. / **उत्तर:** भवन, मुहरें, मिट्टी के बर्तन और औजार जैसे पुरातात्विक अवशेष।
+
+**Example 6.** Which site is located in Rajasthan? / कौन-सा स्थल राजस्थान में स्थित है?  
+**Answer:** Kalibangan. / **उत्तर:** कालीबंगा।
+
+**Example 7.** Name one important feature of Dholavira. / धोलावीरा की एक प्रमुख विशेषता बताइए।  
+**Answer:** Water storage and management. / **उत्तर:** जल-संग्रह और जल-प्रबंधन।
+
+**Example 8.** What do seals and beads indicate about Harappan society? / मुहरें और मनके हड़प्पाई समाज के बारे में क्या बताते हैं?  
+**Answer:** Craft production, exchange and material culture. / **उत्तर:** शिल्प उत्पादन, आदान-प्रदान और भौतिक संस्कृति।
+
+**Example 9.** Why should historians be careful while using the term “dockyard” for Lothal? / लोथल के लिए “गोदी” शब्द का प्रयोग करते समय सावधानी क्यों रखनी चाहिए?  
+**Answer:** The structure's interpretation is based on archaeological evidence and is discussed by scholars. / **उत्तर:** इसकी पहचान पुरातात्विक प्रमाणों की व्याख्या पर आधारित है और इस पर विद्वानों में चर्चा है।
+
+**Example 10.** What is the safest way to describe the civilization's chronology? / सभ्यता के काल को बताने का सबसे सावधान तरीका क्या है?  
+**Answer:** Refer to broad archaeological phases and avoid presenting one exact date as universal for all sites. / **उत्तर:** व्यापक पुरातात्विक चरणों का उल्लेख करें और एक ही तिथि को सभी स्थलों पर लागू न मानें।
+
+## 3.5 अभ्यास प्रश्न / Practice Questions
+
+Choose one correct answer. / एक सही उत्तर चुनिए।
+
+1. Harappa is in present-day: / हड़प्पा आज किस देश में है? A) India B) Pakistan C) Nepal D) Bangladesh
+2. Dholavira is in: / धोलावीरा कहाँ है? A) Gujarat B) Punjab C) Bihar D) Odisha
+3. The Great Bath is associated with: / विशाल स्नानागार किससे जुड़ा है? A) Lothal B) Harappa C) Mohenjo-daro D) Kalibangan
+4. Harappan script is: / हड़प्पाई लिपि: A) Fully deciphered B) Not conclusively deciphered C) Greek D) Persian
+5. Which is a major source for Harappan history? / हड़प्पा इतिहास का प्रमुख स्रोत है: A) Archaeological remains B) Modern novels C) Television D) Coins only
+6. Kalibangan is in: / कालीबंगा कहाँ है? A) Rajasthan B) Kerala C) Assam D) Tamil Nadu
+7. Dholavira is especially noted for: / धोलावीरा विशेष रूप से किसके लिए प्रसिद्ध है? A) Water management B) Iron pillars C) Rock-cut caves D) Medieval temples
+8. Which material is commonly associated with Harappan craft objects? / हड़प्पाई शिल्प वस्तुओं में कौन-सी सामग्री मिलती है? A) Beads and pottery B) Printed paper C) Plastic D) Aluminium cans
+9. Lothal is in present-day: / लोथल आज किस राज्य में है? A) Gujarat B) Haryana C) Uttar Pradesh D) Maharashtra
+10. The civilization is also commonly called: / इस सभ्यता को सामान्यतः क्या भी कहा जाता है? A) Harappan Civilization B) Roman Civilization C) Vedic Empire D) Gupta Civilization
+11. Archaeologists study seals mainly as: / पुरातत्वविद मुहरों का अध्ययन किस रूप में करते हैं? A) Material evidence B) Modern currency C) Printed books D) Maps only
+12. Planned streets and drainage indicate: / नियोजित सड़कें और जल निकासी किसका संकेत हैं? A) Urban planning B) Air travel C) Printing press D) Railway system
+13. Which statement about the Harappan script is safest? / हड़प्पाई लिपि पर कौन-सा कथन सबसे सही है? A) It is fully read B) It is not yet conclusively deciphered C) It is Devanagari D) It is Latin
+14. Which site is in Sindh, Pakistan? / सिंध, पाकिस्तान में कौन-सा स्थल है? A) Mohenjo-daro B) Dholavira C) Kalibangan D) Lothal
+15. Why are archaeological interpretations sometimes revised? / पुरातात्विक व्याख्याएँ कभी-कभी क्यों बदलती हैं? A) New evidence and analysis B) Because all evidence is fictional C) Because dates never matter D) Because sites do not exist
+
+## 3.6 उत्तर और व्याख्या / Answers and Explanations
+
+| Q | Answer | Explanation / व्याख्या |
+|---|---|---|
+| 1 | B | Harappa is in present-day Pakistan. / हड़प्पा पाकिस्तान में है। |
+| 2 | A | Dholavira is in Gujarat. / धोलावीरा गुजरात में है। |
+| 3 | C | The Great Bath is associated with Mohenjo-daro. / विशाल स्नानागार मोहनजोदड़ो से जुड़ा है। |
+| 4 | B | The script has not been conclusively deciphered. / लिपि निश्चित रूप से पढ़ी नहीं गई है। |
+| 5 | A | Archaeological remains are primary material evidence. / पुरातात्विक अवशेष भौतिक प्रमाण हैं। |
+| 6 | A | Kalibangan is in Rajasthan. / कालीबंगा राजस्थान में है। |
+| 7 | A | Dholavira is noted for water management. / धोलावीरा जल प्रबंधन के लिए प्रसिद्ध है। |
+| 8 | A | Beads and pottery are important craft remains. / मनके और मिट्टी के बर्तन शिल्प के प्रमाण हैं। |
+| 9 | A | Lothal is in Gujarat. / लोथल गुजरात में है। |
+| 10 | A | Harappan is the common archaeological name. / हड़प्पाई इसका सामान्य नाम है। |
+| 11 | A | Seals are material archaeological evidence. / मुहरें पुरातात्विक प्रमाण हैं। |
+| 12 | A | Streets and drains show town planning. / सड़कें और नालियाँ नगर नियोजन दिखाती हैं। |
+| 13 | B | It is not conclusively deciphered. / इसे निश्चित रूप से नहीं पढ़ा गया है। |
+| 14 | A | Mohenjo-daro is in Sindh, Pakistan. / मोहनजोदड़ो सिंध में है। |
+| 15 | A | New discoveries and methods can change interpretations. / नई खोजें और अध्ययन व्याख्या बदल सकते हैं। |
+
+## 3.7 त्वरित पुनरावृत्ति / Quick Revision
+
+- Harappa — Punjab, Pakistan. / हड़प्पा — पंजाब, पाकिस्तान।
+- Mohenjo-daro — Sindh, Pakistan; Great Bath. / मोहनजोदड़ो — सिंध, पाकिस्तान; विशाल स्नानागार।
+- Dholavira — Gujarat; water management. / धोलावीरा — गुजरात; जल प्रबंधन।
+- Lothal — Gujarat; dock-like structure interpretation. / लोथल — गुजरात; गोदी जैसी संरचना की व्याख्या।
+- Kalibangan — Rajasthan. / कालीबंगा — राजस्थान।
+- Harappan script — not conclusively deciphered. / हड़प्पाई लिपि — अभी निश्चित रूप से नहीं पढ़ी गई।
+
+## 3.8 स्रोत और तथ्य-जाँच / Sources and fact-checking
+
+- NCERT, *Our India* — discussion of the Indus Valley Civilization and Dholavira's water structures: https://www.ncert.nic.in/pdf/publication/otherpublications/tioi101.pdf
+- CBSE, History syllabus — archaeological sources, Harappan civilization and related historical themes: https://www.cbse.gov.in/cbsenew/Rec_Syllabus/HISTORY.pdf
+- University of North Georgia, *World History: Cultures, States, and Societies to 1500*, chapter on Ancient and Early Medieval India: https://ung.edu/university-press/books/world-history-cultures-states-and-societies-to-1500.php
+
+**अध्याय स्थिति / Chapter status:** हड़प्पा सभ्यता पर द्विभाषी परिचय, प्रमुख स्थल, 10 हल उदाहरण और 15 अभ्यास प्रश्न जोड़े गए हैं। अंतिम प्रकाशन से पहले इतिहास विषय-विशेषज्ञ से तिथियों, स्थलों और पुरातात्विक व्याख्याओं की समीक्षा आवश्यक है।
