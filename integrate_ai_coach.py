@@ -86,6 +86,7 @@ pdf_map = {
     "Mera_English_AI_Reasoning_Final_Compact_Edition.pdf": "Reasoning.pdf",
     "Mera_English_AI_Mathematics_Final_Compact_Edition.pdf": "Mathematics.pdf",
     "Mera_English_AI_General_Awareness_Final_Compact_Edition.pdf": "General_Awareness.pdf",
+    "Mera_English_AI_Complete_English_Speaking_Course_110_Pages.pdf": "Complete_English_Speaking_Course.pdf",
 }
 copied_pdfs = 0
 for source_name, asset_name in pdf_map.items():
@@ -102,4 +103,4 @@ copied_avatar = assets / "coach_mia_avatar.jpg"
 if copied_avatar.stat().st_size != avatar.stat().st_size:
     sys.exit("Coach Mia portrait asset copy verification failed.")
 
-print(f"AI Coach integration completed; permissions, activities, portrait, {len(exam_files)} exam banks and {copied_pdfs}/4 final study PDFs verified.")
+print(f"AI Coach integration completed; permissions, activities, portrait, {len(exam_files)} exam banks and {copied_pdfs}/5 final study PDFs verified.")
