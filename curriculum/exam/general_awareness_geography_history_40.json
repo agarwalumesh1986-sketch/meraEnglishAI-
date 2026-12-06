@@ -19,7 +19,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "राजस्थान क्षेत्रफल के आधार पर भारत का सबसे बड़ा राज्य है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का सबसे बड़ा राज्य क्षेत्रफल के आधार पर कौन-सा है?",
+      "optionsHi": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "महाराष्ट्र",
+        "उत्तर प्रदेश"
+      ]
     },
     {
       "id": "GA-GH-002",
@@ -34,7 +41,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "गोवा क्षेत्रफल के आधार पर भारत का सबसे छोटा राज्य है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का सबसे छोटा राज्य क्षेत्रफल के आधार पर कौन-सा है?",
+      "optionsHi": [
+        "सिक्किम",
+        "गोवा",
+        "त्रिपुरा",
+        "मणिपुर"
+      ]
     },
     {
       "id": "GA-GH-003",
@@ -49,7 +63,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "गोदावरी भारत के भीतर बहने वाली सबसे लंबी नदी है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत की सबसे लंबी नदी, जो पूरी तरह भारत में बहती है, कौन-सी है?",
+      "optionsHi": [
+        "गंगा",
+        "गोदावरी",
+        "नर्मदा",
+        "कृष्णा"
+      ]
     },
     {
       "id": "GA-GH-004",
@@ -64,7 +85,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "थार मरुस्थल का अधिकांश भाग राजस्थान में है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "थार मरुस्थल मुख्यतः किस राज्य में स्थित है?",
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "हरियाणा",
+        "पंजाब"
+      ]
     },
     {
       "id": "GA-GH-005",
@@ -79,7 +107,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "सामान्य भारतीय सामान्य-ज्ञान संदर्भों में कंचनजंघा को भारत की सबसे ऊँची पर्वत चोटी माना जाता है; यह सिक्किम और नेपाल की सीमा पर स्थित है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत की सबसे ऊँची पर्वत चोटी के रूप में सामान्यतः किसे माना जाता है?",
+      "optionsHi": [
+        "नंदा देवी",
+        "कंचनजंघा",
+        "अनामुड़ी",
+        "कामेत"
+      ]
     },
     {
       "id": "GA-GH-006",
@@ -94,7 +129,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "लोकटक झील मणिपुर में स्थित है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "लोकटक झील किस राज्य में है?",
+      "optionsHi": [
+        "असम",
+        "मणिपुर",
+        "मेघालय",
+        "मिजोरम"
+      ]
     },
     {
       "id": "GA-GH-007",
@@ -109,7 +151,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "चिलिका ओडिशा की खारे पानी की लैगून झील है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "चिलिका झील किस राज्य में स्थित है?",
+      "optionsHi": [
+        "ओडिशा",
+        "आंध्र प्रदेश",
+        "पश्चिम बंगाल",
+        "केरल"
+      ]
     },
     {
       "id": "GA-GH-008",
@@ -124,7 +173,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "भारतीय सुंदरबन का प्रमुख भाग पश्चिम बंगाल में है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सुंदरबन डेल्टा भारत के किस राज्य में फैला है?",
+      "optionsHi": [
+        "ओडिशा",
+        "पश्चिम बंगाल",
+        "असम",
+        "बिहार"
+      ]
     },
     {
       "id": "GA-GH-009",
@@ -139,7 +195,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "कर्क रेखा भारत के आठ राज्यों से गुजरती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कर्क रेखा भारत के कितने राज्यों से गुजरती है?",
+      "optionsHi": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
     },
     {
       "id": "GA-GH-010",
@@ -154,7 +217,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "भारतीय मानक समय 82°30′ पूर्व देशांतर पर आधारित है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का मानक समय किस देशांतर पर आधारित है?",
+      "optionsHi": [
+        "75° पूर्व",
+        "82°30′ पूर्व",
+        "90° पूर्व",
+        "68°7′ पूर्व"
+      ]
     },
     {
       "id": "GA-GH-011",
@@ -169,7 +239,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "इंदिरा पॉइंट ग्रेट निकोबार द्वीप पर भारत का सबसे दक्षिणी बिंदु है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का सबसे दक्षिणी बिंदु (द्वीप सहित) कौन-सा है?",
+      "optionsHi": [
+        "कन्याकुमारी",
+        "इंदिरा पॉइंट",
+        "रामेश्वरम",
+        "मिनिकॉय"
+      ]
     },
     {
       "id": "GA-GH-012",
@@ -184,7 +261,14 @@
       "topic": "Geography",
       "difficulty": "hard",
       "explanationHi": "अनामुड़ी केरल में पश्चिमी घाट की सबसे ऊँची चोटी है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पश्चिमी घाट की सबसे ऊँची चोटी कौन-सी है?",
+      "optionsHi": [
+        "डोडाबेट्टा",
+        "अनामुड़ी",
+        "महेंद्रगिरि",
+        "गुरु शिखर"
+      ]
     },
     {
       "id": "GA-GH-013",
@@ -199,7 +283,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "भाखड़ा बाँध सतलुज नदी पर हिमाचल प्रदेश में है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भाखड़ा नांगल बाँध किस नदी पर बना है?",
+      "optionsHi": [
+        "ब्यास",
+        "रावी",
+        "सतलुज",
+        "चिनाब"
+      ]
     },
     {
       "id": "GA-GH-014",
@@ -214,7 +305,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "हीराकुंड बाँध ओडिशा में महानदी पर बना है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "हीराकुंड बाँध किस नदी पर है?",
+      "optionsHi": [
+        "महानदी",
+        "गोदावरी",
+        "कावेरी",
+        "ताप्ती"
+      ]
     },
     {
       "id": "GA-GH-015",
@@ -229,7 +327,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "काजीरंगा असम में एक सींग वाले गैंडे के लिए प्रसिद्ध है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "काजीरंगा राष्ट्रीय उद्यान किस राज्य में है?",
+      "optionsHi": [
+        "असम",
+        "अरुणाचल प्रदेश",
+        "नागालैंड",
+        "मेघालय"
+      ]
     },
     {
       "id": "GA-GH-016",
@@ -244,7 +349,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "गुजरात का गिर एशियाई सिंहों का प्रमुख प्राकृतिक आवास है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "गिर राष्ट्रीय उद्यान किस जानवर के लिए प्रसिद्ध है?",
+      "optionsHi": [
+        "बाघ",
+        "एशियाई सिंह",
+        "हाथी",
+        "हिम तेंदुआ"
+      ]
     },
     {
       "id": "GA-GH-017",
@@ -259,7 +371,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "भारत की अधिकांश वर्षा दक्षिण-पश्चिम मानसून से होती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत में मानसून की वर्षा मुख्यतः किस दिशा से आने वाली हवाओं से होती है?",
+      "optionsHi": [
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम",
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व"
+      ]
     },
     {
       "id": "GA-GH-018",
@@ -274,7 +393,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "काली मिट्टी नमी रोकती है और कपास की खेती के लिए उपयुक्त है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "काली मिट्टी किस फसल के लिए विशेष रूप से उपयुक्त मानी जाती है?",
+      "optionsHi": [
+        "चाय",
+        "कपास",
+        "जूट",
+        "नारियल"
+      ]
     },
     {
       "id": "GA-GH-019",
@@ -289,7 +415,14 @@
       "topic": "Geography",
       "difficulty": "medium",
       "explanationHi": "गुजरात की समुद्री तटरेखा राज्यों में सबसे लंबी है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत में सबसे लंबी समुद्री तटरेखा वाला राज्य कौन-सा है?",
+      "optionsHi": [
+        "तमिलनाडु",
+        "आंध्र प्रदेश",
+        "गुजरात",
+        "महाराष्ट्र"
+      ]
     },
     {
       "id": "GA-GH-020",
@@ -304,7 +437,14 @@
       "topic": "Geography",
       "difficulty": "easy",
       "explanationHi": "नर्मदा पश्चिम की ओर बहकर खंभात की खाड़ी में गिरती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "नर्मदा नदी किस दिशा में बहकर अरब सागर में गिरती है?",
+      "optionsHi": [
+        "पूर्व",
+        "पश्चिम",
+        "उत्तर",
+        "दक्षिण"
+      ]
     },
     {
       "id": "GA-GH-021",
@@ -319,7 +459,14 @@
       "topic": "History",
       "difficulty": "medium",
       "explanationHi": "लोथल गुजरात में स्थित हड़प्पा सभ्यता का प्रमुख बंदरगाह था।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सिंधु घाटी सभ्यता का प्रमुख बंदरगाह कौन-सा था?",
+      "optionsHi": [
+        "कालीबंगा",
+        "लोथल",
+        "राखीगढ़ी",
+        "बनावली"
+      ]
     },
     {
       "id": "GA-GH-022",
@@ -334,7 +481,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "मोहनजोदड़ो में प्रसिद्ध महान स्नानागार मिला है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "महान स्नानागार कहाँ मिला है?",
+      "optionsHi": [
+        "हड़प्पा",
+        "मोहनजोदड़ो",
+        "धोलावीरा",
+        "लोथल"
+      ]
     },
     {
       "id": "GA-GH-023",
@@ -349,7 +503,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "अशोक मौर्य वंश के प्रमुख सम्राट थे।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सम्राट अशोक किस वंश से संबंधित थे?",
+      "optionsHi": [
+        "गुप्त",
+        "मौर्य",
+        "कुषाण",
+        "चोल"
+      ]
     },
     {
       "id": "GA-GH-024",
@@ -364,7 +525,14 @@
       "topic": "History",
       "difficulty": "medium",
       "explanationHi": "कलिंग युद्ध के बाद अशोक बौद्ध धम्म की ओर उन्मुख हुए।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कलिंग युद्ध के बाद अशोक ने किस धर्म को अपनाने का समर्थन किया?",
+      "optionsHi": [
+        "जैन धर्म",
+        "बौद्ध धर्म",
+        "शैव धर्म",
+        "वैष्णव धर्म"
+      ]
     },
     {
       "id": "GA-GH-025",
@@ -379,7 +547,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "कला, साहित्य और विज्ञान की उपलब्धियों के कारण गुप्त काल को स्वर्ण युग कहा जाता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "गुप्त काल को प्रायः किस नाम से जाना जाता है?",
+      "optionsHi": [
+        "लौह युग",
+        "स्वर्ण युग",
+        "वैदिक युग",
+        "भक्ति युग"
+      ]
     },
     {
       "id": "GA-GH-026",
@@ -394,7 +569,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "नालंदा के अवशेष बिहार में स्थित हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "नालंदा प्राचीन विश्वविद्यालय वर्तमान में किस राज्य में है?",
+      "optionsHi": [
+        "उत्तर प्रदेश",
+        "बिहार",
+        "मध्य प्रदेश",
+        "ओडिशा"
+      ]
     },
     {
       "id": "GA-GH-027",
@@ -409,7 +591,14 @@
       "topic": "History",
       "difficulty": "medium",
       "explanationHi": "कुतुबुद्दीन ऐबक ने 1206 में गुलाम वंश की स्थापना की।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दिल्ली सल्तनत का पहला शासक किसे माना जाता है?",
+      "optionsHi": [
+        "इल्तुतमिश",
+        "कुतुबुद्दीन ऐबक",
+        "बलबन",
+        "अलाउद्दीन खिलजी"
+      ]
     },
     {
       "id": "GA-GH-028",
@@ -424,7 +613,14 @@
       "topic": "History",
       "difficulty": "medium",
       "explanationHi": "हरिहर और बुक्का ने 1336 में विजयनगर साम्राज्य की स्थापना की।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "विजयनगर साम्राज्य की स्थापना किसने की थी?",
+      "optionsHi": [
+        "कृष्णदेवराय और रामराय",
+        "हरिहर और बुक्का",
+        "पुलकेशिन और विक्रमादित्य",
+        "राजराज और राजेंद्र"
+      ]
     },
     {
       "id": "GA-GH-029",
@@ -439,7 +635,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "1526 के प्रथम पानीपत युद्ध में बाबर ने इब्राहिम लोदी को हराया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पानीपत का प्रथम युद्ध किस वर्ष हुआ था?",
+      "optionsHi": [
+        "1526",
+        "1556",
+        "1761",
+        "1498"
+      ]
     },
     {
       "id": "GA-GH-030",
@@ -454,7 +657,14 @@
       "topic": "History",
       "difficulty": "medium",
       "explanationHi": "राजा टोडरमल अकबर की भूमि-राजस्व व्यवस्था के लिए प्रसिद्ध हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "अकबर के शासन में राजस्व व्यवस्था से किसका नाम प्रमुखता से जुड़ा है?",
+      "optionsHi": [
+        "तानसेन",
+        "टोडरमल",
+        "बीरबल",
+        "मान सिंह"
+      ]
     },
     {
       "id": "GA-GH-031",
@@ -469,7 +679,14 @@
       "topic": "History",
       "difficulty": "medium",
       "explanationHi": "शिवाजी का राज्याभिषेक 1674 में रायगढ़ में हुआ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "शिवाजी का राज्याभिषेक किस वर्ष हुआ?",
+      "optionsHi": [
+        "1659",
+        "1674",
+        "1680",
+        "1707"
+      ]
     },
     {
       "id": "GA-GH-032",
@@ -484,7 +701,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "1857 का व्यापक विद्रोह 10 मई को मेरठ से शुरू हुआ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "1857 के विद्रोह की शुरुआत किस स्थान से हुई?",
+      "optionsHi": [
+        "कानपुर",
+        "झाँसी",
+        "मेरठ",
+        "लखनऊ"
+      ]
     },
     {
       "id": "GA-GH-033",
@@ -499,7 +723,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में हुई।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई?",
+      "optionsHi": [
+        "1885",
+        "1905",
+        "1919",
+        "1942"
+      ]
     },
     {
       "id": "GA-GH-034",
@@ -514,7 +745,14 @@
       "topic": "History",
       "difficulty": "medium",
       "explanationHi": "1885 के प्रथम अधिवेशन की अध्यक्षता डब्ल्यू. सी. बनर्जी ने की।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष कौन थे?",
+      "optionsHi": [
+        "दादाभाई नौरोजी",
+        "डब्ल्यू. सी. बनर्जी",
+        "ए. ओ. ह्यूम",
+        "गोपाल कृष्ण गोखले"
+      ]
     },
     {
       "id": "GA-GH-035",
@@ -529,7 +767,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "जलियांवाला बाग की घटना 13 अप्रैल 1919 को हुई।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "जलियांवाला बाग हत्याकांड किस वर्ष हुआ?",
+      "optionsHi": [
+        "1905",
+        "1919",
+        "1922",
+        "1930"
+      ]
     },
     {
       "id": "GA-GH-036",
@@ -544,7 +789,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "1930 का दांडी मार्च नमक कानून के विरोध में सविनय अवज्ञा आंदोलन का आरंभ था।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दांडी मार्च किस आंदोलन से संबंधित था?",
+      "optionsHi": [
+        "भारत छोड़ो आंदोलन",
+        "नमक सत्याग्रह",
+        "असहयोग आंदोलन",
+        "स्वदेशी आंदोलन"
+      ]
     },
     {
       "id": "GA-GH-037",
@@ -559,7 +811,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "अगस्त 1942 में भारत छोड़ो आंदोलन शुरू हुआ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत छोड़ो आंदोलन किस वर्ष शुरू हुआ?",
+      "optionsHi": [
+        "1930",
+        "1935",
+        "1942",
+        "1946"
+      ]
     },
     {
       "id": "GA-GH-038",
@@ -574,7 +833,14 @@
       "topic": "History",
       "difficulty": "easy",
       "explanationHi": "सुभाष चंद्र बोस ने आजाद हिंद फौज का नेतृत्व किया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "आजाद हिंद फौज का नेतृत्व किसने किया?",
+      "optionsHi": [
+        "लाला लाजपत राय",
+        "सुभाष चंद्र बोस",
+        "सरदार पटेल",
+        "बाल गंगाधर तिलक"
+      ]
     },
     {
       "id": "GA-GH-039",
@@ -589,7 +855,14 @@
       "topic": "History",
       "difficulty": "medium",
       "explanationHi": "भारतीय स्वतंत्रता अधिनियम 1947 ने ब्रिटिश शासन समाप्त कर सत्ता हस्तांतरण का प्रावधान किया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत को स्वतंत्रता किस अधिनियम के बाद मिली?",
+      "optionsHi": [
+        "भारत शासन अधिनियम 1935",
+        "भारतीय स्वतंत्रता अधिनियम 1947",
+        "रेग्युलेटिंग एक्ट 1773",
+        "चार्टर एक्ट 1833"
+      ]
     },
     {
       "id": "GA-GH-040",
@@ -604,7 +877,14 @@
       "topic": "Polity",
       "difficulty": "medium",
       "explanationHi": "संविधान सभा की पहली बैठक 9 दिसंबर 1946 को हुई थी।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "संविधान सभा की पहली बैठक कब हुई?",
+      "optionsHi": [
+        "9 दिसंबर 1946",
+        "15 अगस्त 1947",
+        "26 नवंबर 1949",
+        "26 जनवरी 1950"
+      ]
     }
   ]
 }
