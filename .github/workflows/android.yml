@@ -42,11 +42,9 @@ jobs:
           cp MainActivity.java app/src/main/java/com/meraenglishai/app/MainActivity.java
           cp AndroidManifest.xml app/src/main/AndroidManifest.xml
           cp build.gradle app/build.gradle
-          if [ -f google-services.json ]; then cp google-services.json app/google-services.json; fi
           cat > build.gradle <<'EOF'
           plugins {
               id 'com.android.application' version '8.9.1' apply false
-              id 'com.google.gms.google-services' version '4.6.0' apply false
           }
           EOF
           cat > app/src/main/res/values/styles.xml <<'EOF'
@@ -78,7 +76,6 @@ jobs:
           PY
           node --input-type=module --check < /tmp/live-coach-check.js
           python3 -m py_compile integrate_ai_coach.py
-          if [ ! -f google-services.json ]; then echo 'Firebase config not present: OTP screen will safely block access until configured.'; fi
           python3 scripts/audit_exam_banks.py
           python3 scripts/validate_mobile_readiness.py
           python3 - <<'PY'
