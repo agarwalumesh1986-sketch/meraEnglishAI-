@@ -19,7 +19,14 @@
       "topic": "Indian Culture",
       "difficulty": "easy",
       "explanationHi": "जन गण मन की रचना रवीन्द्रनाथ टैगोर ने की थी।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय गान किसने लिखा?",
+      "optionsHi": [
+        "रवीन्द्रनाथ टैगोर",
+        "बंकिमचंद्र चट्टोपाध्याय",
+        "सरोजिनी नायडू",
+        "मुंशी प्रेमचंद"
+      ]
     },
     {
       "id": "GA-IC-002",
@@ -34,7 +41,14 @@
       "topic": "Indian Literature",
       "difficulty": "medium",
       "explanationHi": "वंदे मातरम् बंकिमचंद्र चट्टोपाध्याय के उपन्यास आनंदमठ में शामिल है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'वंदे मातरम्' किस उपन्यास से लिया गया है?",
+      "optionsHi": [
+        "गोदान",
+        "आनंदमठ",
+        "गीतांजलि",
+        "गबन"
+      ]
     },
     {
       "id": "GA-IC-003",
@@ -49,7 +63,14 @@
       "topic": "Indian Culture",
       "difficulty": "easy",
       "explanationHi": "वंदे मातरम् भारत का राष्ट्रीय गीत है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय गीत कौन-सा है?",
+      "optionsHi": [
+        "जन गण मन",
+        "सारे जहाँ से अच्छा",
+        "वंदे मातरम्",
+        "ऐ मेरे वतन के लोगों"
+      ]
     },
     {
       "id": "GA-IC-004",
@@ -64,7 +85,14 @@
       "topic": "Indian Dance",
       "difficulty": "easy",
       "explanationHi": "कथकली केरल की प्रसिद्ध शास्त्रीय नृत्य-नाट्य शैली है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथकली किस राज्य का शास्त्रीय नृत्य है?",
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "ओडिशा",
+        "असम"
+      ]
     },
     {
       "id": "GA-IC-005",
@@ -79,7 +107,14 @@
       "topic": "Indian Dance",
       "difficulty": "easy",
       "explanationHi": "भरतनाट्यम तमिलनाडु की प्रमुख शास्त्रीय नृत्य शैली है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भरतनाट्यम का संबंध मुख्यतः किस राज्य से है?",
+      "optionsHi": [
+        "कर्नाटक",
+        "आंध्र प्रदेश",
+        "तमिलनाडु",
+        "मणिपुर"
+      ]
     },
     {
       "id": "GA-IC-006",
@@ -94,7 +129,14 @@
       "topic": "Festivals",
       "difficulty": "easy",
       "explanationHi": "बिहू असम का प्रमुख कृषि और सांस्कृतिक त्योहार है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "बिहू किस राज्य का प्रमुख त्योहार है?",
+      "optionsHi": [
+        "असम",
+        "बिहार",
+        "पंजाब",
+        "गोवा"
+      ]
     },
     {
       "id": "GA-IC-007",
@@ -109,7 +151,14 @@
       "topic": "Festivals",
       "difficulty": "easy",
       "explanationHi": "ओणम केरल का प्रमुख फसल और सांस्कृतिक उत्सव है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "ओणम मुख्यतः किस राज्य में मनाया जाता है?",
+      "optionsHi": [
+        "गुजरात",
+        "केरल",
+        "राजस्थान",
+        "महाराष्ट्र"
+      ]
     },
     {
       "id": "GA-IC-008",
@@ -124,7 +173,14 @@
       "topic": "Festivals",
       "difficulty": "medium",
       "explanationHi": "लोहड़ी पंजाब और उत्तर भारत के कुछ क्षेत्रों में मनाई जाती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "लोहड़ी किस क्षेत्र में विशेष रूप से लोकप्रिय है?",
+      "optionsHi": [
+        "पंजाब",
+        "केरल",
+        "मिजोरम",
+        "सिक्किम"
+      ]
     },
     {
       "id": "GA-IC-009",
@@ -139,7 +195,14 @@
       "topic": "Heritage",
       "difficulty": "easy",
       "explanationHi": "कोणार्क का सूर्य मंदिर ओडिशा में स्थित यूनेस्को विश्व धरोहर स्थल है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कोणार्क सूर्य मंदिर किस राज्य में है?",
+      "optionsHi": [
+        "ओडिशा",
+        "मध्य प्रदेश",
+        "उत्तर प्रदेश",
+        "कर्नाटक"
+      ]
     },
     {
       "id": "GA-IC-010",
@@ -154,7 +217,14 @@
       "topic": "Heritage",
       "difficulty": "easy",
       "explanationHi": "खजुराहो के प्रसिद्ध मंदिर मध्य प्रदेश में हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "खजुराहो के मंदिर किस राज्य में स्थित हैं?",
+      "optionsHi": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "बिहार",
+        "तेलंगाना"
+      ]
     },
     {
       "id": "GA-IC-011",
@@ -169,7 +239,14 @@
       "topic": "Heritage",
       "difficulty": "easy",
       "explanationHi": "अजंता की बौद्ध गुफाएँ महाराष्ट्र में स्थित हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "अजंता की गुफाएँ किस राज्य में हैं?",
+      "optionsHi": [
+        "महाराष्ट्र",
+        "गुजरात",
+        "ओडिशा",
+        "छत्तीसगढ़"
+      ]
     },
     {
       "id": "GA-IC-012",
@@ -184,7 +261,14 @@
       "topic": "Heritage",
       "difficulty": "medium",
       "explanationHi": "हम्पी विजयनगर साम्राज्य की राजधानी थी और कर्नाटक में है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "हम्पी के ऐतिहासिक अवशेष किस राज्य में हैं?",
+      "optionsHi": [
+        "केरल",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "गोवा"
+      ]
     },
     {
       "id": "GA-IC-013",
@@ -199,7 +283,14 @@
       "topic": "Heritage",
       "difficulty": "easy",
       "explanationHi": "सांची स्तूप मध्य प्रदेश में स्थित प्रसिद्ध बौद्ध स्मारक है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सांची स्तूप किस राज्य में स्थित है?",
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "उत्तर प्रदेश",
+        "बिहार",
+        "झारखंड"
+      ]
     },
     {
       "id": "GA-IC-014",
@@ -214,7 +305,14 @@
       "topic": "Heritage",
       "difficulty": "easy",
       "explanationHi": "ताजमहल आगरा में यमुना नदी के दाहिने किनारे पर है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "ताजमहल किस नदी के किनारे स्थित है?",
+      "optionsHi": [
+        "गंगा",
+        "यमुना",
+        "गोदावरी",
+        "नर्मदा"
+      ]
     },
     {
       "id": "GA-IC-015",
@@ -229,7 +327,14 @@
       "topic": "Important Days",
       "difficulty": "medium",
       "explanationHi": "28 फरवरी को रमन प्रभाव की खोज की स्मृति में राष्ट्रीय विज्ञान दिवस मनाया जाता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत में राष्ट्रीय विज्ञान दिवस कब मनाया जाता है?",
+      "optionsHi": [
+        "15 जनवरी",
+        "28 फरवरी",
+        "5 जून",
+        "11 मई"
+      ]
     },
     {
       "id": "GA-IC-016",
@@ -244,7 +349,14 @@
       "topic": "Important Days",
       "difficulty": "easy",
       "explanationHi": "12 जनवरी को स्वामी विवेकानंद की जयंती पर राष्ट्रीय युवा दिवस मनाया जाता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "राष्ट्रीय युवा दिवस किसकी जयंती पर मनाया जाता है?",
+      "optionsHi": [
+        "महात्मा गांधी",
+        "स्वामी विवेकानंद",
+        "भगत सिंह",
+        "डॉ. आंबेडकर"
+      ]
     },
     {
       "id": "GA-IC-017",
@@ -259,7 +371,14 @@
       "topic": "Important Days",
       "difficulty": "easy",
       "explanationHi": "5 सितंबर डॉ. सर्वपल्ली राधाकृष्णन की जयंती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "शिक्षक दिवस भारत में कब मनाया जाता है?",
+      "optionsHi": [
+        "5 सितंबर",
+        "14 नवंबर",
+        "2 अक्टूबर",
+        "26 नवंबर"
+      ]
     },
     {
       "id": "GA-IC-018",
@@ -274,7 +393,14 @@
       "topic": "Important Days",
       "difficulty": "easy",
       "explanationHi": "14 नवंबर पंडित जवाहरलाल नेहरू की जयंती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "बाल दिवस भारत में किस दिन मनाया जाता है?",
+      "optionsHi": [
+        "14 नवंबर",
+        "20 नवंबर",
+        "5 सितंबर",
+        "24 जनवरी"
+      ]
     },
     {
       "id": "GA-IC-019",
@@ -289,7 +415,14 @@
       "topic": "Awards",
       "difficulty": "easy",
       "explanationHi": "भारत रत्न भारत का सर्वोच्च नागरिक सम्मान है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का सर्वोच्च नागरिक सम्मान कौन-सा है?",
+      "optionsHi": [
+        "पद्मश्री",
+        "पद्मभूषण",
+        "भारत रत्न",
+        "परमवीर चक्र"
+      ]
     },
     {
       "id": "GA-IC-020",
@@ -304,7 +437,14 @@
       "topic": "Awards",
       "difficulty": "medium",
       "explanationHi": "दादासाहेब फाल्के पुरस्कार भारतीय सिनेमा में आजीवन योगदान के लिए दिया जाता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दादासाहेब फाल्के पुरस्कार किस क्षेत्र में दिया जाता है?",
+      "optionsHi": [
+        "खेल",
+        "सिनेमा",
+        "विज्ञान",
+        "साहित्य"
+      ]
     },
     {
       "id": "GA-IC-021",
@@ -319,7 +459,14 @@
       "topic": "Awards",
       "difficulty": "medium",
       "explanationHi": "ज्ञानपीठ भारत का प्रमुख साहित्यिक सम्मान है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "ज्ञानपीठ पुरस्कार मुख्यतः किस क्षेत्र में दिया जाता है?",
+      "optionsHi": [
+        "साहित्य",
+        "चिकित्सा",
+        "खेल",
+        "पत्रकारिता"
+      ]
     },
     {
       "id": "GA-IC-022",
@@ -334,7 +481,14 @@
       "topic": "Awards",
       "difficulty": "easy",
       "explanationHi": "अर्जुन पुरस्कार खेलों में उत्कृष्ट प्रदर्शन के लिए दिया जाता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "अर्जुन पुरस्कार किस क्षेत्र से संबंधित है?",
+      "optionsHi": [
+        "संगीत",
+        "खेल",
+        "कृषि",
+        "सिनेमा"
+      ]
     },
     {
       "id": "GA-IC-023",
@@ -349,7 +503,14 @@
       "topic": "Indian Literature",
       "difficulty": "easy",
       "explanationHi": "गीतांजलि रवीन्द्रनाथ टैगोर की प्रसिद्ध काव्य-कृति है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'गीतांजलि' के लेखक कौन हैं?",
+      "optionsHi": [
+        "रवीन्द्रनाथ टैगोर",
+        "हरिवंश राय बच्चन",
+        "प्रेमचंद",
+        "महादेवी वर्मा"
+      ]
     },
     {
       "id": "GA-IC-024",
@@ -364,7 +525,14 @@
       "topic": "Indian Literature",
       "difficulty": "easy",
       "explanationHi": "गोदान मुंशी प्रेमचंद का प्रसिद्ध हिंदी उपन्यास है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'गोदान' उपन्यास किसने लिखा?",
+      "optionsHi": [
+        "जयशंकर प्रसाद",
+        "मुंशी प्रेमचंद",
+        "फणीश्वरनाथ रेणु",
+        "रामधारी सिंह दिनकर"
+      ]
     },
     {
       "id": "GA-IC-025",
@@ -379,7 +547,14 @@
       "topic": "Indian Literature",
       "difficulty": "medium",
       "explanationHi": "मधुशाला हरिवंश राय बच्चन की प्रसिद्ध काव्य-कृति है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'मधुशाला' के रचयिता कौन हैं?",
+      "optionsHi": [
+        "सुमित्रानंदन पंत",
+        "हरिवंश राय बच्चन",
+        "महादेवी वर्मा",
+        "मैथिलीशरण गुप्त"
+      ]
     },
     {
       "id": "GA-IC-026",
@@ -394,7 +569,14 @@
       "topic": "Indian Science",
       "difficulty": "easy",
       "explanationHi": "आर्यभट्ट भारत का पहला उपग्रह था, जिसे 1975 में प्रक्षेपित किया गया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का पहला उपग्रह कौन-सा था?",
+      "optionsHi": [
+        "भास्कर",
+        "आर्यभट्ट",
+        "रोहिणी",
+        "इनसैट-1A"
+      ]
     },
     {
       "id": "GA-IC-027",
@@ -409,7 +591,14 @@
       "topic": "Indian Science",
       "difficulty": "easy",
       "explanationHi": "भारतीय अंतरिक्ष अनुसंधान संगठन का मुख्यालय बेंगलुरु में है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का मुख्यालय किस शहर में है?",
+      "optionsHi": [
+        "हैदराबाद",
+        "बेंगलुरु",
+        "नई दिल्ली",
+        "चेन्नई"
+      ]
     },
     {
       "id": "GA-IC-028",
@@ -424,7 +613,14 @@
       "topic": "Indian Science",
       "difficulty": "medium",
       "explanationHi": "चंद्रयान-1 भारत का पहला चंद्र अन्वेषण मिशन था, जो 2008 में प्रक्षेपित हुआ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का पहला चंद्र मिशन कौन-सा था?",
+      "optionsHi": [
+        "मंगलयान",
+        "चंद्रयान-1",
+        "चंद्रयान-2",
+        "आदित्य-L1"
+      ]
     },
     {
       "id": "GA-IC-029",
@@ -439,7 +635,14 @@
       "topic": "Indian Economy",
       "difficulty": "easy",
       "explanationHi": "हरित क्रांति ने उच्च उपज वाले बीजों और आधुनिक कृषि तकनीकों से खाद्यान्न उत्पादन बढ़ाया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत में हरित क्रांति का संबंध मुख्यतः किससे है?",
+      "optionsHi": [
+        "दूध उत्पादन",
+        "खाद्यान्न उत्पादन",
+        "मछली उत्पादन",
+        "तेल उत्पादन"
+      ]
     },
     {
       "id": "GA-IC-030",
@@ -454,7 +657,14 @@
       "topic": "Indian Economy",
       "difficulty": "easy",
       "explanationHi": "श्वेत क्रांति भारत में दूध उत्पादन बढ़ाने के अभियान से जुड़ी है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "श्वेत क्रांति का संबंध किससे है?",
+      "optionsHi": [
+        "दूध उत्पादन",
+        "गेहूँ उत्पादन",
+        "कोयला उत्पादन",
+        "रेशम उत्पादन"
+      ]
     },
     {
       "id": "GA-IC-031",
@@ -469,7 +679,14 @@
       "topic": "Indian Economy",
       "difficulty": "medium",
       "explanationHi": "ऑपरेशन फ्लड ने सहकारी व्यवस्था के माध्यम से भारत के दुग्ध क्षेत्र को मजबूत किया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "ऑपरेशन फ्लड किस क्षेत्र से संबंधित था?",
+      "optionsHi": [
+        "दुग्ध विकास",
+        "सिंचाई",
+        "अंतरिक्ष",
+        "सड़क निर्माण"
+      ]
     },
     {
       "id": "GA-IC-032",
@@ -484,7 +701,14 @@
       "topic": "Polity",
       "difficulty": "medium",
       "explanationHi": "73वें संविधान संशोधन ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत में पंचायती राज संस्थाओं को संवैधानिक दर्जा किस संशोधन से मिला?",
+      "optionsHi": [
+        "42वाँ",
+        "44वाँ",
+        "73वाँ",
+        "86वाँ"
+      ]
     },
     {
       "id": "GA-IC-033",
@@ -499,7 +723,14 @@
       "topic": "Polity",
       "difficulty": "medium",
       "explanationHi": "74वें संविधान संशोधन का संबंध शहरी स्थानीय निकायों से है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "नगरपालिकाओं से संबंधित संविधान संशोधन कौन-सा है?",
+      "optionsHi": [
+        "52वाँ",
+        "61वाँ",
+        "74वाँ",
+        "91वाँ"
+      ]
     },
     {
       "id": "GA-IC-034",
@@ -514,7 +745,14 @@
       "topic": "Polity",
       "difficulty": "hard",
       "explanationHi": "अनुच्छेद 148 भारत के CAG के पद और नियुक्ति से संबंधित है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) का उल्लेख संविधान के किस अनुच्छेद में है?",
+      "optionsHi": [
+        "अनुच्छेद 148",
+        "अनुच्छेद 280",
+        "अनुच्छेद 324",
+        "अनुच्छेद 356"
+      ]
     },
     {
       "id": "GA-IC-035",
@@ -529,7 +767,14 @@
       "topic": "Polity",
       "difficulty": "medium",
       "explanationHi": "अनुच्छेद 324 चुनावों के अधीक्षण, निर्देशन और नियंत्रण का प्रावधान करता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत के चुनाव आयोग का उल्लेख किस अनुच्छेद में है?",
+      "optionsHi": [
+        "अनुच्छेद 110",
+        "अनुच्छेद 280",
+        "अनुच्छेद 324",
+        "अनुच्छेद 368"
+      ]
     },
     {
       "id": "GA-IC-036",
@@ -544,7 +789,14 @@
       "topic": "Polity",
       "difficulty": "medium",
       "explanationHi": "42वें संविधान संशोधन, 1976 द्वारा मौलिक कर्तव्य जोड़े गए।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय संविधान में मौलिक कर्तव्य किस संशोधन द्वारा जोड़े गए?",
+      "optionsHi": [
+        "24वाँ",
+        "42वाँ",
+        "44वाँ",
+        "52वाँ"
+      ]
     },
     {
       "id": "GA-IC-037",
@@ -559,7 +811,14 @@
       "topic": "Indian Environment",
       "difficulty": "medium",
       "explanationHi": "गंगा नदी डॉल्फिन भारत का राष्ट्रीय जलीय जीव है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय जलीय जीव कौन-सा है?",
+      "optionsHi": [
+        "नीली व्हेल",
+        "गंगा नदी डॉल्फिन",
+        "मगरमच्छ",
+        "कछुआ"
+      ]
     },
     {
       "id": "GA-IC-038",
@@ -574,7 +833,14 @@
       "topic": "Indian Environment",
       "difficulty": "easy",
       "explanationHi": "बरगद भारत का राष्ट्रीय वृक्ष है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय वृक्ष कौन-सा है?",
+      "optionsHi": [
+        "नीम",
+        "पीपल",
+        "बरगद",
+        "साल"
+      ]
     },
     {
       "id": "GA-IC-039",
@@ -589,7 +855,14 @@
       "topic": "Indian Environment",
       "difficulty": "easy",
       "explanationHi": "कमल भारत का राष्ट्रीय पुष्प है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय फूल कौन-सा है?",
+      "optionsHi": [
+        "गुलाब",
+        "कमल",
+        "गेंदा",
+        "चमेली"
+      ]
     },
     {
       "id": "GA-IC-040",
@@ -604,7 +877,14 @@
       "topic": "Indian Environment",
       "difficulty": "easy",
       "explanationHi": "आम भारत का राष्ट्रीय फल है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय फल कौन-सा है?",
+      "optionsHi": [
+        "सेब",
+        "आम",
+        "केला",
+        "अमरूद"
+      ]
     }
   ]
 }
