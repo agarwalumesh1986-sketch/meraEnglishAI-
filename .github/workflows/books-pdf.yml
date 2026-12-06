@@ -1,0 +1,37 @@
+name: Build bilingual book PDFs
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'books/**/*.md'
+      - '.github/workflows/books-pdf.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build-pdfs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install PDF tools and fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core
+      - name: Build four clearly labelled working-draft PDFs
+        run: |
+          mkdir -p dist
+          pandoc books/english-language/FOUNDATION_BOOK_DRAFT_01.md -o dist/Mera-English-AI-English-Language-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc books/reasoning/REASONING_BOOK_DRAFT_01.md -o dist/Mera-English-AI-Reasoning-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc books/quantitative-aptitude/QUANTITATIVE_APTITUDE_BOOK_DRAFT_01.md -o dist/Mera-English-AI-Quantitative-Aptitude-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc books/general-awareness/GENERAL_AWARENESS_BOOK_DRAFT_01.md -o dist/Mera-English-AI-General-Awareness-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          ls -lh dist
+      - name: Upload PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: mera-english-ai-four-book-working-drafts
+          path: dist/*.pdf
+          if-no-files-found: error
+          retention-days: 30
