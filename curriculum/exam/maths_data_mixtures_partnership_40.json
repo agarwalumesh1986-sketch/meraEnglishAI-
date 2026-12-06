@@ -19,7 +19,14 @@
       "topic": "Data Interpretation",
       "difficulty": "hard",
       "explanationHi": "कुल = 2000+2500 = ₹4,500।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक दुकान की सोमवार बिक्री ₹2,000 और मंगलवार बिक्री ₹2,500 है। कुल बिक्री?",
+      "optionsHi": [
+        "₹4,500",
+        "₹4,000",
+        "₹5,000",
+        "₹3,500"
+      ]
     },
     {
       "id": "MA-DI-002",
@@ -34,7 +41,14 @@
       "topic": "Data Interpretation",
       "difficulty": "easy",
       "explanationHi": "अंतर = 2500−2000 = ₹500।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "ऊपर की बिक्री में मंगलवार की बिक्री सोमवार से कितनी अधिक है?",
+      "optionsHi": [
+        "₹500",
+        "₹400",
+        "₹600",
+        "₹300"
+      ]
     },
     {
       "id": "MA-DI-003",
@@ -49,7 +63,14 @@
       "topic": "Data Interpretation",
       "difficulty": "easy",
       "explanationHi": "कुल विद्यार्थी = 20+30 = 50।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक कक्षा में 20 लड़के और 30 लड़कियाँ हैं। कुल विद्यार्थी?",
+      "optionsHi": [
+        "50",
+        "40",
+        "60",
+        "45"
+      ]
     },
     {
       "id": "MA-DI-004",
@@ -64,7 +85,14 @@
       "topic": "Data Interpretation",
       "difficulty": "medium",
       "explanationHi": "30/50×100 = 60%।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कक्षा के कुल विद्यार्थियों में लड़कियों का प्रतिशत?",
+      "optionsHi": [
+        "60%",
+        "50%",
+        "40%",
+        "70%"
+      ]
     },
     {
       "id": "MA-DI-005",
@@ -79,7 +107,14 @@
       "topic": "Data Interpretation",
       "difficulty": "easy",
       "explanationHi": "वृद्धि ₹3,000; 3000/12000×100=25%।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक परिवार का मासिक खर्च ₹12,000 से ₹15,000 हुआ। वृद्धि?",
+      "optionsHi": [
+        "25%",
+        "20%",
+        "30%",
+        "15%"
+      ]
     },
     {
       "id": "MA-DI-006",
@@ -94,7 +129,14 @@
       "topic": "Data Interpretation",
       "difficulty": "easy",
       "explanationHi": "योग 100; औसत 100÷5=20।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक दुकान ने 5 दिनों में 10, 15, 20, 25, 30 वस्तुएँ बेचीं। औसत?",
+      "optionsHi": [
+        "20",
+        "18",
+        "22",
+        "25"
+      ]
     },
     {
       "id": "MA-DI-007",
@@ -109,7 +151,14 @@
       "topic": "Data Interpretation",
       "difficulty": "medium",
       "explanationHi": "60/80×100 = 75%।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "किसी परीक्षा में 80 में से 60 अंक मिले। प्रतिशत?",
+      "optionsHi": [
+        "75%",
+        "70%",
+        "80%",
+        "65%"
+      ]
     },
     {
       "id": "MA-DI-008",
@@ -124,7 +173,14 @@
       "topic": "Data Interpretation",
       "difficulty": "easy",
       "explanationHi": "40+50+60 = 150।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक चार्ट में A=40, B=50, C=60 इकाइयाँ हैं। कुल?",
+      "optionsHi": [
+        "150",
+        "140",
+        "160",
+        "130"
+      ]
     },
     {
       "id": "MA-DI-009",
@@ -139,7 +195,14 @@
       "topic": "Data Interpretation",
       "difficulty": "easy",
       "explanationHi": "वृद्धि 20; 20/100×100=20%।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A का उत्पादन 100 से 120 हुआ। प्रतिशत वृद्धि?",
+      "optionsHi": [
+        "20%",
+        "10%",
+        "25%",
+        "15%"
+      ]
     },
     {
       "id": "MA-DI-010",
@@ -154,7 +217,14 @@
       "topic": "Data Interpretation",
       "difficulty": "medium",
       "explanationHi": "योग ₹2,700; 2700÷3=₹900।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹800, ₹900 और ₹1,000 का औसत?",
+      "optionsHi": [
+        "₹900",
+        "₹850",
+        "₹950",
+        "₹920"
+      ]
     },
     {
       "id": "MA-DI-011",
@@ -169,7 +239,14 @@
       "topic": "Ratio",
       "difficulty": "hard",
       "explanationHi": "अंतर 1 भाग=12; छोटी संख्या 3×12=36।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दो संख्याओं का अनुपात 3:4 है और अंतर 12 है। छोटी संख्या?",
+      "optionsHi": [
+        "36",
+        "24",
+        "48",
+        "30"
+      ]
     },
     {
       "id": "MA-DI-012",
@@ -184,7 +261,14 @@
       "topic": "Ratio",
       "difficulty": "easy",
       "explanationHi": "कुल 13 भाग; एक भाग 6; B=8×6=48।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A:B=5:8 और कुल 78 है। B कितना?",
+      "optionsHi": [
+        "48",
+        "30",
+        "45",
+        "52"
+      ]
     },
     {
       "id": "MA-DI-013",
@@ -199,7 +283,14 @@
       "topic": "Ratio",
       "difficulty": "medium",
       "explanationHi": "कुल 6 भाग; एक भाग ₹200; सबसे बड़ा ₹600।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹1,200 को 1:2:3 में बाँटें। सबसे बड़ा हिस्सा?",
+      "optionsHi": [
+        "₹600",
+        "₹400",
+        "₹300",
+        "₹500"
+      ]
     },
     {
       "id": "MA-DI-014",
@@ -214,7 +305,14 @@
       "topic": "Mixture",
       "difficulty": "easy",
       "explanationHi": "कुल 4 भाग; पानी 1 भाग = 20÷4=5 लीटर।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "20 लीटर मिश्रण में दूध और पानी 3:1 हैं। पानी कितना?",
+      "optionsHi": [
+        "5 लीटर",
+        "10 लीटर",
+        "15 लीटर",
+        "4 लीटर"
+      ]
     },
     {
       "id": "MA-DI-015",
@@ -229,7 +327,14 @@
       "topic": "Mixture",
       "difficulty": "easy",
       "explanationHi": "कुल 8 भाग; एक भाग 5 लीटर; दूध 7×5=35 लीटर।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "40 लीटर मिश्रण में दूध:पानी=7:1 है। दूध?",
+      "optionsHi": [
+        "35 लीटर",
+        "30 लीटर",
+        "32 लीटर",
+        "28 लीटर"
+      ]
     },
     {
       "id": "MA-DI-016",
@@ -244,7 +349,14 @@
       "topic": "Mixture",
       "difficulty": "medium",
       "explanationHi": "बराबर मात्रा में औसत = (40+60)÷2=₹50।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹40/kg और ₹60/kg के चावल बराबर मात्रा में मिलाए। औसत कीमत?",
+      "optionsHi": [
+        "₹50/kg",
+        "₹45/kg",
+        "₹55/kg",
+        "₹48/kg"
+      ]
     },
     {
       "id": "MA-DI-017",
@@ -259,7 +371,14 @@
       "topic": "Mixture",
       "difficulty": "easy",
       "explanationHi": "कुल लागत 2000+3000=5000; कुल 20 kg; ₹250/kg।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "10 kg चाय ₹200/kg और 10 kg ₹300/kg मिलाई। मिश्रण का प्रति kg मूल्य?",
+      "optionsHi": [
+        "₹250",
+        "₹240",
+        "₹260",
+        "₹200"
+      ]
     },
     {
       "id": "MA-DI-018",
@@ -274,7 +393,14 @@
       "topic": "Partnership",
       "difficulty": "easy",
       "explanationHi": "पूँजी अनुपात 1:2; A का हिस्सा 1/3×6000=₹2,000।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A ने ₹5,000 और B ने ₹10,000 समान समय के लिए लगाए। ₹6,000 लाभ में A का हिस्सा?",
+      "optionsHi": [
+        "₹2,000",
+        "₹3,000",
+        "₹4,000",
+        "₹1,500"
+      ]
     },
     {
       "id": "MA-DI-019",
@@ -289,7 +415,14 @@
       "topic": "Partnership",
       "difficulty": "medium",
       "explanationHi": "पूँजी×समय: 4000×12 = 6000×8 = 48000; अनुपात 1:1।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A ने ₹4,000 12 माह और B ने ₹6,000 8 माह लगाए। लाभ अनुपात?",
+      "optionsHi": [
+        "1:1",
+        "2:3",
+        "3:2",
+        "1:2"
+      ]
     },
     {
       "id": "MA-DI-020",
@@ -304,7 +437,14 @@
       "topic": "Partnership",
       "difficulty": "easy",
       "explanationHi": "कुल 3 भाग; एक ₹3,000; बड़ा हिस्सा ₹6,000।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹9,000 लाभ 2:1 के अनुपात में बाँटा। बड़े हिस्से का मूल्य?",
+      "optionsHi": [
+        "₹6,000",
+        "₹3,000",
+        "₹4,500",
+        "₹5,000"
+      ]
     },
     {
       "id": "MA-DI-021",
@@ -319,7 +459,14 @@
       "topic": "Ages",
       "difficulty": "hard",
       "explanationHi": "40:10 को 10 से भाग देने पर 4:1।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पिता की आयु 40 और पुत्र की 10 वर्ष है। आयु का अनुपात?",
+      "optionsHi": [
+        "4:1",
+        "3:1",
+        "5:2",
+        "2:1"
+      ]
     },
     {
       "id": "MA-DI-022",
@@ -334,7 +481,14 @@
       "topic": "Ages",
       "difficulty": "medium",
       "explanationHi": "बड़ी आयु = (50+10)÷2 = 30 वर्ष।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दो व्यक्तियों की आयु का योग 50 और अंतर 10 है। बड़ी आयु?",
+      "optionsHi": [
+        "30 वर्ष",
+        "20 वर्ष",
+        "25 वर्ष",
+        "35 वर्ष"
+      ]
     },
     {
       "id": "MA-DI-023",
@@ -349,7 +503,14 @@
       "topic": "Ages",
       "difficulty": "easy",
       "explanationHi": "वर्तमान आयु = 20−5 = 15 वर्ष।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "5 वर्ष बाद राम की आयु 20 होगी। वर्तमान आयु?",
+      "optionsHi": [
+        "15 वर्ष",
+        "16 वर्ष",
+        "14 वर्ष",
+        "25 वर्ष"
+      ]
     },
     {
       "id": "MA-DI-024",
@@ -364,7 +525,14 @@
       "topic": "Ages",
       "difficulty": "easy",
       "explanationHi": "A = 2×12 = 24 वर्ष।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A की वर्तमान आयु B की दोगुनी है। B=12 वर्ष, A?",
+      "optionsHi": [
+        "24 वर्ष",
+        "18 वर्ष",
+        "20 वर्ष",
+        "26 वर्ष"
+      ]
     },
     {
       "id": "MA-DI-025",
@@ -379,7 +547,14 @@
       "topic": "Unitary Method",
       "difficulty": "medium",
       "explanationHi": "कुल लागत = 12×10 = ₹120।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक व्यक्ति 12 वस्तुएँ ₹10 प्रति वस्तु पर खरीदता है। कुल लागत?",
+      "optionsHi": [
+        "₹120",
+        "₹100",
+        "₹110",
+        "₹130"
+      ]
     },
     {
       "id": "MA-DI-026",
@@ -394,7 +569,14 @@
       "topic": "Work",
       "difficulty": "easy",
       "explanationHi": "एक मशीन का उत्पादन = 400÷8 = 50 वस्तुएँ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "8 मशीनें 1 घंटे में 400 वस्तुएँ बनाती हैं। समान दर पर 1 मशीन कितनी बनाएगी?",
+      "optionsHi": [
+        "50",
+        "40",
+        "60",
+        "80"
+      ]
     },
     {
       "id": "MA-DI-027",
@@ -409,7 +591,14 @@
       "topic": "Unitary Method",
       "difficulty": "easy",
       "explanationHi": "प्रवाह = 240÷4 = 60 लीटर प्रति घंटा।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक नल 4 घंटे में 240 लीटर भरता है। प्रति घंटे प्रवाह?",
+      "optionsHi": [
+        "60 L",
+        "50 L",
+        "40 L",
+        "80 L"
+      ]
     },
     {
       "id": "MA-DI-028",
@@ -424,7 +613,14 @@
       "topic": "Unitary Method",
       "difficulty": "medium",
       "explanationHi": "एक की कीमत ₹30; पाँच की कीमत ₹150।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक वस्तु 3 के भाव ₹90 में खरीदी। 5 वस्तुओं की लागत?",
+      "optionsHi": [
+        "₹150",
+        "₹120",
+        "₹180",
+        "₹135"
+      ]
     },
     {
       "id": "MA-DI-029",
@@ -439,7 +635,14 @@
       "topic": "Percentage",
       "difficulty": "easy",
       "explanationHi": "मूल कीमत का 110%=220; मूल=220÷1.1=₹200।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक पुस्तक की कीमत 10% वस्तु एवं सेवा कर (GST) सहित ₹220 है। कर से पहले कीमत क्या थी?",
+      "optionsHi": [
+        "₹200",
+        "₹210",
+        "₹190",
+        "₹180"
+      ]
     },
     {
       "id": "MA-DI-030",
@@ -454,7 +657,14 @@
       "topic": "Discount",
       "difficulty": "easy",
       "explanationHi": "पहली छूट के बाद 450; दूसरी के बाद 450×0.9=405।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹500 पर पहले 10% और फिर 10% छूट दी। अंतिम मूल्य?",
+      "optionsHi": [
+        "₹405",
+        "₹400",
+        "₹450",
+        "₹410"
+      ]
     },
     {
       "id": "MA-DI-031",
@@ -469,7 +679,14 @@
       "topic": "Profit and Loss",
       "difficulty": "hard",
       "explanationHi": "लाभ ₹150; SP=₹1,150।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक वस्तु का CP ₹1,000 है। 15% लाभ पर SP?",
+      "optionsHi": [
+        "₹1,150",
+        "₹1,100",
+        "₹1,125",
+        "₹1,200"
+      ]
     },
     {
       "id": "MA-DI-032",
@@ -484,7 +701,14 @@
       "topic": "Profit and Loss",
       "difficulty": "easy",
       "explanationHi": "SP=80%; CP=960×100÷80=₹1,200।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक वस्तु ₹960 में 20% हानि पर बिकी। CP?",
+      "optionsHi": [
+        "₹1,200",
+        "₹1,100",
+        "₹1,150",
+        "₹1,250"
+      ]
     },
     {
       "id": "MA-DI-033",
@@ -499,7 +723,14 @@
       "topic": "Simple Interest",
       "difficulty": "easy",
       "explanationHi": "R=720×100/(4000×3)=6%।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹4,000 पर 3 वर्ष में साधारण ब्याज ₹720 है। वार्षिक दर?",
+      "optionsHi": [
+        "6%",
+        "5%",
+        "8%",
+        "7%"
+      ]
     },
     {
       "id": "MA-DI-034",
@@ -514,7 +745,14 @@
       "topic": "Simple Interest",
       "difficulty": "medium",
       "explanationHi": "SI=2500×4×2÷100=₹200।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "₹2,500 पर 4% वार्षिक दर से 2 वर्ष का ब्याज?",
+      "optionsHi": [
+        "₹200",
+        "₹150",
+        "₹250",
+        "₹180"
+      ]
     },
     {
       "id": "MA-DI-035",
@@ -529,7 +767,14 @@
       "topic": "Work",
       "difficulty": "easy",
       "explanationHi": "5/15 = 1/3 कार्य।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक काम 15 दिन में पूरा होता है। 5 दिन में कितना भाग होगा?",
+      "optionsHi": [
+        "1/3",
+        "1/5",
+        "1/2",
+        "2/3"
+      ]
     },
     {
       "id": "MA-DI-036",
@@ -544,7 +789,14 @@
       "topic": "Work",
       "difficulty": "easy",
       "explanationHi": "कम समय में काम पूरा करने वाला B तेज है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A 12 दिन में और B 6 दिन में काम करता है। तेज कौन?",
+      "optionsHi": [
+        "B",
+        "A",
+        "दोनों समान",
+        "निर्धारित नहीं"
+      ]
     },
     {
       "id": "MA-DI-037",
@@ -559,7 +811,14 @@
       "topic": "Time Speed Distance",
       "difficulty": "medium",
       "explanationHi": "गति=150÷10=15 m/s।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक ट्रेन 150 m लंबी है और 10 सेकंड में खंभा पार करती है। गति?",
+      "optionsHi": [
+        "15 m/s",
+        "10 m/s",
+        "20 m/s",
+        "25 m/s"
+      ]
     },
     {
       "id": "MA-DI-038",
@@ -574,7 +833,14 @@
       "topic": "Time Speed Distance",
       "difficulty": "easy",
       "explanationHi": "15×18/5 = 54 km/h।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "15 m/s को km/h में बदलें।",
+      "optionsHi": [
+        "54 km/h",
+        "45 km/h",
+        "60 km/h",
+        "50 km/h"
+      ]
     },
     {
       "id": "MA-DI-039",
@@ -589,7 +855,14 @@
       "topic": "Fractions",
       "difficulty": "easy",
       "explanationHi": "संख्या = 48×5÷3 = 80।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक संख्या का 3/5 भाग 48 है। संख्या?",
+      "optionsHi": [
+        "80",
+        "75",
+        "72",
+        "90"
+      ]
     },
     {
       "id": "MA-DI-040",
@@ -604,7 +877,14 @@
       "topic": "Percentage",
       "difficulty": "medium",
       "explanationHi": "संख्या = 140×100÷35 = 400।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "किसी संख्या का 35% = 140 है। संख्या?",
+      "optionsHi": [
+        "400",
+        "350",
+        "450",
+        "500"
+      ]
     }
   ]
 }
