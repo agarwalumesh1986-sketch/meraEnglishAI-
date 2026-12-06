@@ -3,7 +3,7 @@ name: Build Mera English AI Professional APK
 
 on:
   push:
-    branches: [main, "release/**"]
+    branches: [main, "release/**", "feature/**"]
   workflow_dispatch:
 
 permissions:
@@ -27,14 +27,26 @@ jobs:
         run: |
           set -e
           python3 integrate_ai_coach.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          manifest = Path("AndroidManifest.xml")
+          ET.parse(manifest)
+          xml = manifest.read_text(encoding="utf-8")
+          if 'xmlns:android="http://schemas.android.com/apk/res/android"' not in xml:
+              raise SystemExit("Android namespace prefix missing from generated manifest")
+          print("Android manifest XML and android namespace validation passed.")
+          PY
           mkdir -p app/src/main/java/com/meraenglishai/app
           mkdir -p app/src/main/res/values
           cp MainActivity.java app/src/main/java/com/meraenglishai/app/MainActivity.java
           cp AndroidManifest.xml app/src/main/AndroidManifest.xml
           cp build.gradle app/build.gradle
+          if [ -f google-services.json ]; then cp google-services.json app/google-services.json; fi
           cat > build.gradle <<'EOF'
           plugins {
               id 'com.android.application' version '8.9.1' apply false
+              id 'com.google.gms.google-services' version '4.6.0' apply false
           }
           EOF
           cat > app/src/main/res/values/styles.xml <<'EOF'
@@ -48,7 +60,7 @@ jobs:
               </style>
           </resources>
           EOF
-          echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
+          printf "org.gradle.jvmargs=-Xmx2048m\nandroid.useAndroidX=true\n" > gradle.properties
 
       - name: Validate backend and live coach JavaScript
         shell: bash
@@ -66,6 +78,7 @@ jobs:
           PY
           node --input-type=module --check < /tmp/live-coach-check.js
           python3 -m py_compile integrate_ai_coach.py
+          if [ ! -f google-services.json ]; then echo 'Firebase config not present: OTP screen will safely block access until configured.'; fi
           python3 scripts/audit_exam_banks.py
           python3 scripts/validate_mobile_readiness.py
           python3 - <<'PY'

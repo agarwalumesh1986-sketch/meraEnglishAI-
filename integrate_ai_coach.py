@@ -27,6 +27,7 @@ except ET.ParseError as exc:
     sys.exit(f"AndroidManifest.xml is invalid: {exc}")
 
 android = "{http://schemas.android.com/apk/res/android}"
+ET.register_namespace("android", "http://schemas.android.com/apk/res/android")
 root_tag = tree.getroot()
 existing_permissions = {
     node.get(android + "name") for node in root_tag.findall("uses-permission")

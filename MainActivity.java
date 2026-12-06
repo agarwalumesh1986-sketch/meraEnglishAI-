@@ -30,6 +30,14 @@ import android.widget.ImageView;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
+import android.widget.EditText;
+import android.text.InputType;
+import com.google.firebase.FirebaseApp;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.PhoneAuthOptions;
+import com.google.firebase.auth.PhoneAuthProvider;
+import com.google.firebase.auth.PhoneAuthCredential;
+import java.util.concurrent.TimeUnit;
 
 import java.util.ArrayList;
 import java.util.Locale;
@@ -57,6 +65,11 @@ public class MainActivity extends Activity {
     private TextView feedbackView;
     private boolean ttsReady = false;
     private CountDownTimer mockTimer;
+    private FirebaseAuth firebaseAuth;
+    private String phoneVerificationId = "";
+    private PhoneAuthProvider.ForceResendingToken phoneResendToken;
+    private EditText phoneNumberField, otpField;
+    private TextView phoneLoginStatus, sendOtpButton;
 
     private static final String[] questionsForReview = {
         "Choose the correct sentence.","What is the synonym of 'rapid'?","Choose the correct article.",
@@ -287,7 +300,175 @@ public class MainActivity extends Activity {
                 }
             }
         });
-        showHome();
+        if (FirebaseApp.getApps(this).isEmpty()) {
+            showFirebaseSetupRequired();
+        } else {
+            firebaseAuth = FirebaseAuth.getInstance();
+            if (firebaseAuth.getCurrentUser() != null) showHome();
+            else showPhoneLogin();
+        }
+    }
+
+    private void showFirebaseSetupRequired() {
+        root = vertical();
+        root.setPadding(dp(24), dp(36), dp(24), dp(24));
+        root.setBackgroundColor(BACKGROUND);
+        root.addView(label("Mera English AI", 27, DARK, true));
+        space(root, 18);
+        root.addView(label("मोबाइल OTP लॉगिन सेटअप बाकी है", 20, DARK, true));
+        space(root, 10);
+        root.addView(label("सुरक्षा के लिए बिना असली SMS verification के ऐप नहीं खुलेगा। Firebase Console में Phone Authentication चालू करके google-services.json जोड़ना बाकी है।", 15, MUTED, false));
+        setContentView(root);
+    }
+
+    private void showPhoneLogin() {
+        root = vertical();
+        root.setPadding(dp(24), dp(36), dp(24), dp(24));
+        root.setBackgroundColor(BACKGROUND);
+        root.addView(label("Welcome to Mera English AI", 25, DARK, true));
+        space(root, 8);
+        root.addView(label("आगे बढ़ने के लिए अपना मोबाइल नंबर verify करें।", 15, MUTED, false));
+        space(root, 26);
+        root.addView(label("मोबाइल नंबर", 14, DARK, true));
+        space(root, 8);
+        phoneNumberField = new EditText(this);
+        phoneNumberField.setSingleLine(true);
+        phoneNumberField.setInputType(InputType.TYPE_CLASS_PHONE);
+        phoneNumberField.setHint("10 अंकों का मोबाइल नंबर");
+        phoneNumberField.setTextSize(17);
+        phoneNumberField.setPadding(dp(14), dp(12), dp(14), dp(12));
+        phoneNumberField.setBackground(rounded(Color.WHITE, 14));
+        root.addView(phoneNumberField, params(-1, dp(54)));
+        space(root, 14);
+        TextView sendCode = actionButton("OTP भेजें", PURPLE, Color.WHITE);
+        sendOtpButton = sendCode;
+        sendCode.setContentDescription("OTP भेजने के लिए दबाएँ");
+        root.addView(sendCode);
+        // Visible press feedback on phones where the default ripple is subtle.
+        sendCode.setOnTouchListener((view, event) -> {
+            if (event.getAction() == android.view.MotionEvent.ACTION_DOWN) {
+                view.setAlpha(0.72f);
+                view.setScaleX(0.97f);
+                view.setScaleY(0.97f);
+            } else if (event.getAction() == android.view.MotionEvent.ACTION_UP
+                    || event.getAction() == android.view.MotionEvent.ACTION_CANCEL) {
+                view.setAlpha(1f);
+                view.setScaleX(1f);
+                view.setScaleY(1f);
+            }
+            return false;
+        });
+        sendCode.setOnClickListener(v -> requestPhoneOtp());
+        space(root, 18);
+        otpField = new EditText(this);
+        otpField.setSingleLine(true);
+        otpField.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_VARIATION_PASSWORD);
+        otpField.setHint("SMS में आया 6 अंकों का OTP");
+        otpField.setTextSize(17);
+        otpField.setPadding(dp(14), dp(12), dp(14), dp(12));
+        otpField.setBackground(rounded(Color.WHITE, 14));
+        root.addView(otpField, params(-1, dp(54)));
+        space(root, 12);
+        TextView verifyCode = actionButton("Verify करके ऐप खोलें", GREEN, Color.WHITE);
+        root.addView(verifyCode);
+        verifyCode.setOnClickListener(v -> verifyPhoneOtp());
+        space(root, 14);
+        phoneLoginStatus = label("भारत का country code +91 अपने-आप लगाया जाएगा।", 13, MUTED, false);
+        root.addView(phoneLoginStatus);
+        setContentView(root);
+    }
+
+    private void requestPhoneOtp() {
+        String digits = phoneNumberField == null ? "" : phoneNumberField.getText().toString().replaceAll("\\D", "");
+        if (digits.length() != 10) {
+            Toast.makeText(this, "कृपया सही 10 अंकों का मोबाइल नंबर डालें।", Toast.LENGTH_LONG).show();
+            return;
+        }
+        if (firebaseAuth == null || phoneLoginStatus == null) {
+            Toast.makeText(this, "लॉगिन सेवा अभी तैयार नहीं है। ऐप दोबारा खोलकर कोशिश करें।", Toast.LENGTH_LONG).show();
+            return;
+        }
+
+        String phone = "+91" + digits;
+        phoneLoginStatus.setText("OTP भेजने की तैयारी हो रही है…");
+        if (sendOtpButton != null) {
+            sendOtpButton.setText("OTP भेजा जा रहा है…");
+            sendOtpButton.setEnabled(false);
+            sendOtpButton.setAlpha(0.8f);
+        }
+        try {
+            PhoneAuthOptions options = PhoneAuthOptions.newBuilder(firebaseAuth)
+                    .setPhoneNumber(phone)
+                    .setTimeout(60L, TimeUnit.SECONDS)
+                    .setActivity(this)
+                    .setCallbacks(new PhoneAuthProvider.OnVerificationStateChangedCallbacks() {
+                        @Override public void onVerificationCompleted(PhoneAuthCredential credential) {
+                            signInWithPhoneCredential(credential);
+                        }
+                        @Override public void onVerificationFailed(com.google.firebase.FirebaseException e) {
+                            runOnUiThread(() -> {
+                                phoneLoginStatus.setText("OTP नहीं भेजा जा सका। Firebase Phone सेटिंग, SHA fingerprint और SMS सीमा जाँचें।");
+                                Toast.makeText(MainActivity.this, "OTP भेजने में समस्या आई। ऐप बंद नहीं हुआ है; सेटिंग जाँचें।", Toast.LENGTH_LONG).show();
+                                if (sendOtpButton != null) {
+                                    sendOtpButton.setEnabled(true);
+                                    sendOtpButton.setText("दोबारा OTP भेजें");
+                                    sendOtpButton.setAlpha(1f);
+                                }
+                            });
+                        }
+                        @Override public void onCodeSent(String id, PhoneAuthProvider.ForceResendingToken token) {
+                            phoneVerificationId = id;
+                            phoneResendToken = token;
+                            runOnUiThread(() -> {
+                                phoneLoginStatus.setText("OTP भेज दिया गया है। SMS में आया 6 अंकों का कोड डालें।");
+                                otpField.requestFocus();
+                                if (sendOtpButton != null) {
+                                    sendOtpButton.setEnabled(true);
+                                    sendOtpButton.setText("OTP फिर से भेजें");
+                                    sendOtpButton.setAlpha(1f);
+                                }
+                            });
+                        }
+                        @Override public void onCodeAutoRetrievalTimeOut(String id) {
+                            phoneVerificationId = id;
+                            runOnUiThread(() -> phoneLoginStatus.setText("OTP का समय पूरा हुआ। SMS कोड आए तो डालें या दोबारा OTP मँगाएँ।"));
+                        }
+                    }).build();
+
+            phoneLoginStatus.setText("OTP भेजा जा रहा है…");
+            PhoneAuthProvider.verifyPhoneNumber(options);
+        } catch (Exception e) {
+            android.util.Log.e("MeraEnglishAI", "Phone OTP request failed", e);
+            phoneLoginStatus.setText("OTP सेवा शुरू नहीं हो सकी। Firebase सेटिंग या इंटरनेट कनेक्शन जाँचें।");
+            if (sendOtpButton != null) {
+                sendOtpButton.setEnabled(true);
+                sendOtpButton.setText("दोबारा OTP भेजें");
+                sendOtpButton.setAlpha(1f);
+            }
+            Toast.makeText(this, "OTP शुरू नहीं हुआ। ऐप बंद नहीं होना चाहिए; Firebase सेटिंग जाँचें।", Toast.LENGTH_LONG).show();
+        }
+    }
+
+    private void verifyPhoneOtp() {
+        String code = otpField == null ? "" : otpField.getText().toString().trim();
+        if (phoneVerificationId.isEmpty() || code.length() != 6) {
+            Toast.makeText(this, "पहले OTP मँगाएँ और 6 अंकों का सही कोड डालें।", Toast.LENGTH_LONG).show();
+            return;
+        }
+        signInWithPhoneCredential(PhoneAuthProvider.getCredential(phoneVerificationId, code));
+    }
+
+    private void signInWithPhoneCredential(PhoneAuthCredential credential) {
+        firebaseAuth.signInWithCredential(credential).addOnCompleteListener(this, task -> {
+            if (task.isSuccessful() && firebaseAuth.getCurrentUser() != null) {
+                String verifiedPhone = firebaseAuth.getCurrentUser().getPhoneNumber();
+                prefs.edit().putString("verified_phone", verifiedPhone == null ? "" : verifiedPhone).apply();
+                Toast.makeText(this, "मोबाइल नंबर verify हो गया। स्वागत है!", Toast.LENGTH_SHORT).show();
+                showHome();
+            } else {
+                Toast.makeText(this, "OTP गलत या expire हो गया है। दोबारा जाँचें।", Toast.LENGTH_LONG).show();
+            }
+        });
     }
 
     private int dp(float value) {
