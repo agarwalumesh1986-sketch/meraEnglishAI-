@@ -12,4 +12,13 @@ android {
         versionName '1.0.1'
     }
 }
-\ndependencies {\n    implementation platform('com.google.firebase:firebase-bom:35.2.0')\n    implementation 'com.google.firebase:firebase-auth'\n}\n\n// Firebase is activated only after the project owner adds app/google-services.json.\nif (file('google-services.json').exists()) {\n    apply plugin: 'com.google.gms.google-services'\n}\n
+
+dependencies {
+    implementation platform('com.google.firebase:firebase-bom:35.2.0')
+    implementation 'com.google.firebase:firebase-auth'
+}
+
+// Firebase is activated only after the project owner adds app/google-services.json.
+if (file('google-services.json').exists()) {
+    apply plugin: 'com.google.gms.google-services'
+}
