@@ -28,6 +28,16 @@ A separately configured full-access paid subscription may include the downloadab
 - Before purchase, show the exact first charge, introductory duration, renewal amount and period, auto-renewal status, cancellation instructions, and applicable taxes/terms.
 - Do not promise a renewal price until it is configured and verified in Play Console.
 
+
+
+## Confirmed commercial terms (user decision, 2026-12-06)
+- Introductory phase: ₹1 as a single payment for exactly 1 day.
+- Renewal base plan: ₹299 for 1 month, auto-renewing monthly.
+- At the end of the 1-day introductory phase, Google Play should transition the subscription to the ₹299 monthly base-plan price, provided the user accepted the auto-renewing purchase and the payment method is valid.
+- The purchase disclosure must state prominently: "आज ₹1 / 1 दिन; उसके बाद ₹299 प्रति माह, अपने-आप हर महीने रिन्यू होगा, जब तक आप कैंसिल नहीं करते।" Also show applicable taxes, cancellation/manage-subscription instructions and the exact Google Play checkout price.
+- The ₹1 offer must be configured as a single-payment introductory pricing phase for 1 day on an auto-renewing monthly base plan. Do not use a prepaid base plan for this offer. Confirm ₹1 is accepted as a valid price for India in Play Console before publishing; Google Play regional price limits apply.
+- This is a paid introductory offer, not a free trial.
+
 ## Entitlement matrix
 
 | Feature | ₹1 introductory access | Full paid access |
