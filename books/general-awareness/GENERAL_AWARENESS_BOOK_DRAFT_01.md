@@ -590,6 +590,6 @@ Choose one correct answer. / एक सही उत्तर चुनिए।
 
 - NCERT, *Our India* — discussion of the Indus Valley Civilization and Dholavira's water structures: https://www.ncert.nic.in/pdf/publication/otherpublications/tioi101.pdf
 - CBSE, History syllabus — archaeological sources, Harappan civilization and related historical themes: https://www.cbse.gov.in/cbsenew/Rec_Syllabus/HISTORY.pdf
-- University of North Georgia, *World History: Cultures, States, and Societies to 1500*, chapter on Ancient and Early Medieval India: https://ung.edu/university-press/books/world-history-cultures-states-and-societies-to-1500.php
+- University of North Georgia, *World History: Cultures, States, and Societies to 1500*, chapter on Ancient and Early Medieval India: https://web.ung.edu/media/university-press/World%20History%20Textbook-082817.pdf
 
 **अध्याय स्थिति / Chapter status:** हड़प्पा सभ्यता पर द्विभाषी परिचय, प्रमुख स्थल, 10 हल उदाहरण और 15 अभ्यास प्रश्न जोड़े गए हैं। अंतिम प्रकाशन से पहले इतिहास विषय-विशेषज्ञ से तिथियों, स्थलों और पुरातात्विक व्याख्याओं की समीक्षा आवश्यक है।
