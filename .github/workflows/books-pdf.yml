@@ -20,10 +20,20 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core
+      - name: Prepare Markdown math delimiters
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          for path in Path("books").rglob("*.md"):
+              text = path.read_text(encoding="utf-8")
+              text = re.sub(r"(?m)^\[\s*\n(.*?)\n\]\s*$", lambda m: "$\n" + m.group(1) + "\n$", text, flags=re.S)
+              path.write_text(text, encoding="utf-8")
+          PY
       - name: Build four clearly labelled working-draft PDFs
         run: |
           mkdir -p dist
-          pandoc books/english-language/FOUNDATION_BOOK_DRAFT_01.md -o dist/Mera-English-AI-English-Language-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc books/english-language/FOUNDATION_BOOK_DRAFT_01.md -o dist/Mera-English-AI-English-Language-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           pandoc books/reasoning/REASONING_BOOK_DRAFT_01.md -o dist/Mera-English-AI-Reasoning-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           pandoc books/quantitative-aptitude/QUANTITATIVE_APTITUDE_BOOK_DRAFT_01.md -o dist/Mera-English-AI-Quantitative-Aptitude-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           pandoc books/general-awareness/GENERAL_AWARENESS_BOOK_DRAFT_01.md -o dist/Mera-English-AI-General-Awareness-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
