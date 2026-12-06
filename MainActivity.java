@@ -363,7 +363,7 @@ public class MainActivity extends Activity {
     }
 
     private void requestPhoneOtp() {
-        String digits = phoneNumberField == null ? "" : phoneNumberField.getText().toString().replaceAll("\\\\D", "");
+        String digits = phoneNumberField == null ? "" : phoneNumberField.getText().toString().replaceAll("\\D", "");
         if (digits.length() != 10) {
             Toast.makeText(this, "कृपया सही 10 अंकों का मोबाइल नंबर डालें।", Toast.LENGTH_LONG).show();
             return;
