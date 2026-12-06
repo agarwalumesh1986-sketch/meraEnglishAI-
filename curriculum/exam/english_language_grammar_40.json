@@ -19,7 +19,14 @@
       "explanationHi": "She के साथ Present Simple में goes आता है।",
       "topic": "Tenses",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए: वह रोज़ स्कूल ___।",
+      "optionsHi": [
+        "जाना",
+        "जाता/जाती है",
+        "जा रहा/रही",
+        "जा चुका"
+      ]
     },
     {
       "id": "EN-G-002",
@@ -34,7 +41,14 @@
       "explanationHi": "Honest में h silent है; vowel sound के कारण an आता है।",
       "topic": "Articles",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही article चुनिए: वह ___ ईमानदार व्यक्ति है।",
+      "optionsHi": [
+        "एक (व्यंजन ध्वनि से पहले)",
+        "एक (स्वर ध्वनि से पहले)",
+        "वह/विशिष्ट",
+        "कोई article नहीं"
+      ]
     },
     {
       "id": "EN-G-003",
@@ -49,7 +63,14 @@
       "explanationHi": "Child का irregular plural children है।",
       "topic": "Nouns",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "Child का बहुवचन क्या है?",
+      "optionsHi": [
+        "बच्चे",
+        "चाइल्ड्स",
+        "चाइल्डेस",
+        "चिल्ड्रन्स"
+      ]
     },
     {
       "id": "EN-G-004",
@@ -64,7 +85,14 @@
       "explanationHi": "Teach का past form taught है।",
       "topic": "Tenses",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "Teach का भूतकाल क्या है?",
+      "optionsHi": [
+        "सिखाया (गलत रूप: teached)",
+        "सिखाया",
+        "सिखा रहा",
+        "सिखाता है"
+      ]
     },
     {
       "id": "EN-G-005",
@@ -79,7 +107,14 @@
       "explanationHi": "They के साथ are + verb-ing आता है।",
       "topic": "Tenses",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "वे अभी खेल रहे ___।",
+      "optionsHi": [
+        "है (एकवचन)",
+        "हूँ",
+        "हैं",
+        "होना"
+      ]
     },
     {
       "id": "EN-G-006",
@@ -94,7 +129,14 @@
       "explanationHi": "निश्चित समय-बिंदु के लिए since आता है।",
       "topic": "Prepositions",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मैं 2018 ___ यहाँ रह रहा हूँ।",
+      "optionsHi": [
+        "के लिए (अवधि)",
+        "से (समय-बिंदु)",
+        "से/की ओर",
+        "तक/द्वारा"
+      ]
     },
     {
       "id": "EN-G-007",
@@ -109,7 +151,14 @@
       "explanationHi": "सतह पर होने के लिए on प्रयोग होता है।",
       "topic": "Prepositions",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "चाबियाँ मेज़ ___ हैं।",
+      "optionsHi": [
+        "के अंदर",
+        "पर/स्थान पर",
+        "के ऊपर",
+        "के पास/द्वारा"
+      ]
     },
     {
       "id": "EN-G-008",
@@ -124,7 +173,14 @@
       "explanationHi": "Careful के comparative में more लगता है।",
       "topic": "Degrees",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "Careful का comparative degree क्या है?",
+      "optionsHi": [
+        "careful से अधिक careful",
+        "अधिक careful",
+        "सबसे careful",
+        "careful का सबसे रूप"
+      ]
     },
     {
       "id": "EN-G-009",
@@ -139,7 +195,14 @@
       "explanationHi": "Neither को सामान्यतः singular माना जाता है।",
       "topic": "Agreement",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दोनों में से कोई भी उत्तर सही ___।",
+      "optionsHi": [
+        "हैं",
+        "थे",
+        "है",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-G-010",
@@ -154,7 +217,14 @@
       "explanationHi": "Each के साथ singular verb has आता है।",
       "topic": "Agreement",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "प्रत्येक विद्यार्थी के पास एक नोटबुक ___।",
+      "optionsHi": [
+        "रखते हैं",
+        "रखता/रखती है",
+        "हैं",
+        "थे"
+      ]
     },
     {
       "id": "EN-G-011",
@@ -169,7 +239,14 @@
       "explanationHi": "Positive statement के बाद negative tag आता है।",
       "topic": "Question tags",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "वह डॉक्टर है, ___?",
+      "optionsHi": [
+        "क्या वह है?",
+        "क्या वह नहीं है?",
+        "क्या वह नहीं करती?",
+        "क्या वह नहीं थी?"
+      ]
     },
     {
       "id": "EN-G-012",
@@ -184,7 +261,14 @@
       "explanationHi": "काल्पनिक स्थिति में If I were का प्रयोग होता है।",
       "topic": "Conditionals",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि मैं आपकी जगह ___, तो माफ़ी माँगता।",
+      "optionsHi": [
+        "हूँ",
+        "था/थी",
+        "होता/होती",
+        "होना"
+      ]
     },
     {
       "id": "EN-G-013",
@@ -199,7 +283,14 @@
       "explanationHi": "Simple Past passive में was/were + past participle आता है।",
       "topic": "Voice",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "Passive voice चुनिए: रसोइए ने भोजन पकाया।",
+      "optionsHi": [
+        "रसोइए द्वारा भोजन पकाया गया।",
+        "रसोइए द्वारा भोजन पकाया गया था।",
+        "रसोइए द्वारा भोजन पकाया जाता है।",
+        "रसोइए को पकाया गया।"
+      ]
     },
     {
       "id": "EN-G-014",
@@ -214,7 +305,14 @@
       "explanationHi": "Past reporting verb के साथ am सामान्यतः was बनता है।",
       "topic": "Narration",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "Indirect speech चुनिए: उसने कहा, 'मैं थका हुआ हूँ।'",
+      "optionsHi": [
+        "उसने कहा मैं थका हूँ।",
+        "उसने कहा कि वह थका हुआ था।",
+        "वह कहता है कि वह थका।",
+        "उसने थका हुआ बताया।"
+      ]
     },
     {
       "id": "EN-G-015",
@@ -229,7 +327,14 @@
       "explanationHi": "Present Perfect में has + past participle आता है।",
       "topic": "Tenses",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "उसने अपना काम ___ लिया है।",
+      "optionsHi": [
+        "पूरा करना",
+        "पूरा कर लिया",
+        "पूरा कर रहा",
+        "पूरा करता है"
+      ]
     },
     {
       "id": "EN-G-016",
@@ -244,7 +349,14 @@
       "explanationHi": "कारण बताने के लिए because सही है।",
       "topic": "Conjunctions",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मैं घर पर रुका ___ बारिश हो रही थी।",
+      "optionsHi": [
+        "लेकिन",
+        "क्योंकि",
+        "हालाँकि",
+        "जब तक नहीं"
+      ]
     },
     {
       "id": "EN-G-017",
@@ -259,7 +371,14 @@
       "explanationHi": "Preposition के बाद object pronoun me आता है।",
       "topic": "Pronouns",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यह उपहार रिया और ___ के लिए है।",
+      "optionsHi": [
+        "मैं",
+        "मुझे",
+        "मेरा",
+        "मेरा/मेरी"
+      ]
     },
     {
       "id": "EN-G-018",
@@ -274,7 +393,14 @@
       "explanationHi": "Little, child की विशेषता बताता है।",
       "topic": "Parts of speech",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "विशेषण पहचानिए: छोटा बच्चा मुस्कुराया।",
+      "optionsHi": [
+        "बच्चा",
+        "मुस्कुराया",
+        "छोटा",
+        "यह/वह"
+      ]
     },
     {
       "id": "EN-G-019",
@@ -289,7 +415,14 @@
       "explanationHi": "Politely बताता है कि वह कैसे बोलता है।",
       "topic": "Parts of speech",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "क्रिया-विशेषण पहचानिए: वह विनम्रता से बोलता है।",
+      "optionsHi": [
+        "वह",
+        "बोलता है",
+        "विनम्रता से",
+        "कोई नहीं"
+      ]
     },
     {
       "id": "EN-G-020",
@@ -304,7 +437,14 @@
       "explanationHi": "सही spelling accommodation है।",
       "topic": "Spelling",
       "difficulty": "easy",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वर्तनी चुनिए।",
+      "optionsHi": [
+        "आवास (गलत वर्तनी)",
+        "आवास",
+        "आवास (गलत वर्तनी)",
+        "आवास (गलत वर्तनी)"
+      ]
     },
     {
       "id": "EN-G-021",
@@ -319,7 +459,14 @@
       "explanationHi": "Many books plural है, इसलिए are आता है।",
       "topic": "Agreement",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "शेल्फ पर कई किताबें ___।",
+      "optionsHi": [
+        "है (एकवचन)",
+        "हैं (बहुवचन)",
+        "हूँ",
+        "होना"
+      ]
     },
     {
       "id": "EN-G-022",
@@ -334,7 +481,14 @@
       "explanationHi": "किसी कौशल में अच्छा होने के लिए good at कहते हैं।",
       "topic": "Prepositions",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "वह गणित में अच्छी ___।",
+      "optionsHi": [
+        "में",
+        "पर",
+        "में/के विषय में",
+        "के लिए"
+      ]
     },
     {
       "id": "EN-G-023",
@@ -349,7 +503,14 @@
       "explanationHi": "भविष्य के समय तक पूरी अवधि के लिए Future Perfect आता है।",
       "topic": "Tenses",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "अगले जून तक, मुझे यहाँ काम करते हुए पाँच साल ___।",
+      "optionsHi": [
+        "काम करता हूँ",
+        "काम कर चुका होऊँगा",
+        "काम कर रहा हूँ",
+        "काम किया"
+      ]
     },
     {
       "id": "EN-G-024",
@@ -364,7 +525,14 @@
       "explanationHi": "Does के बाद verb का base form आता है।",
       "topic": "Sentence correction",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "सही वाक्य चुनिए: उसे चाय ___।",
+      "optionsHi": [
+        "पसंद नहीं करता",
+        "पसंद नहीं करते",
+        "पसंद नहीं करता/करती",
+        "पसंद नहीं"
+      ]
     },
     {
       "id": "EN-G-025",
@@ -379,7 +547,14 @@
       "explanationHi": "Bad की degrees: bad, worse, worst।",
       "topic": "Degrees",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "Bad का superlative degree क्या है?",
+      "optionsHi": [
+        "bad का तुलनात्मक",
+        "सबसे bad",
+        "worse (अधिक खराब)",
+        "worst (सबसे खराब)"
+      ]
     },
     {
       "id": "EN-G-026",
@@ -394,7 +569,14 @@
       "explanationHi": "Umbrella की शुरुआत vowel sound से होती है।",
       "topic": "Articles",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "उसने ___ छाता खरीदा।",
+      "optionsHi": [
+        "एक",
+        "एक (स्वर ध्वनि से पहले)",
+        "वह/विशिष्ट",
+        "कोई article नहीं"
+      ]
     },
     {
       "id": "EN-G-027",
@@ -409,7 +591,14 @@
       "explanationHi": "News अर्थ में singular noun है।",
       "topic": "Agreement",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "News आश्चर्यजनक ___।",
+      "optionsHi": [
+        "हैं",
+        "थे",
+        "है",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-G-028",
@@ -424,7 +613,14 @@
       "explanationHi": "Look forward to के बाद gerund आता है।",
       "topic": "Verb patterns",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मैं आपसे ___ के लिए उत्सुक हूँ।",
+      "optionsHi": [
+        "मिलना",
+        "मिलना (gerund रूप)",
+        "मिला",
+        "मिला हुआ होना"
+      ]
     },
     {
       "id": "EN-G-029",
@@ -439,7 +635,14 @@
       "explanationHi": "Despite के बाद सीधे noun phrase आता है।",
       "topic": "Sentence correction",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "व्याकरण की दृष्टि से सही वाक्य चुनिए।",
+      "optionsHi": [
+        "बारिश के बावजूद, हम खेले।",
+        "बारिश के बावजूद, हम खेले।",
+        "हालाँकि बारिश, हम खेले।",
+        "बारिश के बावजूद हम खेले।"
+      ]
     },
     {
       "id": "EN-G-030",
@@ -454,7 +657,14 @@
       "explanationHi": "व्यक्ति subject के रूप में हो तो who आता है।",
       "topic": "Pronouns",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "जिस महिला ने आपको फोन किया, वह मेरी मौसी है।",
+      "optionsHi": [
+        "जो (वस्तु)",
+        "जिसका/जिसकी",
+        "जो (व्यक्ति)",
+        "जिसे"
+      ]
     },
     {
       "id": "EN-G-031",
@@ -469,7 +679,14 @@
       "explanationHi": "Should सलाह देता है; modal के बाद base verb आता है।",
       "topic": "Modals",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "आपको हेलमेट ___ पहनना चाहिए।",
+      "optionsHi": [
+        "चाहिए",
+        "शायद को",
+        "कर सकता को",
+        "अवश्य को"
+      ]
     },
     {
       "id": "EN-G-032",
@@ -484,7 +701,14 @@
       "explanationHi": "Zero conditional में सामान्य सत्य के लिए Present Simple आता है।",
       "topic": "Conditionals",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि आप बर्फ़ गर्म करते हैं, तो वह ___।",
+      "optionsHi": [
+        "पिघलना",
+        "पिघलता है",
+        "पिघल चुका होगा",
+        "पिघल रहा"
+      ]
     },
     {
       "id": "EN-G-033",
@@ -499,7 +723,14 @@
       "explanationHi": "अतीत में जारी क्रिया के लिए Past Continuous आता है।",
       "topic": "Tenses",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "जब बारिश शुरू हुई, तब बच्चे ___।",
+      "optionsHi": [
+        "खेलते हैं",
+        "खेले",
+        "खेल रहे थे",
+        "खेल रहे हैं"
+      ]
     },
     {
       "id": "EN-G-034",
@@ -514,7 +745,14 @@
       "explanationHi": "आदेश: told + object + to-infinitive।",
       "topic": "Narration",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "शिक्षक ने कहा, 'अपनी किताबें खोलो।' — सही indirect speech चुनिए।",
+      "optionsHi": [
+        "शिक्षक ने हमसे खोलना कहा।",
+        "शिक्षक ने हमें अपनी किताबें खोलने को कहा।",
+        "शिक्षक ने कहा कि खोलो।",
+        "शिक्षक कहता है खोला।"
+      ]
     },
     {
       "id": "EN-G-035",
@@ -529,7 +767,14 @@
       "explanationHi": "Present Continuous passive: is/am/are + being + V3।",
       "topic": "Voice",
       "difficulty": "medium",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "Passive voice चुनिए: वे सड़क की मरम्मत कर रहे हैं।",
+      "optionsHi": [
+        "सड़क की मरम्मत हुई।",
+        "सड़क की मरम्मत की जा रही है।",
+        "सड़क की मरम्मत की जा रही थी।",
+        "सड़क ने मरम्मत की है।"
+      ]
     },
     {
       "id": "EN-G-036",
@@ -544,7 +789,14 @@
       "explanationHi": "Monday निश्चित शुरुआती समय है; since सही है।",
       "topic": "Prepositions",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "वह सोमवार ___ अनुपस्थित है।",
+      "optionsHi": [
+        "के लिए (अवधि)",
+        "से (समय-बिंदु)",
+        "से",
+        "के दौरान"
+      ]
     },
     {
       "id": "EN-G-037",
@@ -559,7 +811,14 @@
       "explanationHi": "Voice एक noun है, इसलिए उसकी विशेषता बताने के लिए adjective loud आता है। Loudly adverb है।",
       "topic": "Adverbs",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कृपया ___ आवाज़ में बोलिए। मैं आपको सुन नहीं पा रहा हूँ।",
+      "optionsHi": [
+        "तेज़",
+        "तेज़ी से",
+        "अधिक तेज़ी से (अशुद्ध)",
+        "और अधिक तेज़"
+      ]
     },
     {
       "id": "EN-G-038",
@@ -574,7 +833,14 @@
       "explanationHi": "मुख्य subject one singular है, इसलिए is आता है।",
       "topic": "Agreement",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मेरे दोस्तों में से एक पायलट ___।",
+      "optionsHi": [
+        "हैं",
+        "है",
+        "थे",
+        "रखा है"
+      ]
     },
     {
       "id": "EN-G-039",
@@ -589,7 +855,14 @@
       "explanationHi": "No sooner के साथ than प्रयोग होता है।",
       "topic": "Conjunctions",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "हमारे पहुँचते ही बारिश शुरू हो गई। — No sooner had we arrived ___ it began to rain.",
+      "optionsHi": [
+        "जब",
+        "तब",
+        "कि",
+        "से"
+      ]
     },
     {
       "id": "EN-G-040",
@@ -604,7 +877,14 @@
       "explanationHi": "Be used to के बाद gerund या noun आता है।",
       "topic": "Verb patterns",
       "difficulty": "hard",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मुझे जल्दी ___ की आदत है।",
+      "optionsHi": [
+        "जागना",
+        "जागना (gerund)",
+        "जागा",
+        "जागता है"
+      ]
     }
   ]
 }
