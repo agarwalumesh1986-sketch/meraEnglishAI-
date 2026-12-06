@@ -1544,3 +1544,116 @@ A. केवल I  B. केवल II  C. दोनों  D. कोई नह�
 - निष्कर्ष को केवल दिए गए कथनों से जाँचें, बाहरी जानकारी से नहीं। / Test conclusions only from the statements, not outside knowledge.
 
 **अध्याय स्थिति / Chapter status:** न्यायवाक्य का द्विभाषी अध्याय 10 हल उदाहरणों, 20 अभ्यास प्रश्नों और व्याख्यायुक्त उत्तरों सहित जोड़ा गया है। यह प्रारंभिक प्रतियोगी-परीक्षा स्तर का अभ्यास है; प्रकाशन से पहले स्वतंत्र विषय-विशेषज्ञ द्वारा उत्तरों की समीक्षा आवश्यक है।
+
+
+---
+
+# अध्याय 9 — बैठक व्यवस्था / Chapter 9 — Seating Arrangement
+
+## 9.1 परिचय / Introduction
+
+**हिंदी:** बैठक व्यवस्था के प्रश्नों में व्यक्तियों को पंक्ति, वृत्त या मेज के चारों ओर दी गई शर्तों के अनुसार बैठाना होता है। सबसे पहले सभी व्यक्तियों के नाम लिखें, फिर निश्चित शर्तों को रखें और अंत में सापेक्ष शर्तें लागू करें।
+
+**English:** Seating-arrangement questions require placing people in a row, circle or around a table according to given conditions. List all people first, place fixed clues next, and then apply relative clues.
+
+**मुख्य नियम / Key rules**
+- पंक्ति में “बाएँ/दाएँ” दिशा प्रश्न में दी गई दृष्टि के अनुसार लें। / In a row, follow the stated viewing direction.
+- वृत्त में केंद्र की ओर मुख करने वाले व्यक्ति के लिए बायाँ सामान्यतः clockwise और दायाँ anticlockwise होता है। / For people facing the centre, left is generally clockwise and right anticlockwise.
+- वृत्त के बाहर मुख करने पर दिशाएँ उलट जाती हैं। / When people face outward, directions reverse.
+- अनुमान लगाने के बजाय हर शर्त को चित्र में जाँचें। / Verify every clue on a diagram rather than guessing.
+
+## 9.2 हल किए उदाहरण / Worked Examples
+
+**Example 1 — Linear row / सीधी पंक्ति**  
+Five people A, B, C, D and E sit in a row facing north. A is at the left end. B sits immediately right of A. C is at the right end. D sits immediately left of C. Who sits in the middle? / पाँच व्यक्ति उत्तर की ओर मुख करके पंक्ति में बैठे हैं। A सबसे बाएँ, B उसके तुरंत दाएँ, C सबसे दाएँ और D, C के तुरंत बाएँ है। बीच में कौन है?
+
+**Solution:** The order is A–B–E–D–C. The middle person is **E**.  
+**हिंदी हल:** क्रम A–B–E–D–C होगा। बीच में **E** बैठेगा।
+
+**Example 2 — Linear row / सीधी पंक्ति**  
+Six people P, Q, R, S, T and U face north. P is at the extreme left; U is at the extreme right. Q is immediately right of P; T is immediately left of U; R sits immediately right of Q. Who occupies the third position from the left? / छह व्यक्ति उत्तर की ओर मुख करके बैठे हैं। P सबसे बाएँ, U सबसे दाएँ, Q=P के तुरंत दाएँ, T=U के तुरंत बाएँ और R=Q के तुरंत दाएँ है। बाएँ से तीसरे स्थान पर कौन है?
+
+**Solution:** P–Q–R–S–T–U. Third is **R**.  
+**हिंदी हल:** क्रम P–Q–R–S–T–U है। तीसरे स्थान पर **R** है।
+
+**Example 3 — Linear row / सीधी पंक्ति**  
+Four people A, B, C and D face north. A is left of B. C is right of B. D is left of A. Find the order. / चार व्यक्ति उत्तर की ओर मुख करके बैठे हैं। A, B के बाएँ; C, B के दाएँ; D, A के बाएँ है। क्रम बताइए।
+
+**Solution:** D–A–B–C. / **हिंदी हल:** क्रम **D–A–B–C** है।
+
+**Example 4 — Facing centre / केंद्र की ओर मुख**  
+Four people A, B, C and D sit around a circular table facing the centre. A is opposite C. B is immediate clockwise from A. Who is opposite B? / चार व्यक्ति वृत्ताकार मेज पर केंद्र की ओर मुख करके बैठे हैं। A, C के सामने है। B, A से तुरंत clockwise है। B के सामने कौन है?
+
+**Solution:** Fix A at the top and C at the bottom. B occupies the next clockwise seat; the opposite seat is **D**.  
+**हिंदी हल:** A को ऊपर और C को नीचे रखें। B के सामने वाली सीट पर **D** होगा।
+
+**Example 5 — Relative position / सापेक्ष स्थान**  
+Seven people sit in a row facing north. M is third from the left. N is second to the right of M. What is N's position from the left? / सात व्यक्ति उत्तर की ओर मुख करके बैठे हैं। M बाएँ से तीसरे स्थान पर है। N, M से दाएँ दूसरा है। N का बाएँ से स्थान क्या है?
+
+**Solution:** 3 + 2 = **5th from the left**. / **हिंदी हल:** 3 + 2 = **बाएँ से पाँचवाँ**।
+
+**Example 6 — Circular facing outward / वृत्त में बाहर की ओर मुख**  
+Six people sit around a circle facing outward. If X is immediately to the left of Y, remember that the direction is opposite to the centre-facing case. / छह व्यक्ति वृत्त में बाहर की ओर मुख करके बैठे हैं। यदि X, Y के तुरंत बाएँ है, तो ध्यान रखें कि दिशा केंद्र की ओर मुख करने वाली स्थिति के विपरीत होगी।
+
+**Solution:** Draw the circle and mark outward-facing arrows first; then place X on the left side from Y's own perspective. Do not reuse the inward-facing clockwise rule.  
+**हिंदी हल:** पहले वृत्त और बाहर की ओर तीर बनाइए। फिर Y की अपनी दृष्टि से बाईं सीट पर X रखें। अंदर की ओर मुख करने वाला नियम यहाँ सीधे लागू न करें।
+
+**Example 7 — Two fixed ends / दोनों छोर निश्चित**  
+Five people sit in a row facing north. K is at the left end, L at the right end, M is immediately right of K and N is immediately left of L. Who is in the middle? / पाँच व्यक्ति उत्तर की ओर मुख करके बैठे हैं। K बाएँ छोर, L दाएँ छोर, M=K के तुरंत दाएँ और N=L के तुरंत बाएँ है। बीच में कौन है?
+
+**Solution:** K–M–O–N–L. The middle person is **O**.  
+**हिंदी हल:** क्रम K–M–O–N–L है। बीच में **O** है।
+
+**Example 8 — Position from both ends / दोनों छोर से स्थान**  
+In a row of 12 people, R is 4th from the left. What is R's position from the right? / 12 व्यक्तियों की पंक्ति में R बाएँ से चौथे स्थान पर है। दाएँ से उसका स्थान क्या होगा?
+
+**Solution:** Right position = 12 − 4 + 1 = **9th**.  
+**हिंदी हल:** दाएँ से स्थान = 12 − 4 + 1 = **9वाँ**।
+
+## 9.3 अभ्यास प्रश्न / Practice Questions
+
+1. Seven people face north. A is 2nd from left and B is immediately right of A. B's position? / सात व्यक्ति उत्तर की ओर मुख करके बैठे हैं। A बाएँ से दूसरा और B उसके तुरंत दाएँ है। B का स्थान? A) 2nd B) 3rd C) 4th D) 5th
+2. In a row of 10, P is 3rd from left. Position from right? / 10 की पंक्ति में P बाएँ से तीसरा है। दाएँ से स्थान? A) 6th B) 7th C) 8th D) 9th
+3. Five people sit in a row. X is at left end, Y at right end, Z immediately right of X. Who cannot be at left end? / पाँच लोग पंक्ति में हैं। X बाएँ छोर, Y दाएँ छोर और Z, X के तुरंत दाएँ है। बाएँ छोर पर कौन नहीं हो सकता? A) X B) Z C) Neither X nor Z D) Y
+4. A is 4th from left in a row of 9. Position from right? / 9 की पंक्ति में A बाएँ से चौथा है। दाएँ से? A) 4th B) 5th C) 6th D) 7th
+5. Six people face north. P is left of Q and Q is left of R. Which order is certain? / छह व्यक्ति उत्तर की ओर हैं। P, Q के बाएँ और Q, R के बाएँ है। कौन-सा क्रम निश्चित है? A) R-Q-P B) P-Q-R C) Q-P-R D) R-P-Q
+6. In a circle, A is opposite C. How many seats apart are they in a circle of 8? / 8 व्यक्तियों के वृत्त में A, C के सामने है। उनके बीच कितनी सीटों का अंतर है? A) 2 B) 3 C) 4 D) 5
+7. In a row of 15, M is 8th from left. Position from right? / 15 की पंक्ति में M बाएँ से आठवाँ है। दाएँ से? A) 7th B) 8th C) 9th D) 10th
+8. Five people sit in a row. A is at left end and B at right end. How many people sit between them? / पाँच की पंक्ति में A बाएँ छोर और B दाएँ छोर पर है। बीच में कितने लोग? A) 2 B) 3 C) 4 D) 1
+9. If a person faces north, their right is which direction? / उत्तर की ओर मुख करने पर दायाँ किस दिशा में होगा? A) East B) West C) South D) North
+10. If a person faces south, their left is which direction? / दक्षिण की ओर मुख करने पर बायाँ किस दिशा में होगा? A) East B) West C) North D) South
+11. In a row of 20, T is 12th from left. Position from right? / 20 की पंक्ति में T बाएँ से 12वाँ है। दाएँ से? A) 8th B) 9th C) 10th D) 11th
+12. In a circle of 6 facing centre, the person immediately clockwise from A is on A's which side? / केंद्र की ओर मुख किए 6 व्यक्तियों के वृत्त में A से तुरंत clockwise व्यक्ति A की किस ओर है? A) Left B) Right C) Opposite D) Cannot say
+13. If A is immediately right of B in a north-facing row, who is to the left of A? / उत्तरमुखी पंक्ति में A, B के तुरंत दाएँ है। A के बाएँ कौन है? A) B B) C C) Nobody D) Cannot say
+14. In a row of 11, R is 5th from right. Position from left? / 11 की पंक्ति में R दाएँ से पाँचवाँ है। बाएँ से? A) 5th B) 6th C) 7th D) 8th
+15. Six people sit in a row. A is at one end and F at the other. How many people are between A and F? / छह लोग पंक्ति में हैं। A और F विपरीत छोरों पर हैं। बीच में कितने लोग? A) 3 B) 4 C) 5 D) 2
+
+## 9.4 उत्तर और व्याख्या / Answers and Explanations
+
+| Q | Answer | Explanation / व्याख्या |
+|---|---|---|
+| 1 | B | B is immediately right of 2nd place, so 3rd. / दूसरा + एक = तीसरा। |
+| 2 | C | 10−3+1 = 8th. / दाएँ से आठवाँ। |
+| 3 | D | Y is fixed at the right end, not the left. / Y दाएँ छोर पर है। |
+| 4 | C | 9−4+1 = 6th. / दाएँ से छठा। |
+| 5 | B | Both clues establish P before Q before R. / P-Q-R क्रम निश्चित है। |
+| 6 | C | Opposite seats in an 8-seat circle are four positions apart. / 8 का आधा 4। |
+| 7 | B | 15−8+1 = 8th. / दाएँ से आठवाँ। |
+| 8 | B | Positions 1 and 5 leave 3 people between. / बीच में 3। |
+| 9 | A | Facing north, right is east. / उत्तर की ओर दायाँ पूर्व। |
+| 10 | A | Facing south, left is east. / दक्षिण की ओर बायाँ पूर्व। |
+| 11 | B | 20−12+1 = 9th. / दाएँ से नौवाँ। |
+| 12 | A | For centre-facing people, clockwise is to the left. / केंद्र की ओर मुख में clockwise बायाँ। |
+| 13 | A | B is immediately left of A. / A के बाएँ B है। |
+| 14 | C | 11−5+1 = 7th. / बाएँ से सातवाँ। |
+| 15 | B | Six seats with endpoints occupied leave four between. / बीच में चार लोग। |
+
+## 9.5 परीक्षा रणनीति / Exam Strategy
+
+1. पहले facing direction लिखें। / Write the facing direction first.
+2. निश्चित छोर और opposite positions पहले भरें। / Fill fixed ends and opposite positions first.
+3. हर clue के बाद diagram update करें। / Update the diagram after every clue.
+4. Circular arrangements में inward और outward facing के नियम अलग रखें। / Keep inward- and outward-facing rules separate.
+5. अस्पष्ट प्रश्न में अतिरिक्त शर्त न मानें। / Never assume an unstated condition.
+
+**अध्याय स्थिति / Chapter status:** बैठक व्यवस्था पर 8 द्विभाषी उदाहरण और 15 अभ्यास प्रश्न जोड़े गए हैं। यह आधारभूत अध्याय है; कठिन मिश्रित वृत्ताकार/आयताकार सेट और स्वतंत्र उत्तर-जाँच आगे जोड़नी है।
