@@ -1044,9 +1044,13 @@ public class MainActivity extends Activity {
         space(card, 6);
         card.addView(label(heading, 17, DARK, true));
         space(card, 10);
-        TextView open = actionButton("किताब पढ़ें  →", accent, Color.WHITE);
+        TextView open = actionButton("संक्षिप्त नोट्स पढ़ें  →", accent, Color.WHITE);
         card.addView(open);
         open.setOnClickListener(v -> showStudyBook(subject));
+        space(card, 8);
+        TextView fullPdf = actionButton("पूरी 47-पेज PDF डाउनलोड करें", Color.WHITE, accent);
+        card.addView(fullPdf);
+        fullPdf.setOnClickListener(v -> downloadBundledStudyBook(subject));
         LinearLayout.LayoutParams lp = params(-1, -2);
         lp.bottomMargin = dp(12);
         body.addView(card, lp);
@@ -1157,6 +1161,51 @@ public class MainActivity extends Activity {
 
     // Creates a real, offline PDF from the same chapter content shown in the app.
     // Android 10+ saves it in the public Downloads collection.
+    // Opens the final compact course PDF bundled under assets/study_books.
+    private void downloadBundledStudyBook(String subject) {
+        String fileName;
+        if ("English Language".equals(subject)) fileName = "English_Language.pdf";
+        else if ("Reasoning".equals(subject)) fileName = "Reasoning.pdf";
+        else if ("Maths".equals(subject)) fileName = "Mathematics.pdf";
+        else fileName = "General_Awareness.pdf";
+        String assetPath = "study_books/" + fileName;
+        if (Build.VERSION.SDK_INT < 29) {
+            Toast.makeText(this, "पूरी PDF डाउनलोड करने के लिए Android 10 या नया संस्करण चाहिए।", Toast.LENGTH_LONG).show();
+            return;
+        }
+        Uri fileUri = null;
+        try (InputStream input = getAssets().open(assetPath)) {
+            ContentValues values = new ContentValues();
+            values.put(MediaStore.Downloads.DISPLAY_NAME, "Mera_English_AI_" + fileName);
+            values.put(MediaStore.Downloads.MIME_TYPE, "application/pdf");
+            values.put(MediaStore.Downloads.RELATIVE_PATH, "Download/Mera English AI");
+            values.put(MediaStore.Downloads.IS_PENDING, 1);
+            Uri collection = MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY);
+            fileUri = getContentResolver().insert(collection, values);
+            if (fileUri == null) throw new IllegalStateException("Download location unavailable");
+            try (java.io.OutputStream output = getContentResolver().openOutputStream(fileUri)) {
+                if (output == null) throw new IllegalStateException("Cannot open output");
+                byte[] buffer = new byte[8192];
+                int count;
+                while ((count = input.read(buffer)) != -1) output.write(buffer, 0, count);
+            }
+            values.clear();
+            values.put(MediaStore.Downloads.IS_PENDING, 0);
+            getContentResolver().update(fileUri, values, null, null);
+            Toast.makeText(this, "पूरी किताब डाउनलोड हो गई: Downloads/Mera English AI", Toast.LENGTH_LONG).show();
+            Intent openIntent = new Intent(Intent.ACTION_VIEW);
+            openIntent.setDataAndType(fileUri, "application/pdf");
+            openIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            startActivity(Intent.createChooser(openIntent, "PDF खोलने के लिए ऐप चुनें"));
+        } catch (Exception error) {
+            if (fileUri == null) {
+                Toast.makeText(this, "पूरी PDF अभी ऐप में शामिल नहीं है। अगली build में PDF assets जोड़ें।", Toast.LENGTH_LONG).show();
+            } else {
+                Toast.makeText(this, "PDF डाउनलोड नहीं हो सकी। Downloads फ़ोल्डर जाँचें।", Toast.LENGTH_LONG).show();
+            }
+        }
+    }
+
     private void createStudyPdf(String subject, String[][] chapters) {
         if (Build.VERSION.SDK_INT < 29) {
             Toast.makeText(this, "PDF डाउनलोड के लिए Android 10 या नया संस्करण आवश्यक है।",
