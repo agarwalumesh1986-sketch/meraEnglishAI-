@@ -19,7 +19,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "हर अक्षर को एक स्थान आगे बढ़ाया गया है: D→E, O→P, G→H।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि CAT को DBU के रूप में कोड किया जाता है, तो DOG का कोड क्या होगा?",
+      "optionsHi": [
+        "EPH",
+        "EOG",
+        "FPH",
+        "DPH"
+      ]
     },
     {
       "id": "RE-CS-002",
@@ -34,7 +41,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "हर अक्षर के बाद अगला अक्षर लिखा है: M→N, A→B, P→Q।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि PEN का कोड QFO है, तो MAP का कोड क्या होगा?",
+      "optionsHi": [
+        "NBQ",
+        "NBO",
+        "MBQ",
+        "OBQ"
+      ]
     },
     {
       "id": "RE-CS-003",
@@ -49,7 +63,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "हर अक्षर में 1 जोड़ने पर M→N, O→P, O→P, N→O होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि SUN का कोड TVO है, तो MOON का कोड क्या होगा?",
+      "optionsHi": [
+        "NPPO",
+        "NQPO",
+        "MPPO",
+        "OPPQ"
+      ]
     },
     {
       "id": "RE-CS-004",
@@ -64,7 +85,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "हर अक्षर को alphabet में एक स्थान आगे किया गया है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि BOOK का कोड CPPL है, तो TREE का कोड क्या होगा?",
+      "optionsHi": [
+        "USFF",
+        "USFE",
+        "TRFF",
+        "VSFF"
+      ]
     },
     {
       "id": "RE-CS-005",
@@ -79,7 +107,14 @@
       "topic": "Coding-decoding",
       "difficulty": "medium",
       "explanationHi": "अक्षरों की वर्णमाला स्थिति लिखें: C=3, A=1, B=2।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि BAD का कोड 214 है, तो उन्हीं अक्षर-स्थानों के आधार पर CAB का कोड क्या होगा?",
+      "optionsHi": [
+        "312",
+        "321",
+        "213",
+        "123"
+      ]
     },
     {
       "id": "RE-CS-006",
@@ -94,7 +129,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "A=1, C=3 और E=5; इसलिए कोड 135 है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि A=1, B=2, ... Z=26 है, तो ACE का कोड क्या होगा?",
+      "optionsHi": [
+        "135",
+        "153",
+        "315",
+        "531"
+      ]
     },
     {
       "id": "RE-CS-007",
@@ -109,7 +151,14 @@
       "topic": "Coding-decoding",
       "difficulty": "medium",
       "explanationHi": "D से पहले C, O से पहले N और G से पहले F आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक कोड में प्रत्येक अक्षर को वर्णमाला के पिछले अक्षर से बदला जाता है। DOG कैसे लिखा जाएगा?",
+      "optionsHi": [
+        "CNF",
+        "EPH",
+        "CNG",
+        "DNG"
+      ]
     },
     {
       "id": "RE-CS-008",
@@ -124,7 +173,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "हर अक्षर एक स्थान आगे: C→D, H→I, A→B, I→J, R→S।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि TABLE का कोड UBCMF है, तो CHAIR का कोड क्या होगा?",
+      "optionsHi": [
+        "DIBJS",
+        "DIBIR",
+        "DHBJS",
+        "EIBJS"
+      ]
     },
     {
       "id": "RE-CS-009",
@@ -139,7 +195,14 @@
       "topic": "Coding-decoding",
       "difficulty": "medium",
       "explanationHi": "हर अक्षर में 3 स्थान जोड़ें: M→P, I→L, L→O, K→N।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि ROAD का कोड URDG है, तो MILK का कोड क्या होगा?",
+      "optionsHi": [
+        "PLON",
+        "PLOM",
+        "NILK",
+        "QMON"
+      ]
     },
     {
       "id": "RE-CS-010",
@@ -154,7 +217,14 @@
       "topic": "Coding-decoding",
       "difficulty": "medium",
       "explanationHi": "हर अक्षर एक स्थान पीछे किया गया है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि FISH का कोड EHRG है, तो BIRD का कोड क्या होगा?",
+      "optionsHi": [
+        "AHQC",
+        "CJSE",
+        "AHRC",
+        "ZHQD"
+      ]
     },
     {
       "id": "RE-CS-011",
@@ -169,7 +239,14 @@
       "topic": "Coding-decoding",
       "difficulty": "hard",
       "explanationHi": "123=ABC से 2=B, 1=A; 456=DEF से 6=F। इसलिए 261 का कोड BFA है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 123 का अर्थ ABC और 456 का अर्थ DEF है, तो 261 का अर्थ क्या होगा?",
+      "optionsHi": [
+        "BFA",
+        "BAF",
+        "FAB",
+        "ABF"
+      ]
     },
     {
       "id": "RE-CS-012",
@@ -184,7 +261,14 @@
       "topic": "Coding-decoding",
       "difficulty": "medium",
       "explanationHi": "A→C, C→E और E→G; इसलिए CEG।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि प्रत्येक अक्षर को दो स्थान आगे खिसकाया जाए, तो ACE का कोड क्या होगा?",
+      "optionsHi": [
+        "CEG",
+        "BDG",
+        "CDF",
+        "DFH"
+      ]
     },
     {
       "id": "RE-CS-013",
@@ -199,7 +283,14 @@
       "topic": "Coding-decoding",
       "difficulty": "hard",
       "explanationHi": "DELHI से D=7,E=3,L=5,H=4,I=1; IDLE = 1,7,5,3।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि DELHI का कोड 73541 और HIDE का कोड 4173 है, तो IDLE का कोड क्या होगा?",
+      "optionsHi": [
+        "1735",
+        "1375",
+        "1753",
+        "7135"
+      ]
     },
     {
       "id": "RE-CS-014",
@@ -214,7 +305,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "K→L, I→J, N→O और G→H; सही कोड LJOH है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि KING का प्रत्येक अक्षर वर्णमाला में एक स्थान आगे बढ़े, तो उसका कोड क्या होगा?",
+      "optionsHi": [
+        "LJOH",
+        "LJPH",
+        "KJPH",
+        "MJOH"
+      ]
     },
     {
       "id": "RE-CS-015",
@@ -229,7 +327,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "हर अक्षर एक स्थान आगे: A→B, P→Q, P→Q, L→M, E→F।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि MANGO को NBOHP लिखा जाता है, तो APPLE कैसे लिखा जाएगा?",
+      "optionsHi": [
+        "BQQMF",
+        "BQQLE",
+        "CQQMF",
+        "BPPMF"
+      ]
     },
     {
       "id": "RE-CS-016",
@@ -244,7 +349,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "संख्या का वर्ग लिया गया है: 9×9=81।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 5 का कोड 25 और 7 का कोड 49 है, तो 9 का कोड क्या होगा?",
+      "optionsHi": [
+        "81",
+        "72",
+        "18",
+        "90"
+      ]
     },
     {
       "id": "RE-CS-017",
@@ -259,7 +371,14 @@
       "topic": "Coding-decoding",
       "difficulty": "medium",
       "explanationHi": "नियम n×(n+1) है; 5×6=30।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 2→6, 3→12, 4→20 है, तो 5→? क्या होगा?",
+      "optionsHi": [
+        "30",
+        "25",
+        "35",
+        "15"
+      ]
     },
     {
       "id": "RE-CS-018",
@@ -274,7 +393,14 @@
       "topic": "Coding-decoding",
       "difficulty": "medium",
       "explanationHi": "A, I, N, R, T क्रम में तीसरा अक्षर N है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि TRAIN के अक्षरों को वर्णानुक्रम में रखा जाए, तो बीच में कौन-सा अक्षर होगा?",
+      "optionsHi": [
+        "N",
+        "R",
+        "A",
+        "T"
+      ]
     },
     {
       "id": "RE-CS-019",
@@ -289,7 +415,14 @@
       "topic": "Coding-decoding",
       "difficulty": "medium",
       "explanationHi": "दोनों वाक्यों में समान शब्द blue और समान कोड na है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक कोड में 'red blue' को 'ka na' और 'blue green' को 'na pa' लिखा जाता है। blue का कोड क्या है?",
+      "optionsHi": [
+        "na",
+        "ka",
+        "pa",
+        "निर्धारित नहीं किया जा सकता"
+      ]
     },
     {
       "id": "RE-CS-020",
@@ -304,7 +437,14 @@
       "topic": "Coding-decoding",
       "difficulty": "easy",
       "explanationHi": "हर अक्षर एक स्थान आगे: S→T, O→P, U→V, T→U, H→I।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि NORTH को OPSUI लिखा जाता है, तो SOUTH कैसे लिखा जाएगा?",
+      "optionsHi": [
+        "TPVUI",
+        "TPVTH",
+        "RNTUG",
+        "TPWUI"
+      ]
     },
     {
       "id": "RE-CS-021",
@@ -319,7 +459,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "यदि सभी गुलाब फूल हैं और सभी फूल पौधे हैं, तो सभी गुलाब पौधे होंगे।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी गुलाब फूल हैं। सभी फूल पौधे हैं। निष्कर्ष: सभी गुलाब पौधे हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "केवल कुछ गुलाब पौधे हैं",
+        "निर्धारित नहीं किया जा सकता"
+      ]
     },
     {
       "id": "RE-CS-022",
@@ -334,7 +481,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ जानवर जंगली हैं, लेकिन वे बिल्लियाँ हैं यह निश्चित नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी बिल्लियाँ जानवर हैं। कुछ जानवर जंगली हैं। निष्कर्ष: कुछ बिल्लियाँ जंगली हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी जानवर बिल्लियाँ हैं",
+        "इनमें से कोई नहीं"
+      ]
     },
     {
       "id": "RE-CS-023",
@@ -349,7 +503,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "यदि कोई पेन पेंसिल नहीं है, तो कोई पेंसिल भी पेन नहीं हो सकती।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कोई पेन पेंसिल नहीं है। सभी पेंसिल स्टेशनरी हैं। निष्कर्ष: कोई पेंसिल पेन नहीं है।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी पेन पेंसिल हैं",
+        "कुछ पेन पेंसिल हैं"
+      ]
     },
     {
       "id": "RE-CS-024",
@@ -364,7 +525,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ शिक्षित लोग लेखक हैं, पर वे डॉक्टर भी हैं यह नहीं बताया गया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी डॉक्टर शिक्षित हैं। कुछ शिक्षित लोग लेखक हैं। निष्कर्ष: कुछ डॉक्टर लेखक हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी लेखक डॉक्टर हैं",
+        "कोई डॉक्टर लेखक नहीं है"
+      ]
     },
     {
       "id": "RE-CS-025",
@@ -379,7 +547,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "कुछ फल सेब हैं और सभी सेब लाल हैं; इसलिए कुछ फल लाल हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कुछ फल सेब हैं। सभी सेब लाल हैं। निष्कर्ष: कुछ फल लाल हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी फल लाल हैं",
+        "कोई फल लाल नहीं है"
+      ]
     },
     {
       "id": "RE-CS-026",
@@ -394,7 +569,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "बस वाहन हैं और कोई वाहन पक्षी नहीं है; इसलिए कोई बस पक्षी नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी बसें वाहन हैं। कोई वाहन पक्षी नहीं है। निष्कर्ष: कोई बस पक्षी नहीं है।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "कुछ बसें पक्षी हैं",
+        "सभी पक्षी बसें हैं"
+      ]
     },
     {
       "id": "RE-CS-027",
@@ -409,7 +591,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "कुछ विद्यार्थी खिलाड़ी हैं और सभी खिलाड़ी फिट हैं; इसलिए कुछ विद्यार्थी फिट हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कुछ विद्यार्थी खिलाड़ी हैं। सभी खिलाड़ी स्वस्थ हैं। निष्कर्ष: कुछ विद्यार्थी स्वस्थ हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी विद्यार्थी स्वस्थ हैं",
+        "कोई विद्यार्थी स्वस्थ नहीं है"
+      ]
     },
     {
       "id": "RE-CS-028",
@@ -424,7 +613,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ फर्नीचर लकड़ी का है, पर वह कुर्सियाँ ही हैं यह निश्चित नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी कुर्सियाँ फर्नीचर हैं। कुछ फर्नीचर लकड़ी के हैं। निष्कर्ष: कुछ कुर्सियाँ लकड़ी की हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी लकड़ी की वस्तुएँ कुर्सियाँ हैं",
+        "कोई कुर्सी लकड़ी की नहीं है"
+      ]
     },
     {
       "id": "RE-CS-029",
@@ -439,7 +635,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "व्हेल स्तनधारी हैं और कोई मछली स्तनधारी नहीं है; इसलिए व्हेल मछली नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कोई मछली स्तनधारी नहीं है। सभी व्हेल स्तनधारी हैं। निष्कर्ष: कोई व्हेल मछली नहीं है।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "कुछ व्हेल मछलियाँ हैं",
+        "सभी मछलियाँ व्हेल हैं"
+      ]
     },
     {
       "id": "RE-CS-030",
@@ -454,7 +657,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "वर्ग आयत हैं और आयत आकृतियाँ हैं; इसलिए सभी वर्ग आकृतियाँ हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी वर्ग आयत हैं। सभी आयत आकृतियाँ हैं। निष्कर्ष: सभी वर्ग आकृतियाँ हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "कुछ आकृतियाँ आयत नहीं हैं",
+        "कोई वर्ग आकृति नहीं है"
+      ]
     },
     {
       "id": "RE-CS-031",
@@ -469,7 +679,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ किताबें उपन्यास हैं और कोई उपन्यास पत्रिका नहीं है; वे किताबें पत्रिका नहीं हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कुछ पुस्तकें उपन्यास हैं। कोई उपन्यास पत्रिका नहीं है। निष्कर्ष: कुछ पुस्तकें पत्रिकाएँ नहीं हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी पुस्तकें पत्रिकाएँ हैं",
+        "कोई पुस्तक उपन्यास नहीं है"
+      ]
     },
     {
       "id": "RE-CS-032",
@@ -484,7 +701,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ स्नातक प्रबंधक हैं, पर वे इंजीनियर हैं यह निश्चित नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी इंजीनियर स्नातक हैं। कुछ स्नातक प्रबंधक हैं। निष्कर्ष: कुछ इंजीनियर प्रबंधक हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी प्रबंधक इंजीनियर हैं",
+        "कोई इंजीनियर प्रबंधक नहीं है"
+      ]
     },
     {
       "id": "RE-CS-033",
@@ -499,7 +723,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "कुछ कारें इलेक्ट्रिक हैं और सभी इलेक्ट्रिक वाहन शांत हैं; इसलिए कुछ कारें शांत हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कुछ कारें इलेक्ट्रिक हैं। सभी इलेक्ट्रिक वाहन शांत हैं। निष्कर्ष: कुछ कारें शांत हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी कारें शांत हैं",
+        "कोई कार शांत नहीं है"
+      ]
     },
     {
       "id": "RE-CS-034",
@@ -514,7 +745,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ शिक्षक कलाकार हैं और कोई कलाकार आलसी नहीं; इसलिए वे शिक्षक आलसी नहीं हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कोई कलाकार आलसी नहीं है। कुछ शिक्षक कलाकार हैं। निष्कर्ष: कुछ शिक्षक आलसी नहीं हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी शिक्षक आलसी हैं",
+        "कोई शिक्षक कलाकार नहीं है"
+      ]
     },
     {
       "id": "RE-CS-035",
@@ -529,7 +767,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ बर्तन स्टील के हैं, पर वे कप हैं यह निश्चित नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी कप बर्तन हैं। कुछ बर्तन स्टील के हैं। निष्कर्ष: कुछ कप स्टील के हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी स्टील की वस्तुएँ कप हैं",
+        "कोई कप स्टील का नहीं है"
+      ]
     },
     {
       "id": "RE-CS-036",
@@ -544,7 +789,14 @@
       "topic": "Syllogism",
       "difficulty": "hard",
       "explanationHi": "दोनों कथनों के पीले पदार्थ अलग-अलग हो सकते हैं; निष्कर्ष निश्चित नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कुछ फूल पीले हैं। कुछ पीली वस्तुएँ चमकीली हैं। निष्कर्ष: कुछ फूल चमकीले हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी फूल चमकीले हैं",
+        "कोई फूल चमकीला नहीं है"
+      ]
     },
     {
       "id": "RE-CS-037",
@@ -559,7 +811,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "सभी संतरे फल हैं और कोई फल पत्थर नहीं; इसलिए संतरा पत्थर नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी संतरे फल हैं। कोई फल पत्थर नहीं है। निष्कर्ष: कोई संतरा पत्थर नहीं है।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "कुछ संतरे पत्थर हैं",
+        "सभी पत्थर संतरे हैं"
+      ]
     },
     {
       "id": "RE-CS-038",
@@ -574,7 +833,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ खिलाड़ी गायक हैं और सभी गायक रचनात्मक हैं; इसलिए कुछ खिलाड़ी रचनात्मक हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कुछ खिलाड़ी गायक हैं। सभी गायक रचनात्मक हैं। निष्कर्ष: कुछ खिलाड़ी रचनात्मक हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी खिलाड़ी रचनात्मक हैं",
+        "कोई खिलाड़ी रचनात्मक नहीं है"
+      ]
     },
     {
       "id": "RE-CS-039",
@@ -589,7 +855,14 @@
       "topic": "Syllogism",
       "difficulty": "medium",
       "explanationHi": "कुछ कंप्यूटर महँगे हैं, पर वे लैपटॉप ही हैं यह निश्चित नहीं है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: सभी लैपटॉप कंप्यूटर हैं। कुछ कंप्यूटर महँगे हैं। निष्कर्ष: कुछ लैपटॉप महँगे हैं।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "सभी महँगी वस्तुएँ लैपटॉप हैं",
+        "कोई लैपटॉप महँगा नहीं है"
+      ]
     },
     {
       "id": "RE-CS-040",
@@ -604,7 +877,14 @@
       "topic": "Syllogism",
       "difficulty": "easy",
       "explanationHi": "सोना धातु है और कोई धातु पारदर्शी नहीं; इसलिए सोना पारदर्शी नहीं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कथन: कोई धातु पारदर्शी नहीं है। सारा सोना धातु है। निष्कर्ष: कोई सोना पारदर्शी नहीं है।",
+      "optionsHi": [
+        "निष्कर्ष निकलता है",
+        "निष्कर्ष नहीं निकलता",
+        "कुछ सोना पारदर्शी है",
+        "सभी पारदर्शी वस्तुएँ सोना हैं"
+      ]
     }
   ]
 }
