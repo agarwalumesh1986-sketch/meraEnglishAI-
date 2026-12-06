@@ -3,7 +3,7 @@ name: Build Mera English AI Professional APK
 
 on:
   push:
-    branches: [main, "release/**"]
+    branches: [main, "release/**", "feature/**"]
   workflow_dispatch:
 
 permissions:
