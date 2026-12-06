@@ -341,8 +341,28 @@ public class MainActivity extends Activity {
         root.addView(phoneNumberField, params(-1, dp(54)));
         space(root, 14);
         TextView sendCode = actionButton("OTP भेजें", PURPLE, Color.WHITE);
+        sendCode.setContentDescription("OTP भेजने के लिए दबाएँ");
         root.addView(sendCode);
-        sendCode.setOnClickListener(v -> requestPhoneOtp());
+        // Visible press feedback on phones where the default ripple is subtle.
+        sendCode.setOnTouchListener((view, event) -> {
+            if (event.getAction() == android.view.MotionEvent.ACTION_DOWN) {
+                view.setAlpha(0.72f);
+                view.setScaleX(0.97f);
+                view.setScaleY(0.97f);
+            } else if (event.getAction() == android.view.MotionEvent.ACTION_UP
+                    || event.getAction() == android.view.MotionEvent.ACTION_CANCEL) {
+                view.setAlpha(1f);
+                view.setScaleX(1f);
+                view.setScaleY(1f);
+            }
+            return false;
+        });
+        sendCode.setOnClickListener(v -> {
+            sendCode.setText("OTP भेजा जा रहा है…");
+            sendCode.setEnabled(false);
+            sendCode.setAlpha(0.8f);
+            requestPhoneOtp();
+        });
         space(root, 18);
         otpField = new EditText(this);
         otpField.setSingleLine(true);
@@ -388,6 +408,16 @@ public class MainActivity extends Activity {
                             runOnUiThread(() -> {
                                 phoneLoginStatus.setText("OTP नहीं भेजा जा सका। Firebase Phone सेटिंग, SHA fingerprint और SMS सीमा जाँचें।");
                                 Toast.makeText(MainActivity.this, "OTP भेजने में समस्या आई। ऐप बंद नहीं हुआ है; सेटिंग जाँचें।", Toast.LENGTH_LONG).show();
+                                if (root != null) {
+                                    for (int i = 0; i < root.getChildCount(); i++) {
+                                        View child = root.getChildAt(i);
+                                        if (child instanceof TextView && "OTP भेजा जा रहा है…".contentEquals(((TextView) child).getText())) {
+                                            child.setEnabled(true);
+                                            ((TextView) child).setText("दोबारा OTP भेजें");
+                                            child.setAlpha(1f);
+                                        }
+                                    }
+                                }
                             });
                         }
                         @Override public void onCodeSent(String id, PhoneAuthProvider.ForceResendingToken token) {
@@ -396,6 +426,16 @@ public class MainActivity extends Activity {
                             runOnUiThread(() -> {
                                 phoneLoginStatus.setText("OTP भेज दिया गया है। SMS में आया 6 अंकों का कोड डालें।");
                                 otpField.requestFocus();
+                                if (root != null) {
+                                    for (int i = 0; i < root.getChildCount(); i++) {
+                                        View child = root.getChildAt(i);
+                                        if (child instanceof TextView && "OTP भेजा जा रहा है…".contentEquals(((TextView) child).getText())) {
+                                            child.setEnabled(true);
+                                            ((TextView) child).setText("OTP फिर से भेजें");
+                                            child.setAlpha(1f);
+                                        }
+                                    }
+                                }
                             });
                         }
                         @Override public void onCodeAutoRetrievalTimeOut(String id) {
