@@ -1234,9 +1234,9 @@ Choose one correct option. / एक सही विकल्प चुनिए
 12. A value 50 is added to 4 values whose average is 20. New average is / औसत 20 वाले 4 मानों में 50 जोड़ा गया। नया औसत: A) 24 B) 25 C) 26 D) 30
 13. Average of 6 numbers is 10. If each is doubled, new average is / 6 संख्याओं का औसत 10 है। प्रत्येक दोगुना हो तो नया औसत: A) 10 B) 15 C) 20 D) 60
 14. Average of 3 numbers is 24. Two are 20 and 25. Third is / 3 संख्याओं का औसत 24 है। दो संख्याएँ 20 और 25 हैं। तीसरी: A) 25 B) 26 C) 27 D) 28
-15. Average of 7 values is 11. If 5 is removed, new average is / 7 मानों का औसत 11 है। 5 हटाने पर नया औसत: A) 11 B) 12 C) 12 D) 13
+15. Average of 7 values is 11. If 5 is removed, new average is / 7 मानों का औसत 11 है। 5 हटाने पर नया औसत: A) 11 B) 12 C) 12.5 D) 13
 16. Average of 4 consecutive even numbers is 15. The numbers are / 4 लगातार सम संख्याओं का औसत 15 है। संख्याएँ: A) 10,12,14,16 B) 12,14,16,18 C) 14,16,18,20 D) 8,10,12,14
-17. Average of 20 students is 45. One student scoring 65 joins. New average is / 20 विद्यार्थियों का औसत 45 है। 65 अंक वाला एक विद्यार्थी जुड़ता है। नया औसत: A) 45 B) 45.5 C) 46 D) 47
+17. Average of 20 students is 45. One student scoring 65 joins. New average is / 20 विद्यार्थियों का औसत 45 है। 65 अंक वाला एक विद्यार्थी जुड़ता है। नया औसत: A) 45 B) 45.95 C) 46 D) 47
 18. Average of 5 numbers is 16. If 4 numbers total 60, fifth is / 5 संख्याओं का औसत 16 है। चार का योग 60 है। पाँचवीं: A) 15 B) 18 C) 20 D) 24
 19. Average of 40, 50 and x is 50. Find x. / 40, 50 और x का औसत 50 है। x निकालें: A) 50 B) 55 C) 60 D) 65
 20. Average of 8 numbers is 25. If one number is excluded, average of remaining 7 is 24. Excluded number is / 8 संख्याओं का औसत 25 है। एक हटाने पर शेष 7 का औसत 24 है। हटाई गई संख्या: A) 28 B) 30 C) 32 D) 35
@@ -1249,24 +1249,24 @@ Choose one correct option. / एक सही विकल्प चुनिए
 | 2 | C | Sum = 14×6 = 84. / योग = औसत × संख्या। |
 | 3 | B | 200÷8 = 25. / कुल योग को संख्या से भाग दें। |
 | 4 | C | Old total 64; new total 84; 84÷5 = 16.8. / नया योग 84 है। |
-| 5 | B | Total rises by 10; average rises by 2 to 14. Correct option is C. / कुल 10 बढ़ा, औसत 2 बढ़कर 14 होगा। |
+| 5 | C | Total rises by 10; average rises by 2 to 14. / कुल 10 बढ़ा, औसत 2 बढ़कर 14 होगा। / कुल 10 बढ़ा, औसत 2 बढ़कर 14 होगा। |
 | 6 | C | 20×3 = 60 years. / औसत × व्यक्ति। |
 | 7 | C | For 9 consecutive integers, middle value is 25. / बीच की संख्या औसत है। |
 | 8 | C | Total 150; fifth = 150−116 = 34. / पाँचवाँ मान 34। |
 | 9 | B | Subtracting 4 from every value reduces average by 4. / औसत 4 घटेगा। |
 | 10 | B | Sum 120; 120÷4 = 30. / औसत 30। |
 | 11 | C | 18×12 = 216. / कुल योग 216। |
-| 12 | A | Old total 80; new total 130; 130÷5 = 26. Correct option is C. / नया औसत 26। |
+| 12 | C | Old total 80; new total 130; 130÷5 = 26. / नया औसत 26। / नया औसत 26। |
 | 13 | C | Doubling every value doubles the average: 20. / औसत भी दोगुना होगा। |
 | 14 | C | Total 72; third = 72−45 = 27. / तीसरी संख्या 27। |
-| 15 | B | Total 77; remaining total 72; 72÷6 = 12. / नया औसत 12। |
+| 15 | B | Total 77; remaining total 72; 72÷6 = 12. / नया औसत 12। / नया औसत 12। |
 | 16 | B | 12+14+16+18 = 60; average 15. / सही समूह B है। |
-| 17 | B | Old total 900; new total 965; 965÷21 = 45.952… None of the options is exact; revise options to include 45.95. / सटीक औसत लगभग 45.95 है; विकल्प सुधारना होगा। |
+| 17 | B | Old total 900; new total 965; 965÷21 ≈ 45.95. / नया औसत लगभग 45.95 है। / सटीक औसत लगभग 45.95 है; विकल्प सुधारना होगा। |
 | 18 | C | Total 80; fifth = 80−60 = 20. / पाँचवीं संख्या 20। |
 | 19 | C | Total must be 150; x = 150−90 = 60. / x = 60। |
 | 20 | C | Original total 200; remaining total 168; excluded = 32. / हटाई गई संख्या 32। |
 
-**महत्वपूर्ण संपादकीय सुधार / Editorial corrections:** Q5 का सही विकल्प C (14) है; Q12 का सही विकल्प C (26) है। Q17 के विकल्पों में 45.95 शामिल करना आवश्यक है। Q15 के विकल्पों में दोहराव है; अंतिम संपादन में एक विकल्प बदला जाए। / Q5 and Q12 answer letters are corrected above; Q17 and Q15 need option-set correction before publication.
+**संपादकीय स्थिति / Editorial status:** इस अध्याय के प्रश्नों और उत्तरों का प्रारंभिक मिलान किया गया है। अंतिम प्रकाशन से पहले स्वतंत्र गणितीय समीक्षा आवश्यक है।
 
 ## 7.5 त्वरित पुनरावृत्ति / Quick Revision
 
