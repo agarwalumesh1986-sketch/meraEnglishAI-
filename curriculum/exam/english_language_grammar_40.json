@@ -66,10 +66,10 @@
       "reviewFlag": "reviewed-2026-12-05",
       "questionHi": "Child का बहुवचन क्या है?",
       "optionsHi": [
+        "गलत: childs",
+        "गलत: childes",
         "बच्चे",
-        "चाइल्ड्स",
-        "चाइल्डेस",
-        "चिल्ड्रन्स"
+        "गलत: childrens"
       ]
     },
     {
