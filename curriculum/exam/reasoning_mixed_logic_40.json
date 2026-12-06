@@ -19,7 +19,14 @@
       "topic": "Ranking and Order",
       "difficulty": "hard",
       "explanationHi": "30−12+1 = 19.",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "30 विद्यार्थियों की पंक्ति में रिया बाएँ से 12वीं है। दाएँ से उसका स्थान क्या होगा?",
+      "optionsHi": [
+        "19वाँ",
+        "18वाँ",
+        "20वाँ",
+        "17वाँ"
+      ]
     },
     {
       "id": "RE-MX-002",
@@ -34,7 +41,14 @@
       "topic": "Logical Arrangement",
       "difficulty": "easy",
       "explanationHi": "A > B > C, इसलिए C सबसे छोटा है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A, B से लंबा है और B, C से लंबा है। सबसे छोटा कौन है?",
+      "optionsHi": [
+        "C",
+        "A",
+        "B",
+        "कहा नहीं जा सकता"
+      ]
     },
     {
       "id": "RE-MX-003",
@@ -49,7 +63,14 @@
       "topic": "Calendar and Clock",
       "difficulty": "easy",
       "explanationHi": "R > P > Q, इसलिए R सबसे बड़ा है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "P, Q से बड़ा है लेकिन R से छोटा है। सबसे बड़ा कौन है?",
+      "optionsHi": [
+        "R",
+        "P",
+        "Q",
+        "कहा नहीं जा सकता"
+      ]
     },
     {
       "id": "RE-MX-004",
@@ -64,7 +85,14 @@
       "topic": "Inequality",
       "difficulty": "medium",
       "explanationHi": "17 को 7 से भाग देने पर शेष 3; सोमवार से 3 दिन बाद गुरुवार।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि आज सोमवार है, तो 17 दिन बाद कौन-सा दिन होगा?",
+      "optionsHi": [
+        "गुरुवार",
+        "बुधवार",
+        "शुक्रवार",
+        "मंगलवार"
+      ]
     },
     {
       "id": "RE-MX-005",
@@ -79,7 +107,14 @@
       "topic": "Alphabet and Word Logic",
       "difficulty": "easy",
       "explanationHi": "7 दिन बाद वही वार आता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 1 जनवरी बुधवार है, तो 8 जनवरी कौन-सा दिन होगा?",
+      "optionsHi": [
+        "बुधवार",
+        "गुरुवार",
+        "मंगलवार",
+        "शुक्रवार"
+      ]
     },
     {
       "id": "RE-MX-006",
@@ -94,7 +129,14 @@
       "topic": "Ranking and Order",
       "difficulty": "easy",
       "explanationHi": "3 बजे मिनट की सुई 12 और घंटे की 3 पर होती है; कोण 90°।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "3:00 बजे घड़ी की दोनों सुइयों के बीच कितना कोण होता है?",
+      "optionsHi": [
+        "90°",
+        "60°",
+        "120°",
+        "180°"
+      ]
     },
     {
       "id": "RE-MX-007",
@@ -109,7 +151,14 @@
       "topic": "Logical Arrangement",
       "difficulty": "medium",
       "explanationHi": "6 बजे दोनों सुइयाँ आमने-सामने होती हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "6:00 बजे घड़ी की दोनों सुइयों के बीच कितना कोण होता है?",
+      "optionsHi": [
+        "180°",
+        "90°",
+        "150°",
+        "120°"
+      ]
     },
     {
       "id": "RE-MX-008",
@@ -124,7 +173,14 @@
       "topic": "Calendar and Clock",
       "difficulty": "hard",
       "explanationHi": "कल शुक्रवार था, आज शनिवार और कल रविवार होगा।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि कल शुक्रवार था, तो आने वाला कल कौन-सा दिन होगा?",
+      "optionsHi": [
+        "रविवार",
+        "शनिवार",
+        "सोमवार",
+        "गुरुवार"
+      ]
     },
     {
       "id": "RE-MX-009",
@@ -139,7 +195,14 @@
       "topic": "Inequality",
       "difficulty": "easy",
       "explanationHi": "कुल = 8 + 11 − 1 = 18।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक कतार में मोहन आगे से 8वाँ और पीछे से 11वाँ है। कुल कितने लोग हैं?",
+      "optionsHi": [
+        "18",
+        "19",
+        "17",
+        "20"
+      ]
     },
     {
       "id": "RE-MX-010",
@@ -154,7 +217,14 @@
       "topic": "Alphabet and Word Logic",
       "difficulty": "medium",
       "explanationHi": "A, B के बाएँ और C, B के दाएँ है; इसलिए A, C के बाएँ है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पाँच लोग एक पंक्ति में बैठे हैं। A, B के बाएँ है; C, B के दाएँ है। कौन-सी बात निश्चित रूप से सही है?",
+      "optionsHi": [
+        "A, C के बाएँ है",
+        "C, A के बाएँ है",
+        "A, B के दाएँ है",
+        "B, C के दाएँ है"
+      ]
     },
     {
       "id": "RE-MX-011",
@@ -169,7 +239,14 @@
       "topic": "Ranking and Order",
       "difficulty": "easy",
       "explanationHi": "चिह्न बदलें: 6 × 3 − 4 = 18 − 4 = 14।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि '+' का अर्थ '×' और '×' का अर्थ '−' है, तो 6 + 3 × 4 का मान ज्ञात कीजिए।",
+      "optionsHi": [
+        "14",
+        "22",
+        "18",
+        "10"
+      ]
     },
     {
       "id": "RE-MX-012",
@@ -184,7 +261,14 @@
       "topic": "Logical Arrangement",
       "difficulty": "easy",
       "explanationHi": "− का अर्थ + है; 18 + 7 = 25।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि '−' का अर्थ '+' है, तो 18 − 7 का मान ज्ञात कीजिए।",
+      "optionsHi": [
+        "25",
+        "11",
+        "126",
+        "10"
+      ]
     },
     {
       "id": "RE-MX-013",
@@ -199,7 +283,14 @@
       "topic": "Calendar and Clock",
       "difficulty": "medium",
       "explanationHi": "1/4 = 0.25; फिर 0.5, 0.6 और 0.75।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "छोटे से बड़े क्रम में सही क्रम चुनिए: 0.5, 1/4, 0.75, 0.6।",
+      "optionsHi": [
+        "1/4, 0.5, 0.6, 0.75",
+        "0.5, 1/4, 0.6, 0.75",
+        "0.75, 0.6, 0.5, 1/4",
+        "1/4, 0.6, 0.5, 0.75"
+      ]
     },
     {
       "id": "RE-MX-014",
@@ -214,7 +305,14 @@
       "topic": "Inequality",
       "difficulty": "easy",
       "explanationHi": "दोनों कथनों से roses, flowers और plants के भीतर आते हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि सभी गुलाब फूल हैं और सभी फूल पौधे हैं, तो कौन-सा निष्कर्ष सही है?",
+      "optionsHi": [
+        "सभी गुलाब पौधे हैं",
+        "सभी पौधे गुलाब हैं",
+        "कोई गुलाब पौधा नहीं है",
+        "कुछ पौधे फूल नहीं हैं"
+      ]
     },
     {
       "id": "RE-MX-015",
@@ -229,7 +327,14 @@
       "topic": "Alphabet and Word Logic",
       "difficulty": "hard",
       "explanationHi": "पहला अक्षर आगे A,B,C,D,E; दूसरा पीछे Z,Y,X,W,V।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: AZ, BY, CX, DW, ?",
+      "optionsHi": [
+        "EV",
+        "EU",
+        "FV",
+        "EW"
+      ]
     },
     {
       "id": "RE-MX-016",
@@ -244,7 +349,14 @@
       "topic": "Ranking and Order",
       "difficulty": "medium",
       "explanationHi": "हर जोड़ी के पहले अक्षर में 3 की वृद्धि: A,D,G,J,M।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "लुप्त जोड़ी ज्ञात कीजिए: AB, DE, GH, JK, ?",
+      "optionsHi": [
+        "MN",
+        "LM",
+        "NO",
+        "OP"
+      ]
     },
     {
       "id": "RE-MX-017",
@@ -259,7 +371,14 @@
       "topic": "Logical Arrangement",
       "difficulty": "easy",
       "explanationHi": "TABLE के अक्षरों का वर्णक्रम A, B, E, L, T है; तीसरा अक्षर E है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "TABLE के अक्षरों को वर्णानुक्रम में रखने पर तीसरा अक्षर कौन-सा होगा?",
+      "optionsHi": [
+        "L",
+        "B",
+        "E",
+        "T"
+      ]
     },
     {
       "id": "RE-MX-018",
@@ -274,7 +393,14 @@
       "topic": "Calendar and Clock",
       "difficulty": "easy",
       "explanationHi": "N, O, P, Q, R, S — कुल 6 अक्षर।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "अंग्रेज़ी वर्णमाला में M और T के बीच कितने अक्षर हैं?",
+      "optionsHi": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ]
     },
     {
       "id": "RE-MX-019",
@@ -289,7 +415,14 @@
       "topic": "Inequality",
       "difficulty": "medium",
       "explanationHi": "कुल = 5 + 9 − 1 = 13।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक पंक्ति में A बाएँ से 5वाँ और दाएँ से 9वाँ है। कुल कितने व्यक्ति हैं?",
+      "optionsHi": [
+        "13",
+        "14",
+        "12",
+        "15"
+      ]
     },
     {
       "id": "RE-MX-020",
@@ -304,7 +437,14 @@
       "topic": "Alphabet and Word Logic",
       "difficulty": "easy",
       "explanationHi": "सात दिन बाद वही वार होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 15 अगस्त शुक्रवार है, तो 22 अगस्त कौन-सा दिन होगा?",
+      "optionsHi": [
+        "शुक्रवार",
+        "शनिवार",
+        "गुरुवार",
+        "रविवार"
+      ]
     },
     {
       "id": "RE-MX-021",
@@ -319,7 +459,14 @@
       "topic": "Ranking and Order",
       "difficulty": "easy",
       "explanationHi": "8, 27, 64 और 125 पूर्ण घन हैं; 100 नहीं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "अलग संख्या चुनिए: 8, 27, 64, 100, 125।",
+      "optionsHi": [
+        "100",
+        "8",
+        "27",
+        "64"
+      ]
     },
     {
       "id": "RE-MX-022",
@@ -334,7 +481,14 @@
       "topic": "Logical Arrangement",
       "difficulty": "hard",
       "explanationHi": "पक्षी घोंसले में रहता है; मधुमक्खी छत्ते में।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "समान संबंध वाली जोड़ी चुनिए: पक्षी : घोंसला।",
+      "optionsHi": [
+        "मधुमक्खी : छत्ता",
+        "मछली : आकाश",
+        "कुत्ता : अस्तबल",
+        "गाय : जाला"
+      ]
     },
     {
       "id": "RE-MX-023",
@@ -349,7 +503,14 @@
       "topic": "Calendar and Clock",
       "difficulty": "easy",
       "explanationHi": "शब्द के अक्षर उल्टे क्रम में लिखे गए हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि SOUTH को HTUOS लिखा जाता है, तो NORTH कैसे लिखा जाएगा?",
+      "optionsHi": [
+        "HTRON",
+        "NROTH",
+        "HRTON",
+        "HTNOR"
+      ]
     },
     {
       "id": "RE-MX-024",
@@ -364,7 +525,14 @@
       "topic": "Inequality",
       "difficulty": "easy",
       "explanationHi": "क्रम A, B, C, D होगा; दूसरा B है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A, B, C, D एक पंक्ति में खड़े हैं। B, A के ठीक दाएँ है; C, B के ठीक दाएँ है। बाएँ से दूसरा कौन है?",
+      "optionsHi": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ]
     },
     {
       "id": "RE-MX-025",
@@ -379,7 +547,14 @@
       "topic": "Alphabet and Word Logic",
       "difficulty": "medium",
       "explanationHi": "P > Q = R > S, इसलिए P > S।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि P > Q, Q = R और R > S है, तो कौन-सी बात निश्चित रूप से सही है?",
+      "optionsHi": [
+        "P > S",
+        "S > P",
+        "P = S",
+        "Q < S"
+      ]
     },
     {
       "id": "RE-MX-026",
@@ -394,7 +569,14 @@
       "topic": "Ranking and Order",
       "difficulty": "easy",
       "explanationHi": "COMPUTER में S अक्षर नहीं है, इसलिए MOUSE नहीं बन सकता।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'COMPUTER' के अक्षरों से कौन-सा शब्द नहीं बनाया जा सकता?",
+      "optionsHi": [
+        "MOUSE",
+        "COME",
+        "PURE",
+        "TERM"
+      ]
     },
     {
       "id": "RE-MX-027",
@@ -409,7 +591,14 @@
       "topic": "Logical Arrangement",
       "difficulty": "easy",
       "explanationHi": "घड़ी 15 मिनट पीछे है; वास्तविक समय 4:15 है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक घड़ी 15 मिनट धीमी है। वह 4:00 दिखाती है। वास्तविक समय क्या है?",
+      "optionsHi": [
+        "4:15",
+        "3:45",
+        "4:00",
+        "4:30"
+      ]
     },
     {
       "id": "RE-MX-028",
@@ -424,7 +613,14 @@
       "topic": "Calendar and Clock",
       "difficulty": "medium",
       "explanationHi": "परसों मंगलवार था: कल बुधवार, आज गुरुवार, कल शुक्रवार, परसों शनिवार।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि परसों मंगलवार था, तो आने वाले परसों कौन-सा दिन होगा?",
+      "optionsHi": [
+        "शनिवार",
+        "शुक्रवार",
+        "रविवार",
+        "गुरुवार"
+      ]
     },
     {
       "id": "RE-MX-029",
@@ -439,7 +635,14 @@
       "topic": "Inequality",
       "difficulty": "hard",
       "explanationHi": "कुल = 7 + 18 − 1 = 24।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक कक्षा में नेहा ऊपर से 7वीं और नीचे से 18वीं है। कुल कितने विद्यार्थी हैं?",
+      "optionsHi": [
+        "24",
+        "25",
+        "23",
+        "26"
+      ]
     },
     {
       "id": "RE-MX-030",
@@ -454,7 +657,14 @@
       "topic": "Alphabet and Word Logic",
       "difficulty": "easy",
       "explanationHi": "संख्या 2-2 बढ़ती है और अक्षर B के अंतर से A,C,E,G,I।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "अगला पद चुनिए: 2A, 4C, 6E, 8G, ?",
+      "optionsHi": [
+        "10I",
+        "10H",
+        "9I",
+        "12I"
+      ]
     },
     {
       "id": "RE-MX-031",
@@ -469,7 +679,14 @@
       "topic": "Ranking and Order",
       "difficulty": "medium",
       "explanationHi": "P→Q, A→B, P→Q, E→F, R→S।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 'PAPER' के प्रत्येक अक्षर को एक स्थान आगे खिसकाकर कोड बनाया जाए, तो कोड क्या होगा?",
+      "optionsHi": [
+        "QBQFS",
+        "QBPFS",
+        "QBQER",
+        "P BQFS"
+      ]
     },
     {
       "id": "RE-MX-032",
@@ -484,7 +701,14 @@
       "topic": "Logical Arrangement",
       "difficulty": "easy",
       "explanationHi": "बाकी में दूसरी संख्या पहली संख्या का वर्ग है; 2 का वर्ग 4 होता है, 6 नहीं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कौन-सी जोड़ी बाकी के समान नियम का पालन नहीं करती?",
+      "optionsHi": [
+        "2–6",
+        "3–9",
+        "4–16",
+        "5–25"
+      ]
     },
     {
       "id": "RE-MX-033",
@@ -499,7 +723,14 @@
       "topic": "Calendar and Clock",
       "difficulty": "easy",
       "explanationHi": "हैंडशेक = 4×3÷2 = 6।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि 4 लोग एक-दूसरे से ठीक एक बार हाथ मिलाएँ, तो कुल कितनी बार हाथ मिलेंगे?",
+      "optionsHi": [
+        "6",
+        "4",
+        "8",
+        "12"
+      ]
     },
     {
       "id": "RE-MX-034",
@@ -514,7 +745,14 @@
       "topic": "Inequality",
       "difficulty": "medium",
       "explanationHi": "उत्तर से 90° दाएँ = पूर्व; 180° उल्टा = पश्चिम।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A उत्तर की ओर मुँह किए है। वह 90° घड़ी की दिशा में, फिर 180° घड़ी की विपरीत दिशा में मुड़ता है। अब किस दिशा में है?",
+      "optionsHi": [
+        "पश्चिम",
+        "पूर्व",
+        "उत्तर",
+        "दक्षिण"
+      ]
     },
     {
       "id": "RE-MX-035",
@@ -529,7 +767,14 @@
       "topic": "Alphabet and Word Logic",
       "difficulty": "easy",
       "explanationHi": "यदि कोई विद्यार्थी अनुपस्थित नहीं है, तो सभी उपस्थित हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'कोई विद्यार्थी अनुपस्थित नहीं है' के बराबर कौन-सा कथन है?",
+      "optionsHi": [
+        "सभी विद्यार्थी उपस्थित हैं",
+        "कुछ विद्यार्थी अनुपस्थित हैं",
+        "सभी अनुपस्थित लोग विद्यार्थी हैं",
+        "कोई विद्यार्थी उपस्थित नहीं है"
+      ]
     },
     {
       "id": "RE-MX-036",
@@ -544,7 +789,14 @@
       "topic": "Ranking and Order",
       "difficulty": "hard",
       "explanationHi": "अंतर 3,5,7,9 हैं; अगला अंतर 11, इसलिए 27+11=38।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "अगली संख्या ज्ञात कीजिए: 3, 6, 11, 18, 27, ?",
+      "optionsHi": [
+        "38",
+        "36",
+        "37",
+        "40"
+      ]
     },
     {
       "id": "RE-MX-037",
@@ -559,7 +811,14 @@
       "topic": "Logical Arrangement",
       "difficulty": "medium",
       "explanationHi": "14 दिन का अंतर है; 14 दिन बाद वही वार होगा।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "यदि महीने का पहला दिन रविवार है, तो 15वाँ दिन कौन-सा होगा?",
+      "optionsHi": [
+        "रविवार",
+        "सोमवार",
+        "शनिवार",
+        "शुक्रवार"
+      ]
     },
     {
       "id": "RE-MX-038",
@@ -574,7 +833,14 @@
       "topic": "Calendar and Clock",
       "difficulty": "easy",
       "explanationHi": "Y और Z भाई-बहन हैं; X, Y की माँ है, इसलिए Z की भी माँ है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "एक परिवार में X, Y की माँ है; Y, Z का भाई है। X का Z से क्या रिश्ता है?",
+      "optionsHi": [
+        "माँ",
+        "बुआ/मौसी",
+        "बहन",
+        "दादी/नानी"
+      ]
     },
     {
       "id": "RE-MX-039",
@@ -589,7 +855,14 @@
       "topic": "Inequality",
       "difficulty": "easy",
       "explanationHi": "C > A > B > D, इसलिए C सबसे भारी है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "A, B से भारी है। C, A से भारी है। D, B से हल्का है। सबसे भारी कौन है?",
+      "optionsHi": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ]
     },
     {
       "id": "RE-MX-040",
@@ -604,7 +877,14 @@
       "topic": "Alphabet and Word Logic",
       "difficulty": "medium",
       "explanationHi": "उल्टा करने पर N,I,A,R,T; वर्णक्रम में A सबसे पहले है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "'TRAIN' के अक्षरों को उल्टा करके फिर वर्णानुक्रम में रखने पर पहला अक्षर कौन-सा होगा?",
+      "optionsHi": [
+        "A",
+        "N",
+        "R",
+        "T"
+      ]
     }
   ]
 }
