@@ -50,7 +50,7 @@ jobs:
               </style>
           </resources>
           EOF
-          echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
+          printf "org.gradle.jvmargs=-Xmx2048m\nandroid.useAndroidX=true\n" > gradle.properties
 
       - name: Validate backend and live coach JavaScript
         shell: bash
