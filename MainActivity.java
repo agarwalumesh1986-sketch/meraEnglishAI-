@@ -69,7 +69,7 @@ public class MainActivity extends Activity {
     private String phoneVerificationId = "";
     private PhoneAuthProvider.ForceResendingToken phoneResendToken;
     private EditText phoneNumberField, otpField;
-    private TextView phoneLoginStatus;
+    private TextView phoneLoginStatus, sendOtpButton;
 
     private static final String[] questionsForReview = {
         "Choose the correct sentence.","What is the synonym of 'rapid'?","Choose the correct article.",
@@ -341,6 +341,7 @@ public class MainActivity extends Activity {
         root.addView(phoneNumberField, params(-1, dp(54)));
         space(root, 14);
         TextView sendCode = actionButton("OTP भेजें", PURPLE, Color.WHITE);
+        sendOtpButton = sendCode;
         sendCode.setContentDescription("OTP भेजने के लिए दबाएँ");
         root.addView(sendCode);
         // Visible press feedback on phones where the default ripple is subtle.
@@ -357,12 +358,7 @@ public class MainActivity extends Activity {
             }
             return false;
         });
-        sendCode.setOnClickListener(v -> {
-            sendCode.setText("OTP भेजा जा रहा है…");
-            sendCode.setEnabled(false);
-            sendCode.setAlpha(0.8f);
-            requestPhoneOtp();
-        });
+        sendCode.setOnClickListener(v -> requestPhoneOtp());
         space(root, 18);
         otpField = new EditText(this);
         otpField.setSingleLine(true);
@@ -395,6 +391,11 @@ public class MainActivity extends Activity {
 
         String phone = "+91" + digits;
         phoneLoginStatus.setText("OTP भेजने की तैयारी हो रही है…");
+        if (sendOtpButton != null) {
+            sendOtpButton.setText("OTP भेजा जा रहा है…");
+            sendOtpButton.setEnabled(false);
+            sendOtpButton.setAlpha(0.8f);
+        }
         try {
             PhoneAuthOptions options = PhoneAuthOptions.newBuilder(firebaseAuth)
                     .setPhoneNumber(phone)
@@ -408,15 +409,10 @@ public class MainActivity extends Activity {
                             runOnUiThread(() -> {
                                 phoneLoginStatus.setText("OTP नहीं भेजा जा सका। Firebase Phone सेटिंग, SHA fingerprint और SMS सीमा जाँचें।");
                                 Toast.makeText(MainActivity.this, "OTP भेजने में समस्या आई। ऐप बंद नहीं हुआ है; सेटिंग जाँचें।", Toast.LENGTH_LONG).show();
-                                if (root != null) {
-                                    for (int i = 0; i < root.getChildCount(); i++) {
-                                        View child = root.getChildAt(i);
-                                        if (child instanceof TextView && "OTP भेजा जा रहा है…".contentEquals(((TextView) child).getText())) {
-                                            child.setEnabled(true);
-                                            ((TextView) child).setText("दोबारा OTP भेजें");
-                                            child.setAlpha(1f);
-                                        }
-                                    }
+                                if (sendOtpButton != null) {
+                                    sendOtpButton.setEnabled(true);
+                                    sendOtpButton.setText("दोबारा OTP भेजें");
+                                    sendOtpButton.setAlpha(1f);
                                 }
                             });
                         }
@@ -426,15 +422,10 @@ public class MainActivity extends Activity {
                             runOnUiThread(() -> {
                                 phoneLoginStatus.setText("OTP भेज दिया गया है। SMS में आया 6 अंकों का कोड डालें।");
                                 otpField.requestFocus();
-                                if (root != null) {
-                                    for (int i = 0; i < root.getChildCount(); i++) {
-                                        View child = root.getChildAt(i);
-                                        if (child instanceof TextView && "OTP भेजा जा रहा है…".contentEquals(((TextView) child).getText())) {
-                                            child.setEnabled(true);
-                                            ((TextView) child).setText("OTP फिर से भेजें");
-                                            child.setAlpha(1f);
-                                        }
-                                    }
+                                if (sendOtpButton != null) {
+                                    sendOtpButton.setEnabled(true);
+                                    sendOtpButton.setText("OTP फिर से भेजें");
+                                    sendOtpButton.setAlpha(1f);
                                 }
                             });
                         }
@@ -449,6 +440,11 @@ public class MainActivity extends Activity {
         } catch (Exception e) {
             android.util.Log.e("MeraEnglishAI", "Phone OTP request failed", e);
             phoneLoginStatus.setText("OTP सेवा शुरू नहीं हो सकी। Firebase सेटिंग या इंटरनेट कनेक्शन जाँचें।");
+            if (sendOtpButton != null) {
+                sendOtpButton.setEnabled(true);
+                sendOtpButton.setText("दोबारा OTP भेजें");
+                sendOtpButton.setAlpha(1f);
+            }
             Toast.makeText(this, "OTP शुरू नहीं हुआ। ऐप बंद नहीं होना चाहिए; Firebase सेटिंग जाँचें।", Toast.LENGTH_LONG).show();
         }
     }
