@@ -19,7 +19,14 @@
       "topic": "Indian Polity",
       "difficulty": "medium",
       "explanationHi": "संविधान 26 नवंबर 1949 को अंगीकृत हुआ और 26 जनवरी 1950 को लागू हुआ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय संविधान कब लागू हुआ?",
+      "optionsHi": [
+        "15 अगस्त 1947",
+        "26 जनवरी 1950",
+        "26 नवंबर 1949",
+        "2 अक्टूबर 1950"
+      ]
     },
     {
       "id": "GA-BA-002",
@@ -34,7 +41,14 @@
       "topic": "National Symbols",
       "difficulty": "easy",
       "explanationHi": "जन गण मन भारत का राष्ट्रीय गान है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय गान कौन-सा है?",
+      "optionsHi": [
+        "वंदे मातरम्",
+        "जन गण मन",
+        "सारे जहाँ से अच्छा",
+        "ऐ मेरे वतन के लोगों"
+      ]
     },
     {
       "id": "GA-BA-003",
@@ -49,7 +63,14 @@
       "topic": "National Symbols",
       "difficulty": "hard",
       "explanationHi": "वंदे मातरम् भारत का राष्ट्रीय गीत है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय गीत कौन-सा है?",
+      "optionsHi": [
+        "जन गण मन",
+        "वंदे मातरम्",
+        "सारे जहाँ से अच्छा",
+        "जय हिंद"
+      ]
     },
     {
       "id": "GA-BA-004",
@@ -64,7 +85,14 @@
       "topic": "Modern History",
       "difficulty": "medium",
       "explanationHi": "डॉ. राजेंद्र प्रसाद भारत के प्रथम राष्ट्रपति थे।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत के प्रथम राष्ट्रपति कौन थे?",
+      "optionsHi": [
+        "डॉ. राजेंद्र प्रसाद",
+        "डॉ. सर्वपल्ली राधाकृष्णन",
+        "जवाहरलाल नेहरू",
+        "डॉ. जाकिर हुसैन"
+      ]
     },
     {
       "id": "GA-BA-005",
@@ -79,7 +107,14 @@
       "topic": "Modern History",
       "difficulty": "easy",
       "explanationHi": "जवाहरलाल नेहरू स्वतंत्र भारत के प्रथम प्रधानमंत्री थे।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत के प्रथम प्रधानमंत्री कौन थे?",
+      "optionsHi": [
+        "सरदार पटेल",
+        "जवाहरलाल नेहरू",
+        "लाल बहादुर शास्त्री",
+        "राजेंद्र प्रसाद"
+      ]
     },
     {
       "id": "GA-BA-006",
@@ -94,7 +129,14 @@
       "topic": "Indian Polity",
       "difficulty": "hard",
       "explanationHi": "संसद के दो सदन लोकसभा और राज्यसभा हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय संसद के दो सदन कौन-से हैं?",
+      "optionsHi": [
+        "लोकसभा और विधानसभा",
+        "लोकसभा और राज्यसभा",
+        "राज्यसभा और विधान परिषद",
+        "विधानसभा और विधान परिषद"
+      ]
     },
     {
       "id": "GA-BA-007",
@@ -109,7 +151,14 @@
       "topic": "Indian Polity",
       "difficulty": "medium",
       "explanationHi": "लोकसभा का सामान्य कार्यकाल पाँच वर्ष है, यदि पहले भंग न हो।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "लोकसभा का सामान्य कार्यकाल कितना है?",
+      "optionsHi": [
+        "4 वर्ष",
+        "5 वर्ष",
+        "6 वर्ष",
+        "7 वर्ष"
+      ]
     },
     {
       "id": "GA-BA-008",
@@ -124,7 +173,14 @@
       "topic": "Indian Polity",
       "difficulty": "easy",
       "explanationHi": "भारत का उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "राज्यसभा का पदेन सभापति कौन होता है?",
+      "optionsHi": [
+        "राष्ट्रपति",
+        "उपराष्ट्रपति",
+        "प्रधानमंत्री",
+        "लोकसभा अध्यक्ष"
+      ]
     },
     {
       "id": "GA-BA-009",
@@ -139,7 +195,14 @@
       "topic": "Indian Polity",
       "difficulty": "hard",
       "explanationHi": "मौलिक अधिकार संविधान के भाग III में हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मौलिक अधिकार संविधान के किस भाग में हैं?",
+      "optionsHi": [
+        "भाग II",
+        "भाग III",
+        "भाग IV",
+        "भाग V"
+      ]
     },
     {
       "id": "GA-BA-010",
@@ -154,7 +217,14 @@
       "topic": "Indian Polity",
       "difficulty": "medium",
       "explanationHi": "73वें संविधान संशोधन ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पंचायती राज को संवैधानिक दर्जा किस संशोधन से मिला?",
+      "optionsHi": [
+        "42वाँ",
+        "44वाँ",
+        "73वाँ",
+        "86वाँ"
+      ]
     },
     {
       "id": "GA-BA-011",
@@ -169,7 +239,14 @@
       "topic": "Indian Geography",
       "difficulty": "easy",
       "explanationHi": "राजस्थान क्षेत्रफल के आधार पर भारत का सबसे बड़ा राज्य है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य कौन है?",
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "राजस्थान",
+        "महाराष्ट्र",
+        "उत्तर प्रदेश"
+      ]
     },
     {
       "id": "GA-BA-012",
@@ -184,7 +261,14 @@
       "topic": "Indian Geography",
       "difficulty": "hard",
       "explanationHi": "गोदावरी भारत में पूरी तरह बहने वाली सबसे लंबी नदी मानी जाती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत की सबसे लंबी नदी, जो पूरी तरह भारत में बहती है, कौन-सी है?",
+      "optionsHi": [
+        "गंगा",
+        "गोदावरी",
+        "यमुना",
+        "नर्मदा"
+      ]
     },
     {
       "id": "GA-BA-013",
@@ -199,7 +283,14 @@
       "topic": "Indian Geography",
       "difficulty": "medium",
       "explanationHi": "गंगा की मुख्य धारा भागीरथी का उद्गम गंगोत्री हिमनद के गोमुख से है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "गंगा नदी का उद्गम किस हिमनद से जुड़ा है?",
+      "optionsHi": [
+        "सियाचिन",
+        "गंगोत्री",
+        "पिंडारी",
+        "मिलम"
+      ]
     },
     {
       "id": "GA-BA-014",
@@ -214,7 +305,14 @@
       "topic": "Indian Geography",
       "difficulty": "easy",
       "explanationHi": "इंदिरा पॉइंट ग्रेट निकोबार द्वीप पर भारत का दक्षिणतम बिंदु है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का दक्षिणतम बिंदु (द्वीपीय क्षेत्र सहित) कौन-सा है?",
+      "optionsHi": [
+        "कन्याकुमारी",
+        "इंदिरा पॉइंट",
+        "रामेश्वरम",
+        "कोच्चि"
+      ]
     },
     {
       "id": "GA-BA-015",
@@ -229,7 +327,14 @@
       "topic": "Indian Geography",
       "difficulty": "hard",
       "explanationHi": "कंचनजंघा भारत में स्थित सर्वोच्च पर्वत चोटी है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत में स्थित सबसे ऊँची पर्वत चोटी कौन-सी है?",
+      "optionsHi": [
+        "नंदा देवी",
+        "कंचनजंघा",
+        "अनामुडी",
+        "कामेत"
+      ]
     },
     {
       "id": "GA-BA-016",
@@ -244,7 +349,14 @@
       "topic": "Indian Geography",
       "difficulty": "medium",
       "explanationHi": "कर्क रेखा भारत के आठ राज्यों से होकर गुजरती है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कर्क रेखा भारत के कितने राज्यों से गुजरती है?",
+      "optionsHi": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
     },
     {
       "id": "GA-BA-017",
@@ -259,7 +371,14 @@
       "topic": "Indian Geography",
       "difficulty": "easy",
       "explanationHi": "भारतीय मानक समय 82°30′ पूर्व देशांतर पर आधारित है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का मानक समय किस देशांतर पर आधारित है?",
+      "optionsHi": [
+        "75° पूर्व",
+        "82°30′ पूर्व",
+        "90° पूर्व",
+        "68°7′ पूर्व"
+      ]
     },
     {
       "id": "GA-BA-018",
@@ -274,7 +393,14 @@
       "topic": "Indian Geography",
       "difficulty": "hard",
       "explanationHi": "थार मरुस्थल भारत के उत्तर-पश्चिम में स्थित है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का सबसे बड़ा मरुस्थल कौन-सा है?",
+      "optionsHi": [
+        "सहारा",
+        "थार",
+        "गोबी",
+        "कालाहारी"
+      ]
     },
     {
       "id": "GA-BA-019",
@@ -289,7 +415,14 @@
       "topic": "Indian Heritage",
       "difficulty": "medium",
       "explanationHi": "ताजमहल आगरा में यमुना नदी के किनारे स्थित है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "ताजमहल किस नदी के किनारे स्थित है?",
+      "optionsHi": [
+        "गंगा",
+        "यमुना",
+        "गोमती",
+        "चंबल"
+      ]
     },
     {
       "id": "GA-BA-020",
@@ -304,7 +437,14 @@
       "topic": "Indian Heritage",
       "difficulty": "easy",
       "explanationHi": "कुतुब मीनार दिल्ली के महरौली क्षेत्र में स्थित है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कुतुब मीनार कहाँ स्थित है?",
+      "optionsHi": [
+        "आगरा",
+        "दिल्ली",
+        "जयपुर",
+        "लखनऊ"
+      ]
     },
     {
       "id": "GA-BA-021",
@@ -319,7 +459,14 @@
       "topic": "Modern History",
       "difficulty": "hard",
       "explanationHi": "भारत छोड़ो आंदोलन अगस्त 1942 में शुरू हुआ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत छोड़ो आंदोलन किस वर्ष शुरू हुआ?",
+      "optionsHi": [
+        "1930",
+        "1942",
+        "1947",
+        "1920"
+      ]
     },
     {
       "id": "GA-BA-022",
@@ -334,7 +481,14 @@
       "topic": "Modern History",
       "difficulty": "medium",
       "explanationHi": "महात्मा गांधी ने नमक कानून के विरोध में 1930 में दांडी मार्च किया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "दांडी मार्च किस वर्ष हुआ?",
+      "optionsHi": [
+        "1920",
+        "1930",
+        "1942",
+        "1946"
+      ]
     },
     {
       "id": "GA-BA-023",
@@ -349,7 +503,14 @@
       "topic": "Modern History",
       "difficulty": "easy",
       "explanationHi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में हुई।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना कब हुई?",
+      "optionsHi": [
+        "1885",
+        "1905",
+        "1919",
+        "1942"
+      ]
     },
     {
       "id": "GA-BA-024",
@@ -364,7 +525,14 @@
       "topic": "Modern History",
       "difficulty": "hard",
       "explanationHi": "जलियांवाला बाग की घटना 13 अप्रैल 1919 को हुई।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "जलियांवाला बाग हत्याकांड किस वर्ष हुआ?",
+      "optionsHi": [
+        "1905",
+        "1919",
+        "1922",
+        "1930"
+      ]
     },
     {
       "id": "GA-BA-025",
@@ -379,7 +547,14 @@
       "topic": "Modern History",
       "difficulty": "medium",
       "explanationHi": "1857 का विद्रोह भारत के प्रथम स्वतंत्रता संग्राम के रूप में जाना जाता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का पहला स्वतंत्रता संग्राम सामान्यतः किस वर्ष माना जाता है?",
+      "optionsHi": [
+        "1757",
+        "1857",
+        "1885",
+        "1905"
+      ]
     },
     {
       "id": "GA-BA-026",
@@ -394,7 +569,14 @@
       "topic": "Economy",
       "difficulty": "easy",
       "explanationHi": "RBI ने 1 अप्रैल 1935 को कार्य शुरू किया।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय रिज़र्व बैंक की स्थापना कब हुई?",
+      "optionsHi": [
+        "1935",
+        "1947",
+        "1949",
+        "1950"
+      ]
     },
     {
       "id": "GA-BA-027",
@@ -409,7 +591,14 @@
       "topic": "Economy",
       "difficulty": "hard",
       "explanationHi": "भारतीय रिज़र्व बैंक का केंद्रीय कार्यालय मुंबई में है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारतीय रिज़र्व बैंक (RBI) का मुख्यालय कहाँ है?",
+      "optionsHi": [
+        "नई दिल्ली",
+        "मुंबई",
+        "कोलकाता",
+        "चेन्नई"
+      ]
     },
     {
       "id": "GA-BA-028",
@@ -424,7 +613,14 @@
       "topic": "Economy",
       "difficulty": "medium",
       "explanationHi": "भारत में वस्तु एवं सेवा कर 1 जुलाई 2017 से लागू हुआ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत में वस्तु एवं सेवा कर (GST) कब लागू हुआ?",
+      "optionsHi": [
+        "1 अप्रैल 2016",
+        "1 जुलाई 2017",
+        "1 जनवरी 2018",
+        "1 अप्रैल 2018"
+      ]
     },
     {
       "id": "GA-BA-029",
@@ -439,7 +635,14 @@
       "topic": "Economy",
       "difficulty": "easy",
       "explanationHi": "भारत की आधिकारिक मुद्रा भारतीय रुपया है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत की मुद्रा क्या है?",
+      "optionsHi": [
+        "टका",
+        "रुपया",
+        "दीनार",
+        "युआन"
+      ]
     },
     {
       "id": "GA-BA-030",
@@ -454,7 +657,14 @@
       "topic": "Economy",
       "difficulty": "hard",
       "explanationHi": "नीति आयोग का गठन 2015 में योजना आयोग के स्थान पर हुआ।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "योजना आयोग के स्थान पर किस संस्था का गठन हुआ?",
+      "optionsHi": [
+        "वित्त आयोग",
+        "नीति आयोग",
+        "चुनाव आयोग",
+        "UPSC"
+      ]
     },
     {
       "id": "GA-BA-031",
@@ -469,7 +679,14 @@
       "topic": "General Science",
       "difficulty": "medium",
       "explanationHi": "प्रकाश संश्लेषण के दौरान पौधे कार्बन डाइऑक्साइड लेते हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पौधे प्रकाश संश्लेषण में कौन-सी गैस लेते हैं?",
+      "optionsHi": [
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड",
+        "नाइट्रोजन",
+        "हाइड्रोजन"
+      ]
     },
     {
       "id": "GA-BA-032",
@@ -484,7 +701,14 @@
       "topic": "General Science",
       "difficulty": "easy",
       "explanationHi": "हृदय रक्त को पूरे शरीर में पंप करता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "मानव शरीर में रक्त पंप करने वाला अंग कौन-सा है?",
+      "optionsHi": [
+        "फेफड़ा",
+        "हृदय",
+        "गुर्दा",
+        "यकृत"
+      ]
     },
     {
       "id": "GA-BA-033",
@@ -499,7 +723,14 @@
       "topic": "General Science",
       "difficulty": "hard",
       "explanationHi": "विटामिन C की कमी से स्कर्वी होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "विटामिन C की कमी से कौन-सा रोग होता है?",
+      "optionsHi": [
+        "रिकेट्स",
+        "स्कर्वी",
+        "बेरी-बेरी",
+        "रतौंधी"
+      ]
     },
     {
       "id": "GA-BA-034",
@@ -514,7 +745,14 @@
       "topic": "General Science",
       "difficulty": "medium",
       "explanationHi": "पानी के एक अणु में दो हाइड्रोजन और एक ऑक्सीजन परमाणु होता है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "पानी का रासायनिक सूत्र क्या है?",
+      "optionsHi": [
+        "CO₂",
+        "H₂O",
+        "O₂",
+        "NaCl"
+      ]
     },
     {
       "id": "GA-BA-035",
@@ -529,7 +767,14 @@
       "topic": "General Science",
       "difficulty": "easy",
       "explanationHi": "बल की SI इकाई न्यूटन है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "बल की SI इकाई क्या है?",
+      "optionsHi": [
+        "जूल",
+        "न्यूटन",
+        "वाट",
+        "पास्कल"
+      ]
     },
     {
       "id": "GA-BA-036",
@@ -544,7 +789,14 @@
       "topic": "General Science",
       "difficulty": "hard",
       "explanationHi": "ध्वनि को संचरण के लिए माध्यम चाहिए; निर्वात में नहीं चलती।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "ध्वनि किस माध्यम में यात्रा नहीं कर सकती?",
+      "optionsHi": [
+        "जल",
+        "वायु",
+        "निर्वात",
+        "इस्पात"
+      ]
     },
     {
       "id": "GA-BA-037",
@@ -559,7 +811,14 @@
       "topic": "Computer Awareness",
       "difficulty": "medium",
       "explanationHi": "CPU निर्देशों को संसाधित करता है, इसलिए इसे कंप्यूटर का मस्तिष्क कहते हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "कंप्यूटर का मस्तिष्क किसे कहा जाता है?",
+      "optionsHi": [
+        "RAM",
+        "CPU",
+        "Monitor",
+        "Keyboard"
+      ]
     },
     {
       "id": "GA-BA-038",
@@ -574,7 +833,14 @@
       "topic": "Computer Awareness",
       "difficulty": "easy",
       "explanationHi": "WWW का पूरा नाम World Wide Web है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "विश्वव्यापी वेब (WWW) का पूरा नाम क्या है?",
+      "optionsHi": [
+        "World Wide Web (विश्वव्यापी वेब)",
+        "World Web Window (विश्व वेब विंडो)",
+        "Wide World Web (वाइड वर्ल्ड वेब)",
+        "Web World Wide (वेब वर्ल्ड वाइड)"
+      ]
     },
     {
       "id": "GA-BA-039",
@@ -589,7 +855,14 @@
       "topic": "Computer Awareness",
       "difficulty": "hard",
       "explanationHi": "CC का अर्थ Carbon Copy है; इसमें अन्य प्राप्तकर्ता भी जोड़े जाते हैं।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "ई-मेल में CC का अर्थ क्या है?",
+      "optionsHi": [
+        "Computer Copy",
+        "Carbon Copy",
+        "Common Code",
+        "Closed Copy"
+      ]
     },
     {
       "id": "GA-BA-040",
@@ -604,7 +877,14 @@
       "topic": "National Symbols",
       "difficulty": "medium",
       "explanationHi": "बंगाल टाइगर भारत का राष्ट्रीय पशु है।",
-      "reviewFlag": "reviewed-2026-12-05"
+      "reviewFlag": "reviewed-2026-12-05",
+      "questionHi": "भारत का राष्ट्रीय पशु कौन है?",
+      "optionsHi": [
+        "एशियाई सिंह",
+        "बंगाल टाइगर",
+        "हाथी",
+        "तेंदुआ"
+      ]
     }
   ]
 }
