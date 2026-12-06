@@ -368,28 +368,49 @@ public class MainActivity extends Activity {
             Toast.makeText(this, "कृपया सही 10 अंकों का मोबाइल नंबर डालें।", Toast.LENGTH_LONG).show();
             return;
         }
+        if (firebaseAuth == null || phoneLoginStatus == null) {
+            Toast.makeText(this, "लॉगिन सेवा अभी तैयार नहीं है। ऐप दोबारा खोलकर कोशिश करें।", Toast.LENGTH_LONG).show();
+            return;
+        }
+
         String phone = "+91" + digits;
-        phoneLoginStatus.setText("OTP भेजा जा रहा है…");
-        PhoneAuthOptions options = PhoneAuthOptions.newBuilder(firebaseAuth)
-                .setPhoneNumber(phone)
-                .setTimeout(60L, TimeUnit.SECONDS)
-                .setActivity(this)
-                .setCallbacks(new PhoneAuthProvider.OnVerificationStateChangedCallbacks() {
-                    @Override public void onVerificationCompleted(PhoneAuthCredential credential) {
-                        signInWithPhoneCredential(credential);
-                    }
-                    @Override public void onVerificationFailed(com.google.firebase.FirebaseException e) {
-                        phoneLoginStatus.setText("OTP नहीं भेजा जा सका। नंबर, Firebase सेटिंग और SMS सीमा जाँचें।");
-                        Toast.makeText(MainActivity.this, "मोबाइल verification असफल हुआ। कृपया बाद में कोशिश करें।", Toast.LENGTH_LONG).show();
-                    }
-                    @Override public void onCodeSent(String id, PhoneAuthProvider.ForceResendingToken token) {
-                        phoneVerificationId = id;
-                        phoneResendToken = token;
-                        phoneLoginStatus.setText("OTP भेज दिया गया है। SMS में आया 6 अंकों का कोड डालें।");
-                        otpField.requestFocus();
-                    }
-                }).build();
-        PhoneAuthProvider.verifyPhoneNumber(options);
+        phoneLoginStatus.setText("OTP भेजने की तैयारी हो रही है…");
+        try {
+            PhoneAuthOptions options = PhoneAuthOptions.newBuilder(firebaseAuth)
+                    .setPhoneNumber(phone)
+                    .setTimeout(60L, TimeUnit.SECONDS)
+                    .setActivity(this)
+                    .setCallbacks(new PhoneAuthProvider.OnVerificationStateChangedCallbacks() {
+                        @Override public void onVerificationCompleted(PhoneAuthCredential credential) {
+                            signInWithPhoneCredential(credential);
+                        }
+                        @Override public void onVerificationFailed(com.google.firebase.FirebaseException e) {
+                            runOnUiThread(() -> {
+                                phoneLoginStatus.setText("OTP नहीं भेजा जा सका। Firebase Phone सेटिंग, SHA fingerprint और SMS सीमा जाँचें।");
+                                Toast.makeText(MainActivity.this, "OTP भेजने में समस्या आई। ऐप बंद नहीं हुआ है; सेटिंग जाँचें।", Toast.LENGTH_LONG).show();
+                            });
+                        }
+                        @Override public void onCodeSent(String id, PhoneAuthProvider.ForceResendingToken token) {
+                            phoneVerificationId = id;
+                            phoneResendToken = token;
+                            runOnUiThread(() -> {
+                                phoneLoginStatus.setText("OTP भेज दिया गया है। SMS में आया 6 अंकों का कोड डालें।");
+                                otpField.requestFocus();
+                            });
+                        }
+                        @Override public void onCodeAutoRetrievalTimeOut(String id) {
+                            phoneVerificationId = id;
+                            runOnUiThread(() -> phoneLoginStatus.setText("OTP का समय पूरा हुआ। SMS कोड आए तो डालें या दोबारा OTP मँगाएँ।"));
+                        }
+                    }).build();
+
+            phoneLoginStatus.setText("OTP भेजा जा रहा है…");
+            PhoneAuthProvider.verifyPhoneNumber(options);
+        } catch (Exception e) {
+            android.util.Log.e("MeraEnglishAI", "Phone OTP request failed", e);
+            phoneLoginStatus.setText("OTP सेवा शुरू नहीं हो सकी। Firebase सेटिंग या इंटरनेट कनेक्शन जाँचें।");
+            Toast.makeText(this, "OTP शुरू नहीं हुआ। ऐप बंद नहीं होना चाहिए; Firebase सेटिंग जाँचें।", Toast.LENGTH_LONG).show();
+        }
     }
 
     private void verifyPhoneOtp() {
