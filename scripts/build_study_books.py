@@ -76,7 +76,8 @@ def main():
         target = OUT / (cfg["out"].replace(".pdf", ".md"))
         manuscript = "\n".join(parts)
         # Pandoc treats bracketed TeX math more reliably as display-dollar math.
-        manuscript = manuscript.replace("\\[", "$").replace("\\]", "$")
+        display_math = chr(36) * 2
+        manuscript = manuscript.replace("\\\\[", display_math).replace("\\\\]", display_math)
         target.write_text(manuscript, encoding="utf-8")
         print(f"{subject}: {len(questions)} four-option MCQs -> {target}")
 if __name__ == "__main__":
