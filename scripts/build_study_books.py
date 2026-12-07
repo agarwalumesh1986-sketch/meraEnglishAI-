@@ -81,6 +81,8 @@ def main():
         display_math = chr(36) * 2
         manuscript = manuscript.replace(r"\[", display_math).replace(r"\]", display_math)
         manuscript = re.sub(r"\\+\]", display_math, manuscript)
+        # Repair one legacy unmatched bracket before a square-root expression.
+        manuscript = re.sub(r"\[\s*d\s*=\\sqrt\{([^{}]+)\}", r"d = √(\1)", manuscript)
         target.write_text(manuscript, encoding="utf-8")
         print(f"{subject}: {len(questions)} four-option MCQs -> {target}")
 if __name__ == "__main__":
