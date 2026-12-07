@@ -375,6 +375,7 @@ public class MainActivity extends Activity {
         button.setOnTouchListener((view, event) -> {
             switch (event.getActionMasked()) {
                 case android.view.MotionEvent.ACTION_DOWN:
+                    view.performHapticFeedback(android.view.HapticFeedbackConstants.VIRTUAL_KEY);
                     view.animate().cancel();
                     view.animate().scaleX(0.96f).scaleY(0.96f).alpha(0.82f)
                             .setDuration(80).start();
@@ -2238,6 +2239,7 @@ public class MainActivity extends Activity {
             final String subjectName = subjects[i];
             card.setClickable(true);
             card.setFocusable(true);
+            applyButtonFeedback(card);
             card.setOnClickListener(v -> showExamSubjectPractice(subjectName));
             addCard(card);
         }
