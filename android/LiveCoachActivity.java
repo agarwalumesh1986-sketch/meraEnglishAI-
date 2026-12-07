@@ -62,6 +62,12 @@ public class LiveCoachActivity extends Activity {
         title.setTextColor(Color.rgb(25,29,55));
         title.setTextSize(22);
         title.setTypeface(null, 1);
+        title.setOnLongClickListener(v -> {
+            boolean show = settingsPanel.getVisibility() != android.view.View.VISIBLE;
+            settingsPanel.setVisibility(show ? android.view.View.VISIBLE : android.view.View.GONE);
+            Toast.makeText(this, show ? "Maintenance settings" : "Settings hidden", Toast.LENGTH_SHORT).show();
+            return true;
+        });
         root.addView(title);
 
         TextView note = new TextView(this);
@@ -97,16 +103,6 @@ public class LiveCoachActivity extends Activity {
         settingsPanel.addView(save);
         save.setOnClickListener(v -> saveSettings(true));
 
-        Button settingsToggle = new Button(this);
-        settingsToggle.setText("⚙ Technical settings");
-        settingsToggle.setAllCaps(false);
-        settingsToggle.setTextSize(12);
-        settingsToggle.setOnClickListener(v -> {
-            boolean show = settingsPanel.getVisibility() != android.view.View.VISIBLE;
-            settingsPanel.setVisibility(show ? android.view.View.VISIBLE : android.view.View.GONE);
-            settingsToggle.setText(show ? "✕ Hide technical settings" : "⚙ Technical settings");
-        });
-        root.addView(settingsToggle, new LinearLayout.LayoutParams(-1, -2));
         root.addView(settingsPanel, new LinearLayout.LayoutParams(-1, -2));
 
         webView = new WebView(this);
