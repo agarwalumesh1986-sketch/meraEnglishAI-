@@ -538,6 +538,23 @@ public class MainActivity extends Activity {
         heroParams.bottomMargin = dp(14);
         body.addView(hero, heroParams);
 
+        LinearLayout speakingPdf = vertical();
+        speakingPdf.setBackground(rounded(Color.rgb(239, 241, 255), 20));
+        speakingPdf.setPadding(dp(18), dp(17), dp(18), dp(17));
+        speakingPdf.addView(label("COMPLETE SPEAKING COURSE · PDF", 10, PURPLE, true));
+        space(speakingPdf, 7);
+        speakingPdf.addView(label("120-पेज का English Speaking Course", 18, DARK, true));
+        space(speakingPdf, 5);
+        speakingPdf.addView(label("बेसिक से एडवांस तक पाठ और अभ्यास। इसे ऐप में पढ़ें।", 13, MUTED, false));
+        space(speakingPdf, 12);
+        TextView openSpeakingPdf = actionButton("Open Speaking Course PDF  →", PURPLE, Color.WHITE);
+        speakingPdf.addView(openSpeakingPdf);
+        openSpeakingPdf.setOnClickListener(v -> startActivity(
+                new Intent(this, SpeakingCoursePdfActivity.class)));
+        LinearLayout.LayoutParams speakingPdfParams = params(-1, -2);
+        speakingPdfParams.bottomMargin = dp(14);
+        body.addView(speakingPdf, speakingPdfParams);
+
         int xp = prefs.getInt("xp", 0);
         int words = prefs.getInt("words", 0);
         int weeklyWords = getWeeklyWords();
