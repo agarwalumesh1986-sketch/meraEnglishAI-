@@ -85,8 +85,12 @@ public class ChatCoachActivity extends Activity {
     LinearLayout header=row();header.setPadding(dp(18),dp(12),dp(18),dp(10));
     LinearLayout brand=column();brand.addView(text("MERA ENGLISH AI",11,PURPLE,true));brand.addView(text("Speaking Coach",23,DARK,true));
     header.addView(brand,new LinearLayout.LayoutParams(0,-2,1));
-    settingsToggle=button("⚙ Settings",Color.WHITE,PURPLE);header.addView(settingsToggle);
-    settingsToggle.setOnClickListener(v->toggleSettings());root.addView(header);
+    // Customer-facing screen stays clean. Technical settings are available only
+    // through a deliberate long-press on the header for device maintenance.
+    settingsToggle=button("⚙ Technical settings",Color.WHITE,PURPLE);
+    settingsToggle.setOnClickListener(v->toggleSettings());
+    header.setOnLongClickListener(v->{toggleSettings();return true;});
+    root.addView(header);
 
     LinearLayout teacher=row();teacher.setPadding(dp(16),dp(10),dp(16),dp(12));
     View avatar=coachAvatar();teacher.addView(avatar,new LinearLayout.LayoutParams(dp(72),dp(82)));
