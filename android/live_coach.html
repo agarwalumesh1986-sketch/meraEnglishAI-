@@ -74,7 +74,7 @@ async function start(){
  let base=local.backendUrl||"";while(base.endsWith("/"))base=base.slice(0,-1);
  if(!base||!local.appCode){
   status("SETTINGS NEEDED");
-  err("पहले ऐप Settings में Backend URL और App Access Code सेव करें।");
+  err("इस ऐप का शुरुआती सेटअप पूरा नहीं है। सहायता के लिए ऊपर “Coach Mia · Live Speaking” शीर्षक को कुछ देर दबाएँ।");
   return;
  }
  // Free mode: keep Coach Mia's bundled portrait visible and use the app's
