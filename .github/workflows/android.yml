@@ -110,8 +110,16 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core poppler-utils
           python3 scripts/build_study_books.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          for path in Path("dist").glob("*.md"):
+              value = path.read_text(encoding="utf-8")
+              value = re.sub(r"(?m)^\[\s*\n(.*?)\n\]\s*$", lambda m: "$\n" + m.group(1) + "\n$", value, flags=re.S)
+              path.write_text(value, encoding="utf-8")
+          PY
           pandoc dist/Mera-English-AI-English-Language.md -o dist/Mera-English-AI-English-Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           pandoc dist/Mera-English-AI-Reasoning.md -o dist/Mera-English-AI-Reasoning.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           pandoc dist/Mera-English-AI-Quantitative-Aptitude.md -o dist/Mera-English-AI-Quantitative-Aptitude.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
