@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'books/**/*.md'
+      - 'books/**/*.md'\n      - 'curriculum/exam/*.json'\n      - 'scripts/build_study_books.py'
       - '.github/workflows/books-pdf.yml'
 
 permissions:
@@ -20,24 +20,16 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core
-      - name: Prepare Markdown math delimiters
+      - name: Build four bilingual books with 200 four-option MCQs each
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          for path in Path("books").rglob("*.md"):
-              text = path.read_text(encoding="utf-8")
-              text = re.sub(r"(?m)^\[\s*\n(.*?)\n\]\s*$", lambda m: chr(36)*2 + "\n" + m.group(1) + "\n" + chr(36)*2, text, flags=re.S)
-              path.write_text(text, encoding="utf-8")
-          PY
-      - name: Build four clearly labelled working-draft PDFs
-        run: |
-          mkdir -p dist
-          pandoc books/english-language/FOUNDATION_BOOK_DRAFT_01.md -o dist/Mera-English-AI-English-Language-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
-          pandoc books/reasoning/REASONING_BOOK_DRAFT_01.md -o dist/Mera-English-AI-Reasoning-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
-          pandoc books/quantitative-aptitude/QUANTITATIVE_APTITUDE_BOOK_DRAFT_01.md -o dist/Mera-English-AI-Quantitative-Aptitude-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
-          pandoc books/general-awareness/GENERAL_AWARENESS_BOOK_DRAFT_01.md -o dist/Mera-English-AI-General-Awareness-WORKING-DRAFT.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
-          ls -lh dist
+          set -euo pipefail
+          python3 scripts/build_study_books.py
+          pandoc dist/Mera-English-AI-English-Language.md -o dist/Mera-English-AI-English-Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc dist/Mera-English-AI-Reasoning.md -o dist/Mera-English-AI-Reasoning.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc dist/Mera-English-AI-Quantitative-Aptitude.md -o dist/Mera-English-AI-Quantitative-Aptitude.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc dist/Mera-English-AI-General-Awareness.md -o dist/Mera-English-AI-General-Awareness.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          for f in dist/*.pdf; do pdfinfo "$f" | grep Pages; done
+          ls -lh dist/*.pdf
       - name: Upload PDFs
         uses: actions/upload-artifact@v4
         with:
