@@ -49,12 +49,13 @@ A paid learner should receive continuing value, not merely the same 800 question
 - Clear release notes and an in-app report-an-error option.
 
 ## Entitlement rules
-- Introductory/Trial entitlement: general English learning, speaking, grammar, pronunciation and Kids English only.
-- Active paid monthly entitlement: all exam tracks, premium question banks, notes, PDFs, mock tests, analytics and revision features.
+- No trial or introductory entitlement is offered.
+- Free/basic users receive only explicitly designated sample content.
+- Active ₹99/month subscription: all exam tracks, premium question banks, notes, PDFs, mock tests, analytics and revision features.
 - The server must verify Google Play purchase tokens and subscription state before returning premium content. Never rely on a hidden button, local preference, app access code or a client-supplied `isPremium` flag.
 - Do not package premium question banks or downloadable premium notes in the public APK. Do not expose static public URLs for premium files.
 - Cache only what the entitlement policy explicitly permits; re-check access on expiry and restore purchases.
-- Explain price, introductory phase, renewal price, billing period, auto-renewal and cancellation before purchase. The exact ₹1/one-day offer must be validated in Play Console before it is advertised.
+- Show ₹99 per month, billing period, auto-renewal, applicable taxes/terms and cancellation instructions before purchase. Do not display a ₹1 trial or introductory offer.
 
 ## Delivery phases and acceptance criteria
 
@@ -62,7 +63,7 @@ A paid learner should receive continuing value, not merely the same 800 question
 - Move all exam JSON banks out of Android assets.
 - Add server-side entitlement and protected exam-content APIs.
 - Add Google Play Billing purchase flow and backend purchase-token verification.
-- Acceptance: a trial account cannot retrieve premium content by calling the API directly; an active subscriber can; expired/cancelled entitlement is denied after state refresh.
+- Acceptance: a free/basic account cannot retrieve premium content by calling the API directly; an active ₹99/month subscriber can; expired/cancelled entitlement is denied after state refresh.
 
 ### Phase 2 — Study engine
 - Build reusable question, answer, timer, scoring and review models.
@@ -84,4 +85,4 @@ A paid learner should receive continuing value, not merely the same 800 question
 - Improve based on observed usage; do not promise selection or guaranteed scores.
 
 ## Current known gap
-The repository currently contains 20 JSON banks (800 questions) and the integration script copies them into Android assets for offline access. The existing app also has exam/library screens that can reach exam content. This is incompatible with secure trial-versus-paid access and must be redesigned before launch.
+The repository currently contains 20 JSON banks (800 questions) and the integration script copies them into Android assets for offline access. The existing app also has exam/library screens that can reach exam content. This is incompatible with secure free-versus-paid access and must be redesigned before launch.
