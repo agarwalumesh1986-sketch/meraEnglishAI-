@@ -50,6 +50,12 @@ jobs:
           EOF
           echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
 
+      - name: Install PDF tools and generate study-book manuscripts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core poppler-utils
+          python3 scripts/build_study_books.py
+
       - name: Validate backend and live coach JavaScript
         shell: bash
         run: |
