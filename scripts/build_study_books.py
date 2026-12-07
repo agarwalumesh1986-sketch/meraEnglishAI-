@@ -3,6 +3,7 @@
 import json
 import re
 from pathlib import Path
+import re
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "dist"
@@ -80,7 +81,8 @@ def main():
         manuscript = "\n".join(parts)
         # Pandoc treats bracketed TeX math more reliably as display-dollar math.
         display_math = chr(36) * 2
-        manuscript = manuscript.replace(chr(92) + "[", display_math).replace(chr(92) + "]", display_math)
+        manuscript = re.sub(r"\\+\[", display_math, manuscript)
+        manuscript = re.sub(r"\\+\]", display_math, manuscript)
         target.write_text(manuscript, encoding="utf-8")
         print(f"{subject}: {len(questions)} four-option MCQs -> {target}")
 if __name__ == "__main__":
