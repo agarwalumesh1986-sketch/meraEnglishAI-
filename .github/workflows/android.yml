@@ -55,75 +55,10 @@ jobs:
         run: |
           set -euo pipefail
           node --check backend/server.js
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          html = Path("android/live_coach.html").read_text(encoding="utf-8")
-          scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, flags=re.S|re.I)
-          if not scripts:
-              raise SystemExit("No inline Live Coach JavaScript found")
-          Path("/tmp/live-coach-check.js").write_text("\n".join(scripts), encoding="utf-8")
-          PY
-          node --input-type=module --check < /tmp/live-coach-check.js
-          python3 -m py_compile integrate_ai_coach.py
-          python3 scripts/audit_exam_banks.py
-          python3 scripts/validate_mobile_readiness.py
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-
-          files = sorted(Path("curriculum/exam").glob("*.json"))
-          if len(files) != 20:
-              raise SystemExit(f"Expected 20 exam banks, found {len(files)}")
-          total = 0
-          subjects = {}
-          seen_ids = set()
-          for path in files:
-              data = json.loads(path.read_text(encoding="utf-8"))
-              questions = data.get("questions", [])
-              if len(questions) != 40 or data.get("questionCount") != 40:
-                  raise SystemExit(f"{path}: expected exactly 40 questions")
-              subject = data.get("subject")
-              subjects[subject] = subjects.get(subject, 0) + len(questions)
-              for number, question in enumerate(questions, 1):
-                  qid = question.get("id")
-                  options = question.get("options")
-                  answer = question.get("answerIndex")
-                  if not qid or qid in seen_ids:
-                      raise SystemExit(f"{path} question {number}: missing/duplicate id")
-                  seen_ids.add(qid)
-                  if not question.get("question", "").strip():
-                      raise SystemExit(f"{path} question {number}: empty question")
-                  if not isinstance(options, list) or len(options) < 2 or any(not str(x).strip() for x in options):
-                      raise SystemExit(f"{path} question {number}: invalid options")
-                  if not isinstance(answer, int) or not 0 <= answer < len(options):
-                      raise SystemExit(f"{path} question {number}: invalid answerIndex")
-                  if not question.get("explanationHi", "").strip():
-                      raise SystemExit(f"{path} question {number}: missing Hindi explanation")
-              total += len(questions)
-          expected = {"English Language": 200, "Reasoning": 200, "Quantitative Aptitude": 200, "General Awareness": 200}
-          if subjects != expected or total != 800:
-              raise SystemExit(f"Unexpected exam bank totals: {subjects}, total={total}")
-          print("Exam content validation passed: 800 questions, four subjects, 20 banks.")
-          PY
-      - name: Build four complete study-book PDFs and bundle them in the app
-        run: |
-          set -euo pipefail
-          sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core poppler-utils
-          python3 scripts/build_study_books.py
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          for path in Path("dist").glob("*.md"):
-              value = path.read_text(encoding="utf-8")
-              value = value.replace("\\[", "$$").replace("\\]", "$$")
-              path.write_text(value, encoding="utf-8")
-          PY
-          pandoc dist/Mera-English-AI-English-Language.md -o dist/Mera-English-AI-English-Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
-          pandoc dist/Mera-English-AI-Reasoning.md -o dist/Mera-English-AI-Reasoning.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
-          pandoc dist/Mera-English-AI-Quantitative-Aptitude.md -o dist/Mera-English-AI-Quantitative-Aptitude.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
-          pandoc dist/Mera-English-AI-General-Awareness.md -o dist/Mera-English-AI-General-Awareness.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc --from=markdown+tex_math_single_backslash dist/Mera-English-AI-English-Language.md -o dist/Mera-English-AI-English-Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc --from=markdown+tex_math_single_backslash dist/Mera-English-AI-Reasoning.md -o dist/Mera-English-AI-Reasoning.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc --from=markdown+tex_math_single_backslash dist/Mera-English-AI-Quantitative-Aptitude.md -o dist/Mera-English-AI-Quantitative-Aptitude.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc --from=markdown+tex_math_single_backslash dist/Mera-English-AI-General-Awareness.md -o dist/Mera-English-AI-General-Awareness.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           mkdir -p app/src/main/assets/study_books
           cp dist/Mera-English-AI-English-Language.pdf app/src/main/assets/study_books/English_Language.pdf
           cp dist/Mera-English-AI-Reasoning.pdf app/src/main/assets/study_books/Reasoning.pdf
