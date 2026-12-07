@@ -57,6 +57,10 @@ public class LiveCoachActivity extends Activity {
         root.setBackgroundColor(Color.rgb(246,247,255));
         root.setPadding(16, 12, 16, 8);
 
+        LinearLayout settingsPanel = new LinearLayout(this);
+        settingsPanel.setOrientation(LinearLayout.VERTICAL);
+        settingsPanel.setVisibility(android.view.View.GONE);
+
         TextView title = new TextView(this);
         title.setText("Coach Mia · Live Speaking");
         title.setTextColor(Color.rgb(25,29,55));
@@ -79,10 +83,6 @@ public class LiveCoachActivity extends Activity {
 
         // Keep technical backend credentials out of the normal customer screen.
         // They remain available in a collapsed maintenance section for setup/support.
-        LinearLayout settingsPanel = new LinearLayout(this);
-        settingsPanel.setOrientation(LinearLayout.VERTICAL);
-        settingsPanel.setVisibility(android.view.View.GONE);
-
         backendInput = new EditText(this);
         backendInput.setSingleLine(true);
         backendInput.setTextSize(14);
