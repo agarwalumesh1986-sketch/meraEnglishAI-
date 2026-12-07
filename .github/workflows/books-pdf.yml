@@ -4,7 +4,9 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'books/**/*.md'\n      - 'curriculum/exam/*.json'\n      - 'scripts/build_study_books.py'
+      - 'books/**/*.md'
+      - 'curriculum/exam/*.json'
+      - 'scripts/build_study_books.py'
       - '.github/workflows/books-pdf.yml'
 
 permissions:
@@ -29,19 +31,19 @@ jobs:
           import re
           for path in Path("dist").glob("*.md"):
               value = path.read_text(encoding="utf-8")
-              value = re.sub(r"(?m)^\[\s*\n(.*?)\n\]\s*$", lambda m: "$\n" + m.group(1) + "\n$", value, flags=re.S)
+              value = re.sub(r"(?m)^\[\s*\n(.*?)\n\]\s*$", lambda m: "$$\n" + m.group(1) + "\n$$", value, flags=re.S)
               path.write_text(value, encoding="utf-8")
           PY
           pandoc dist/Mera-English-AI-English-Language.md -o dist/Mera-English-AI-English-Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           pandoc dist/Mera-English-AI-Reasoning.md -o dist/Mera-English-AI-Reasoning.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           pandoc dist/Mera-English-AI-Quantitative-Aptitude.md -o dist/Mera-English-AI-Quantitative-Aptitude.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
-          pandoc dist/Mera-English-AI-General-Awareness.md -o dist/Mera-English-AI-General-Awareness.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc dist/Mera-English-AI-General-Awareness.md -o dist/Mera-English-AI-General-Awareness.pdf --pdf-engine=xelatex -V papersize:a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
           for f in dist/*.pdf; do pdfinfo "$f" | grep Pages; done
           ls -lh dist/*.pdf
       - name: Upload PDFs
         uses: actions/upload-artifact@v4
         with:
-          name: mera-english-ai-four-book-working-drafts
+          name: mera-english-ai-four-study-books
           path: dist/*.pdf
           if-no-files-found: error
           retention-days: 30
