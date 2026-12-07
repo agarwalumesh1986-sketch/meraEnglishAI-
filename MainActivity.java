@@ -543,7 +543,7 @@ public class MainActivity extends Activity {
         speakingPdf.setPadding(dp(18), dp(17), dp(18), dp(17));
         speakingPdf.addView(label("COMPLETE SPEAKING COURSE · PDF", 10, PURPLE, true));
         space(speakingPdf, 7);
-        speakingPdf.addView(label("120-पेज का English Speaking Course", 18, DARK, true));
+        speakingPdf.addView(label("119-पेज का English Speaking Course", 18, DARK, true));
         space(speakingPdf, 5);
         speakingPdf.addView(label("बेसिक से एडवांस तक पाठ और अभ्यास। इसे ऐप में पढ़ें।", 13, MUTED, false));
         space(speakingPdf, 12);
@@ -1106,7 +1106,7 @@ public class MainActivity extends Activity {
         space(card, 6);
         card.addView(label("21 lessons · रोज़ बोलने का अभ्यास · संवाद · pronunciation · office और interview English · 30-day study plan", 13, MUTED, false));
         space(card, 12);
-        TextView download = actionButton("पूरी 120-पेज Speaking Course PDF डाउनलोड करें", Color.rgb(20, 130, 100), Color.WHITE);
+        TextView download = actionButton("पूरी 119-पेज Speaking Course PDF डाउनलोड करें", Color.rgb(20, 130, 100), Color.WHITE);
         card.addView(download);
         download.setOnClickListener(v -> downloadBundledStudyBook("Speaking Course"));
         LinearLayout.LayoutParams lp = params(-1, -2);
