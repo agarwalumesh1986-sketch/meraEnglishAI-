@@ -31,7 +31,7 @@ jobs:
           import re
           for path in Path("dist").glob("*.md"):
               value = path.read_text(encoding="utf-8")
-              value = value.replace("\\[", "$").replace("\\]", "$")
+              value = value.replace("\\[", "$$").replace("\\]", "$$")
               path.write_text(value, encoding="utf-8")
           PY
           pandoc dist/Mera-English-AI-English-Language.md -o dist/Mera-English-AI-English-Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
