@@ -1050,7 +1050,7 @@ public class MainActivity extends Activity {
         card.addView(open);
         open.setOnClickListener(v -> showStudyBook(subject));
         space(card, 8);
-        TextView fullPdf = actionButton("पूरी 47-पेज PDF डाउनलोड करें", Color.WHITE, accent);
+        TextView fullPdf = actionButton("पूरी PDF डाउनलोड करें", Color.WHITE, accent);
         card.addView(fullPdf);
         fullPdf.setOnClickListener(v -> downloadBundledStudyBook(subject));
         LinearLayout.LayoutParams lp = params(-1, -2);
