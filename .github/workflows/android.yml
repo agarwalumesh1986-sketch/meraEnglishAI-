@@ -41,12 +41,13 @@ jobs:
           mkdir -p app/src/main/res/values
           cp MainActivity.java app/src/main/java/com/meraenglishai/app/MainActivity.java
           cp SpeakingCoursePdfActivity.java app/src/main/java/com/meraenglishai/app/SpeakingCoursePdfActivity.java
-          if [ ! -s assets/speaking_course.pdf ]; then
-            echo "Missing assets/speaking_course.pdf - add the Speaking Course PDF before building."
-            exit 1
-          fi
           mkdir -p app/src/main/assets
-          cp assets/speaking_course.pdf app/src/main/assets/speaking_course.pdf
+          if [ -s assets/speaking_course.pdf ]; then
+            cp assets/speaking_course.pdf app/src/main/assets/speaking_course.pdf
+            echo "Speaking Course PDF bundled."
+          else
+            echo "::warning::Speaking Course PDF is not uploaded yet; the rest of the app will still build. The PDF reader will show a message until the file is added."
+          fi
           cp AndroidManifest.xml app/src/main/AndroidManifest.xml
           cp build.gradle app/build.gradle
           cat > build.gradle <<'EOF'
