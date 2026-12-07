@@ -74,7 +74,10 @@ def main():
             parts.append(f"**सही उत्तर:** {'ABCD'[answer]}. {md_escape(options[answer])}\n\n")
             parts.append(f"**समाधान / Explanation:** {md_escape(explanation)}\n\n")
         target = OUT / (cfg["out"].replace(".pdf", ".md"))
-        target.write_text("\n".join(parts), encoding="utf-8")
+        manuscript = "\n".join(parts)
+        # Pandoc treats bracketed TeX math more reliably as display-dollar math.
+        manuscript = manuscript.replace(r"\\[", "$").replace(r"\\]", "$")
+        target.write_text(manuscript, encoding="utf-8")
         print(f"{subject}: {len(questions)} four-option MCQs -> {target}")
 if __name__ == "__main__":
     main()
