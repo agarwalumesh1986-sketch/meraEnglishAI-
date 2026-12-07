@@ -9,6 +9,7 @@
         android:allowBackup="false"
         android:supportsRtl="true"
         android:usesCleartextTraffic="false">
+        <activity android:name=".SpeakingCoursePdfActivity" android:exported="false"/>
         <activity android:name=".ChatCoachActivity" android:exported="false"/>
         <activity android:name=".GrammarCheckerActivity" android:exported="false"/>
         <activity android:name=".PronunciationPracticeActivity" android:exported="false"/>
