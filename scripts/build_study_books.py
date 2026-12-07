@@ -79,7 +79,7 @@ def main():
         manuscript = "\n".join(parts)
         # Pandoc treats bracketed TeX math more reliably as display-dollar math.
         display_math = chr(36) * 2
-        manuscript = re.sub(r"\\+\[", display_math, manuscript)
+        manuscript = manuscript.replace(r"\[", display_math).replace(r"\]", display_math)
         manuscript = re.sub(r"\\+\]", display_math, manuscript)
         target.write_text(manuscript, encoding="utf-8")
         print(f"{subject}: {len(questions)} four-option MCQs -> {target}")
