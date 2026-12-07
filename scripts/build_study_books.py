@@ -31,7 +31,7 @@ SUBJECTS = {
 
 def normalize_math(text):
     """Convert LaTeX display delimiters to Pandoc-safe dollar delimiters."""
-    return text.replace(r"\\[", "$").replace(r"\\]", "$")
+    return text.replace(r"\[", "$$").replace(r"\]", "$$")
 
 def md_escape(value):
     return str(value).replace("|", r"\|").replace("\n", " ").strip()
