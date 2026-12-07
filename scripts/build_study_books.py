@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build four bilingual study-book manuscripts with the reviewed 200-question banks."""
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -30,8 +31,10 @@ SUBJECTS = {
 }
 
 def normalize_math(text):
-    """Convert LaTeX display delimiters to Pandoc-safe dollar delimiters."""
-    return text.replace(r"\[", "$$").replace(r"\]", "$$")
+    """Convert one or more escaped TeX display delimiters to Pandoc dollar math."""
+    text = re.sub(r"\\\\+\\[", "$$", text)
+    text = re.sub(r"\\\\+\\]", "$$", text)
+    return text
 
 def md_escape(value):
     return str(value).replace("|", r"\|").replace("\n", " ").strip()
