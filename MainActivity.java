@@ -57,6 +57,8 @@ public class MainActivity extends Activity {
     private TextView feedbackView;
     private boolean ttsReady = false;
     private CountDownTimer mockTimer;
+    private int activeTab = -1;
+    private int previousTab = -1;
 
     private static final String[] questionsForReview = {
         "Choose the correct sentence.","What is the synonym of 'rapid'?","Choose the correct article.",
@@ -367,15 +369,34 @@ public class MainActivity extends Activity {
         image.clearColorFilter();
     }
 
+    private void applyButtonFeedback(View button) {
+        button.setClickable(true);
+        button.setFocusable(true);
+        button.setOnTouchListener((view, event) -> {
+            switch (event.getActionMasked()) {
+                case android.view.MotionEvent.ACTION_DOWN:
+                    view.animate().cancel();
+                    view.animate().scaleX(0.96f).scaleY(0.96f).alpha(0.82f)
+                            .setDuration(80).start();
+                    break;
+                case android.view.MotionEvent.ACTION_UP:
+                case android.view.MotionEvent.ACTION_CANCEL:
+                    view.animate().scaleX(1f).scaleY(1f).alpha(1f)
+                            .setDuration(120).start();
+                    break;
+            }
+            return false;
+        });
+    }
+
     private TextView actionButton(String text, int background, int foreground) {
         TextView button = label(text, 15, foreground, true);
         button.setGravity(Gravity.CENTER);
         button.setPadding(dp(16), dp(14), dp(16), dp(14));
         button.setBackground(new android.graphics.drawable.RippleDrawable(
-                android.content.res.ColorStateList.valueOf(Color.argb(55, 40, 40, 80)),
+                android.content.res.ColorStateList.valueOf(Color.argb(85, 40, 40, 80)),
                 rounded(background, 16), null));
-        button.setClickable(true);
-        button.setFocusable(true);
+        applyButtonFeedback(button);
         button.setMinimumHeight(dp(48));
         return button;
     }
@@ -389,12 +410,22 @@ public class MainActivity extends Activity {
     }
 
     private void makeScreen(String title, String subtitle, int selectedTab) {
+        if (activeTab != -1 && activeTab != selectedTab) previousTab = activeTab;
+        activeTab = selectedTab;
         root = vertical();
         root.setBackgroundColor(BACKGROUND);
 
         LinearLayout header = vertical();
         header.setPadding(dp(20), dp(15), dp(20), dp(12));
-        header.addView(label("MERA ENGLISH AI  ·  SPEAKING COACH", 10, PURPLE, true));
+        LinearLayout headerTop = horizontal();
+        TextView backButton = actionButton("← Back", PALE, PURPLE);
+        backButton.setTextSize(13);
+        backButton.setPadding(dp(14), dp(9), dp(14), dp(9));
+        headerTop.addView(backButton, params(-2, -2));
+        backButton.setOnClickListener(v -> goBackToPreviousPage(selectedTab));
+        headerTop.addView(label("MERA ENGLISH AI  ·  SPEAKING COACH", 10, PURPLE, true),
+                new LinearLayout.LayoutParams(0, -2, 1));
+        header.addView(headerTop);
         TextView heading = label(title, 25, DARK, true);
         heading.setPadding(0, dp(7), 0, dp(3));
         header.addView(heading);
@@ -417,6 +448,7 @@ public class MainActivity extends Activity {
             TextView item = label(tabs[i], 11, i == selectedTab ? PURPLE : MUTED, true);
             item.setGravity(Gravity.CENTER);
             item.setPadding(dp(3), dp(12), dp(3), dp(12));
+            applyButtonFeedback(item);
             nav.addView(item, new LinearLayout.LayoutParams(0, -2, 1));
             item.setOnClickListener(v -> {
                 if (tab == 0) showHome();
@@ -427,6 +459,16 @@ public class MainActivity extends Activity {
         }
         root.addView(nav);
         setContentView(root);
+    }
+
+    private void goBackToPreviousPage(int selectedTab) {
+        int destination = previousTab >= 0 && previousTab != selectedTab
+                ? previousTab : selectedTab;
+        previousTab = -1;
+        if (destination == 0) showHome();
+        else if (destination == 1) showPractice();
+        else if (destination == 2) showLessons();
+        else showProfile();
     }
 
     private void showHome() {
