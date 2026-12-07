@@ -106,6 +106,26 @@ jobs:
               raise SystemExit(f"Unexpected exam bank totals: {subjects}, total={total}")
           print("Exam content validation passed: 800 questions, four subjects, 20 banks.")
           PY
+      - name: Build four complete study-book PDFs and bundle them in the app
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core
+          python3 scripts/build_study_books.py
+          pandoc dist/Mera-English-AI-English-Language.md -o dist/Mera-English-AI-English-Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc dist/Mera-English-AI-Reasoning.md -o dist/Mera-English-AI-Reasoning.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc dist/Mera-English-AI-Quantitative-Aptitude.md -o dist/Mera-English-AI-Quantitative-Aptitude.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc dist/Mera-English-AI-General-Awareness.md -o dist/Mera-English-AI-General-Awareness.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          mkdir -p app/src/main/assets/study_books
+          cp dist/Mera-English-AI-English-Language.pdf app/src/main/assets/study_books/English_Language.pdf
+          cp dist/Mera-English-AI-Reasoning.pdf app/src/main/assets/study_books/Reasoning.pdf
+          cp dist/Mera-English-AI-Quantitative-Aptitude.pdf app/src/main/assets/study_books/Mathematics.pdf
+          cp dist/Mera-English-AI-General-Awareness.pdf app/src/main/assets/study_books/General_Awareness.pdf
+          pdfinfo dist/Mera-English-AI-English-Language.pdf | grep Pages
+          pdfinfo dist/Mera-English-AI-Reasoning.pdf | grep Pages
+          pdfinfo dist/Mera-English-AI-Quantitative-Aptitude.pdf | grep Pages
+          pdfinfo dist/Mera-English-AI-General-Awareness.pdf | grep Pages
+
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
