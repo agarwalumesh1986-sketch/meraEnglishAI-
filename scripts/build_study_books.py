@@ -87,6 +87,8 @@ def main():
         manuscript = re.sub(r"\{\[\s*d\s*=\s*\\sqrt\{([^{}]+)\}", r"d = √(\1)", manuscript)
         # Repair the Pandoc-escaped legacy form emitted as a literal brace before an opening bracket.
         manuscript = re.sub(r"\{\[\}\s*d\s*=\s*\\sqrt\{([^{}]+)\}", r"$d = \\sqrt{\1}$", manuscript)
+        # Normalize a legacy escaped opening display-math marker that Pandoc otherwise sends to LaTeX as plain text.
+        manuscript = manuscript.replace("{[}", display_math)
         target.write_text(manuscript, encoding="utf-8")
         print(f"{subject}: {len(questions)} four-option MCQs -> {target}")
 if __name__ == "__main__":
