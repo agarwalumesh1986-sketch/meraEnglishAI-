@@ -3,7 +3,7 @@ name: Build Mera English AI Professional APK
 
 on:
   push:
-    branches: [main, "release/**"]
+    branches: [main, "release/**", "feature/**"]
   workflow_dispatch:
 
 permissions:
@@ -23,13 +23,77 @@ jobs:
           distribution: temurin
           java-version: "17"
 
+      - name: Prepare Markdown math delimiters
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          for path in Path("books").rglob("*.md"):
+              source = path.read_text(encoding="utf-8").splitlines()
+              output = []
+              i = 0
+              while i < len(source):
+                  if source[i].strip() == "[":
+                      j = i + 1
+                      while j < len(source) and source[j].strip() != "]":
+                          j += 1
+                      if j < len(source):
+                          output.append("$$")
+                          output.extend(source[i + 1:j])
+                          output.append("$$")
+                          i = j + 1
+                          continue
+                  output.append(source[i])
+                  i += 1
+              path.write_text("\n".join(output) + "\n", encoding="utf-8")
+          PY
+
+      - name: Generate Speaking Course PDF
+        run: |
+          set -e
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-core pandoc texlive-xetex texlive-fonts-recommended poppler-utils
+          python3 -m pip install --user reportlab
+          python3 scripts/generate_speaking_course_pdf.py
+          test -s assets/speaking_course.pdf
+          mkdir -p assets/study_books
+          pandoc books/english-language/FOUNDATION_BOOK_DRAFT_01.md -o assets/study_books/English_Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc books/reasoning/REASONING_BOOK_DRAFT_01.md -o assets/study_books/Reasoning.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc books/quantitative-aptitude/QUANTITATIVE_APTITUDE_BOOK_DRAFT_01.md -o assets/study_books/Mathematics.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc books/general-awareness/GENERAL_AWARENESS_BOOK_DRAFT_01.md -o assets/study_books/General_Awareness.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          for pdf in assets/study_books/*.pdf; do
+            test -s "$pdf"
+            pages=$(pdfinfo "$pdf" | awk '/^Pages:/ {print $2}')
+            echo "$pdf: $pages pages"
+            test "$pages" -gt 2
+          done
+
       - name: Prepare Android project and integrate AI Coach
         run: |
           set -e
           python3 integrate_ai_coach.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          manifest = Path("AndroidManifest.xml")
+          ET.parse(manifest)
+          xml = manifest.read_text(encoding="utf-8")
+          if 'xmlns:android="http://schemas.android.com/apk/res/android"' not in xml:
+              raise SystemExit("Android namespace prefix missing from generated manifest")
+          print("Android manifest XML and android namespace validation passed.")
+          PY
           mkdir -p app/src/main/java/com/meraenglishai/app
           mkdir -p app/src/main/res/values
           cp MainActivity.java app/src/main/java/com/meraenglishai/app/MainActivity.java
+          cp SpeakingCoursePdfActivity.java app/src/main/java/com/meraenglishai/app/SpeakingCoursePdfActivity.java
+          mkdir -p app/src/main/assets/study_books
+          cp assets/study_books/*.pdf app/src/main/assets/study_books/
+          echo "Four competitive-exam subject PDFs bundled."
+          if [ -s assets/speaking_course.pdf ]; then
+            cp assets/speaking_course.pdf app/src/main/assets/speaking_course.pdf
+            echo "Speaking Course PDF bundled."
+          else
+            echo "::warning::Speaking Course PDF is not uploaded yet; the rest of the app will still build. The PDF reader will show a message until the file is added."
+          fi
           cp AndroidManifest.xml app/src/main/AndroidManifest.xml
           cp build.gradle app/build.gradle
           cat > build.gradle <<'EOF'
@@ -48,7 +112,7 @@ jobs:
               </style>
           </resources>
           EOF
-          echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
+          printf "org.gradle.jvmargs=-Xmx2048m\nandroid.useAndroidX=true\n" > gradle.properties
 
       - name: Validate backend and live coach JavaScript
         shell: bash
