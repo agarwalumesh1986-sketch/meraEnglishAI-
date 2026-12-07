@@ -29,6 +29,10 @@ SUBJECTS = {
     },
 }
 
+def normalize_math(text):
+    """Convert LaTeX display delimiters to Pandoc-safe dollar delimiters."""
+    return text.replace(r"\\[", "$").replace(r"\\]", "$")
+
 def md_escape(value):
     return str(value).replace("|", r"\|").replace("\n", " ").strip()
 
@@ -38,10 +42,10 @@ def main():
         source = ROOT / cfg["book"]
         if not source.exists():
             raise SystemExit(f"Missing manuscript: {source}")
-        parts = [source.read_text(encoding="utf-8")]
+        parts = [normalize_math(source.read_text(encoding="utf-8"))]
         extra = cfg.get("extra")
         if extra and (ROOT / extra).exists():
-            parts.append((ROOT / extra).read_text(encoding="utf-8"))
+            parts.append(normalize_math((ROOT / extra).read_text(encoding="utf-8")))
         bank_files = sorted((ROOT / "curriculum/exam").glob(cfg["prefix"] + "*.json"))
         questions = []
         for path in bank_files:
