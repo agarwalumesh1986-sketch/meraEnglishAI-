@@ -1110,7 +1110,7 @@ public class MainActivity extends Activity {
         card.addView(open);
         open.setOnClickListener(v -> showStudyBook(subject));
         space(card, 8);
-        TextView fullPdf = actionButton("पूरी 47-पेज PDF डाउनलोड करें", Color.WHITE, accent);
+        TextView fullPdf = actionButton("विषयवार PDF डाउनलोड करें · ड्राफ्ट", Color.WHITE, accent);
         card.addView(fullPdf);
         fullPdf.setOnClickListener(v -> downloadBundledStudyBook(subject));
         LinearLayout.LayoutParams lp = params(-1, -2);
@@ -1183,7 +1183,7 @@ public class MainActivity extends Activity {
             lp.bottomMargin = dp(10);
             body.addView(card, lp);
         }
-        TextView downloadPdf = actionButton("📄  Quick Notes PDF डाउनलोड करें", PURPLE, Color.WHITE);
+        TextView downloadPdf = actionButton("📄  इन संक्षिप्त नोट्स की PDF डाउनलोड करें", PURPLE, Color.WHITE);
         LinearLayout.LayoutParams pdfParams = params(-1, -2);
         pdfParams.topMargin = dp(4);
         pdfParams.bottomMargin = dp(12);
