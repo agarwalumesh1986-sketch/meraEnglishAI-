@@ -79,10 +79,12 @@ def main():
         manuscript = "\n".join(parts)
         # Pandoc treats bracketed TeX math more reliably as display-dollar math.
         display_math = chr(36) * 2
-        manuscript = manuscript.replace(r"\[", display_math).replace(r"\]", display_math)
+        # Normalize escaped display-math delimiters throughout the assembled book,
+        # including MCQ prompts and explanations imported from JSON banks.
+        manuscript = re.sub(r"\\+\[", display_math, manuscript)
         manuscript = re.sub(r"\\+\]", display_math, manuscript)
-        # Repair one legacy unmatched bracket before a square-root expression.
-        manuscript = re.sub(r"\[\s*d\s*=\\sqrt\{([^{}]+)\}", r"d = √(\1)", manuscript)
+        # Repair the legacy malformed distance/square-root expression.
+        manuscript = re.sub(r"\{\[\s*d\s*=\s*\\sqrt\{([^{}]+)\}", r"d = √(\1)", manuscript)
         target.write_text(manuscript, encoding="utf-8")
         print(f"{subject}: {len(questions)} four-option MCQs -> {target}")
 if __name__ == "__main__":
