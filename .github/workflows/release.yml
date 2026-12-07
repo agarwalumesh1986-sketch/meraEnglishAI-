@@ -46,6 +46,29 @@ jobs:
           EOF
           echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
 
+      - name: Generate and verify all four study-book PDFs
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended fonts-noto-core poppler-utils
+          python3 scripts/build_study_books.py
+          pandoc --from=markdown+tex_math_dollars+tex_math_single_backslash dist/Mera-English-AI-English-Language.md -o dist/Mera-English-AI-English-Language.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc --from=markdown+tex_math_dollars+tex_math_single_backslash dist/Mera-English-AI-Reasoning.md -o dist/Mera-English-AI-Reasoning.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc --from=markdown+tex_math_dollars+tex_math_single_backslash dist/Mera-English-AI-Quantitative-Aptitude.md -o dist/Mera-English-AI-Quantitative-Aptitude.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans" -V sansfont="Noto Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          pandoc --from=markdown+tex_math_dollars+tex_math_single_backslash dist/Mera-English-AI-General-Awareness.md -o dist/Mera-English-AI-General-Awareness.pdf --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=18mm -V mainfont="Noto Sans Devanagari" -V sansfont="Noto Sans Devanagari" -V monofont="DejaVu Sans Mono" -V colorlinks=true
+          mkdir -p app/src/main/assets/study_books
+          cp dist/Mera-English-AI-English-Language.pdf app/src/main/assets/study_books/English_Language.pdf
+          cp dist/Mera-English-AI-Reasoning.pdf app/src/main/assets/study_books/Reasoning.pdf
+          cp dist/Mera-English-AI-Quantitative-Aptitude.pdf app/src/main/assets/study_books/Mathematics.pdf
+          cp dist/Mera-English-AI-General-Awareness.pdf app/src/main/assets/study_books/General_Awareness.pdf
+          for pdf in app/src/main/assets/study_books/*.pdf; do
+            test -s "$pdf"
+            pages=$(pdfinfo "$pdf" | awk '/^Pages:/ {print $2}')
+            echo "$pdf: $pages pages"
+            test "$pages" -ge 50
+          done
+
       - name: Validate backend and live coach JavaScript
         shell: bash
         run: |
